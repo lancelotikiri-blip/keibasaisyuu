@@ -1,0 +1,5 @@
+ensemble: voting
+説明: 各モデルのレース内順位を平均(予測タイムは順位に合わせて割当)
+構成: xgboost_standin, lightgbm_standin, catboost_standin
+重み/係数: {'note': 'レース内順位の平均で予想順位を決定'}
+※ 学習するハイパーパラメータは構成モデル側のbest_params.txtを参照

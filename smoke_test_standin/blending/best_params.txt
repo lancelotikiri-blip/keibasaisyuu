@@ -1,0 +1,5 @@
+ensemble: blending
+説明: 学習データの前80%で学習した各モデルの、後ろ20%への予測でRidgeを学習
+構成: xgboost_standin, lightgbm_standin, catboost_standin
+重み/係数: {'coef': {'xgboost': np.float64(0.6174), 'lightgbm': np.float64(-0.2444), 'catboost': np.float64(0.6282)}, 'intercept': -0.0514}
+※ 学習するハイパーパラメータは構成モデル側のbest_params.txtを参照

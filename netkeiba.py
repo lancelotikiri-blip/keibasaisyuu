@@ -1,0 +1,293 @@
+# -*- coding: utf-8 -*-
+"""netkeibaから出馬表・オッズ・結果/払戻・血統を取得する(ベストエフォート)
+
+重要:
+  * サイトのHTML構造が変わると取れなくなります。取れない項目は --set / --entries-csv / --odds-csv で手入力できます。
+  * アクセスは1.5秒間隔。サイトの利用規約を確認し、個人利用の範囲で、取得回数を増やしすぎないでください。
+"""
+import json
+import logging
+import re
+import time
+import unicodedata
+
+import requests
+from bs4 import BeautifulSoup
+
+import config
+
+log = logging.getLogger("keiba")
+UA = {"User-Agent": "Mozilla/5.0 (keiba-ai personal use)"}
+_last = [0.0]
+
+
+def _get(url, as_json=False):
+    wait = config.REQUEST_INTERVAL - (time.time() - _last[0])
+    if wait > 0:
+        time.sleep(wait)
+    r = requests.get(url, headers=UA, timeout=20)
+    _last[0] = time.time()
+    r.raise_for_status()
+    if as_json:
+        return json.loads(r.content.decode("utf-8", "ignore"))
+    enc = None
+    m = re.search(rb'charset=["\']?([\w-]+)', r.content[:3000])
+    if m:
+        enc = m.group(1).decode()
+    return BeautifulSoup(r.content.decode(enc or "euc-jp", "ignore"), "lxml")
+
+
+def race_id_from(s):
+    m = re.search(r"race_id=(\d{12})", s) or re.search(r"(\d{12})", s)
+    if not m:
+        raise ValueError("race_id(12桁)が見つかりません: " + s)
+    return m.group(1)
+
+
+def _num(s, default=None):
+    m = re.search(r"-?\d+(?:\.\d+)?", (s or "").replace(",", ""))
+    return float(m.group()) if m else default
+
+
+def _parse_info(soup, rid):
+    """レース情報(出馬表・結果ページ共通のRaceData部分)"""
+    t = lambda sel: (soup.select_one(sel).get_text(" ", strip=True) if soup.select_one(sel) else "")
+    d1, d2, name = t(".RaceData01"), t(".RaceData02"), t(".RaceName")
+    info = {"race_id": rid, "race_name": name}
+    m = re.search(r"(\d{1,2}):(\d{2})発走", d1)
+    if m:
+        info["post_time"] = f"{int(m.group(1)):02d}:{m.group(2)}"
+    m = re.search(r"(芝|ダ|障)\s*(?:右|左|直線)?\s*(?:外|内)?\s*(\d{3,4})m", d1) or re.search(r"(芝|ダ|障)(\d{3,4})m", d1)
+    if m:
+        info["surface"] = {"芝": "芝", "ダ": "ダート", "障": "障害"}[m.group(1)]
+        info["distance"] = int(m.group(2))
+    m = re.search(r"\((右|左|直線)\s*(外|内|外-内|内-外)?", d1)
+    if m:
+        info["course_dir"] = m.group(1)
+        if m.group(2):
+            info["course_ring"] = {"外-内": "外内", "内-外": "内外"}.get(m.group(2), m.group(2))
+    m = re.search(r"天候\s*:\s*(\S+)", d1)
+    if m:
+        info["weather"] = m.group(1)
+    m = re.search(r"馬場\s*:\s*(\S+)", d1)
+    if m:
+        info["going"] = m.group(1)
+    html_title = str(soup.select_one(".RaceList_Item02") or soup.select_one(".RaceName") or "")
+    for key, val in (("GradeType1", "GI"), ("GradeType2", "GII"), ("GradeType3", "GIII"), ("GradeType15", "L")):
+        if f"Icon_{key}" in html_title:
+            info["grade"] = val
+    m = re.search(r"(\d+)回\s*(\S+?)\s*(\d+)日目", d2)
+    if m:
+        info["kai"], info["venue"], info["kaisai_day"] = int(m.group(1)), m.group(2), int(m.group(3))
+    m = re.search(r"本賞金:([\d,]+)", d2)
+    if m:
+        info["prize_1"] = int(m.group(1).replace(",", "")) * 10000
+    info["class_text"] = d2
+    m = re.search(r"(\d+)R", t(".RaceNum") or "")
+    info["race_no"] = int(m.group(1)) if m else int(rid[-2:])
+    m = re.search(r"(\d{4})(\d{2})(\d{2})", str(soup.select_one("#RaceList_DateList .Active a") or "")) or \
+        re.search(r"kaisai_date=(\d{4})(\d{2})(\d{2})", str(soup))
+    if m:
+        info["date"] = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+
+    return info
+
+
+def fetch_shutuba(race):
+    """出馬表 → (レース情報dict, 馬ごとのlist[dict])"""
+    rid = race_id_from(race)
+    soup = _get(f"https://race.netkeiba.com/race/shutuba.html?race_id={rid}")
+    info = _parse_info(soup, rid)
+    horses = []
+    for tr in soup.select("tr.HorseList"):
+        td = lambda cls: tr.select_one("td." + cls)
+        um = _num(td("Umaban").get_text() if td("Umaban") else "")
+        if um is None:
+            continue
+        a = tr.select_one(".HorseInfo a") or tr.select_one("td.HorseInfo a")
+        name = unicodedata.normalize("NFKC", a.get_text(strip=True)) if a else ""
+        href = a["href"] if a and a.has_attr("href") else ""
+        h = {"um": int(um), "name": name, "horse_id": (re.search(r"/horse/(\w+)", href) or [None, ""])[1]}
+        w = td("Waku1") or tr.select_one("td[class^=Waku]")
+        h["wk"] = int(_num(w.get_text())) if w and _num(w.get_text()) else None
+        b = td("Barei").get_text(strip=True) if td("Barei") else ""
+        m = re.match(r"(牡|牝|セ)(\d+)", b)
+        if m:
+            h["sex"], h["age"] = m.group(1), int(m.group(2))
+        tds = tr.find_all("td")
+        # 斤量: Bareiの次のtd
+        if td("Barei"):
+            nxt = td("Barei").find_next_sibling("td")
+            h["wt_carried"] = _num(nxt.get_text()) if nxt else None
+        h["jockey"] = unicodedata.normalize("NFKC", tr.select_one("td.Jockey a").get_text(strip=True)) if tr.select_one("td.Jockey a") else (td("Jockey").get_text(strip=True) if td("Jockey") else "")
+        h["trainer"] = unicodedata.normalize("NFKC", tr.select_one("td.Trainer a").get_text(strip=True)) if tr.select_one("td.Trainer a") else ""
+        wt = td("Weight").get_text(" ", strip=True) if td("Weight") else ""
+        m = re.search(r"(\d{3})\s*\(([+-]?\d+)\)", wt)
+        if m:
+            h["body_weight"], h["bw_change"] = int(m.group(1)), int(m.group(2))
+        o = td("Popular")
+        if o:
+            h["odds"] = _num(o.get_text())
+        horses.append(h)
+    log.info("出馬表: %s %s  %d頭", rid, info.get("race_name", ""), len(horses))
+    return info, horses
+
+
+def fetch_odds(race):
+    """オッズAPI → {'tan':{um:odds},'fuku':{um:low},'umaren':{'a-b':odds},'wide':{..:low},'sanrenpuku':{..}} (取れた分だけ)"""
+    rid = race_id_from(race)
+    out = {}
+    for typ, key, name in ((1, "1", "tan"), (1, "2", "fuku"), (4, "4", "umaren"), (5, "5", "wide"), (7, "7", "sanrenpuku")):
+        try:
+            if name != "fuku":
+                js = _get(f"https://race.netkeiba.com/api/api_get_jra_odds.html?race_id={rid}&type={typ}&action=init", True)
+                cache = js
+            else:
+                js = cache
+            tbl = (js.get("data") or {}).get("odds", {}).get(key, {})
+            d = {}
+            for k, v in tbl.items():
+                try:
+                    val = float(v[0])
+                except (TypeError, ValueError, IndexError):
+                    continue
+                if val <= 0:
+                    continue
+                parts = [int(k[i:i + 2]) for i in range(0, len(k), 2)]
+                d["-".join(map(str, sorted(parts))) if name in ("umaren", "wide", "sanrenpuku") else str(parts[0])] = val
+            if d:
+                out[name] = d
+        except Exception as e:
+            log.warning("  オッズ取得失敗(%s): %s", name, e)
+    return out
+
+
+def _t2s(x):
+    m = re.match(r"(\d+):(\d{2})\.(\d)", x.strip())
+    if m:
+        return int(m.group(1)) * 60 + int(m.group(2)) + int(m.group(3)) / 10
+    m = re.match(r"(\d{2})\.(\d)$", x.strip())
+    return float(x) if m else None
+
+
+def _parse_payouts(soup, rid):
+    pay = []
+    kind = {"Tansho": "tan", "Fukusho": "fuku", "Umaren": "umaren", "Wide": "wide", "Umatan": "umatan",
+            "Fuku3": "sanrenpuku", "Tan3": "sanrentan"}
+    for tr in soup.select("table.Payout_Detail_Table tr"):
+        cls = " ".join(tr.get("class", []))
+        bt = next((v for k, v in kind.items() if k in cls), None)
+        if not bt:
+            continue
+        r_td, p_td = tr.select_one("td.Result"), tr.select_one("td.Payout")
+        if not r_td or not p_td:
+            continue
+        groups = [[int(_num(s.get_text())) for s in ul.select("span") if _num(s.get_text()) is not None]
+                  for ul in r_td.select("ul")]
+        if not groups:
+            nums = [int(x) for x in re.findall(r"\d+", r_td.get_text(" "))]
+            groups = [[n] for n in nums] if bt in ("tan", "fuku") else [nums]
+        for br in p_td.select("br"):
+            br.replace_with("\n")
+        pays = [int(x.replace(",", "")) for x in re.findall(r"([\d,]+)円", p_td.get_text())]
+        for g, p in zip(groups, pays):
+            combo = "-".join(map(str, sorted(g))) if bt in ("umaren", "wide", "sanrenpuku") else \
+                ("->".join(map(str, g)) if bt in ("umatan", "sanrentan") else str(g[0]))
+            pay.append({"race_id": rid, "bet_type": bt, "combo": combo, "payout": p})
+    return pay
+
+
+def fetch_result(race):
+    """結果ページ → (着順list[dict(um,finish_rank,time_sec)], 払戻list[dict(race_id,bet_type,combo,payout)])"""
+    info, horses, pay = fetch_result_full(race)
+    res = [{"um": h["um"], "finish_rank": h["finish_rank"], "time_sec": h["time_sec"]} for h in horses]
+    log.info("結果: %s  着順%d頭 / 払戻%d行", info["race_id"], len(res), len(pay))
+    return res, pay
+
+
+def fetch_pedigree(horse_id):
+    """db.netkeiba.com の血統表 → {'sire','dam','damsire'}"""
+    if not horse_id:
+        return {}
+    soup = _get(f"https://db.netkeiba.com/horse/ped/{horse_id}/")
+    tbl = soup.select_one("table.blood_table")
+    if not tbl:
+        return {}
+    cells = [unicodedata.normalize("NFKC", a.get_text(strip=True)) for a in tbl.select("td a")]
+    # 5代表: 順に 父, 父父, 父父父..., 母の位置は表構造に依存 → 行ごとに取る
+    rows = tbl.select("tr")
+    first = [r.select("td") for r in rows]
+    out = {}
+    try:
+        out["sire"] = unicodedata.normalize("NFKC", rows[0].select("td")[0].select_one("a").get_text(strip=True))
+        dam_tr = rows[16] if len(rows) > 16 else None
+        if dam_tr:
+            tds = dam_tr.select("td")
+            out["dam"] = unicodedata.normalize("NFKC", tds[0].select_one("a").get_text(strip=True))
+            if len(tds) > 1:
+                out["damsire"] = unicodedata.normalize("NFKC", tds[1].select_one("a").get_text(strip=True))
+            else:
+                nxt = rows[17].select("td")
+                out["damsire"] = unicodedata.normalize("NFKC", nxt[0].select_one("a").get_text(strip=True))
+    except Exception as e:
+        log.warning("  血統の解析失敗 %s: %s", horse_id, e)
+    return out
+
+
+def fetch_race_ids(date):
+    """指定日(YYYY-MM-DD)のJRAレースid一覧。開催が無い日は空"""
+    d = str(date).replace("-", "")
+    soup = _get(f"https://race.netkeiba.com/top/race_list_sub.html?kaisai_date={d}")
+    ids = []
+    for m in re.finditer(r"race_id=(\d{12})", str(soup)):
+        rid = m.group(1)
+        if 1 <= int(rid[4:6]) <= 10 and rid not in ids:      # 01〜10 = 中央競馬の競馬場
+            ids.append(rid)
+    return ids
+
+
+def _strip_region(s):
+    return re.sub(r"^[\[\(（]?[東西美栗地外][\]\)）]?\s*", "", s)
+
+
+def fetch_result_full(race, date=None):
+    """結果ページ → (レース情報, 馬ごとの全情報(着順・タイム含む), 払戻list)。過去レースの取り込み用"""
+    rid = race_id_from(race)
+    soup = _get(f"https://race.netkeiba.com/race/result.html?race_id={rid}")
+    info = _parse_info(soup, rid)
+    if date:
+        info["date"] = str(date)[:10]
+    tbl = soup.select_one("table.RaceTable01") or soup.select_one("table#All_Result_Table")
+    heads = [th.get_text(strip=True) for th in tbl.select("thead th")] if tbl else []
+    col = {}
+    for i, h in enumerate(heads):
+        for key in ("着順", "枠", "馬番", "馬名", "性齢", "斤量", "騎手", "タイム", "人気", "単勝", "厩舎", "馬体重"):
+            if h.startswith(key) and key not in col:
+                col[key] = i
+    horses = []
+    for tr in (tbl.select("tr.HorseList") if tbl else []):
+        tds = tr.find_all("td")
+        if len(tds) < len(heads) or "馬番" not in col:
+            continue
+        g = lambda k: tds[col[k]].get_text(" ", strip=True) if k in col else ""
+        um = _num(g("馬番"))
+        if um is None:
+            continue
+        a = tds[col["馬名"]].select_one("a") if "馬名" in col else None
+        h = {"um": int(um), "name": unicodedata.normalize("NFKC", a.get_text(strip=True) if a else g("馬名")),
+             "horse_id": (re.search(r"/horse/(\w+)", a["href"]) or [None, ""])[1] if a and a.has_attr("href") else "",
+             "wk": int(_num(g("枠"))) if _num(g("枠")) else None,
+             "finish_rank": _num(g("着順")), "time_sec": _t2s(g("タイム")) if g("タイム") else None,
+             "wt_carried": _num(g("斤量")), "odds": _num(g("単勝"))}
+        m = re.match(r"(牡|牝|セ)(\d+)", g("性齢"))
+        if m:
+            h["sex"], h["age"] = m.group(1), int(m.group(2))
+        h["jockey"] = unicodedata.normalize("NFKC", g("騎手"))
+        tr_a = tds[col["厩舎"]].select_one("a") if "厩舎" in col else None
+        h["trainer"] = unicodedata.normalize("NFKC", tr_a.get_text(strip=True) if tr_a else _strip_region(g("厩舎")))
+        m = re.search(r"(\d{3})\s*\(([+-]?\d+)\)", g("馬体重"))
+        if m:
+            h["body_weight"], h["bw_change"] = int(m.group(1)), int(m.group(2))
+        horses.append(h)
+    pay = _parse_payouts(soup, rid)
+    return info, horses, pay

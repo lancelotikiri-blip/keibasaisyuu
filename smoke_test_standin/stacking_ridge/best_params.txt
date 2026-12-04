@@ -1,0 +1,5 @@
+ensemble: stacking_ridge
+説明: 日付順の拡張窓でout-of-fold予測(4分割)を作り、Ridgeで統合
+構成: xgboost_standin, lightgbm_standin, catboost_standin
+重み/係数: {'coef': {'xgboost': np.float64(0.8808), 'lightgbm': np.float64(-0.0287), 'catboost': np.float64(0.1476)}, 'intercept': -0.0314}
+※ 学習するハイパーパラメータは構成モデル側のbest_params.txtを参照

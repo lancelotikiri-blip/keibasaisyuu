@@ -1,0 +1,5 @@
+ensemble: weighted_average
+説明: 検証データのR2を重みにした加重平均
+構成: xgboost_standin, lightgbm_standin, catboost_standin
+重み/係数: {'xgboost': np.float64(0.3333943626845953), 'lightgbm': np.float64(0.33322399458104734), 'catboost': np.float64(0.3333816427343572)}
+※ 学習するハイパーパラメータは構成モデル側のbest_params.txtを参照

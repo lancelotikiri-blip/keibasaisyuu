@@ -1,0 +1,5 @@
+ensemble: simple_average
+説明: 全モデルの予測タイムの単純平均
+構成: xgboost_standin, lightgbm_standin, catboost_standin
+重み/係数: {'xgboost': 0.3333333333333333, 'lightgbm': 0.3333333333333333, 'catboost': 0.3333333333333333}
+※ 学習するハイパーパラメータは構成モデル側のbest_params.txtを参照

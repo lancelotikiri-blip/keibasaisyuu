@@ -1,0 +1,10 @@
+model: catboost_standin
+※ ライブラリ未導入のため scikit-learn(HistGradientBoosting)で代用した動作確認用の結果です
+best_iterations(検証でのearly stopping): 359
+検証RMSE(Optuna最良): 1.5911
+params:
+  learning_rate: 0.08374405912358615
+  depth: 10
+  l2_leaf_reg: 1.218418650222176
+  random_strength: 4.344263114297182
+  bagging_temperature: 1.8033450352296265

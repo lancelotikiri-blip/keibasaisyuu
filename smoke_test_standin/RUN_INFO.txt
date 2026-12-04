@@ -1,0 +1,10 @@
+split_date=2025-01-01  valid_frac=0.2  seed=42
+trials={'xgboost': 2, 'lightgbm': 2, 'catboost': 2}  use_history=True  exclude_jump=True
+【注意】未導入のライブラリ: xgboost, lightgbm, catboost, optuna → scikit-learnで代用した動作確認用の結果です。本物のXGBoost/LightGBM/CatBoost/Optunaの結果ではありません。
+xgboost (なし)
+lightgbm (なし)
+catboost (なし)
+optuna (なし)
+sklearn 1.9.1
+pandas 3.0.5
+numpy 2.5.3

@@ -1,0 +1,83 @@
+# -*- coding: utf-8 -*-
+"""設定ファイル。ここを書き換えれば挙動を変えられます(コマンドライン引数でも一部上書き可)。"""
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_PATH = BASE_DIR / "data" / "ml_dataset.csv.gz"      # 1頭×1レースの結合済みデータ
+PAYOUT_PATH = BASE_DIR / "data" / "payouts.csv.gz"       # 払戻(回収率の計算に使う。無ければ回収率は出さない)
+OUTPUT_DIR = BASE_DIR / "models"
+
+# ---- 分割 ----
+SPLIT_DATE = "2026-01-01"   # この日より前=学習用 / この日以降=テスト用 (ランダム分割はしない)。2026年分は daily_job.py backfill で取り込む
+VALID_FRAC = 0.20           # 学習用の「後ろ20%(日付順)」を検証用に使う
+                            #  = Optunaの評価 / 重み付け平均のR2 / ブレンディングのホールドアウト
+
+SEED = 42
+N_JOBS = -1                 # -1: 使えるCPUを全部使う
+
+# ---- Optuna ----
+N_TRIALS = {"xgboost": 10, "lightgbm": 10, "catboost": 10}   # 試行回数(まず2〜3にして通し確認するとよい)
+EARLY_STOPPING_ROUNDS = 50
+MAX_ESTIMATORS = 2000
+
+# ---- スタッキング ----
+STACK_FOLDS = 4             # 学習データを日付順に (STACK_FOLDS+1) 分割し、拡張窓で out-of-fold 予測を作る
+
+# ---- 前処理 ----
+EXCLUDE_JUMP = True         # 障害レースを除く(平地と走破タイムの性質が違うため)
+USE_HISTORY = True          # 過去レースから作る特徴量(馬の過去成績・騎手調教師成績・同条件の平均タイム)を使う
+MAX_TRAIN_ROWS = None       # デバッグ用: 学習データを日付の新しい側からこの行数に絞る
+
+# ---- 総合スコアの重み(合計1になるよう自動で正規化される) ----
+# 単勝的中率が最大。RMSE/MAEは小さいほど良いので向きを反転して足す。
+SCORE_WEIGHTS = {
+    "win": 0.30,         # 単勝的中率
+    "place": 0.10,       # 複勝的中率
+    "umaren": 0.10,      # 馬連的中率
+    "wide": 0.10,        # ワイド的中率
+    "sanrenpuku": 0.10,  # 三連複的中率
+    "r2": 0.10,
+    "rmse": 0.10,        # 小さいほど良い(反転)
+    "mae": 0.10,         # 小さいほど良い(反転)
+}
+
+# ---- ライブラリが無い環境での動作確認用 ----
+# True にすると xgboost / lightgbm / catboost / optuna が無い時に scikit-learn で代用する。
+# 代用した結果は「本物のXGBoost等の結果ではない」ので、出力にも明記される。本番は False のまま。
+ALLOW_FALLBACK = False
+
+# ---- 特徴量の定義 ----
+NUMERIC_FEATURES = [
+    "wk", "um", "um_rel", "age", "wt_carried", "wt_base", "wt_reduction", "body_weight", "bw_change",
+    "distance", "field_size", "odds", "log_odds", "popularity", "pop_rel", "mkt_prob",
+    "month", "kaisai_day", "race_no", "post_hour", "class_rank", "prize_1", "age_min", "age_up",
+    "fillies_only", "wt_type_handicap", "blinker", "mark_glyph",
+]
+HISTORY_FEATURES = [
+    "h_n", "h_win_rate", "h_top3_rate", "h_last_fin", "h_fin3", "h_rest_days",
+    "h_z_last", "h_z3", "h_z_all", "h_surf_z", "h_dist_z", "h_tdiff3", "h_dist_diff",
+    "j_win", "j_top3", "t_win", "t_top3", "cond_time", "cond_time_g",
+]
+CAT_FEATURES = ["sex", "surface", "going", "weather", "venue", "course_dir", "course_ring", "grade",
+                "apprentice_mark", "color", "birth_region", "jockey", "trainer"]
+HIGH_CARD = ["jockey", "trainer", "birth_region"]   # XGBoost/LightGBMには出現頻度に変換して渡す
+
+# ---- 未来レースの予想・台帳 ----
+LEDGER_DIR = BASE_DIR / "ledger"      # 予想・購入・払戻・確定レースの記録(次回以降の学習/予想に使う)
+INITIAL_BANKROLL = 100000             # 資金(円)。台帳に記録が無いときの初期値
+EV_THRESHOLD = 1.15                   # 期待値(確率×オッズ)がこれ以上の買い目だけ推奨
+KELLY_FRACTION = 0.25                 # ケリー基準の何割を賭けるか
+MAX_BET_FRACTION = 0.03               # 1点あたりの上限(資金に対する割合)
+RACE_BUDGET_FRACTION = 0.08           # 1レースあたりの総額上限(資金に対する割合)
+N_SIM = 40000                         # 勝率・3着内率を出すモンテカルロの回数
+MIN_BET = 100
+PEDIGREE_WEIGHT = 0.0                 # 血統補正(秒/標準偏差)。検証できていないので既定は0(=補正しない)
+REQUEST_INTERVAL = 1.5                # netkeibaへのアクセス間隔(秒)
+MARKET_MODEL_WEIGHT = 0.5             # 勝率をモデルと市場(単勝オッズ)で混ぜる比率。1=モデルのみ、0=市場のみ。穴馬の過大評価を抑える
+MAX_ODDS_SINGLE = 50                  # 単勝・複勝はこの倍率以下だけ候補にする(穴馬の確率過大評価で期待値が水増しされるため)
+MAX_ODDS_COMBO = 200                  # 馬連・ワイド・三連複
+CATBOOST_SPEED = 0.1                  # CatBoostの処理量の倍率。0.1=約1/10(最大反復数を2000→200、深さ上限を8、学習率の範囲を上げる)。1.0で通常
+
+# ---- 自動運用 ----
+SITE_DIR = BASE_DIR / "docs"          # ホームページ(GitHub Pagesで公開するフォルダ)
+PREDICT_DAYS_AHEAD = 3                # 今日から何日先までのレースを予想するか(開催が無い日は自動でスキップ)

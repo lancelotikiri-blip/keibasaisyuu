@@ -1,0 +1,98 @@
+# -*- coding: utf-8 -*-
+"""データの読み込みと、列・欠損・型の確認レポート"""
+import logging
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+import config
+
+log = logging.getLogger("keiba")
+
+# 依頼文で想定していた列 → 実際の列名
+EXPECTED_COLUMNS = {
+    "race_id": "race_id", "日付": "date", "着順": "finish_rank", "time(走破タイム)": "time_sec",
+    "馬番": "um", "枠番": "wk", "斤量": "wt_carried", "馬体重": "body_weight", "距離": "distance",
+    "芝ダート": "surface", "馬場状態": "going", "天気": "weather", "競馬場": "venue",
+    "騎手": "jockey", "調教師": "trainer", "単勝オッズ": "odds", "人気": "popularity",
+}
+
+# レース結果から作られている列(予測時点では分からない) → 特徴量に使ってはいけない
+LEAK_PREFIXES = ("pos_", "lap_", "ninki_", "winvotes_", "votes_", "sales_", "win_", "pass_")
+LEAK_COLUMNS = {
+    "finish_pos", "finish_rank", "time_sec", "time_raw", "time_diff_win", "margin_raw", "margin_len",
+    "margin_frac_lost", "record_flag", "status", "is_win", "is_top2", "is_top3", "win_return", "place_return",
+    "agari_3f", "agari_4f", "agari_mile", "first_3f", "last_3f_laps", "first_4f", "last_4f_laps", "pace_diff",
+    "laps_sum", "n_laps", "pos_first_corner", "pos_last_corner", "pos_gain", "win_payout", "place_payout",
+    "win_time", "win_speed", "payout_map_flag", "dead_heat_win", "n_corners",
+}
+
+
+def resolve_path(p):
+    p = Path(p)
+    if p.exists():
+        return p
+    alt = config.BASE_DIR / p.name
+    if alt.exists():
+        return alt
+    raise FileNotFoundError(f"データが見つかりません: {p}  (data/ フォルダに ml_dataset.csv.gz を置いてください)")
+
+
+def load_data(path=None):
+    path = resolve_path(path or config.DATA_PATH)
+    log.info("データ読み込み: %s", path)
+    df = pd.read_csv(path, low_memory=False)
+    log.info("  %s 行 × %s 列", f"{len(df):,}", len(df.columns))
+    led = Path(config.LEDGER_DIR) / "new_ml_rows.csv"
+    if led.exists():                       # 予想→結果確定したレースは次回から既知データとして使う
+        extra = pd.read_csv(led, low_memory=False)
+        extra = extra[~extra["race_id"].isin(df["race_id"])]
+        if len(extra):
+            df = pd.concat([df, extra], ignore_index=True)
+            log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
+    return df
+
+
+def load_payouts(path=None):
+    try:
+        path = resolve_path(path or config.PAYOUT_PATH)
+    except FileNotFoundError:
+        log.warning("払戻データが無いので回収率は計算しません")
+        return None
+    p = pd.read_csv(path, dtype={"combo": str})
+    led = Path(config.LEDGER_DIR) / "payouts_new.csv"
+    if led.exists():
+        e = pd.read_csv(led, dtype={"combo": str})
+        p = pd.concat([p, e[~e["race_id"].isin(p["race_id"])]], ignore_index=True)
+    log.info("払戻データ: %s 行", f"{len(p):,}")
+    return p
+
+
+def data_report(df):
+    """列・欠損・型を確認し、依頼の想定との違いを文章で返す"""
+    L = []
+    L.append(f"行数 {len(df):,} / 列数 {len(df.columns)}  期間 {df['date'].min()} 〜 {df['date'].max()}")
+    L.append("")
+    L.append("[想定していた列の対応と欠損]")
+    for jp, col in EXPECTED_COLUMNS.items():
+        if col in df.columns:
+            L.append(f"  {jp:<12} → {col:<12} 型={str(df[col].dtype):<8} 欠損={df[col].isna().mean():.2%}")
+        else:
+            L.append(f"  {jp:<12} → (列なし)")
+    L.append("")
+    L.append("[想定と違う点]")
+    L.append("  - 列名は日本語ではなく英語名(上の対応表)。走破タイムは time_sec(秒)で、すでに秒に変換済み。")
+    if "surface" in df.columns:
+        L.append(f"  - 芝ダートの値: {df['surface'].value_counts().to_dict()}  (『芝・ダート』は障害、『芝芝』は読み取り揺れ)")
+    nrank = int(df["finish_rank"].isna().sum())
+    L.append(f"  - 着順/タイムが欠損の行(競走中止・取消・除外): {nrank:,} 行 → 除外する")
+    if "is_jump" in df.columns:
+        L.append(f"  - 障害レース: {int(df['is_jump'].sum()):,} 行 → EXCLUDE_JUMP={config.EXCLUDE_JUMP}")
+    for c in ("jockey", "trainer"):
+        L.append(f"  - {c} の欠損 {df[c].isna().mean():.2%} (PDF上で名前が連結されていて切り出せなかった分)")
+    leak = [c for c in df.columns if c in LEAK_COLUMNS or c.startswith(LEAK_PREFIXES)]
+    L.append(f"  - レース結果から作られた列(結果リーク) {len(leak)} 列は特徴量に使わない: 例 {leak[:8]} ...")
+    L.append("  - odds / popularity は『確定オッズ』。発売締切時点でしか確定しないため、予測に使うなら締切直前の運用になる。")
+    L.append("  - 人気(popularity)は元PDFで欠落していたため、確定オッズの順位から再計算した値。")
+    return "\n".join(L)

@@ -1,0 +1,12 @@
+model: xgboost_standin
+※ ライブラリ未導入のため scikit-learn(HistGradientBoosting)で代用した動作確認用の結果です
+best_iterations(検証でのearly stopping): 338
+検証RMSE(Optuna最良): 1.5854
+params:
+  learning_rate: 0.047377279007281566
+  max_depth: 7
+  min_child_weight: 2.0495107742294385
+  subsample: 0.8898455001363846
+  colsample_bytree: 0.7984250789732434
+  reg_lambda: 0.44578143689879257
+  reg_alpha: 0.002511306167739001

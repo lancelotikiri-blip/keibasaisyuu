@@ -1,0 +1,12 @@
+model: lightgbm_standin
+※ ライブラリ未導入のため scikit-learn(HistGradientBoosting)で代用した動作確認用の結果です
+best_iterations(検証でのearly stopping): 399
+検証RMSE(Optuna最良): 1.6611
+params:
+  learning_rate: 0.047377279007281566
+  num_leaves: 222
+  min_child_samples: 90
+  subsample: 0.7993292420985183
+  colsample_bytree: 0.5780093202212182
+  reg_lambda: 0.037758875456826865
+  reg_alpha: 0.0017073967431528124
