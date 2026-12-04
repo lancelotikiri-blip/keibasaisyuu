@@ -140,6 +140,24 @@ def recommend(cands, bankroll):
     return c
 
 
+def choose_one(cands, bank):
+    """各レース、馬券の種類を問わず買い目は1つだけ。期待値が基準以上の候補のうち、
+    ケリー基準の賭け率(期待値とあたりやすさのバランス)が最も高い1点を選び、金額を決める"""
+    if cands is None or cands.empty:
+        return cands.iloc[0:0] if cands is not None else pd.DataFrame()
+    c = cands[cands["ev"] >= config.EV_THRESHOLD].copy()
+    if c.empty:
+        return c
+    c["f"] = ((c["prob"] * c["odds"] - 1) / (c["odds"] - 1)).clip(lower=0)
+    c = c.sort_values("f", ascending=False)
+    top = c.iloc[[0]].copy()
+    f = float(top["f"].iloc[0]) * config.KELLY_FRACTION
+    stake = int(round(min(f, config.MAX_BET_FRACTION, config.RACE_BUDGET_FRACTION) * bank / 100)) * 100
+    top["stake"] = max(stake, config.MIN_BET)
+    top.attrs["alts"] = c.iloc[1:4]
+    return top
+
+
 def horse_note(r):
     """1頭ぶんの根拠(予想順位・人気・過去成績・騎手)を短い文にする"""
     t = [f"{int(r['um'])}番{r['name']}: 予想{int(r['pred_rank'])}位"]
@@ -170,10 +188,14 @@ def bet_reason(row, xi, bank):
     notes = [horse_note(xi.loc[u]) for u in ums if u in xi.index]
     if notes:
         txt += " 根拠: " + " / ".join(notes) + "。"
+    alts = row.get("alts")
+    if alts:
+        txt += " 選んだ理由: 期待値が基準以上の候補の中で、期待値とあたりやすさのバランス(ケリー基準の賭け率)が最も高い1点。他の候補: " + "、".join(alts) + "。"
     txt += f" 金額: ケリー基準の{config.KELLY_FRACTION:g}倍で{int(row['stake']):,}円(資金{bank:,.0f}円の{row['stake'] / bank * 100:.1f}%、1点{config.MAX_BET_FRACTION:.0%}・1レース{config.RACE_BUDGET_FRACTION:.0%}が上限)。"
     return txt
 
 
+BTJ = {"tan": "単勝", "fuku": "複勝", "umaren": "馬連", "wide": "ワイド", "sanrenpuku": "三連複"}
 _HIST = {}
 
 
@@ -299,7 +321,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False):
             k = "-".join(map(str, sorted((um[i], um[j], um[l]))))
             add("sanrenpuku", k, p, odds.get("sanrenpuku", {}).get(k))
         cands = pd.DataFrame(cands, columns=["bet_type", "combo", "prob", "odds", "ev"])
-        rec = recommend(cands, bank) if len(cands) else cands
+        rec = choose_one(cands, bank)
 
         # ---- 表示 ----
         show = x[["um", "name", "jockey", "odds", "popularity", "pred_time", "pred_rank", "p_win", "p_top3", "sire", "sire_fit"]].copy()
@@ -352,16 +374,30 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False):
         raw = futs[items.index(it)].copy()
         raw["date"] = raw["date"].dt.strftime("%Y-%m-%d")
         ledger.write(pd.concat([pe, raw], ignore_index=True), "pending_entries.csv")
-        b = ledger.read("bets.csv", ledger.BET_COLS)
+        b = ledger.read_bets()
         if len(b):
             b = b[~((b["race_id"].astype(str) == rid) & (b["status"] == "pending"))]
+        newrows = []
+        xi = x.set_index(x["um"].astype(int))
         if len(rec):
-            nb = rec.copy()
-            nb["race_id"], nb["race_name"], nb["status"], nb["date"] = rid, info.get("race_name", ""), "pending", date_s
-            nb["payout"], nb["profit"] = np.nan, np.nan
-            xi = x.set_index(x["um"].astype(int))
-            nb["reason"] = [bet_reason(r, xi, bank) for r in nb.to_dict("records")]
-            b = pd.concat([b, nb[ledger.BET_COLS]], ignore_index=True)
+            r0 = rec.iloc[0].to_dict()
+            alts = rec.attrs.get("alts")
+            r0["alts"] = [f"{BTJ[a.bet_type]} {a.combo}(期待値{a.ev:.2f}、オッズ{a.odds:g}倍)" for a in alts.itertuples()] if alts is not None and len(alts) else []
+            r0.update(race_id=rid, race_name=info.get("race_name", ""), status="pending", date=date_s, payout=np.nan, profit=np.nan,
+                      reason=bet_reason(r0, xi, bank), track="buy")
+            newrows.append(r0)
+        # すべての予想の収益用: 買う・見送りに関係なく、全レースで「そのレースの1点」を記録する。
+        # 買うレースは購入と同じ買い目・金額。見送りのレースは、期待値が最も高かった1点を最低金額で記録する。
+        if len(rec):
+            a0 = dict(newrows[0]); a0["track"] = "all"; newrows.append(a0)
+        elif cands is not None and len(cands):
+            c2 = cands.sort_values("ev", ascending=False).iloc[0].to_dict()
+            c2.update(race_id=rid, race_name=info.get("race_name", ""), status="pending", date=date_s, payout=np.nan, profit=np.nan,
+                      stake=config.MIN_BET, track="all",
+                      reason=f"見送りのレース(期待値が基準{config.EV_THRESHOLD}に届かない)。全予想の記録用に、期待値が最も高かった{BTJ[c2['bet_type']]} {c2['combo']}(期待値{c2['ev']:.2f})を{config.MIN_BET}円で記録。")
+            newrows.append(c2)
+        if newrows:
+            b = pd.concat([b, pd.DataFrame(newrows)[ledger.BET_COLS]], ignore_index=True)
         ledger.write(b, "bets.csv")
         results.append({"race_id": rid, "text": text, "n_bets": len(rec)})
     log.info("台帳に保存しました: %s (%dレース)", config.LEDGER_DIR, len(results))
@@ -379,7 +415,7 @@ def fetch_inputs(rid, over, no_fetch=False, entries_csv=None, odds_csv=None):
     if entries_csv:
         horses = pd.read_csv(entries_csv).to_dict("records")
     if not horses:
-        raise RuntimeError("出走馬が取得できません。--entries-csv で手入力してください(列: um,name,sex,age,wt_carried,jockey,trainer,body_weight,bw_change,odds,wk)")
+        raise RuntimeError("出走馬が取得できません(枠順が未確定の可能性)。--entries-csv で手入力してください(列: um,name,sex,age,wt_carried,jockey,trainer,body_weight,bw_change,odds,wk)")
     if odds_csv:
         o = pd.read_csv(odds_csv, dtype={"combo": str})
         for bt, g in o.groupby("bet_type"):

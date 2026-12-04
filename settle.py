@@ -59,15 +59,17 @@ def main(argv=None):
         pay["race_id"] = rid
     pay["combo"] = pay["combo"].astype(str)
 
-    bets = ledger.read("bets.csv", ledger.BET_COLS)
+    bets = ledger.read_bets()
     mine = (bets["race_id"].astype(str) == rid) & (bets["status"] == "pending")
     if mine.any():
         done = settle_bets(bets[mine], pay)
         bets.loc[mine, ["payout", "profit", "status"]] = done[["payout", "profit", "status"]].values
         ledger.write(bets, "bets.csv")
-        inv, ret = done["stake"].astype(float).sum(), done["payout"].sum()
-        print(f"\n■ {rid} の精算\n" + done[["bet_type", "combo", "stake", "odds", "payout", "profit"]].to_string(index=False))
-        print(f"投資 {inv:,.0f}円  回収 {ret:,.0f}円  損益 {ret - inv:+,.0f}円  回収率 {ret / inv * 100:.1f}%")
+        done_buy = done[done["track"].fillna("buy") == "buy"] if "track" in done else done
+        inv, ret = done_buy["stake"].astype(float).sum(), done_buy["payout"].sum()
+        print(f"\n■ {rid} の精算\n" + done[["track", "bet_type", "combo", "stake", "odds", "payout", "profit"]].to_string(index=False))
+        if inv:
+            print(f"(購入分) 投資 {inv:,.0f}円  回収 {ret:,.0f}円  損益 {ret - inv:+,.0f}円  回収率 {ret / inv * 100:.1f}%")
         ledger.append(pd.DataFrame([{"race_id": rid, "invest": inv, "return": ret, "profit": ret - inv}]), "race_log.csv")
     else:
         print(f"{rid} に未精算の購入はありません(見送り、または記録済み)。結果データだけ更新します。")

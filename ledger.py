@@ -4,7 +4,7 @@ import pandas as pd
 
 import config
 
-BET_COLS = ["race_id", "date", "race_name", "bet_type", "combo", "stake", "odds", "prob", "ev", "status", "payout", "profit", "reason"]
+BET_COLS = ["race_id", "date", "race_name", "bet_type", "combo", "stake", "odds", "prob", "ev", "status", "payout", "profit", "reason", "track"]
 
 
 def path(name):
@@ -30,16 +30,26 @@ def append(df, name, cols=None):
     return new
 
 
-def bankroll():
+def read_bets():
+    """買い目の台帳。track: buy=実際に買う(提案する)買い目 / all=全レースの基準(予想1位の単勝100円)"""
     b = read("bets.csv", BET_COLS)
+    if "track" not in b.columns:
+        b["track"] = "buy"
+    b["track"] = b["track"].fillna("buy")
+    return b
+
+
+def bankroll():
+    b = read_bets()
+    b = b[b["track"] == "buy"]
     prof = pd.to_numeric(b.loc[b["status"] == "settled", "profit"], errors="coerce").sum() if len(b) else 0
     pend = pd.to_numeric(b.loc[b["status"] == "pending", "stake"], errors="coerce").sum() if len(b) else 0
     return config.INITIAL_BANKROLL + prof - pend, prof
 
 
 def summary_text():
-    b = read("bets.csv", BET_COLS)
-    s = b[b["status"] == "settled"].copy()
+    b = read_bets()
+    s = b[(b["status"] == "settled") & (b["track"] == "buy")].copy()
     if s.empty:
         return "確定済みの購入はまだありません。"
     for c in ("stake", "payout", "profit"):
