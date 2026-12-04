@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 17:42 JST",
+ "updated": "2026-12-04 20:18 JST",
  "kpi": {
   "invest": 0.0,
   "ret": 0.0,
@@ -15,7 +15,112 @@
  "by_type": [],
  "recent": [],
  "upcoming": [],
- "model": null,
- "data": null,
+ "model": {
+  "best": "blending",
+  "standin": false,
+  "info": "split_date=2026-01-01  valid_frac=0.2  seed=42",
+  "rows": [
+   {
+    "model": "blending",
+    "score": 0.884,
+    "win": 0.303,
+    "place": 0.639,
+    "umaren": 0.152,
+    "wide": 0.322,
+    "sanrenpuku": 0.098,
+    "rmse": 2.53,
+    "roi_win": 74.831,
+    "roi_place": 83.861
+   },
+   {
+    "model": "stacking_ridge",
+    "score": 0.815,
+    "win": 0.307,
+    "place": 0.633,
+    "umaren": 0.144,
+    "wide": 0.306,
+    "sanrenpuku": 0.094,
+    "rmse": 2.613,
+    "roi_win": 79.902,
+    "roi_place": 84.576
+   },
+   {
+    "model": "weighted_average",
+    "score": 0.814,
+    "win": 0.307,
+    "place": 0.632,
+    "umaren": 0.142,
+    "wide": 0.304,
+    "sanrenpuku": 0.092,
+    "rmse": 2.586,
+    "roi_win": 80.341,
+    "roi_place": 84.559
+   },
+   {
+    "model": "simple_average",
+    "score": 0.814,
+    "win": 0.307,
+    "place": 0.632,
+    "umaren": 0.142,
+    "wide": 0.304,
+    "sanrenpuku": 0.092,
+    "rmse": 2.586,
+    "roi_win": 80.341,
+    "roi_place": 84.559
+   },
+   {
+    "model": "voting",
+    "score": 0.805,
+    "win": 0.308,
+    "place": 0.632,
+    "umaren": 0.138,
+    "wide": 0.298,
+    "sanrenpuku": 0.094,
+    "rmse": 2.585,
+    "roi_win": 79.974,
+    "roi_place": 84.199
+   },
+   {
+    "model": "catboost",
+    "score": 0.673,
+    "win": 0.317,
+    "place": 0.643,
+    "umaren": 0.156,
+    "wide": 0.313,
+    "sanrenpuku": 0.094,
+    "rmse": 3.162,
+    "roi_win": 77.207,
+    "roi_place": 84.48
+   },
+   {
+    "model": "lightgbm",
+    "score": 0.337,
+    "win": 0.275,
+    "place": 0.588,
+    "umaren": 0.118,
+    "wide": 0.265,
+    "sanrenpuku": 0.077,
+    "rmse": 2.597,
+    "roi_win": 74.123,
+    "roi_place": 80.456
+   },
+   {
+    "model": "xgboost",
+    "score": 0.282,
+    "win": 0.276,
+    "place": 0.585,
+    "umaren": 0.11,
+    "wide": 0.257,
+    "sanrenpuku": 0.071,
+    "rmse": 2.614,
+    "roi_win": 82.052,
+    "roi_place": 84.739
+   }
+  ]
+ },
+ "data": {
+  "races": 3051,
+  "last": "2026-11-30"
+ },
  "pending_bets": 0
 }
