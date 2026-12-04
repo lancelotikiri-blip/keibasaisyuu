@@ -93,42 +93,62 @@ def _parse_info(soup, rid):
     return info
 
 
+def _cls(tag, key):
+    """classに key を含む最初のtd(Umaban1 / Waku3 のように数字が付く場合にも対応)"""
+    return tag.select_one(f"td[class*={key}]")
+
+
+def _structure_hint(soup):
+    """読み取れなかったときに、ページの作りをログに出す(直すための手がかり)"""
+    trs = [tr for tr in soup.select("tr") if tr.select_one('a[href*="/horse/"]')][:2]
+    out = [f"tr総数={len(soup.select('tr'))} 馬リンク付きtr={len(trs)}"]
+    for tr in trs:
+        out.append("  td class: " + " | ".join(" ".join(td.get("class", [])) or "-" for td in tr.find_all("td")))
+    return "\n".join(out)
+
+
 def fetch_shutuba(race):
     """出馬表 → (レース情報dict, 馬ごとのlist[dict])"""
     rid = race_id_from(race)
     soup = _get(f"https://race.netkeiba.com/race/shutuba.html?race_id={rid}")
     info = _parse_info(soup, rid)
     horses = []
-    for tr in soup.select("tr.HorseList"):
-        td = lambda cls: tr.select_one("td." + cls)
-        um = _num(td("Umaban").get_text() if td("Umaban") else "")
+    rows = soup.select("tr.HorseList") or [tr for tr in soup.select("tr") if tr.select_one('a[href*="/horse/"]')]
+    for tr in rows:
+        tds = tr.find_all("td")
+        a = tr.select_one('a[href*="/horse/"]')
+        if not a or len(tds) < 4:
+            continue
+        u = _cls(tr, "Umaban")
+        um = _num(u.get_text()) if u else (_num(tds[1].get_text()) if len(tds) > 1 else None)
         if um is None:
             continue
-        a = tr.select_one(".HorseInfo a") or tr.select_one("td.HorseInfo a")
-        name = unicodedata.normalize("NFKC", a.get_text(strip=True)) if a else ""
-        href = a["href"] if a and a.has_attr("href") else ""
-        h = {"um": int(um), "name": name, "horse_id": (re.search(r"/horse/(\w+)", href) or [None, ""])[1]}
-        w = td("Waku1") or tr.select_one("td[class^=Waku]")
-        h["wk"] = int(_num(w.get_text())) if w and _num(w.get_text()) else None
-        b = td("Barei").get_text(strip=True) if td("Barei") else ""
-        m = re.match(r"(牡|牝|セ)(\d+)", b)
+        name = unicodedata.normalize("NFKC", a.get_text(strip=True))
+        h = {"um": int(um), "name": name, "horse_id": (re.search(r"/horse/(\w+)", a["href"]) or [None, ""])[1]}
+        w = _cls(tr, "Waku")
+        wv = _num(w.get_text()) if w else _num(tds[0].get_text())
+        h["wk"] = int(wv) if wv else None
+        b = _cls(tr, "Barei")
+        m = re.match(r"(牡|牝|セ)(\d+)", b.get_text(strip=True)) if b else None
         if m:
             h["sex"], h["age"] = m.group(1), int(m.group(2))
-        tds = tr.find_all("td")
-        # 斤量: Bareiの次のtd
-        if td("Barei"):
-            nxt = td("Barei").find_next_sibling("td")
+        if b:
+            nxt = b.find_next_sibling("td")
             h["wt_carried"] = _num(nxt.get_text()) if nxt else None
-        h["jockey"] = unicodedata.normalize("NFKC", tr.select_one("td.Jockey a").get_text(strip=True)) if tr.select_one("td.Jockey a") else (td("Jockey").get_text(strip=True) if td("Jockey") else "")
-        h["trainer"] = unicodedata.normalize("NFKC", tr.select_one("td.Trainer a").get_text(strip=True)) if tr.select_one("td.Trainer a") else ""
-        wt = td("Weight").get_text(" ", strip=True) if td("Weight") else ""
-        m = re.search(r"(\d{3})\s*\(([+-]?\d+)\)", wt)
+        ja = tr.select_one('td[class*=Jockey] a') or tr.select_one('a[href*="/jockey/"]')
+        h["jockey"] = unicodedata.normalize("NFKC", ja.get_text(strip=True)) if ja else ""
+        ta = tr.select_one('td[class*=Trainer] a') or tr.select_one('a[href*="/trainer/"]')
+        h["trainer"] = unicodedata.normalize("NFKC", ta.get_text(strip=True)) if ta else ""
+        wt = _cls(tr, "Weight")
+        m = re.search(r"(\d{3})\s*\(([+-]?\d+)\)", wt.get_text(" ", strip=True)) if wt else None
         if m:
             h["body_weight"], h["bw_change"] = int(m.group(1)), int(m.group(2))
-        o = td("Popular")
-        if o:
+        o = _cls(tr, "Popular")
+        if o and _num(o.get_text()):
             h["odds"] = _num(o.get_text())
         horses.append(h)
+    if not horses:
+        log.warning("  出馬表の読み取りに失敗 %s\n%s", rid, _structure_hint(soup))
     log.info("出馬表: %s %s  %d頭", rid, info.get("race_name", ""), len(horses))
     return info, horses
 
@@ -265,7 +285,14 @@ def fetch_result_full(race, date=None):
             if h.startswith(key) and key not in col:
                 col[key] = i
     horses = []
-    for tr in (tbl.select("tr.HorseList") if tbl else []):
+    if not tbl:
+        tbl = next((t for t in soup.select("table") if t.select_one('a[href*="/horse/"]')), None)
+        heads = [th.get_text(strip=True) for th in tbl.select("th")][:20] if tbl else []
+        for i, h in enumerate(heads):
+            for key in ("着順", "枠", "馬番", "馬名", "性齢", "斤量", "騎手", "タイム", "人気", "単勝", "厩舎", "馬体重"):
+                if h.startswith(key) and key not in col:
+                    col[key] = i
+    for tr in (tbl.select("tr.HorseList") or [t for t in tbl.select("tr") if t.select_one('a[href*="/horse/"]')] if tbl else []):
         tds = tr.find_all("td")
         if len(tds) < len(heads) or "馬番" not in col:
             continue
@@ -289,5 +316,7 @@ def fetch_result_full(race, date=None):
         if m:
             h["body_weight"], h["bw_change"] = int(m.group(1)), int(m.group(2))
         horses.append(h)
+    if not horses:
+        log.warning("  結果表の読み取りに失敗 %s 見出し=%s\n%s", rid, heads, _structure_hint(soup))
     pay = _parse_payouts(soup, rid)
     return info, horses, pay
