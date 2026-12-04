@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 20:18 JST",
+ "updated": "2026-12-04 20:46 JST",
  "kpi": {
   "invest": 0.0,
   "ret": 0.0,
@@ -13,8 +13,11 @@
  },
  "curve": [],
  "by_type": [],
- "recent": [],
+ "history": [],
+ "by_day": [],
+ "by_month": [],
  "upcoming": [],
+ "repo": "lancelotikiri-blip/keibasaisyuu",
  "model": {
   "best": "blending",
   "standin": false,
