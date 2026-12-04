@@ -151,10 +151,10 @@ def _reason(c, drivers, hs, combos, mtp, stake, day_n, day_total, xi):
     if top:
         t.append(" 特に下がった組合せ: " + "、".join(f"{BTJ[x['bt']]} {x['combo']}({x['ref']:g}→{x['now']:g}倍)" for x in top) + "。")
     t.append(f" そこで、{d['um']}番{d['name']}を軸にした馬券から期待値が最も高い1点を提案: {BTJ[c['bet_type']]} {c['combo']}"
-             f"(確率{c['prob'] * 100:.1f}%、いま{c['odds']:g}倍→最終予想{c["ofin"]:.1f}倍、期待値{c['ev']:.2f})。")
+             f"(確率{c['prob'] * 100:.1f}%、いま{c['odds']:g}倍→最終予想{c['ofin']:.1f}倍、期待値{c['ev']:.2f})。")
     alts = c.get("alts") or []
     if alts:
-        t.append(" 他の候補: " + "、".join(f"{BTJ[a['bet_type']]} {a['combo']}(確率{a['prob'] * 100:.1f}%、{a["odds"]:g}→{a["ofin"]:.1f}倍、期待値{a['ev']:.2f})" for a in alts) + "。")
+        t.append(" 他の候補: " + "、".join(f"{BTJ[a['bet_type']]} {a['combo']}(確率{a['prob'] * 100:.1f}%、{a['odds']:g}→{a['ofin']:.1f}倍、期待値{a['ev']:.2f})" for a in alts) + "。")
     notes = [f"{u}番{xi.loc[u]['name']}: 予想{int(xi.loc[u]['pred_rank'])}位、単勝{xi.loc[u]['odds']:g}倍" for u in map(int, str(c["combo"]).split("-")) if u in xi.index and pd.notna(xi.loc[u].get("odds"))]
     if notes:
         t.append(" 根拠: " + " / ".join(notes) + "。")
