@@ -82,3 +82,8 @@ CATBOOST_SPEED = 0.1                  # CatBoostの処理量の倍率。0.1=約1
 SITE_DIR = BASE_DIR / "docs"          # ホームページ(GitHub Pagesで公開するフォルダ)
 PREDICT_DAYS_AHEAD = 3                # 今日から何日先までのレースを予想するか(開催が無い日は自動でスキップ)
 REPO = "lancelotikiri-blip/keibasaisyuu"   # ホームページの「今すぐ更新」ボタンの飛び先(GitHubのリポジトリ)。Actions上では自動で上書き
+
+# --- 購入の絞り込み(1日の上限など) ---
+BUY_EV_THRESHOLD = 1.3      # 通常のレースを「買う」とする期待値の下限(予想は全レース、購入は期待値が高いレースだけ)
+MAX_RACES_PER_DAY = 5       # 1日に買うレース数の上限(重賞も1レースに数える)
+DAY_BUDGET = 10000          # 1日の購入金額の上限(円)

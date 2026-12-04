@@ -140,22 +140,121 @@ def recommend(cands, bankroll):
     return c
 
 
-def choose_one(cands, bank):
-    """各レース、馬券の種類を問わず買い目は1つだけ。期待値が基準以上の候補のうち、
-    ケリー基準の賭け率(期待値とあたりやすさのバランス)が最も高い1点を選び、金額を決める"""
+def best_for(cands, min_ev, force=False):
+    """そのレースの買い目を1点選ぶ。期待値がmin_ev以上の候補のうち、ケリー基準の賭け率(期待値とあたりやすさのバランス)が最大の1点。
+    force=Trueのとき(重賞)は、基準に届かなくても期待値が最も高い1点を選ぶ。選べなければNone"""
     if cands is None or cands.empty:
-        return cands.iloc[0:0] if cands is not None else pd.DataFrame()
-    c = cands[cands["ev"] >= config.EV_THRESHOLD].copy()
-    if c.empty:
-        return c
+        return None
+    c = cands.copy()
     c["f"] = ((c["prob"] * c["odds"] - 1) / (c["odds"] - 1)).clip(lower=0)
-    c = c.sort_values("f", ascending=False)
-    top = c.iloc[[0]].copy()
-    f = float(top["f"].iloc[0]) * config.KELLY_FRACTION
-    stake = int(round(min(f, config.MAX_BET_FRACTION, config.RACE_BUDGET_FRACTION) * bank / 100)) * 100
-    top["stake"] = max(stake, config.MIN_BET)
-    top.attrs["alts"] = c.iloc[1:4]
+    ok = c[c["ev"] >= min_ev].sort_values("f", ascending=False)
+    if ok.empty:
+        if not force:
+            return None
+        ok = c[c["ev"] >= 1.0].sort_values("f", ascending=False)
+        if ok.empty:
+            ok = c.sort_values("ev", ascending=False)
+    top = ok.iloc[0].to_dict()
+    ok2 = c[c["ev"] >= config.EV_THRESHOLD].sort_values("f", ascending=False)
+    top["alts"] = [r for r in ok2.to_dict("records") if not (r["bet_type"] == top["bet_type"] and r["combo"] == top["combo"])][:3]
     return top
+
+
+def day_stakes(sel, bank):
+    """選んだレースの金額: ケリー基準の額を、1日の上限(DAY_BUDGET)に収まるよう按分する。100円単位"""
+    raw = []
+    for p in sel:
+        f = p["cand"]["f"] * config.KELLY_FRACTION
+        raw.append(max(min(f, config.MAX_BET_FRACTION) * bank, config.MIN_BET))
+    tot = sum(raw)
+    if tot > config.DAY_BUDGET:
+        raw = [r * config.DAY_BUDGET / tot for r in raw]
+    st = [max(int(r // 100) * 100, config.MIN_BET) for r in raw]
+    while sum(st) > config.DAY_BUDGET:
+        i = max(range(len(st)), key=lambda k: st[k])
+        if st[i] <= config.MIN_BET:
+            break
+        st[i] -= 100
+    return st
+
+
+def select_day(pres, bank):
+    """1日の購入レースを決める。重賞は必ず買う(1レースに数える)。残りの枠は期待値が高いレースから。最大MAX_RACES_PER_DAYレース・合計DAY_BUDGET円"""
+    graded = sorted([p for p in pres if p["graded"] and p["forced"]], key=lambda p: (-p["class_rank"], -p["forced"]["ev"]))
+    for p in graded:
+        p["cand"] = p["forced"]
+    sel = graded[:config.MAX_RACES_PER_DAY]
+    rest = sorted([p for p in pres if not p["graded"] and p["normal"]], key=lambda p: -p["normal"]["f"])
+    for p in rest[:config.MAX_RACES_PER_DAY - len(sel)]:
+        p["cand"] = p["normal"]
+        sel.append(p)
+    for p, s in zip(sel, day_stakes(sel, bank)):
+        p["stake"] = s
+    return sel
+
+
+STYLE = [(0.25, "逃げ・先行"), (0.5, "好位"), (0.75, "中団"), (9, "後方")]
+
+
+def running_style(hist, keys):
+    """各馬の脚質: 過去5走の最初のコーナーでの位置(0に近いほど前)の平均"""
+    if "pos_pct_c1" not in hist.columns:
+        return {}
+    h = hist[hist["horse_key"].isin(set(keys))].sort_values("date")
+    h = h.dropna(subset=["pos_pct_c1"]).groupby("horse_key").tail(5)
+    return h.groupby("horse_key")["pos_pct_c1"].mean().to_dict()
+
+
+def flow_text(x, sty, surf, dist, going, picks):
+    """展開予想: 先行馬の数からペースを見て、買い目の馬が有利か不利かを書く"""
+    pct = {int(r.um): sty.get(r.horse_key) for r in x.itertuples()}
+    known = {u: v for u, v in pct.items() if v is not None and pd.notna(v)}
+    if not known:
+        return "脚質のデータが足りず、展開は予想できません(初出走の馬が多い、または位置取りの記録がない)。"
+    nm = dict(zip(x["um"].astype(int), x["name"]))
+    front = sorted([u for u, v in known.items() if v < 0.25], key=lambda u: known[u])
+    ff = "、".join(f"{u}番{nm[u]}" for u in front[:4]) if front else "なし"
+    if len(front) <= 1:
+        pace = "先行争いは起きにくく、楽なペース(スロー寄り)。前の馬が残りやすい"
+        bias = "front"
+    elif len(front) == 2:
+        pace = "平均的なペース。位置取りの差は出にくい"
+        bias = "mid"
+    else:
+        pace = "先行したい馬が多く、前が競り合うハイペース寄り。差し・追い込みが届きやすい"
+        bias = "back"
+    t = f"{surf}{int(dist)}m(馬場{going or '不明'})。前に行く馬(最初のコーナーで前め): {ff}。{pace}。"
+    def lab(v):
+        return next(n for th, n in STYLE if v < th)
+    for u in picks:
+        v = known.get(u)
+        if v is None:
+            t += f" {u}番{nm.get(u, '')}は脚質のデータなし。"
+            continue
+        fit = {"front": v < 0.4, "mid": True, "back": v >= 0.5}[bias]
+        t += f" {u}番{nm.get(u, '')}は「{lab(v)}」タイプ(平均で最初のコーナー上位{v * 100:.0f}%)で、この展開では{'向く' if fit and bias != 'mid' else '有利不利は小さい' if bias == 'mid' else '向きにくい'}。"
+    return t
+
+
+def odds_text(x, odds, cands):
+    """オッズの分析: 市場の人気とモデルの予想の違い、馬券の種類ごとの最大期待値"""
+    xs = x.sort_values("pred_rank")
+    mk = x.sort_values("odds").head(3)
+    mod = xs.head(3)
+    same = len(set(mk["um"]) & set(mod["um"]))
+    t = f"市場の1〜3番人気は{'・'.join(str(int(u)) for u in mk['um'])}番、モデルの予想上位3頭は{'・'.join(str(int(u)) for u in mod['um'])}番(重なり{same}頭)。"
+    parts = []
+    for r in mod.itertuples():
+        s = f"{int(r.um)}番 単勝{r.odds:g}倍(市場{100 / r.odds:.1f}%→モデル{r.p_win * 100:.1f}%)"
+        fo = odds.get("fuku", {}).get(str(int(r.um)))
+        if fo:
+            s += f"、複勝{fo:g}倍(市場{100 / fo:.1f}%→モデル{r.p_top3 * 100:.1f}%)"
+        parts.append(s)
+    t += " " + " / ".join(parts) + "。"
+    if cands is not None and len(cands):
+        best = cands.sort_values("ev", ascending=False).groupby("bet_type").head(1)
+        t += " 馬券の種類ごとの最大期待値: " + "、".join(f"{BTJ[r.bet_type]} {r.combo}(オッズ{r.odds:g}倍・期待値{r.ev:.2f})" for r in best.itertuples()) + "。"
+    return t
 
 
 def horse_note(r):
@@ -177,22 +276,29 @@ def horse_note(r):
     return "、".join(t)
 
 
-def bet_reason(row, xi, bank):
-    """買い目の理由: 確率とオッズのズレ(期待値) + 馬ごとの根拠 + 金額の考え方"""
+def bet_reason(row, xi, bank, ctx):
+    """買い目の理由: 買う理由 / 候補の馬券 / オッズの分析 / 展開 / 金額。見出しごとに改行して保存する"""
     what = {"tan": "1着になる", "fuku": "3着以内に入る", "umaren": "この2頭が1・2着になる", "wide": "この2頭が3着以内に入る",
             "sanrenpuku": "この3頭が1〜3着になる"}[row["bet_type"]]
     ums = [int(u) for u in str(row["combo"]).split("-")]
     mk = 100.0 / row["odds"]
-    txt = (f"{what}確率をモデルは{row['prob'] * 100:.1f}%と推定。オッズ{row['odds']:g}倍が示す確率は{mk:.1f}%で、"
-           f"確率×オッズの期待値は{row['ev']:.2f}(基準{config.EV_THRESHOLD}以上)。")
+    head = f"{BTJ[row['bet_type']]} {row['combo']}。{what}確率をモデルは{row['prob'] * 100:.1f}%と推定。オッズ{row['odds']:g}倍が示す確率は{mk:.1f}%で、確率×オッズの期待値は{row['ev']:.2f}。"
+    if ctx.get("graded"):
+        head += f" 重賞のため必ず1点買うレース(期待値の基準{config.EV_THRESHOLD}" + ("以上を満たす)。" if row["ev"] >= config.EV_THRESHOLD else "に届かないため、最も期待値の高い1点を最低限の金額で)。")
+    else:
+        head += f" 期待値が基準{config.BUY_EV_THRESHOLD}以上のレースの中で、この日の{ctx['day_rank']}番目に有望(1日{config.MAX_RACES_PER_DAY}レースまで)。"
     notes = [horse_note(xi.loc[u]) for u in ums if u in xi.index]
-    if notes:
-        txt += " 根拠: " + " / ".join(notes) + "。"
-    alts = row.get("alts")
+    parts = ["【買う理由】" + head + (" 根拠: " + " / ".join(notes) + "。" if notes else "")]
+    alts = row.get("alts") or []
+    cand = f"本命の買い目: {BTJ[row['bet_type']]} {row['combo']}(確率{row['prob'] * 100:.1f}%、オッズ{row['odds']:g}倍、期待値{row['ev']:.2f})。"
     if alts:
-        txt += " 選んだ理由: 期待値が基準以上の候補の中で、期待値とあたりやすさのバランス(ケリー基準の賭け率)が最も高い1点。他の候補: " + "、".join(alts) + "。"
-    txt += f" 金額: ケリー基準の{config.KELLY_FRACTION:g}倍で{int(row['stake']):,}円(資金{bank:,.0f}円の{row['stake'] / bank * 100:.1f}%、1点{config.MAX_BET_FRACTION:.0%}・1レース{config.RACE_BUDGET_FRACTION:.0%}が上限)。"
-    return txt
+        cand += " 他の候補: " + "、".join(f"{BTJ[a['bet_type']]} {a['combo']}(確率{a['prob'] * 100:.1f}%、オッズ{a['odds']:g}倍、期待値{a['ev']:.2f})" for a in alts) + "。"
+        cand += " 1レース1点のルールで、期待値とあたりやすさのバランス(ケリー基準の賭け率)が最も高い上の1点を選んだ。"
+    parts.append("【候補の馬券】" + cand)
+    parts.append("【オッズの分析】" + ctx["odds_text"])
+    parts.append("【展開の予想】" + ctx["flow"])
+    parts.append(f"【金額】ケリー基準の{config.KELLY_FRACTION:g}倍を基本に、1日の上限{config.DAY_BUDGET:,}円・{config.MAX_RACES_PER_DAY}レースに収まるよう按分して{int(row['stake']):,}円(この日の購入は{ctx['day_n']}レース・合計{ctx['day_total']:,}円)。")
+    return "\n".join(parts)
 
 
 BTJ = {"tan": "単勝", "fuku": "複勝", "umaren": "馬連", "wide": "ワイド", "sanrenpuku": "三連複"}
@@ -243,6 +349,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False):
     prof = ledger.bankroll()[1]
     bank = bankroll if bankroll else config.INITIAL_BANKROLL + prof     # 未精算の購入額は引かない(全レース同じ資金で計算)
     results = []
+    pres = []
     for it in items:
         info = it["info"]
         rid = str(info["race_id"])
@@ -321,7 +428,12 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False):
             k = "-".join(map(str, sorted((um[i], um[j], um[l]))))
             add("sanrenpuku", k, p, odds.get("sanrenpuku", {}).get(k))
         cands = pd.DataFrame(cands, columns=["bet_type", "combo", "prob", "odds", "ev"])
-        rec = choose_one(cands, bank)
+        cr = x["class_rank"].iloc[0] if "class_rank" in x else np.nan
+        graded = bool(pd.notna(cr) and cr >= 6) or str(info.get("grade", "")) in ("GI", "GII", "GIII")
+        normal = best_for(cands, config.BUY_EV_THRESHOLD)
+        forced = best_for(cands, config.EV_THRESHOLD, force=True) if graded else None
+        sty = running_style(hist, x["horse_key"])
+        rec = pd.DataFrame()
 
         # ---- 表示 ----
         show = x[["um", "name", "jockey", "odds", "popularity", "pred_time", "pred_rank", "p_win", "p_top3", "sire", "sire_fit"]].copy()
@@ -339,25 +451,15 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False):
         lines.append("【三連複の上位】" + " / ".join(f"{um[i]}-{um[j]}-{um[l]}:{p * 100:.1f}%" for (i, j, l), p in sorted(s3.items(), key=lambda kv: -kv[1])[:5]))
         if cands.empty:
             lines.append("\n※ オッズが取得できていないため期待値は計算できません(--odds-csv で手入力できます)")
-        elif rec.empty:
-            best = cands.sort_values("ev", ascending=False).head(3)
-            lines.append(f"\n【推奨買い目】期待値{config.EV_THRESHOLD}以上の買い目なし → 見送り (最大EV: " +
-                         ", ".join(f"{r.bet_type} {r.combo} EV{r.ev:.2f}" for r in best.itertuples()) + ")")
         else:
-            lines.append(f"\n【推奨買い目】期待値≥{config.EV_THRESHOLD}、ケリー{config.KELLY_FRACTION}倍、1点上限{config.MAX_BET_FRACTION:.0%}")
-            r2 = rec[["bet_type", "combo", "prob", "odds", "ev", "stake"]].copy()
-            r2["prob"] = (r2["prob"] * 100).round(2)
-            r2["ev"] = r2["ev"].round(2)
-            lines.append(r2.to_string(index=False))
-            lines.append(f"合計 {int(rec['stake'].sum()):,}円")
+            best = cands.sort_values("ev", ascending=False).head(3)
+            lines.append("\n【期待値の高い候補】" + ", ".join(f"{BTJ[r.bet_type]} {r.combo} EV{r.ev:.2f}" for r in best.itertuples()) +
+                         ("  [重賞]" if graded else ""))
         lines.append("\n※ 確率はモデル推定で、利益を保証するものではありません。")
         text = "\n".join(lines)
-        if not quiet:
-            print(text)
 
         # ---- 台帳に記録 ----
         ledger.path("reports").mkdir(exist_ok=True)
-        (ledger.path("reports") / f"{rid}.txt").write_text(text, encoding="utf-8")
         date_s = x["date"].dt.strftime("%Y-%m-%d").iloc[0]
         keep = x[["race_id", "um", "name", "jockey", "pred_time", "pred_rank", "p_win", "p_top3", "odds", "sire"]].copy()
         keep["date"] = date_s
@@ -374,32 +476,55 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False):
         raw = futs[items.index(it)].copy()
         raw["date"] = raw["date"].dt.strftime("%Y-%m-%d")
         ledger.write(pd.concat([pe, raw], ignore_index=True), "pending_entries.csv")
-        b = ledger.read_bets()
-        if len(b):
-            b = b[~((b["race_id"].astype(str) == rid) & (b["status"] == "pending"))]
-        newrows = []
-        xi = x.set_index(x["um"].astype(int))
-        if len(rec):
-            r0 = rec.iloc[0].to_dict()
-            alts = rec.attrs.get("alts")
-            r0["alts"] = [f"{BTJ[a.bet_type]} {a.combo}(期待値{a.ev:.2f}、オッズ{a.odds:g}倍)" for a in alts.itertuples()] if alts is not None and len(alts) else []
-            r0.update(race_id=rid, race_name=info.get("race_name", ""), status="pending", date=date_s, payout=np.nan, profit=np.nan,
-                      reason=bet_reason(r0, xi, bank), track="buy")
+        pres.append({"rid": rid, "date": date_s, "race_name": info.get("race_name", ""), "x": x, "xi": x.set_index(x["um"].astype(int)),
+                     "cands": cands, "odds": odds, "sty": sty, "surf": surf, "dist": dist, "going": info.get("going", ""),
+                     "graded": graded, "class_rank": float(cr) if pd.notna(cr) else 0.0, "normal": normal, "forced": forced,
+                     "text": text, "cand": None, "stake": 0})
+        results.append({"rid": rid, "text": text, "n_bets": 0})
+
+    # ---- 購入の決定: 1日ごとに、重賞は必ず・残りは期待値の高いレースから、最大5レース・合計1万円 ----
+    bets_all = ledger.read_bets()
+    done_ids = {p["rid"] for p in pres}
+    if len(bets_all):
+        bets_all = bets_all[~(bets_all["race_id"].astype(str).isin(done_ids) & (bets_all["status"] == "pending"))]
+    newrows = []
+    for date_s, grp in pd.DataFrame({"d": [p["date"] for p in pres], "i": range(len(pres))}).groupby("d"):
+        day = [pres[i] for i in grp["i"]]
+        sel = select_day(day, bank)
+        order = sorted(sel, key=lambda p: -p["cand"]["ev"])
+        for p in sel:
+            ctx = {"graded": p["graded"], "day_rank": order.index(p) + 1, "day_n": len(sel), "day_total": int(sum(q["stake"] for q in sel)),
+                   "odds_text": odds_text(p["x"], p["odds"], p["cands"]),
+                   "flow": flow_text(p["x"], p["sty"], p["surf"], p["dist"], p["going"], [int(u) for u in str(p["cand"]["combo"]).split("-")])}
+            r0 = {k: v for k, v in p["cand"].items() if k not in ("f",)}
+            r0.update(race_id=p["rid"], race_name=p["race_name"], status="pending", date=date_s, payout=np.nan, profit=np.nan, stake=p["stake"], track="buy")
+            r0["reason"] = bet_reason(r0, p["xi"], bank, ctx)
             newrows.append(r0)
-        # すべての予想の収益用: 買う・見送りに関係なく、全レースで「そのレースの1点」を記録する。
-        # 買うレースは購入と同じ買い目・金額。見送りのレースは、期待値が最も高かった1点を最低金額で記録する。
-        if len(rec):
-            a0 = dict(newrows[0]); a0["track"] = "all"; newrows.append(a0)
-        elif cands is not None and len(cands):
-            c2 = cands.sort_values("ev", ascending=False).iloc[0].to_dict()
-            c2.update(race_id=rid, race_name=info.get("race_name", ""), status="pending", date=date_s, payout=np.nan, profit=np.nan,
-                      stake=config.MIN_BET, track="all",
-                      reason=f"見送りのレース(期待値が基準{config.EV_THRESHOLD}に届かない)。全予想の記録用に、期待値が最も高かった{BTJ[c2['bet_type']]} {c2['combo']}(期待値{c2['ev']:.2f})を{config.MIN_BET}円で記録。")
-            newrows.append(c2)
-        if newrows:
-            b = pd.concat([b, pd.DataFrame(newrows)[ledger.BET_COLS]], ignore_index=True)
-        ledger.write(b, "bets.csv")
-        results.append({"race_id": rid, "text": text, "n_bets": len(rec)})
+            a0 = dict(r0); a0["track"] = "all"; newrows.append(a0)
+        chosen = {p["rid"] for p in sel}
+        for p in day:
+            if p["rid"] in chosen:
+                continue
+            c = p["cands"]
+            if c is not None and len(c):
+                c2 = c.sort_values("ev", ascending=False).iloc[0].to_dict()
+                c2.update(race_id=p["rid"], race_name=p["race_name"], status="pending", date=date_s, payout=np.nan, profit=np.nan,
+                          stake=config.MIN_BET, track="all",
+                          reason=f"見送りのレース(期待値が購入の基準{config.BUY_EV_THRESHOLD}に届かない、またはこの日の購入枠{config.MAX_RACES_PER_DAY}レースの外)。"
+                                 f"「すべての予想」の記録用に、期待値が最も高かった{BTJ[c2['bet_type']]} {c2['combo']}(期待値{c2['ev']:.2f})を{config.MIN_BET}円で記録。")
+                newrows.append(c2)
+        for p in day:
+            for r in results:
+                if r["rid"] == p["rid"]:
+                    r["n_bets"] = 1 if p["rid"] in chosen else 0
+            tail = (f"\n【購入判断】買う: {BTJ[p['cand']['bet_type']]} {p['cand']['combo']} {p['stake']:,}円(オッズ{p['cand']['odds']:g}倍、期待値{p['cand']['ev']:.2f})"
+                    if p["rid"] in chosen else "\n【購入判断】見送り")
+            (ledger.path("reports") / f"{p['rid']}.txt").write_text(p["text"] + tail, encoding="utf-8")
+            if not quiet:
+                print(p["text"] + tail)
+    if newrows:
+        bets_all = pd.concat([bets_all, pd.DataFrame(newrows)[ledger.BET_COLS]], ignore_index=True)
+    ledger.write(bets_all, "bets.csv")
     log.info("台帳に保存しました: %s (%dレース)", config.LEDGER_DIR, len(results))
     return results
 
