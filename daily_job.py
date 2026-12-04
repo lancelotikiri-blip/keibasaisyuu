@@ -3,6 +3,7 @@
 
   python daily_job.py backfill --start 2026-01-01        # 2026年の今日までのレース結果を取り込む(学習・テスト用データ)
   python daily_job.py daily                              # ①結果が出たレースを精算 ②明日以降のレースを予想 ③ホームページ更新
+  python daily_job.py odds                               # 開催日の日中(30分おき): オッズを記録し、オッズ変動を使って買い目を作り直す
   python daily_job.py retrain                            # 取り込んだデータも含めてモデルを学習し直す
   python daily_job.py site                               # ホームページだけ作り直す
 
@@ -10,7 +11,10 @@ GitHub Actions(.github/workflows/daily.yml)から毎日自動で実行する想�
 """
 import argparse
 import logging
+import os
+import subprocess
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 
 import numpy as np
@@ -22,7 +26,9 @@ import data_loader
 import ledger
 import names
 import netkeiba
+import odds_track
 import predict_future
+import rush
 import preprocess
 import settle
 
@@ -128,9 +134,131 @@ def cmd_daily(a):
                 log.warning("  %s: 出馬表を取得できません: %s", rid, e)
     log.info("予想対象 %dレース", len(items))
     if items:
+        odds_track.record_items(items)          # 前日のオッズも記録しておく(変動の分析用)
         predict_future.analyze_batch(items, want_pedigree=a.pedigree, quiet=True)
+    odds_track.prune()
     # ③ ホームページ
     build_site.build()
+
+
+def cmd_odds(a):
+    """開催日の日中に30分おきに実行: 各馬券のオッズを記録 → まだ始まっていないレースの予想と買い目を、オッズの変動を使って作り直す"""
+    now = datetime.now(JST)
+    today = now.date()
+    try:
+        ids = netkeiba.fetch_race_ids(today)
+    except Exception as e:
+        log.warning("レース一覧を取得できません: %s", e)
+        return
+    if not ids:
+        log.info("%s は開催がありません。終了します。", today)
+        return
+    pr = ledger.read("predictions.csv")
+    ptime = {}
+    if len(pr):
+        ptime = dict(zip(pr["race_id"].astype(str), pr["post_time"].astype(str)))
+    items = []
+    for rid in ids:
+        pt = ptime.get(rid)
+        m = odds_track.mins_to_post(str(today), pt, now) if pt else None
+        if m is not None and m < a.min_mtp:
+            continue                                   # 締切間近か、始まったレース(間近のレースは監視側が見る)
+        try:
+            it = predict_future.fetch_inputs(rid, {"date": str(today)})
+        except Exception as e:
+            log.warning("  %s: 取得できません: %s", rid, e)
+            continue
+        m = odds_track.mins_to_post(str(today), it["info"].get("post_time") or pt, now)
+        if m is not None and m < a.min_mtp:
+            continue
+        items.append(it)
+    log.info("オッズを記録して再予想するレース: %d / %d", len(items), len(ids))
+    if items:
+        n = odds_track.record_items(items, now)
+        log.info("オッズ記録 %d行 (%s)", n, now.strftime("%H:%M"))
+        if not a.no_predict:
+            predict_future.analyze_batch(items, quiet=True, now=now)
+    build_site.build()
+
+
+def git_push(msg):
+    """Actions上でだけ、記録とホームページをコミットして公開する(失敗しても監視は続ける)"""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    try:
+        subprocess.run("git add ledger docs", shell=True, check=True)
+        if subprocess.run("git diff --cached --quiet", shell=True).returncode == 0:
+            return
+        subprocess.run(["git", "commit", "-q", "-m", msg], check=True)
+        for _ in range(3):
+            subprocess.run("git pull --rebase --autostash -q -X theirs", shell=True)
+            if subprocess.run("git push -q", shell=True).returncode == 0:
+                return
+            time.sleep(5)
+    except Exception as e:
+        log.warning("push失敗: %s", e)
+
+
+def cmd_watch(a):
+    """開催日の日中に動かし続ける: 発走20分前からは1分おきにオッズを見て急落を探し、買い目を提案する。
+    30分おきに、まだ先のレースの予想・買い目をオッズの変動を使って作り直す(別プロセス)"""
+    today = today_jst()
+    hh, mm = a.until.split(":")
+    end = datetime.now(JST).replace(hour=int(hh), minute=int(mm), second=0, microsecond=0)
+    try:
+        ids = netkeiba.fetch_race_ids(today)
+    except Exception as e:
+        log.warning("レース一覧を取得できません: %s", e)
+        return
+    if not ids:
+        log.info("%s は開催がありません。終了します。", today)
+        return
+    model = odds_track.calib_model()
+    planner, last_plan, last_push = None, None, time.time()
+    state = rush.load_state()
+    while datetime.now(JST) < end:
+        now = datetime.now(JST)
+        # (A) 30分おきに、先のレースの再予想を別プロセスで(監視を止めないため)
+        if (planner is None or planner.poll() is not None) and (last_plan is None or (now - last_plan).total_seconds() >= 1680):
+            planner = subprocess.Popen([sys.executable, "daily_job.py", "odds", "--min-mtp", str(config.RUSH_WINDOW_MIN + 2)])
+            last_plan = now
+        # (B) 発走20分前〜発走の直前
+        pr = ledger.read("predictions.csv")
+        window = []
+        if len(pr):
+            pr = pr[pr["date"].astype(str).str[:10] == str(today)]
+            for rid, g in pr.groupby(pr["race_id"].astype(str)):
+                m = odds_track.mins_to_post(str(today), g["post_time"].iloc[0], now)
+                if m is not None and 0.5 < m <= config.RUSH_WINDOW_MIN:
+                    window.append((rid, g))
+        changed = False
+        if window:
+            bank = config.INITIAL_BANKROLL + ledger.bankroll()[1]
+            for rid, g in window:
+                try:
+                    odds = netkeiba.fetch_odds(rid)
+                    t = datetime.now(JST)
+                    odds_track.record(str(today), t, {rid: odds})
+                    rush.process_race(rid, str(today), t, odds, g, bank, state, model)
+                    changed = True
+                except Exception as e:
+                    log.warning("  %s: 監視に失敗: %s", rid, e)
+            rush.save_state(state)
+            if changed:
+                build_site.build()
+                if time.time() - last_push > 150:
+                    git_push(f"rush {now:%F %H:%M}")
+                    last_push = time.time()
+            time.sleep(max(5, 60 - (datetime.now(JST) - now).total_seconds()))
+        else:
+            if time.time() - last_push > 900:
+                git_push(f"watch {now:%F %H:%M}")
+                last_push = time.time()
+            time.sleep(60)
+    if planner is not None and planner.poll() is None:
+        planner.wait(timeout=600)
+    build_site.build()
+    git_push(f"watch end {datetime.now(JST):%F %H:%M}")
 
 
 def cmd_retrain(a):
@@ -150,10 +278,15 @@ def main(argv=None):
     d.add_argument("--pedigree", action="store_true")
     r = sub.add_parser("retrain")
     r.add_argument("--trials", type=int)
+    o = sub.add_parser("odds")
+    o.add_argument("--no-predict", action="store_true")
+    o.add_argument("--min-mtp", type=float, default=3)
+    w = sub.add_parser("watch")
+    w.add_argument("--until", default="16:50", help="監視を終える時刻(日本時間 HH:MM)")
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":

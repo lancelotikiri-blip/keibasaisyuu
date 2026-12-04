@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """台帳(予想・購入・払戻・確定レース)の読み書き。ledger/ フォルダのCSVに全部残る"""
+import contextlib
 import pandas as pd
 
 import config
@@ -62,3 +63,22 @@ def summary_text():
     g["回収率%"] = (g["回収"] / g["投資"] * 100).round(1)
     lines.append(g.to_string())
     return "\n".join(lines)
+
+
+@contextlib.contextmanager
+def lock():
+    """台帳を書き換える間の排他(予想の作り直しと、締切直前の監視が同時に台帳を書いても壊れないようにする)"""
+    try:
+        import fcntl
+    except ImportError:          # Windowsなどでは排他なしで進める
+        yield
+        return
+    f = open(path(".lock"), "w")
+    try:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        yield
+    finally:
+        try:
+            fcntl.flock(f, fcntl.LOCK_UN)
+        finally:
+            f.close()

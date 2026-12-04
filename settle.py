@@ -97,6 +97,15 @@ def main(argv=None):
     # 予想と結果の突き合わせ
     pr = ledger.read("predictions.csv")
     pr = pr[pr["race_id"].astype(str) == rid]
+    # オッズの変動の学習: 締切前の最後のオッズと、確定オッズ(払戻)のズレを記録
+    try:
+        import odds_track
+        if len(pr):
+            n = odds_track.update_calib(rid, str(pr["date"].iloc[0])[:10], pr["post_time"].iloc[0], pay)
+            if n:
+                print(f"オッズ変動の学習データを {n}件 追加")
+    except Exception as e:
+        print("オッズ変動の学習データは追加できませんでした:", e)
     if len(pr):
         m = pr.merge(res[["um", "finish_rank"]], on="um")
         top = m.sort_values("pred_rank").head(3)
