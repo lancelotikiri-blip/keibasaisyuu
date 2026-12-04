@@ -111,6 +111,18 @@ def collect():
     if nr.exists():
         d = pd.read_csv(nr, usecols=["race_id", "date"])
         data_info = {"races": int(d["race_id"].nunique()), "last": str(d["date"].max())}
+    prev = ledger.read("bets_prev.csv")
+    if len(prev):
+        for c in ("stake", "odds", "prob", "ev"):
+            prev[c] = pd.to_numeric(prev[c], errors="coerce")
+        for u in upcoming:
+            g = prev[(prev["race_id"].astype(str) == u["race_id"]) & (prev["track"].fillna("buy") == "buy")]
+            vers = []
+            for at, gg in g.groupby("replaced_at", sort=True):
+                vers.append({"at": at, "why": gg["why"].iloc[0],
+                             "bets": [{"type": BT.get(r.bet_type, r.bet_type), "combo": str(r.combo), "stake": _f(r.stake), "odds": _f(r.odds, 1), "ev": _f(r.ev, 2),
+                                       "reason": r.reason if isinstance(r.reason, str) else ""} for r in gg.itertuples()]})
+            u["prev"] = vers
     plan = [u for u in upcoming if u["bets"]]
     plan_sum = {"races": len(plan), "points": sum(len(u["bets"]) for u in plan), "stake": _f(sum((b["stake"] or 0) for u in plan for b in u["bets"])), "skipped": len(upcoming) - len(plan), "total": len(upcoming)}
     try:
@@ -287,7 +299,7 @@ el('upd').textContent='最終更新 '+D.updated+(D.data?'  /  学習に取り込
   const tot=r.bets.reduce((a,b)=>a+(b.stake||0),0),graded=r.bets.some(b=>(b.reason||'').includes('重賞のため')),late=r.bets.some(b=>(b.reason||'').startsWith('【締切直前'));
   const tk=r.bets.map((b,i)=>`<div class="tk ${i==0?'main':''}"><span class="tt">${i==0?'主軸 ':'追加 '}${esc(b.type)}</span><span class="ty">${yen(b.stake)}</span><div><span class="tc">${esc(b.combo)}</span></div><div class="tm">オッズ ${b.odds} ・ 確率 ${b.prob}% ・ 期待値 ${b.ev}</div><div class="pbar"><i style="width:${Math.min(100,(b.prob||0)*2.5)}%"></i></div></div>`).join('');
   const why=r.bets.map(b=>fmtWhy(b.reason)).join('<hr style="border:0;border-top:1px dashed var(--line);margin:8px 0">');
-  html+=`<article class="card plan"><div class="top"><div><div class="rt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}${graded?'<span class="badge g">重賞</span>':''}${late?'<span class="badge l">直前更新</span>':''}</div><div class="rn">${esc(r.race_name)}</div><div class="rm">${esc(r.post_time)}発走 ・ ${esc(r.course)}</div></div><div class="tot"><small>${r.bets.length}点 合計</small><b>${yen(tot)}</b></div></div><div class="tks">${tk}</div><details open><summary>買う理由・候補の馬券・オッズ分析・展開</summary><div class="why">${why}</div></details></article>`});
+  html+=`<article class="card plan"><div class="top"><div><div class="rt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}${graded?'<span class="badge g">重賞</span>':''}${late?'<span class="badge l">直前更新</span>':''}</div><div class="rn">${esc(r.race_name)}</div><div class="rm">${esc(r.post_time)}発走 ・ ${esc(r.course)}</div></div><div class="tot"><small>${r.bets.length}点 合計</small><b>${yen(tot)}</b></div></div><div class="tks">${tk}</div><details open><summary>買う理由・候補の馬券・オッズ分析・展開</summary><div class="why">${why}</div></details>${(r.prev&&r.prev.length)?`<details><summary>変更前の買い目と理由(${r.prev.length}回変更)</summary>${r.prev.map(v=>`<div class="note"><b>${esc(v.at)}に変更前</b> ・ ${esc(v.why)}<div style="margin-top:6px">${v.bets.map(b=>`<span class="badge">${esc(b.type)} ${esc(b.combo)} ${yen(b.stake)}(オッズ${b.odds}・期待値${b.ev})</span>`).join(' ')}</div><details><summary>変更前の理由</summary><div class="why">${v.bets.map(b=>fmtWhy(b.reason)).join('<hr style="border:0;border-top:1px dashed var(--line);margin:8px 0">')}</div></details></div>`).join('')}</details>`:''}</article>`});
  el('planbox').innerHTML=html;})();
 // ---- 締切直前
 (function(){const R=D.rush||[];

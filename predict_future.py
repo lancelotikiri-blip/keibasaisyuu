@@ -8,6 +8,7 @@
 出力: 各馬の予想タイム・勝率・3着内率 / 連系の上位組 / 推奨買い目と金額 → ledger/ に記録(結果確定後 settle.py が回収)
 """
 import argparse
+import json
 import logging
 import sys
 import unicodedata
@@ -148,15 +149,21 @@ def best_for(cands, min_ev, force=False):
         return None
     c = cands.copy()
     c["f"] = ((c["prob"] * c["ofin"] - 1) / (c["ofin"] - 1)).clip(lower=0)
-    ok = c[c["ev"] >= min_ev].sort_values("f", ascending=False)
+    if "fok" not in c:
+        c["fok"], c["fsum"] = True, 0
+    c["score"] = c["f"] * (1 + 0.15 * c["fsum"].clip(lower=0))      # 展開に向く馬を含む買い目を少し優先
+    # 買うのは「期待値が基準以上」かつ「展開にも向く(向きにくい馬を含まない)」買い目だけ
+    ok = c[(c["ev"] >= min_ev) & c["fok"]].sort_values("score", ascending=False)
     if ok.empty:
         if not force:
             return None
-        ok = c[c["ev"] >= 1.0].sort_values("f", ascending=False)
+        ok = c[(c["ev"] >= 1.0) & (c["fmin"] >= 0)].sort_values("score", ascending=False) if "fmin" in c else c[c["ev"] >= 1.0]
+        if ok.empty:
+            ok = c[c["ev"] >= 1.0].sort_values("score", ascending=False)
         if ok.empty:
             ok = c.sort_values("ev", ascending=False)
     top = ok.iloc[0].to_dict()
-    ok2 = c[c["ev"] >= config.EV_THRESHOLD].sort_values("f", ascending=False)
+    ok2 = c[(c["ev"] >= config.EV_THRESHOLD) & c["fok"]].sort_values("score", ascending=False)
     top["alts"] = [r for r in ok2.to_dict("records") if not (r["bet_type"] == top["bet_type"] and r["combo"] == top["combo"])][:8]
     return top
 
@@ -253,34 +260,45 @@ def running_style(hist, keys):
     return h.groupby("horse_key")["pos_pct_c1"].mean().to_dict()
 
 
-def flow_text(x, sty, surf, dist, going, picks):
-    """展開予想: 先行馬の数からペースを見て、買い目の馬が有利か不利かを書く"""
+def flow_profile(x, sty):
+    """展開の読み: 先行したい馬の数からペースを見て、各馬がその展開に向くか(+1向く/0どちらでもない/-1向きにくい)を出す"""
     pct = {int(r.um): sty.get(r.horse_key) for r in x.itertuples()}
-    known = {u: v for u, v in pct.items() if v is not None and pd.notna(v)}
+    known = {u: float(v) for u, v in pct.items() if v is not None and pd.notna(v)}
     if not known:
+        return {"bias": None, "pct": {}, "fits": {}, "front": []}
+    front = sorted([u for u, v in known.items() if v < 0.25], key=lambda u: known[u])
+    bias = "front" if len(front) <= 1 else "mid" if len(front) == 2 else "back"
+    fits = {}
+    for u in pct:
+        v = known.get(u)
+        if v is None or bias == "mid":
+            fits[u] = 0
+        elif bias == "front":
+            fits[u] = 1 if v < 0.35 else -1 if v > 0.65 else 0
+        else:
+            fits[u] = 1 if v >= 0.55 else -1 if v < 0.25 else 0
+    return {"bias": bias, "pct": known, "fits": fits, "front": front}
+
+
+def flow_text(x, prof, surf, dist, going, picks):
+    """展開予想の文章。買い目の馬がこの展開に向くかも書く"""
+    if prof["bias"] is None:
         return "脚質のデータが足りず、展開は予想できません(初出走の馬が多い、または位置取りの記録がない)。"
     nm = dict(zip(x["um"].astype(int), x["name"]))
-    front = sorted([u for u, v in known.items() if v < 0.25], key=lambda u: known[u])
-    ff = "、".join(f"{u}番{nm[u]}" for u in front[:4]) if front else "なし"
-    if len(front) <= 1:
-        pace = "先行争いは起きにくく、楽なペース(スロー寄り)。前の馬が残りやすい"
-        bias = "front"
-    elif len(front) == 2:
-        pace = "平均的なペース。位置取りの差は出にくい"
-        bias = "mid"
-    else:
-        pace = "先行したい馬が多く、前が競り合うハイペース寄り。差し・追い込みが届きやすい"
-        bias = "back"
+    ff = "、".join(f"{u}番{nm[u]}" for u in prof["front"][:4]) if prof["front"] else "なし"
+    pace = {"front": "先行争いは起きにくく、楽なペース(スロー寄り)。前の馬が残りやすい",
+            "mid": "平均的なペース。位置取りの差は出にくい",
+            "back": "先行したい馬が多く、前が競り合うハイペース寄り。差し・追い込みが届きやすい"}[prof["bias"]]
     t = f"{surf}{int(dist)}m(馬場{going or '不明'})。前に行く馬(最初のコーナーで前め): {ff}。{pace}。"
     def lab(v):
         return next(n for th, n in STYLE if v < th)
     for u in picks:
-        v = known.get(u)
+        v = prof["pct"].get(u)
         if v is None:
             t += f" {u}番{nm.get(u, '')}は脚質のデータなし。"
             continue
-        fit = {"front": v < 0.4, "mid": True, "back": v >= 0.5}[bias]
-        t += f" {u}番{nm.get(u, '')}は「{lab(v)}」タイプ(平均で最初のコーナー上位{v * 100:.0f}%)で、この展開では{'向く' if fit and bias != 'mid' else '有利不利は小さい' if bias == 'mid' else '向きにくい'}。"
+        f = prof["fits"].get(u, 0)
+        t += f" {u}番{nm.get(u, '')}は「{lab(v)}」タイプ(平均で最初のコーナー上位{v * 100:.0f}%)で、この展開では{'向く' if f > 0 else '向きにくい' if f < 0 else '有利不利は小さい'}。"
     return t
 
 
@@ -348,7 +366,7 @@ def bet_reason(row, xi, bank, ctx):
     parts.append("【オッズの分析】" + ctx["odds_text"])
     if ctx.get("trend"):
         parts.append("【オッズの推移と最終オッズ予想】" + ctx["trend"])
-    parts.append("【展開の予想】" + ctx["flow"])
+    parts.append("【展開の予想】" + ctx["flow"] + (" この買い目は、展開に向く馬を含み、向きにくい馬を含まない候補の中から選んでいる。" if row.get("fok") else " 重賞のため必ず買うレースで、展開に向く候補が無かったため、展開の適性より期待値を優先した。"))
     n = ctx.get("n_points", 1)
     parts.append(f"【金額】ケリー基準の{config.KELLY_FRACTION:g}倍を基本に、1日の上限{config.DAY_BUDGET:,}円・{config.MAX_RACES_PER_DAY}レースに収まるよう按分。"
                  f"このレースは{n}点・合計{int(ctx.get('race_total', row['stake'])):,}円で、この主軸は{int(row['stake']):,}円(この日の購入は{ctx['day_n']}レース・合計{ctx['day_total']:,}円)。")
@@ -436,6 +454,9 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
             rows = []
             for h in it["horses"]:
                 nm = unicodedata.normalize("NFKC", h["name"])
+                _hk = x.loc[x["um"] == h["um"], "horse_key"]
+                if len(_hk) and len(ped_df) and ((ped_df["horse_key"] == _hk.iloc[0]) & ped_df["sire"].notna()).any():
+                    continue                       # すでに血統を取得済み
                 try:
                     p = netkeiba.fetch_pedigree(h.get("horse_id"))
                 except Exception as e:
@@ -486,6 +507,15 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         mtp = odds_track.mins_to_post(date_s, ptime, now)
         ser = odds_track.race_series(date_s, rid)
         finfo = {}
+        sty = running_style(hist, x["horse_key"])
+        prof = flow_profile(x, sty)
+        fl = ledger.path("flow.json")
+        try:
+            fj = json.loads(fl.read_text(encoding="utf-8")) if fl.exists() else {}
+        except Exception:
+            fj = {}
+        fj[rid] = {"bias": prof["bias"], "fits": {str(k): v for k, v in prof["fits"].items()}}
+        fl.write_text(json.dumps(fj, ensure_ascii=False), encoding="utf-8")
 
         def add(bt, combo, p, o):
             cap = config.MAX_ODDS_SINGLE if bt in ("tan", "fuku") else config.MAX_ODDS_COMBO
@@ -493,7 +523,10 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                 pts = ser.get((bt, combo))
                 of, inf = odds_track.expected_final(bt, o, pts, mtp, omodel)
                 finfo[(bt, combo)] = (pts, inf)
-                cands.append({"bet_type": bt, "combo": combo, "prob": p, "odds": o, "ofin": of, "ev": p * of})
+                fs = [prof["fits"].get(int(u), 0) for u in str(combo).split("-")]
+                fmin, fsum = min(fs), sum(fs)
+                fok = fmin >= 0 and (fsum >= 1 or prof["bias"] in (None, "mid"))
+                cands.append({"bet_type": bt, "combo": combo, "prob": p, "odds": o, "ofin": of, "ev": p * of, "fmin": fmin, "fsum": fsum, "fok": fok})
         for i in range(n):
             add("tan", str(um[i]), win[i], odds.get("tan", {}).get(str(um[i])))
             add("fuku", str(um[i]), top3p[i], odds.get("fuku", {}).get(str(um[i])))
@@ -506,12 +539,11 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         for (i, j, l), p in s3.items():
             k = "-".join(map(str, sorted((um[i], um[j], um[l]))))
             add("sanrenpuku", k, p, odds.get("sanrenpuku", {}).get(k))
-        cands = pd.DataFrame(cands, columns=["bet_type", "combo", "prob", "odds", "ofin", "ev"])
+        cands = pd.DataFrame(cands, columns=["bet_type", "combo", "prob", "odds", "ofin", "ev", "fmin", "fsum", "fok"])
         cr = x["class_rank"].iloc[0] if "class_rank" in x else np.nan
         graded = bool(pd.notna(cr) and cr >= 6) or str(info.get("grade", "")) in ("GI", "GII", "GIII")
         normal = best_for(cands, config.BUY_EV_THRESHOLD)
         forced = best_for(cands, config.EV_THRESHOLD, force=True) if graded else None
-        sty = running_style(hist, x["horse_key"])
         rec = pd.DataFrame()
 
         # ---- 表示 ----
@@ -556,7 +588,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         raw["date"] = raw["date"].dt.strftime("%Y-%m-%d")
         ledger.write(pd.concat([pe, raw], ignore_index=True), "pending_entries.csv")
         pres.append({"rid": rid, "date": date_s, "race_name": info.get("race_name", ""), "x": x, "xi": x.set_index(x["um"].astype(int)),
-                     "cands": cands, "odds": odds, "sty": sty, "finfo": finfo, "surf": surf, "dist": dist, "going": info.get("going", ""),
+                     "cands": cands, "odds": odds, "sty": sty, "prof": prof, "finfo": finfo, "surf": surf, "dist": dist, "going": info.get("going", ""),
                      "graded": graded, "class_rank": float(cr) if pd.notna(cr) else 0.0, "normal": normal, "forced": forced,
                      "text": text, "cand": None, "stake": 0})
         results.append({"rid": rid, "text": text, "n_bets": 0})
@@ -565,6 +597,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
     with ledger.lock():
         bets_all = ledger.read_bets()
         done_ids = {p["rid"] for p in pres}
+        removed = bets_all[bets_all["race_id"].astype(str).isin(done_ids) & (bets_all["status"] == "pending")] if len(bets_all) else bets_all
         if len(bets_all):
             bets_all = bets_all[~(bets_all["race_id"].astype(str).isin(done_ids) & (bets_all["status"] == "pending"))]
         newrows = []
@@ -581,7 +614,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                        "trend": odds_track.trend_text(*p["finfo"][(p["cand"]["bet_type"], p["cand"]["combo"])][:1], p["cand"]["odds"], p["cand"]["ofin"],
                                                       p["finfo"][(p["cand"]["bet_type"], p["cand"]["combo"])][1]),
                        "day_n": len(sel) + n_lock, "day_total": int(sum(q["stake"] for q in sel) + stake_lock),
-                       "flow": flow_text(p["x"], p["sty"], p["surf"], p["dist"], p["going"], [int(u) for u in str(p["cand"]["combo"]).split("-")])}
+                       "flow": flow_text(p["x"], p["prof"], p["surf"], p["dist"], p["going"], [int(u) for u in str(p["cand"]["combo"]).split("-")])}
                 ctx["race_total"], ctx["n_points"] = p["stake"], len(p["tickets"])
                 for k, (pt, stk) in enumerate(p["tickets"]):
                     r0 = {k2: v for k2, v in pt.items() if k2 not in ("f", "alts")}
@@ -615,6 +648,15 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                 (ledger.path("reports") / f"{p['rid']}.txt").write_text(p["text"] + tail, encoding="utf-8")
                 if not quiet:
                     print(p["text"] + tail)
+        # 買い目が変わったレースは、変更前の買い目と理由を残す
+        stamp = now.strftime("%Y-%m-%d %H:%M")
+        for rid in done_ids:
+            old = removed[(removed["race_id"].astype(str) == rid) & (removed["track"] == "buy")] if len(removed) else removed
+            if not len(old):
+                continue
+            new_set = {(r["bet_type"], str(r["combo"])) for r in newrows if str(r["race_id"]) == rid and r["track"] == "buy"}
+            if {(a, str(b)) for a, b in zip(old["bet_type"], old["combo"])} != new_set:
+                ledger.archive(old, "再予想(オッズ・展開の更新)で買い目を変更" if new_set else "再予想で買わないレースに変更", stamp)
         if newrows:
             bets_all = pd.concat([bets_all, pd.DataFrame(newrows)[ledger.BET_COLS]], ignore_index=True)
         ledger.write(bets_all, "bets.csv")

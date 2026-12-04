@@ -5,11 +5,12 @@ on:
     - cron: "0 11 * * *"    # 毎日 20:00 JST: 精算 → 明日以降の予想 → ホームページ更新
     - cron: "7 0 * * *"      # 毎日 9:07 JST: 開催日の午前〜14:25 の監視(オッズ記録・30分おきの再予想・発走20分前からの1分おき監視)
     - cron: "12 5 * * *"     # 毎日 14:12 JST: 午後〜16:55 の監視(上の監視が終わるまで待ってから始まる)
+    - cron: "30 18 * * *"    # 毎日 03:30 JST: 過去レースの出走馬の血統(父・母・母父)を取得して貯める
     - cron: "0 19 * * 0"    # 毎週月曜 04:00 JST: 取り込んだデータを含めてモデルを学習し直す
   workflow_dispatch:
     inputs:
       task:
-        description: "daily / watch-am / watch-pm / odds / backfill / retrain / site"
+        description: "daily / pedigree / watch-am / watch-pm / odds / backfill / retrain / site"
         default: "daily"
       start:
         description: "backfillの開始日 (例 2026-01-01)"
@@ -27,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      TASK: ${{ github.event.inputs.task || (github.event.schedule == '0 19 * * 0' && 'retrain' || (github.event.schedule == '7 0 * * *' && 'watch-am' || (github.event.schedule == '12 5 * * *' && 'watch-pm' || 'daily'))) }}
+      TASK: ${{ github.event.inputs.task || (github.event.schedule == '0 19 * * 0' && 'retrain' || (github.event.schedule == '30 18 * * *' && 'pedigree' || (github.event.schedule == '7 0 * * *' && 'watch-am' || (github.event.schedule == '12 5 * * *' && 'watch-pm' || 'daily')))) }}
       START: ${{ github.event.inputs.start || '2026-01-01' }}
     steps:
       - uses: actions/checkout@v4
@@ -48,6 +49,7 @@ jobs:
           if [ "$TASK" = "backfill" ]; then python daily_job.py backfill --start "$START"
           elif [ "$TASK" = "retrain" ]; then python daily_job.py retrain
           elif [ "$TASK" = "site" ]; then python daily_job.py site
+          elif [ "$TASK" = "pedigree" ]; then python daily_job.py pedigree --minutes 200
           elif [ "$TASK" = "watch-am" ] || [ "$TASK" = "watch-pm" ]; then
             if [ ! -f models/comparison.csv ]; then echo "学習済みモデルがありません"; exit 0; fi
             git config user.name "keiba-bot"; git config user.email "keiba-bot@users.noreply.github.com"

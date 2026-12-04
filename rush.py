@@ -96,11 +96,33 @@ def quick_probs(pr, dist):
     return pr["um"].astype(int).values, win, top3p, umaren, wide, s3
 
 
-def propose(rid, date_s, pr, hs, odds, ser, mtp, model):
-    """急落の中心の馬を軸にした馬券から、期待値最大の1点。返り値: (候補dict, 軸の馬)"""
+def market_top3(ser, now):
+    """複勝オッズから見た市場評価(3着以内に来る確率。全頭で合計3)。直近15分の最初と最新"""
+    ref, cur = {}, {}
+    for (bt, combo), pts in ser.items():
+        if bt != "fuku":
+            continue
+        w = _window(pts, now, config.RUSH_LOOKBACK_MIN)
+        if w:
+            ref[int(combo)], cur[int(combo)] = 1 / w[0][1], 1 / w[-1][1]
+    sr, sc = sum(ref.values()) or 1, sum(cur.values()) or 1
+    return {u: (ref[u] / sr * 3, cur[u] / sc * 3) for u in ref}
+
+
+def propose(rid, date_s, pr, hs, odds, ser, mtp, model, now=None):
+    """急落の中心の馬を軸にした馬券から、期待値最大の1点を選び、買い目を変えるかを判断する。
+    変える条件(すべて満たす): ①市場評価(3着内)が上がっている ②もともとの期待値が基準以上 ③3着以内に来る可能性(モデル60%+市場40%)が十分 ④展開に向く ⑤新しい期待値が基準以上
+    返り値: (候補dict or None, 軸の馬, 判断の内容)"""
     drivers = [h for h in hs if h["score"] >= config.RUSH_DROP][:2]
     if not drivers:
-        return None, []
+        return None, [], None
+    now = now or odds_track.now_jst()
+    try:
+        fj = json.loads((config.LEDGER_DIR / "flow.json").read_text(encoding="utf-8")).get(rid, {})
+    except Exception:
+        fj = {}
+    fits = {int(k): v for k, v in (fj.get("fits") or {}).items()}
+    bias = fj.get("bias")
     dist = float("".join(ch for ch in str(pr["course"].iloc[0]).split("m")[0] if ch.isdigit()) or 1600)
     um, win, top3p, umaren, wide, s3 = quick_probs(pr, dist)
     idx = {int(u): i for i, u in enumerate(um)}
@@ -113,7 +135,10 @@ def propose(rid, date_s, pr, hs, odds, ser, mtp, model):
         cap = config.MAX_ODDS_SINGLE if bt in ("tan", "fuku") else config.MAX_ODDS_COMBO
         if o and 1 < o <= cap:
             of, _ = odds_track.expected_final(bt, o, ser.get((bt, combo)), mtp, model)
-            cands.append({"bet_type": bt, "combo": combo, "prob": p, "odds": o, "ofin": of, "ev": p * of})
+            fs = [fits.get(int(u), 0) for u in combo.split("-")]
+            fmin, fsum = min(fs), sum(fs)
+            fok = fmin >= 0 and (fsum >= 1 or bias in (None, "mid"))
+            cands.append({"bet_type": bt, "combo": combo, "prob": p, "odds": o, "ofin": of, "ev": p * of, "fmin": fmin, "fsum": fsum, "fok": fok})
     for d in drv:
         if d not in idx:
             continue
@@ -132,11 +157,36 @@ def propose(rid, date_s, pr, hs, odds, ser, mtp, model):
         t = sorted((int(um[i]), int(um[j]), int(um[l])))
         if drv & set(t) and sum(1 for u in t if u in top_model or u in drv) >= 2:
             add("sanrenpuku", "-".join(map(str, t)), p)
-    cands = pd.DataFrame(cands, columns=["bet_type", "combo", "prob", "odds", "ofin", "ev"])
-    return pf.best_for(cands, config.RUSH_EV), drivers
+    cands = pd.DataFrame(cands, columns=["bet_type", "combo", "prob", "odds", "ofin", "ev", "fmin", "fsum", "fok"])
+    c = pf.best_for(cands, config.RUSH_EV)
+    d0 = drivers[0]["um"]
+    mk = market_top3(ser, now).get(d0)
+    pm = float(top3p[idx[d0]]) if d0 in idx else None
+    info = {"driver": d0, "p_model": pm, "m_ref": mk[0] if mk else None, "m_now": mk[1] if mk else None, "fit": fits.get(d0), "bias": bias}
+    if mk and pm is not None:
+        info["gain"] = mk[1] / mk[0] - 1 if mk[0] else 0.0
+        info["blend"] = 0.6 * pm + 0.4 * mk[1]
+    if c is not None:
+        w = _window(ser.get((c["bet_type"], c["combo"]), []), now, config.RUSH_LOOKBACK_MIN)
+        o_ref = w[0][1] if w else c["odds"]
+        info["ev_orig"], info["ev_new"], info["ticket"] = c["prob"] * o_ref, c["ev"], f"{BTJ[c['bet_type']]} {c['combo']}"
+    fail = []
+    if info.get("gain") is None or info["gain"] < config.RUSH_MKT_GAIN:
+        fail.append(f"市場評価の上昇が{config.RUSH_MKT_GAIN * 100:.0f}%に届かない")
+    if c is None:
+        fail.append(f"軸の馬を含み、展開にも向く買い目で期待値{config.RUSH_EV}以上のものがない")
+    else:
+        if info["ev_orig"] < config.RUSH_ORIG_EV:
+            fail.append(f"もともとの期待値{info['ev_orig']:.2f}が基準{config.RUSH_ORIG_EV}未満(人気に乗るだけになる)")
+    if info.get("blend") is not None and info["blend"] < config.RUSH_MIN_TOP3:
+        fail.append(f"3着以内に来る可能性{info['blend'] * 100:.0f}%が基準{config.RUSH_MIN_TOP3 * 100:.0f}%未満")
+    if info.get("fit") is not None and info["fit"] < 0:
+        fail.append("展開に向きにくい馬")
+    info["ok"], info["fail"] = not fail, fail
+    return (c if not fail else None), drivers, info
 
 
-def _reason(c, drivers, hs, combos, mtp, stake, day_n, day_total, xi):
+def _reason(c, drivers, hs, combos, mtp, stake, day_n, day_total, xi, info=None, prev=None):
     d = drivers[0]
     t = [f"【締切直前の提案】発走まであと約{mtp:.0f}分。直近{config.RUSH_LOOKBACK_MIN}分で、"
          + "、".join(f"{h['um']}番{h['name']}の単勝が{h['tan_ref']:g}倍→{h['tan_now']:g}倍({-h['tan_drop'] * 100:+.0f}%)、人気の割合 {h['share_ref']:.1f}%→{h['share_now']:.1f}%" for h in drivers) + "。"]
@@ -158,11 +208,17 @@ def _reason(c, drivers, hs, combos, mtp, stake, day_n, day_total, xi):
     notes = [f"{u}番{xi.loc[u]['name']}: 予想{int(xi.loc[u]['pred_rank'])}位、単勝{xi.loc[u]['odds']:g}倍" for u in map(int, str(c["combo"]).split("-")) if u in xi.index and pd.notna(xi.loc[u].get("odds"))]
     if notes:
         t.append(" 根拠: " + " / ".join(notes) + "。")
+    if info:
+        t.append(f" 【変更の判断】{info['driver']}番の3着以内に来る可能性: モデル{info['p_model'] * 100:.0f}%、市場評価 {info['m_ref'] * 100:.0f}%→{info['m_now'] * 100:.0f}%({info['gain'] * 100:+.0f}%)、"
+                 f"合成(モデル60%+市場40%)で{info['blend'] * 100:.0f}%。もともとの期待値(モデルの確率×15分前のオッズ)は{info['ev_orig']:.2f}、いまは{info['ev_new']:.2f}。"
+                 f"展開は{'向く' if (info.get('fit') or 0) > 0 else '向きにくくはない'}。以上から買い目を変更する。")
+    if prev:
+        t.append(" 変更前の買い目: " + prev + "(理由は「変更前の買い目」に残してある)。")
     t.append(f" 金額: {int(stake):,}円(この日の購入は{day_n}レース・合計{day_total:,}円。1日{config.MAX_RACES_PER_DAY}レース・{config.DAY_BUDGET:,}円の上限内)。")
     return "\n".join(t)
 
 
-def upsert(rid, date_s, race_name, c, drivers, hs, combos, mtp, pr, bank):
+def upsert(rid, date_s, race_name, c, drivers, hs, combos, mtp, pr, bank, info=None, now=None):
     """購入プランに反映。すでにこのレースを買う予定なら置き換え、無ければ枠と金額に余裕がある時だけ追加"""
     with ledger.lock():
         b = ledger.read_bets()
@@ -178,6 +234,9 @@ def upsert(rid, date_s, race_name, c, drivers, hs, combos, mtp, pr, bank):
         room = config.DAY_BUDGET - stake_lock
         if room < config.MIN_BET:
             return None, "1日の購入金額の上限に達している"
+        prev = None
+        if len(mine):
+            prev = " / ".join(f"{BTJ[a]} {b}({int(s):,}円)" for a, b, s in zip(mine["bet_type"], mine["combo"], mine["stake"]))
         pts = pf.pick_points(c)
         total = int(min(pf.race_raw(pts, bank), room) // 100) * 100
         total = max(total, config.MIN_BET)
@@ -191,10 +250,12 @@ def upsert(rid, date_s, race_name, c, drivers, hs, combos, mtp, pr, bank):
             row = {kk: pt[kk] for kk in ("bet_type", "combo", "prob", "odds", "ev")}
             row.update(race_id=rid, race_name=race_name, date=date_s, stake=stk, status="pending", payout=np.nan, profit=np.nan)
             if k == 0:
-                row["reason"] = _reason(c, drivers, hs, combos, mtp, stk, day_n, day_total, xi) + (f" このレースは{len(tickets)}点・合計{stake:,}円。" if len(tickets) > 1 else "")
+                row["reason"] = _reason(c, drivers, hs, combos, mtp, stk, day_n, day_total, xi, info, prev) + (f" このレースは{len(tickets)}点・合計{stake:,}円。" if len(tickets) > 1 else "")
             else:
                 row["reason"] = pf.extra_reason({**pt}, tickets[0][0], xi.iloc[0:0], k)
             rows += [dict(row, track="buy"), dict(row, track="all")]
+        if len(mine) and {(a, str(x)) for a, x in zip(mine["bet_type"], mine["combo"])} != {(q["bet_type"], str(q["combo"])) for q, _ in tickets}:
+            ledger.archive(mine, f"締切直前(発走{mtp:.0f}分前)の人気上昇で買い目を変更", (now or odds_track.now_jst()).strftime("%Y-%m-%d %H:%M"))
         b = b[~((b["race_id"].astype(str) == rid) & (b["status"] == "pending") & (b["track"].isin(["buy", "all"])))] if len(b) else b
         b = pd.concat([b, pd.DataFrame(rows)[ledger.BET_COLS]], ignore_index=True)
         ledger.write(b, "bets.csv")
@@ -220,12 +281,19 @@ def _process(rid, date_s, now, odds, pr, bank, state, model):
     due = [cp for cp in config.RUSH_CHECKPOINTS if mtp <= cp and cp not in st["cps"]]
     if due:
         st["cps"] = sorted(set(st["cps"]) | {cp for cp in config.RUSH_CHECKPOINTS if mtp <= cp})
-        c, drivers = propose(rid, date_s, pr, hs, odds, ser, mtp, model)
+        c, drivers, info = propose(rid, date_s, pr, hs, odds, ser, mtp, model, now)
         if c is None:
-            st["note"] = (f"{max(due)}分前の確認: 急に下がった馬はなく、買い目は変更なし。" if not drivers else
-                          f"{max(due)}分前の確認: {drivers[0]['um']}番{drivers[0]['name']}に資金が集まっているが、軸にした馬券の期待値が基準{config.RUSH_EV}に届かないため、買い目は変更なし。")
+            if not drivers:
+                st["note"] = f"{max(due)}分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+            else:
+                d0 = drivers[0]
+                nums = ""
+                if info and info.get("blend") is not None:
+                    nums = (f"(3着以内の可能性 モデル{info['p_model'] * 100:.0f}%・市場評価{info['m_ref'] * 100:.0f}%→{info['m_now'] * 100:.0f}%、合成{info['blend'] * 100:.0f}%"
+                            + (f"、もともとの期待値{info['ev_orig']:.2f}" if info.get("ev_orig") is not None else "") + ")")
+                st["note"] = f"{max(due)}分前の確認: {d0['um']}番{d0['name']}に資金が集まっているが、買い目は変更しない。理由: " + "、".join((info or {}).get("fail") or ["条件を満たさない"]) + nums + "。"
         else:
-            stake, why = upsert(rid, date_s, out["race_name"], c, drivers, hs, combos, mtp, pr, bank)
+            stake, why = upsert(rid, date_s, out["race_name"], c, drivers, hs, combos, mtp, pr, bank, info, now)
             if stake:
                 st["proposal"] = {"type": BTJ[c["bet_type"]], "combo": c["combo"], "stake": int(stake), "points": len(pf.pick_points(c)), "odds": c["odds"], "ofin": round(c["ofin"], 2),
                                   "ev": round(c["ev"], 2), "driver": f"{drivers[0]['um']}番{drivers[0]['name']}", "at": now.strftime("%H:%M"), "mtp": round(mtp)}

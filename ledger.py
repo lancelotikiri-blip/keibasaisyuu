@@ -82,3 +82,14 @@ def lock():
             fcntl.flock(f, fcntl.LOCK_UN)
         finally:
             f.close()
+
+
+def archive(old, why, ts):
+    """買い目を変更するとき、変更前の買い目(理由つき)を bets_prev.csv に残す"""
+    if old is None or not len(old):
+        return
+    o = old[BET_COLS].copy()
+    o["replaced_at"] = ts
+    o["why"] = why
+    prev = read("bets_prev.csv")
+    write(pd.concat([prev, o], ignore_index=True) if len(prev) else o, "bets_prev.csv")

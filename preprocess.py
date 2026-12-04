@@ -119,6 +119,9 @@ def add_features(d):
         r[name] = cs_ / cn_
     d = d.merge(r[["race_id", "cond_time", "cond_time_g"]], on="race_id", how="left")
     d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
+    import pedigree_feat
+    d = pedigree_feat.add(d)                    # 血統(父・母父)の特徴量。血統データが無ければNaN
+    d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
     return d
 
 

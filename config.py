@@ -97,3 +97,15 @@ RUSH_CHECKPOINTS = (15, 8, 4)   # 発走の何分前に、買い目を決め直�
 
 # --- 1レースの買い目の点数 ---
 MAX_POINTS_PER_RACE = 3     # 主軸の1点 + 追加で最大2点(券種の違う候補から。1日5レース・1万円の上限は変わらない)
+
+# --- 血統(父・母父)を使った特徴量 ---
+PEDIGREE_FEATURES = [
+    "sire_n", "sire_venue_top3", "sire_sd_top3", "sire_age_top3", "sire_style",
+    "dsire_sd_top3", "dsire_venue_top3", "dsire_style",
+]
+HISTORY_FEATURES = HISTORY_FEATURES + PEDIGREE_FEATURES
+
+# --- 締切直前に買い目を変えるかどうかの判断 ---
+RUSH_MKT_GAIN = 0.05        # 市場評価(複勝オッズから見た3着内確率)が、直近15分でこの割合以上上がっていること
+RUSH_MIN_TOP3 = 0.25        # モデル60%+市場40%で見た「3着以内に来る可能性」がこれ以上
+RUSH_ORIG_EV = 1.0          # もともとの期待値(モデルの確率×15分前のオッズ)がこれ以上=市場に流されず、モデルも価値を認めている

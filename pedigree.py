@@ -51,3 +51,62 @@ def fit_z(sire, surface, distance, stats):
 
 def load_pedigree():
     return ledger.read("horse_pedigree.csv", ["horse_key", "name", "horse_id", "sire", "dam", "damsire"])
+
+
+def build_job(minutes=150, since="2025-01-01"):
+    """過去のレースの出走馬について、netkeibaから父・母・母父を取得して ledger/horse_pedigree.csv に貯める(続きから再開できる)。
+    新しいレースから順にさかのぼる。時間(minutes)で打ち切り、残りは次回に回す"""
+    import logging
+    import time
+    import unicodedata
+
+    import data_loader
+    import netkeiba
+    log = logging.getLogger("keiba")
+    t0 = time.time()
+    base = data_loader.load_data()
+    base = base[pd.to_datetime(base["date"]) >= pd.Timestamp(since)][["race_id", "um", "horse_key", "name", "date"]].dropna(subset=["horse_key"])
+    ped = load_pedigree()
+    have = set(ped.loc[ped["sire"].notna(), "horse_key"]) if len(ped) else set()
+    new_rows, n_race, n_horse = [], 0, 0
+    order = base.assign(d=pd.to_datetime(base["date"])).sort_values("d", ascending=False)
+    for rid, g in order.groupby("race_id", sort=False):
+        if time.time() - t0 > minutes * 60:
+            break
+        miss = g[~g["horse_key"].isin(have)]
+        if miss.empty:
+            continue
+        try:
+            _, horses, _ = netkeiba.fetch_result_full(str(rid), str(g["date"].iloc[0])[:10])
+        except Exception as e:
+            log.warning("  %s: 結果ページを取得できません: %s", rid, e)
+            continue
+        n_race += 1
+        idmap = {int(h["um"]): h.get("horse_id") for h in horses if h.get("um") is not None}
+        for r in miss.itertuples():
+            hid = idmap.get(int(r.um))
+            if not hid or time.time() - t0 > minutes * 60:
+                continue
+            try:
+                p = netkeiba.fetch_pedigree(hid)
+            except Exception as e:
+                log.warning("  血統取得失敗 %s: %s", hid, e)
+                continue
+            if p.get("sire"):
+                new_rows.append({"horse_key": r.horse_key, "name": unicodedata.normalize("NFKC", str(r.name)), "horse_id": hid, **p})
+                have.add(r.horse_key)
+                n_horse += 1
+        if n_race % 10 == 0 and new_rows:
+            _save(ped, new_rows)
+            ped, new_rows = load_pedigree(), []
+            log.info("血統 %d頭を追加(累計 %d頭 / %dレースを確認)", n_horse, len(have), n_race)
+    if new_rows:
+        _save(ped, new_rows)
+    log.info("血統の取得を終了: 今回 %d頭 / %dレース(累計 %d頭)", n_horse, n_race, len(have))
+    return n_horse
+
+
+def _save(ped, rows):
+    new = pd.DataFrame(rows)
+    out = pd.concat([ped[~ped["horse_key"].isin(new["horse_key"])] if len(ped) else ped, new], ignore_index=True)
+    ledger.write(out, "horse_pedigree.csv")

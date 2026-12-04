@@ -135,7 +135,7 @@ def cmd_daily(a):
     log.info("予想対象 %dレース", len(items))
     if items:
         odds_track.record_items(items)          # 前日のオッズも記録しておく(変動の分析用)
-        predict_future.analyze_batch(items, want_pedigree=a.pedigree, quiet=True)
+        predict_future.analyze_batch(items, want_pedigree=True, quiet=True)
     odds_track.prune()
     # ③ ホームページ
     build_site.build()
@@ -261,6 +261,13 @@ def cmd_watch(a):
     git_push(f"watch end {datetime.now(JST):%F %H:%M}")
 
 
+def cmd_pedigree(a):
+    """過去レースの出走馬の血統(父・母・母父)をnetkeibaから取得してCSVに貯める。時間で区切り、続きは次回"""
+    import pedigree
+    pedigree.build_job(a.minutes, a.since)
+    build_site.build()
+
+
 def cmd_retrain(a):
     import train_model
     train_model.main(["--trials", str(a.trials)] if a.trials else [])
@@ -281,12 +288,15 @@ def main(argv=None):
     o = sub.add_parser("odds")
     o.add_argument("--no-predict", action="store_true")
     o.add_argument("--min-mtp", type=float, default=3)
+    pg = sub.add_parser("pedigree")
+    pg.add_argument("--minutes", type=float, default=150)
+    pg.add_argument("--since", default="2025-01-01")
     w = sub.add_parser("watch")
     w.add_argument("--until", default="16:50", help="監視を終える時刻(日本時間 HH:MM)")
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":
