@@ -4,7 +4,7 @@ import pandas as pd
 
 import config
 
-BET_COLS = ["race_id", "date", "race_name", "bet_type", "combo", "stake", "odds", "prob", "ev", "status", "payout", "profit"]
+BET_COLS = ["race_id", "date", "race_name", "bet_type", "combo", "stake", "odds", "prob", "ev", "status", "payout", "profit", "reason"]
 
 
 def path(name):

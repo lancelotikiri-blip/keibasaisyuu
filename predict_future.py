@@ -140,6 +140,40 @@ def recommend(cands, bankroll):
     return c
 
 
+def horse_note(r):
+    """1頭ぶんの根拠(予想順位・人気・過去成績・騎手)を短い文にする"""
+    t = [f"{int(r['um'])}番{r['name']}: 予想{int(r['pred_rank'])}位"]
+    if pd.notna(r.get("popularity")) and pd.notna(r.get("odds")):
+        t.append(f"{int(r['popularity'])}番人気(単勝{r['odds']:g}倍)")
+    if pd.notna(r.get("h_n")) and r["h_n"] > 0:
+        s = f"過去{int(r['h_n'])}走"
+        if pd.notna(r.get("h_z3")):
+            s += f"、直近3走の速さ指数{r['h_z3']:+.1f}"
+        if pd.notna(r.get("h_last_fin")):
+            s += f"、前走は上位{r['h_last_fin'] * 100:.0f}%"
+        t.append(s)
+    else:
+        t.append("過去成績なし(初出走か照合できず)")
+    if pd.notna(r.get("j_win")):
+        t.append(f"騎手の勝率{r['j_win'] * 100:.0f}%")
+    return "、".join(t)
+
+
+def bet_reason(row, xi, bank):
+    """買い目の理由: 確率とオッズのズレ(期待値) + 馬ごとの根拠 + 金額の考え方"""
+    what = {"tan": "1着になる", "fuku": "3着以内に入る", "umaren": "この2頭が1・2着になる", "wide": "この2頭が3着以内に入る",
+            "sanrenpuku": "この3頭が1〜3着になる"}[row["bet_type"]]
+    ums = [int(u) for u in str(row["combo"]).split("-")]
+    mk = 100.0 / row["odds"]
+    txt = (f"{what}確率をモデルは{row['prob'] * 100:.1f}%と推定。オッズ{row['odds']:g}倍が示す確率は{mk:.1f}%で、"
+           f"確率×オッズの期待値は{row['ev']:.2f}(基準{config.EV_THRESHOLD}以上)。")
+    notes = [horse_note(xi.loc[u]) for u in ums if u in xi.index]
+    if notes:
+        txt += " 根拠: " + " / ".join(notes) + "。"
+    txt += f" 金額: ケリー基準の{config.KELLY_FRACTION:g}倍で{int(row['stake']):,}円(資金{bank:,.0f}円の{row['stake'] / bank * 100:.1f}%、1点{config.MAX_BET_FRACTION:.0%}・1レース{config.RACE_BUDGET_FRACTION:.0%}が上限)。"
+    return txt
+
+
 _HIST = {}
 
 
@@ -325,6 +359,8 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False):
             nb = rec.copy()
             nb["race_id"], nb["race_name"], nb["status"], nb["date"] = rid, info.get("race_name", ""), "pending", date_s
             nb["payout"], nb["profit"] = np.nan, np.nan
+            xi = x.set_index(x["um"].astype(int))
+            nb["reason"] = [bet_reason(r, xi, bank) for r in nb.to_dict("records")]
             b = pd.concat([b, nb[ledger.BET_COLS]], ignore_index=True)
         ledger.write(b, "bets.csv")
         results.append({"race_id": rid, "text": text, "n_bets": len(rec)})

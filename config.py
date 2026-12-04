@@ -81,3 +81,4 @@ CATBOOST_SPEED = 0.1                  # CatBoostの処理量の倍率。0.1=約1
 # ---- 自動運用 ----
 SITE_DIR = BASE_DIR / "docs"          # ホームページ(GitHub Pagesで公開するフォルダ)
 PREDICT_DAYS_AHEAD = 3                # 今日から何日先までのレースを予想するか(開催が無い日は自動でスキップ)
+REPO = "lancelotikiri-blip/keibasaisyuu"   # ホームページの「今すぐ更新」ボタンの飛び先(GitHubのリポジトリ)。Actions上では自動で上書き

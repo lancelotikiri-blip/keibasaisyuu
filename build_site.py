@@ -2,6 +2,7 @@
 """台帳(ledger/)から、成績・予想・買い目を見られるホームページ(docs/index.html)を作る"""
 import json
 import logging
+import os
 from datetime import datetime, timedelta, timezone
 
 import numpy as np
@@ -44,10 +45,22 @@ def collect():
     for bt, g in st.groupby("bet_type"):
         by_type.append({"type": BT.get(bt, bt), "n": int(len(g)), "invest": _f(g["stake"].sum()), "ret": _f(g["payout"].sum()),
                         "roi": _f(g["payout"].sum() / g["stake"].sum() * 100, 1), "hit": _f((g["payout"] > 0).mean() * 100, 1)})
-    recent = []
-    for r in st.sort_values(["date", "race_id"], ascending=False).head(40).itertuples():
-        recent.append({"date": r.date, "race": r.race_name, "type": BT.get(r.bet_type, r.bet_type), "combo": r.combo,
-                       "stake": _f(r.stake), "odds": _f(r.odds, 1), "payout": _f(r.payout), "profit": _f(r.profit)})
+    allb = bets.sort_values(["date", "race_id"], ascending=[False, True])
+    history = []
+    for r in allb.itertuples():
+        reason = getattr(r, "reason", None)
+        history.append({"date": r.date, "race_id": str(r.race_id), "race": r.race_name, "type": BT.get(r.bet_type, r.bet_type), "combo": str(r.combo),
+                        "stake": _f(r.stake), "odds": _f(r.odds, 1), "prob": _f(r.prob * 100, 2) if pd.notna(r.prob) else None, "ev": _f(r.ev, 2),
+                        "status": r.status, "payout": _f(r.payout), "profit": _f(r.profit),
+                        "reason": reason if isinstance(reason, str) else ""})
+    by_day, by_month = [], []
+    if len(st):
+        for key, out, n in (("date", by_day, 10), ("month", by_month, 7)):
+            g = st.assign(month=st["date"].astype(str).str[:7]).groupby(key).agg(
+                races=("race_id", "nunique"), n=("stake", "size"), invest=("stake", "sum"), ret=("payout", "sum")).sort_index(ascending=False)
+            for k, r in g.iterrows():
+                out.append({"key": k, "races": int(r.races), "n": int(r.n), "invest": _f(r.invest), "ret": _f(r.ret),
+                            "profit": _f(r.ret - r.invest), "roi": _f(r.ret / r.invest * 100, 1)})
     # 予想(結果待ちのレース)
     pr = ledger.read("predictions.csv")
     pe = ledger.read("pending_entries.csv", usecols=["race_id"]) if (config.LEDGER_DIR / "pending_entries.csv").exists() else pd.DataFrame(columns=["race_id"])
@@ -67,7 +80,8 @@ def collect():
                 "horses": [{"um": int(r.um), "name": r.name, "jockey": r.jockey if pd.notna(r.jockey) else "", "odds": _f(r.odds, 1),
                             "p_win": _f(r.p_win * 100, 1), "p_top3": _f(r.p_top3 * 100, 1), "rank": int(r.pred_rank)} for r in g.head(6).itertuples()],
                 "bets": [{"type": BT.get(r.bet_type, r.bet_type), "combo": r.combo, "stake": _f(r.stake), "odds": _f(r.odds, 1),
-                          "prob": _f(r.prob * 100, 2), "ev": _f(r.ev, 2)} for r in bl.itertuples()]})
+                          "prob": _f(r.prob * 100, 2), "ev": _f(r.ev, 2),
+                          "reason": r.reason if isinstance(getattr(r, "reason", None), str) else ""} for r in bl.itertuples()]})
         upcoming.sort(key=lambda r: (str(r["date"]), str(r["venue"]), r["race_no"] or 0))
     # モデル
     model = None
@@ -85,7 +99,8 @@ def collect():
         d = pd.read_csv(nr, usecols=["race_id", "date"])
         data_info = {"races": int(d["race_id"].nunique()), "last": str(d["date"].max())}
     return {"updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "kpi": kpi, "curve": curve, "by_type": by_type,
-            "recent": recent, "upcoming": upcoming, "model": model, "data": data_info, "pending_bets": int(len(pend))}
+            "history": history, "by_day": by_day, "by_month": by_month, "upcoming": upcoming,
+            "repo": os.environ.get("GITHUB_REPOSITORY") or config.REPO, "model": model, "data": data_info, "pending_bets": int(len(pend))}
 
 
 PAGE = r'''<title>競馬AI 成績ボード</title>
@@ -123,16 +138,26 @@ td.r,th.r{text-align:right}
 .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:3px;padding:0 6px;font-size:12px}
 .note{background:var(--warn-soft);border-left:3px solid var(--warn);padding:9px 13px;font-size:13px;margin-bottom:14px}
 .empty{color:var(--muted);padding:10px 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:-8px 0 20px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:4px;padding:6px 14px;font-size:13px}
+:root[data-theme="dark"] .btn,:root:not([data-theme="light"]) .btn{color:#0e1512}
+.filters{display:flex;flex-wrap:wrap;gap:8px 12px;margin-bottom:10px;align-items:center}
+select,input,button.pg{font:inherit;font-size:13px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:4px 8px}
+button.pg{cursor:pointer}details{margin:2px 0}summary{cursor:pointer;color:var(--accent);font-size:12px}
+.why{font-size:12.5px;color:var(--muted);line-height:1.7;margin:4px 0 6px;max-width:70ch;white-space:normal}
+td.w{min-width:200px}
 </style>
 <div class="wrap">
 <h1>競馬AI 成績ボード</h1>
 <p class="sub" id="upd"></p>
+<div class="bar"><a class="btn" id="runbtn" target="_blank" rel="noopener">今すぐ更新(GitHubで実行)</a><span class="sub" style="margin:0">自動更新: 毎日20:00(日本時間)。手動更新は、ボタンの先で「Run workflow」を押します(GitHubにログインした本人のみ)。</span></div>
 <div class="note">買い目はモデルの推定にもとづく記録用の提案です。利益を保証するものではありません。実績が少ないうちの回収率は、ぶれが大きい参考値です。</div>
 <section><h2>成績の累計</h2><div class="kpis" id="kpis"></div>
 <div class="fig" style="margin-top:16px"><div id="curve"></div></div></section>
 <section><h2>券種別の回収率</h2><div class="scroll" id="bytype"></div></section>
 <section><h2>明日以降の予想と買い目</h2><div id="upcoming"></div></section>
-<section><h2>直近の精算</h2><div class="scroll" id="recent"></div></section>
+<section><h2>日別・月別の成績</h2><div class="scroll" id="bydm"></div></section>
+<section><h2>これまでの買い目と回収(すべて)</h2><div class="filters" id="filters"></div><div class="scroll" id="hist"></div><div class="filters" id="pager" style="margin-top:10px"></div></section>
 <section><h2>モデルの成績</h2><div id="model"></div></section>
 </div>
 <script id="data" type="application/json">__DATA__</script>
@@ -161,9 +186,23 @@ el('kpis').innerHTML=[['資金',yen(k.bankroll),''],['損益',sgn(k.profit),cls(
 el('bytype').innerHTML=D.by_type.length?'<table><thead><tr><th>券種</th><th class="r">点数</th><th class="r">投資</th><th class="r">回収</th><th class="r">回収率</th><th class="r">的中率</th></tr></thead><tbody>'+D.by_type.map(r=>`<tr><td>${r.type}</td><td class="r">${r.n}</td><td class="r">${yen(r.invest)}</td><td class="r">${yen(r.ret)}</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi}%</td><td class="r">${r.hit}%</td></tr>`).join('')+'</tbody></table>':'<div class="empty">精算済みの購入がありません。</div>';
 el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const hs='<table><thead><tr><th>予想</th><th>馬</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">オッズ</th></tr></thead><tbody>'+r.horses.map(h=>`<tr><td>${h.rank}</td><td>${h.um} ${esc(h.name)}<br><span style="color:var(--muted);font-size:12px">${esc(h.jockey)}</span></td><td class="r">${h.p_win}%</td><td class="r">${h.p_top3}%</td><td class="r">${h.odds==null?'-':h.odds}</td></tr>`).join('')+'</tbody></table>';
- const bs=r.bets.length?'<table><thead><tr><th>券種</th><th>組</th><th class="r">金額</th><th class="r">オッズ</th><th class="r">期待値</th></tr></thead><tbody>'+r.bets.map(b=>`<tr><td>${b.type}</td><td>${esc(b.combo)}</td><td class="r">${yen(b.stake)}</td><td class="r">${b.odds}</td><td class="r">${b.ev}</td></tr>`).join('')+'</tbody></table>':'<div class="empty"><span class="tag">見送り</span> 期待値が基準に届く買い目はありません。</div>';
+ const bs=r.bets.length?'<table><thead><tr><th>券種</th><th>組</th><th class="r">金額</th><th class="r">オッズ</th><th class="r">期待値</th></tr></thead><tbody>'+r.bets.map(b=>`<tr><td>${b.type}</td><td>${esc(b.combo)}<details><summary>理由</summary><div class="why">${esc(b.reason||'(理由の記録なし)')}</div></details></td><td class="r">${yen(b.stake)}</td><td class="r">${b.odds}</td><td class="r">${b.ev}</td></tr>`).join('')+'</tbody></table>':'<div class="empty"><span class="tag">見送り</span> 期待値が基準に届く買い目はありません。</div>';
  return `<div class="race"><h3>${esc(r.date)} ${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''} ${esc(r.race_name)}</h3><div class="meta">${esc(r.course)} ${esc(r.post_time)}発走</div><div class="cols"><div>${hs}</div><div>${bs}</div></div></div>`}).join(''):'<div class="empty">予想済みで結果待ちのレースはありません。次の開催の前日に自動で予想が出ます。</div>';
-el('recent').innerHTML=D.recent.length?'<table><thead><tr><th>日付</th><th>レース</th><th>券種</th><th>組</th><th class="r">金額</th><th class="r">払戻</th><th class="r">損益</th></tr></thead><tbody>'+D.recent.map(r=>`<tr><td>${esc(r.date)}</td><td>${esc(r.race)}</td><td>${r.type}</td><td>${esc(r.combo)}</td><td class="r">${yen(r.stake)}</td><td class="r">${yen(r.payout)}</td><td class="r ${cls(r.profit)}">${sgn(r.profit)}</td></tr>`).join('')+'</tbody></table>':'<div class="empty">まだありません。</div>';
+el('runbtn').href='https://github.com/'+D.repo+'/actions/workflows/daily.yml';
+(function(){const dm=(rows,lab)=>rows.length?`<table><thead><tr><th>${lab}</th><th class="r">レース</th><th class="r">点数</th><th class="r">投資</th><th class="r">回収</th><th class="r">損益</th><th class="r">回収率</th></tr></thead><tbody>`+rows.map(r=>`<tr><td>${esc(r.key)}</td><td class="r">${r.races}</td><td class="r">${r.n}</td><td class="r">${yen(r.invest)}</td><td class="r">${yen(r.ret)}</td><td class="r ${cls(r.profit)}">${sgn(r.profit)}</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi}%</td></tr>`).join('')+'</tbody></table>':'<div class="empty">精算済みの購入がありません。</div>';
+ el('bydm').innerHTML='<h3 style="font-size:14px;margin:0 0 6px">月別</h3>'+dm(D.by_month,'月')+'<h3 style="font-size:14px;margin:16px 0 6px">日別</h3>'+dm(D.by_day.slice(0,60),'日付');})();
+(function(){const H=D.history,PS=40;let page=0;
+ const months=[...new Set(H.map(h=>String(h.date).slice(0,7)))],types=[...new Set(H.map(h=>h.type))];
+ el('filters').innerHTML=`<label>月 <select id="fm"><option value="">すべて</option>${months.map(m=>`<option>${m}</option>`).join('')}</select></label><label>券種 <select id="ft"><option value="">すべて</option>${types.map(m=>`<option>${m}</option>`).join('')}</select></label><label>結果 <select id="fs"><option value="">すべて</option><option value="hit">的中</option><option value="miss">外れ</option><option value="pending">結果待ち</option></select></label><label>検索 <input id="fq" placeholder="レース名・馬番"></label><span class="sub" style="margin:0" id="fc"></span>`;
+ function rows(){const m=el('fm').value,t=el('ft').value,s=el('fs').value,q=el('fq').value.trim();
+  return H.filter(h=>(!m||String(h.date).startsWith(m))&&(!t||h.type==t)&&(!q||(h.race+' '+h.combo).includes(q))&&(!s||(s=='pending'?h.status=='pending':s=='hit'?(h.status=='settled'&&h.payout>0):(h.status=='settled'&&!(h.payout>0)))))}
+ function draw(){const R=rows(),n=Math.max(1,Math.ceil(R.length/PS));if(page>=n)page=n-1;const cur=R.slice(page*PS,(page+1)*PS);
+  const inv=R.filter(h=>h.status=='settled').reduce((a,h)=>a+h.stake,0),ret=R.filter(h=>h.status=='settled').reduce((a,h)=>a+(h.payout||0),0);
+  el('fc').textContent=R.length+'件 / 精算済みの合計: 投資 '+yen(inv)+' 回収 '+yen(ret)+(inv?' 回収率 '+(ret/inv*100).toFixed(1)+'%':'');
+  el('hist').innerHTML=R.length?'<table><thead><tr><th>日付</th><th>レース</th><th>券種・組</th><th class="r">金額</th><th class="r">オッズ</th><th class="r">払戻</th><th class="r">損益</th><th class="w">理由</th></tr></thead><tbody>'+cur.map(h=>`<tr><td>${esc(h.date)}</td><td>${esc(h.race)}</td><td>${h.type} ${esc(h.combo)}</td><td class="r">${yen(h.stake)}</td><td class="r">${h.odds==null?'-':h.odds}</td><td class="r">${h.status=='pending'?'結果待ち':yen(h.payout)}</td><td class="r ${cls(h.profit)}">${h.status=='pending'?'-':sgn(h.profit)}</td><td class="w"><details><summary>理由を見る</summary><div class="why">${esc(h.reason||'(理由の記録なし)')}</div></details></td></tr>`).join('')+'</tbody></table>':'<div class="empty">条件に合う買い目がありません。</div>';
+  el('pager').innerHTML=`<button class="pg" id="pp" ${page==0?'disabled':''}>前へ</button><span>${page+1} / ${n}</span><button class="pg" id="pn" ${page>=n-1?'disabled':''}>次へ</button>`;
+  el('pp').onclick=()=>{page--;draw()};el('pn').onclick=()=>{page++;draw()};}
+ ['fm','ft','fs'].forEach(i=>el(i).onchange=()=>{page=0;draw()});el('fq').oninput=()=>{page=0;draw()};draw();})();
 (function(){const m=D.model;if(!m){el('model').innerHTML='<div class="empty">モデルの成績はまだありません。</div>';return}
  const cols=Object.keys(m.rows[0]).filter(x=>x!='model');const nm={score:'総合',win:'単勝',place:'複勝',umaren:'馬連',wide:'ワイド',sanrenpuku:'三連複',rmse:'RMSE',roi_win:'単勝回収%',roi_place:'複勝回収%'};
  const pc=new Set(['win','place','umaren','wide','sanrenpuku']);
