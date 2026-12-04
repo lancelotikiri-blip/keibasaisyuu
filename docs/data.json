@@ -1,0 +1,21 @@
+{
+ "updated": "2026-12-04 17:42 JST",
+ "kpi": {
+  "invest": 0.0,
+  "ret": 0.0,
+  "profit": 0.0,
+  "roi": null,
+  "hit": null,
+  "races": 0,
+  "bets": 0,
+  "bankroll": 100000.0,
+  "initial": 100000
+ },
+ "curve": [],
+ "by_type": [],
+ "recent": [],
+ "upcoming": [],
+ "model": null,
+ "data": null,
+ "pending_bets": 0
+}
