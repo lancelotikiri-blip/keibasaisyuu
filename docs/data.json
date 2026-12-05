@@ -2009,8 +2009,8 @@
    "race_no": 8.0,
    "race_name": "イルミネーションJS",
    "post_time": "13:55",
-   "updated": "13:52:40",
-   "mtp": 2.3,
+   "updated": "13:53:41",
+   "mtp": 1.3,
    "horses": [
     {
      "um": 12,
@@ -2125,8 +2125,8 @@
    "race_no": 9.0,
    "race_name": "こうやまき賞",
    "post_time": "14:05",
-   "updated": "13:52:47",
-   "mtp": 12.2,
+   "updated": "13:55:40",
+   "mtp": 9.3,
    "horses": [
     {
      "um": 1,
@@ -2240,7 +2240,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 13:52 JST",
+ "updated": "2026-12-05 13:55 JST",
  "perf": {
   "buy": {
    "kpi": {
