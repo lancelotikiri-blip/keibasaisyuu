@@ -2827,65 +2827,181 @@
    "race_no": 11.0,
    "race_name": "ステイヤーズS",
    "post_time": "15:45",
-   "updated": "15:39:14",
-   "mtp": 5.8,
+   "updated": "15:42:14",
+   "mtp": 2.8,
+   "horses": [
+    {
+     "um": 9,
+     "name": "ローシャムパーク",
+     "tan_ref": 5.8,
+     "tan_now": 5.3,
+     "tan_drop": 0.086,
+     "share_ref": 13.638,
+     "share_now": 14.988,
+     "fuku_drop": 0.158,
+     "combo_drop": 0.023,
+     "score": 0.145
+    },
+    {
+     "um": 5,
+     "name": "メリオーレム",
+     "tan_ref": 69.9,
+     "tan_now": 63.2,
+     "tan_drop": 0.096,
+     "share_ref": 1.132,
+     "share_now": 1.257,
+     "fuku_drop": 0.101,
+     "combo_drop": 0.032,
+     "score": 0.142
+    },
+    {
+     "um": 13,
+     "name": "ホーエリート",
+     "tan_ref": 3.5,
+     "tan_now": 3.2,
+     "tan_drop": 0.086,
+     "share_ref": 22.601,
+     "share_now": 24.823,
+     "fuku_drop": 0.071,
+     "combo_drop": 0.008,
+     "score": 0.111
+    },
+    {
+     "um": 3,
+     "name": "ミラージュナイト",
+     "tan_ref": 5.1,
+     "tan_now": 5.0,
+     "tan_drop": 0.02,
+     "share_ref": 15.51,
+     "share_now": 15.887,
+     "fuku_drop": 0.158,
+     "combo_drop": -0.016,
+     "score": 0.067
+    },
+    {
+     "um": 14,
+     "name": "ショウナンラプンタ",
+     "tan_ref": 12.6,
+     "tan_now": 11.9,
+     "tan_drop": 0.056,
+     "share_ref": 6.278,
+     "share_now": 6.675,
+     "fuku_drop": -0.065,
+     "combo_drop": 0.005,
+     "score": 0.058
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 57.5,
+     "now": 35.7,
+     "drop": 0.379
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 51.6,
+     "now": 39.0,
+     "drop": 0.244
+    },
+    {
+     "bt": "wide",
+     "combo": "3-13",
+     "ref": 4.0,
+     "now": 3.5,
+     "drop": 0.125
+    },
+    {
+     "bt": "wide",
+     "combo": "9-13",
+     "ref": 3.8,
+     "now": 3.5,
+     "drop": 0.079
+    },
+    {
+     "bt": "wide",
+     "combo": "3-5",
+     "ref": 49.7,
+     "now": 46.0,
+     "drop": 0.074
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
+  },
+  {
+   "race_id": "202607040112",
+   "date": "2026-12-05",
+   "venue": "中京",
+   "race_no": 12.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "16:01",
+   "updated": "15:42:21",
+   "mtp": 18.6,
    "horses": [
     {
      "um": 1,
-     "name": "ゴールデンスナップ",
-     "tan_ref": 12.4,
-     "tan_now": 12.4,
+     "name": "フロンティエール",
+     "tan_ref": 7.5,
+     "tan_now": 7.5,
      "tan_drop": 0.0,
-     "share_ref": 6.379,
-     "share_now": 6.379,
+     "share_ref": 10.589,
+     "share_now": 10.589,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "テルケンレンスキー",
+     "tan_ref": 59.3,
+     "tan_now": 59.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.339,
+     "share_now": 1.339,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "ミラージュナイト",
-     "tan_ref": 5.1,
-     "tan_now": 5.1,
+     "name": "フルールジェンヌ",
+     "tan_ref": 4.0,
+     "tan_now": 4.0,
      "tan_drop": 0.0,
-     "share_ref": 15.51,
-     "share_now": 15.51,
+     "share_ref": 19.855,
+     "share_now": 19.855,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "マイネルカンパーナ",
-     "tan_ref": 23.4,
-     "tan_now": 23.4,
+     "name": "ゴッドアイ",
+     "tan_ref": 8.2,
+     "tan_now": 8.2,
      "tan_drop": 0.0,
-     "share_ref": 3.38,
-     "share_now": 3.38,
+     "share_ref": 9.685,
+     "share_now": 9.685,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "メリオーレム",
-     "tan_ref": 69.9,
-     "tan_now": 69.9,
+     "name": "ダングラール",
+     "tan_ref": 134.0,
+     "tan_now": 134.0,
      "tan_drop": 0.0,
-     "share_ref": 1.132,
-     "share_now": 1.132,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ヴェルミセル",
-     "tan_ref": 47.1,
-     "tan_now": 47.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.679,
-     "share_now": 1.679,
+     "share_ref": 0.593,
+     "share_now": 0.593,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -2894,46 +3010,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 24.2,
-     "now": 24.2,
+     "combo": "6-18",
+     "ref": 53.6,
+     "now": 53.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 56.0,
-     "now": 56.0,
+     "combo": "7-10",
+     "ref": 53.7,
+     "now": 53.7,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 66.5,
-     "now": 66.5,
+     "combo": "7-11",
+     "ref": 47.7,
+     "now": 47.7,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 9.0,
-     "now": 9.0,
+     "combo": "7-12",
+     "ref": 57.2,
+     "now": 57.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-10",
-     "ref": 46.0,
-     "now": 46.0,
+     "combo": "7-16",
+     "ref": 39.6,
+     "now": 39.6,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -2943,7 +3056,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 15:39 JST",
+ "updated": "2026-12-05 15:42 JST",
  "perf": {
   "buy": {
    "kpi": {
