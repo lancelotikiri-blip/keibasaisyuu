@@ -75,6 +75,10 @@ def collect():
     pr = ledger.read("predictions.csv")
     pe = ledger.read("pending_entries.csv", usecols=["race_id"]) if (config.LEDGER_DIR / "pending_entries.csv").exists() else pd.DataFrame(columns=["race_id"])
     waiting = set(pe["race_id"].astype(str)) if len(pe) else set()
+    try:
+        gj = json.loads((config.LEDGER_DIR / "grades.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "grades.json").exists() else {}
+    except Exception:
+        gj = {}
     upcoming = []
     if len(pr):
         pr["race_id"] = pr["race_id"].astype(str)
@@ -85,7 +89,8 @@ def collect():
             bl = pend[pend["race_id"].astype(str) == rid]
             al = pend_all[pend_all["race_id"].astype(str) == rid]
             upcoming.append({
-                "race_id": rid, "date": h.get("date"), "venue": h.get("venue"), "race_no": _f(h.get("race_no")),
+                "race_id": rid, "grade": (gj.get(rid) or {}).get("grade"), "score": (gj.get(rid) or {}).get("score"), "gparts": (gj.get(rid) or {}).get("parts"),
+                "gnote": (gj.get(rid) or {}).get("why"), "gmode": (gj.get(rid) or {}).get("mode"), "date": h.get("date"), "venue": h.get("venue"), "race_no": _f(h.get("race_no")),
                 "race_name": h.get("race_name") if pd.notna(h.get("race_name")) else "", "post_time": h.get("post_time") if pd.notna(h.get("post_time")) else "",
                 "course": h.get("course") if pd.notna(h.get("course")) else "",
                 "horses": [{"um": int(r.um), "name": r.name, "jockey": r.jockey if pd.notna(r.jockey) else "", "odds": _f(r.odds, 1),
@@ -141,7 +146,27 @@ def collect():
         rush_list.sort(key=lambda o: str(o.get("post_time")))
     except Exception:
         rush_list = []
-    return {"rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
+    try:
+        wf = json.loads((config.LEDGER_DIR / "walkforward.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "walkforward.json").exists() else None
+        tn = json.loads((config.LEDGER_DIR / "tuned.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "tuned.json").exists() else None
+    except Exception:
+        wf, tn = None, None
+    try:
+        wm = json.loads((config.OUTPUT_DIR / "winmodel" / "report.json").read_text(encoding="utf-8")) if (config.OUTPUT_DIR / "winmodel" / "report.json").exists() else None
+    except Exception:
+        wm = None
+    gperf = []
+    try:
+        for g in "SABCD":
+            for tr, lab in (("all", "全レース(各レース1点)"), ("buy", "買ったレース")):
+                s_ = stall[(stall["track"] == tr) & stall["race_id"].astype(str).map(lambda r_: (gj.get(r_) or {}).get("grade") == g)]
+                if len(s_):
+                    stake_, pay_ = float(s_["stake"].sum()), float(s_["payout"].fillna(0).sum())
+                    gperf.append({"grade": g, "kind": lab, "races": int(s_["race_id"].nunique()), "bets": int(len(s_)), "stake": round(stake_), "payout": round(pay_),
+                                  "roi": round(pay_ / stake_ * 100, 1) if stake_ else None, "hit": round(float((s_["payout"].fillna(0) > 0).mean() * 100), 1)})
+    except Exception:
+        gperf = []
+    return {"gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
             "history": history, "upcoming": upcoming,
             "repo": os.environ.get("GITHUB_REPOSITORY") or config.REPO, "model": model, "data": data_info, "pending_bets": int(len(pend))}
 
@@ -193,6 +218,8 @@ section{padding-top:44px;scroll-margin-top:60px}
 .empty{color:var(--muted);padding:14px;border:1px dashed var(--line);border-radius:12px}
 .badge{display:inline-block;font-size:11px;font-weight:700;padding:1px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);vertical-align:2px;margin-left:4px}
 .badge.g{color:#1a1203;background:var(--gold);border-color:var(--gold)}.badge.l{color:#04101c;background:var(--cy);border-color:var(--cy)}.badge.v{color:#fff;background:var(--vi);border-color:var(--vi)}
+.badge.gS{color:#1a1203;background:var(--gold);border-color:var(--gold)}.badge.gA{color:#04101c;background:var(--cy);border-color:var(--cy)}.badge.gB{color:var(--text)}.badge.gC,.badge.gD{opacity:.7}
+.gleg{font-size:12px;color:var(--muted);margin:0 0 10px}
 /* plan card */
 .plan{position:relative}
 .plan .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
@@ -236,7 +263,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 @media (max-width:560px){.stat b{font-size:25px}.plan .rt{font-size:21px}}
 </style>
 <header class="nav"><div class="wrap"><a class="logo" href="#top"><i>AI</i>KEIBA AI DATA LAB</a>
-<nav><a href="#plan">購入プラン</a><a href="#rush">直前の動き</a><a href="#perf">収益</a><a href="#all">全レースの予想</a><a href="#hist">履歴</a><a href="#odds">オッズ分析</a><a href="#model">モデル</a></nav></div></header>
+<nav><a href="#plan">購入プラン</a><a href="#rush">直前の動き</a><a href="#perf">収益</a><a href="#all">全レースの予想</a><a href="#hist">履歴</a><a href="#walk">検証</a><a href="#odds">オッズ分析</a><a href="#model">モデル</a></nav></div></header>
 <div class="wrap" id="top">
 <div class="hero">
 <div class="eyebrow">AI × DATA × HORSE RACING</div>
@@ -263,8 +290,9 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 
 <section id="hist"><div class="sh"><h2>買い目と回収の履歴</h2><p>これまでのすべて</p></div><div class="filters" id="filters"></div><div class="card"><div class="scroll" id="histtbl"></div></div><div class="filters" id="pager"></div></section>
 
+<section id="walk"><div class="sh"><h2>ウォークフォワード検証</h2><p>過去の年だけで学習 → 次の年で評価、を繰り返して買い方を選ぶ</p></div><div id="walkbox"></div></section>
 <section id="odds"><div class="sh"><h2>オッズ変動の分析</h2><p>締切前→確定のズレを、的中馬券から学習</p></div><div id="oddsan"></div></section>
-<section id="model"><div class="sh"><h2>モデルの成績</h2></div><div id="modelbox"></div></section>
+<section id="model"><div class="sh"><h2>モデルの成績</h2><p>勝率モデルは、市場より正確かを『勝ち馬に付けた確率の対数損失』で比べる(小さいほど良い)</p></div><div id="gradebox"></div><div id="winbox"></div><div id="modelbox"></div></section>
 <div class="foot">買い目はモデルの推定にもとづく記録用の提案で、利益を保証するものではありません。馬券の購入は自己責任で、無理のない範囲でお願いします。</div>
 </div>
 <script id="data" type="application/json">__DATA__</script>
@@ -299,7 +327,7 @@ el('upd').textContent='最終更新 '+D.updated+(D.data?'  /  学習に取り込
   const tot=r.bets.reduce((a,b)=>a+(b.stake||0),0),graded=r.bets.some(b=>(b.reason||'').includes('重賞のため')),late=r.bets.some(b=>(b.reason||'').startsWith('【締切直前'));
   const tk=r.bets.map((b,i)=>`<div class="tk ${i==0?'main':''}"><span class="tt">${i==0?'主軸 ':'追加 '}${esc(b.type)}</span><span class="ty">${yen(b.stake)}</span><div><span class="tc">${esc(b.combo)}</span></div><div class="tm">オッズ ${b.odds} ・ 確率 ${b.prob}% ・ 期待値 ${b.ev}</div><div class="pbar"><i style="width:${Math.min(100,(b.prob||0)*2.5)}%"></i></div></div>`).join('');
   const why=r.bets.map(b=>fmtWhy(b.reason)).join('<hr style="border:0;border-top:1px dashed var(--line);margin:8px 0">');
-  html+=`<article class="card plan"><div class="top"><div><div class="rt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}${graded?'<span class="badge g">重賞</span>':''}${late?'<span class="badge l">直前更新</span>':''}</div><div class="rn">${esc(r.race_name)}</div><div class="rm">${esc(r.post_time)}発走 ・ ${esc(r.course)}</div></div><div class="tot"><small>${r.bets.length}点 合計</small><b>${yen(tot)}</b></div></div><div class="tks">${tk}</div><details open><summary>買う理由・候補の馬券・オッズ分析・展開</summary><div class="why">${why}</div></details>${(r.prev&&r.prev.length)?`<details><summary>変更前の買い目と理由(${r.prev.length}回変更)</summary>${r.prev.map(v=>`<div class="note"><b>${esc(v.at)}に変更前</b> ・ ${esc(v.why)}<div style="margin-top:6px">${v.bets.map(b=>`<span class="badge">${esc(b.type)} ${esc(b.combo)} ${yen(b.stake)}(オッズ${b.odds}・期待値${b.ev})</span>`).join(' ')}</div><details><summary>変更前の理由</summary><div class="why">${v.bets.map(b=>fmtWhy(b.reason)).join('<hr style="border:0;border-top:1px dashed var(--line);margin:8px 0">')}</div></details></div>`).join('')}</details>`:''}</article>`});
+  html+=`<article class="card plan"><div class="top"><div><div class="rt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}${graded?'<span class="badge g">重賞</span>':''}${r.grade?`<span class="badge g${r.grade}">信頼度 ${r.grade} ・ ${Math.round(r.score)}点</span>`:''}${late?'<span class="badge l">直前更新</span>':''}</div><div class="rn">${esc(r.race_name)}</div><div class="rm">${esc(r.post_time)}発走 ・ ${esc(r.course)}</div></div><div class="tot"><small>${r.bets.length}点 合計</small><b>${yen(tot)}</b></div></div><div class="tks">${tk}</div><details open><summary>買う理由・候補の馬券・オッズ分析・展開</summary><div class="why">${why}</div></details>${(r.prev&&r.prev.length)?`<details><summary>変更前の買い目と理由(${r.prev.length}回変更)</summary>${r.prev.map(v=>`<div class="note"><b>${esc(v.at)}に変更前</b> ・ ${esc(v.why)}<div style="margin-top:6px">${v.bets.map(b=>`<span class="badge">${esc(b.type)} ${esc(b.combo)} ${yen(b.stake)}(オッズ${b.odds}・期待値${b.ev})</span>`).join(' ')}</div><details><summary>変更前の理由</summary><div class="why">${v.bets.map(b=>fmtWhy(b.reason)).join('<hr style="border:0;border-top:1px dashed var(--line);margin:8px 0">')}</div></details></div>`).join('')}</details>`:''}</article>`});
  el('planbox').innerHTML=html;})();
 // ---- 締切直前
 (function(){const R=D.rush||[];
@@ -333,7 +361,8 @@ el('trk').onchange=showPerf;showPerf();
 el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const mx=Math.max(...r.horses.map(h=>h.p_win||0),1);
  const hs='<div class="scroll"><table><thead><tr><th>予想</th><th>馬</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">単勝</th></tr></thead><tbody>'+r.horses.map(h=>`<tr><td>${h.rank}</td><td>${h.um} ${esc(h.name)}<br><span class="upd">${esc(h.jockey)}</span></td><td class="r"><div class="hb">${h.p_win}%<i style="width:${Math.max(4,h.p_win/mx*60)}px"></i></div></td><td class="r">${h.p_top3}%</td><td class="r">${h.odds==null?'-':h.odds}</td></tr>`).join('')+'</tbody></table></div>';
- const buy=r.bets.length?`<span class="badge l">購入 ${r.bets.map(b=>esc(b.type+' '+b.combo)).join(' / ')}</span>`:'<span class="badge">見送り</span>';
+ const gb=r.grade?`<span class="badge g${r.grade}">信頼度 ${r.grade} ・ ${Math.round(r.score)}点</span>`:'';
+ const buy=gb+(r.bets.length?`<span class="badge l">購入 ${r.bets.map(b=>esc(b.type+' '+b.combo)).join(' / ')}</span>`:'<span class="badge">見送り</span>');
  const bb=!r.bets.length&&r.base&&r.base.length?`<div class="upd" style="margin-top:6px">見送り(記録用の1点): ${esc(r.base[0].type)} ${esc(r.base[0].combo)} ${yen(r.base[0].stake)}(オッズ${r.base[0].odds})</div>`:'';
  return `<details class="card"><summary style="font-size:14px"><b style="font-family:var(--head);font-size:18px">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> ${buy}</summary>${hs}${bb}</details>`}).join(''):'<div class="empty">予想済みで結果待ちのレースはありません。開催の前日20:00に自動で予想が出ます。</div>';
 // ---- 履歴
@@ -349,10 +378,26 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   el('pager').innerHTML=`<button class="pg" id="pp" ${page==0?'disabled':''}>前へ</button><span>${page+1} / ${n}</span><button class="pg" id="pn" ${page>=n-1?'disabled':''}>次へ</button>`;
   el('pp').onclick=()=>{page--;draw()};el('pn').onclick=()=>{page++;draw()};}
  ['fm','ft','fs','fk'].forEach(i=>el(i).onchange=()=>{page=0;draw()});el('fq').oninput=()=>{page=0;draw()};draw();})();
+// ---- ウォークフォワード
+(function(){const w=D.walk;if(!w){el('walkbox').innerHTML='<div class="empty">まだ検証していません。Actionsで task に walkforward を入れて実行すると(毎週の retrain でも自動)、検証結果と選ばれた設定がここに出ます。</div>';return}
+ const ys=w.val_years,c=w.chosen,h=w.holdout;
+ let html=`<div class="card"><p style="margin:0 0 8px">${esc(w.model)}を、各年について「それ以前の年だけで学習」し、その年で単勝を試したときの回収率です(100円均等買い)。検証: ${ys.join('・')}年 / 本番テスト: ${w.holdout_year}年(設定の選択には一切使いません)。更新 ${esc(w.updated)}</p>`;
+ html+=c?`<div class="stats"><div class="stat"><small>選ばれた設定</small><b style="font-size:22px">市場ブレンド ${c.mix} ・ EV≥${c.ev_th} ・ オッズ≤${c.odds_cap}</b></div><div class="stat"><small>検証の合計(回収率 ± 誤差)</small><b>${c.roi}%<em>± ${c.se}(${c.n}点)</em></b></div>${h?`<div class="stat"><small>本番テスト ${h.year}年</small><b class="${h.roi>=100?'pos':'neg'}">${h.roi==null?'-':h.roi+'%'}<em>${h.n}点${h.se!=null?' ± '+h.se:''}</em></b></div>`:''}</div>`:'<div class="empty">購入数の条件を満たす設定がなく、設定は変更していません。</div>';
+ if(w.top.length)html+='<div class="scroll"><table><thead><tr><th>ブレンド</th><th>EV基準</th><th>オッズ上限</th><th class="r">購入点数</th><th class="r">回収率</th><th class="r">誤差</th>'+ys.map(y=>`<th class="r">${y}年</th>`).join('')+'</tr></thead><tbody>'+w.top.map(r=>`<tr><td>${r.mix}</td><td>${r.ev_th}</td><td>${r.odds_cap}</td><td class="r">${r.n}</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi}%</td><td class="r">±${r.se}</td>${ys.map(y=>`<td class="r">${r.years[y]==null?'-':r.years[y]+'%'}</td>`).join('')}</tr>`).join('')+'</tbody></table></div>';
+ if(w.logloss&&Object.keys(w.logloss).length)html+='<p class="upd" style="margin:10px 0 0">勝ち馬の対数損失(市場→モデル): '+Object.entries(w.logloss).map(([y,v])=>`${y}年 ${v.market.toFixed(4)}→${v.model.toFixed(4)}`).join('、')+'(モデルが小さいほど市場より正確)</p>';
+ html+=`<p class="upd" style="margin:10px 0 0">参考: 全頭を均等に買うと${ys.map(y=>y+'年 '+w.all_horses_roi[y]+'%').join('、')}。誤差(標準誤差)が回収率の差より大きいときは、その差は運の範囲です。購入点数が少ないほど、回収率は信用できません。</p></div>`;
+ el('walkbox').innerHTML=html;})();
 // ---- オッズ分析
 (function(){const o=D.odds_calib;if(!o){el('oddsan').innerHTML='<div class="empty">まだ記録がありません。</div>';return}
  el('oddsan').innerHTML=`<div class="card"><p style="margin:0 0 8px">開催日は30分おき(発走20分前からは1分おき)に各馬券のオッズを記録し、人気の動きを最終オッズの予想に反映しています。記録した日数: <b>${o.days}日</b>${o.last?'(最新 '+esc(o.last)+')':''} / 変動の勢いの係数: <b>${o.beta}</b></p>`+(o.rows.length?`<div class="scroll"><table><thead><tr><th>馬券</th><th>オッズ帯</th><th class="r">的中馬券の件数</th><th class="r">確定/締切前</th><th>使用</th></tr></thead><tbody>`+o.rows.map(r=>`<tr><td>${esc(r.group)}</td><td>${esc(r.bucket)}</td><td class="r">${r.n}</td><td class="r ${r.ratio<1?'neg':'pos'}">${r.ratio}</td><td>${r.used?'使用中':'件数が少なく未使用('+o.min_n+'件から)'}</td></tr>`).join('')+`</tbody></table></div><p class="upd" style="margin:8px 0 0">「確定/締切前」が1より小さいと、当たった馬券の払い戻しが、締切前に見えていたオッズより少なかったことを表します。</p>`:'<div class="empty">的中馬券でのオッズのズレは、レースの結果が出るたびに学習され、ここに表示されます。</div>')+'</div>';})();
 // ---- モデル
+(function(){const G=D.gperf||[];
+ let h='<div class="card"><p class="gleg">レースの信頼度は0〜100点を5段階にしたもの(S 80点〜 / A 60点〜 / B 40点〜 / C 20点〜 / D 19点以下)。的中の見込み・期待値の余裕・展開の確かさ・能力指数の抜け・データの充足で採点し、買うのはSとAだけ(Sは金額を大きく)。下の表は、結果が出たレースの実際の成績です。件数が少ないうちは参考程度に。</p>';
+ h+=G.length?'<div class="scroll"><table><thead><tr><th>信頼度</th><th>対象</th><th class="r">レース</th><th class="r">点数</th><th class="r">的中率</th><th class="r">回収率</th></tr></thead><tbody>'+G.map(r=>`<tr><td><span class="badge g${r.grade}">${r.grade}</span></td><td>${esc(r.kind)}</td><td class="r">${r.races}</td><td class="r">${r.bets}</td><td class="r">${r.hit}%</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi==null?'-':r.roi+'%'}</td></tr>`).join('')+'</tbody></table></div>':'<div class="empty">信頼度つきで結果が出たレースが、まだありません。</div>';
+ el('gradebox').innerHTML=h+'</div>';})();
+(function(){const w=D.winm;if(!w){el('winbox').innerHTML='<div class="empty">勝率モデルはまだ学習されていません(Actions の retrain を実行すると作られます)。</div>';return}
+ const g=w.win_nll_gain,g3=w.top3_ll_gain,f=x=>x.toFixed(4);
+ el('winbox').innerHTML=(String(w.model).includes('代用')?'<div class="note">この成績は代用モデルによる動作確認用です。</div>':'')+`<div class="card"><div class="stats"><div class="stat"><small>勝ち馬の対数損失 市場→モデル</small><b>${f(w.win_nll_market)} → ${f(w.win_nll_model)}<em class="${g>0?'pos':'neg'}">${g>0?'市場より正確 ':'市場に及ばない '}${g>0?'+':''}${f(g)}</em></b></div><div class="stat"><small>3着内の対数損失 市場→モデル</small><b>${f(w.top3_ll_market)} → ${f(w.top3_ll_model)}<em class="${g3>0?'pos':'neg'}">${g3>0?'+':''}${f(g3)}</em></b></div><div class="stat"><small>1番手の的中率 市場→モデル</small><b>${(w.win_hit_market*100).toFixed(1)}% → ${(w.win_hit_model*100).toFixed(1)}%</b></div></div><p class="upd" style="margin:8px 0 0">${esc(w.model)} / 学習 ${w.rows.toLocaleString()}行 / 評価期間 ${esc(w.cal_from)}〜${esc(w.cal_to)}(${w.cal_races}レース、学習に使っていない期間) / 市場補正の強さ ${w.a_win.toFixed(1)}(0=市場そのまま)/ 更新 ${esc(w.trained_at)}。対数損失の差が小さい(0.00x)のは普通で、市場はすでにかなり正確です。</p></div>`;})();
 (function(){const m=D.model;if(!m){el('modelbox').innerHTML='<div class="empty">モデルの成績はまだありません。</div>';return}
  const cols=Object.keys(m.rows[0]).filter(x=>x!='model');const nm={score:'総合',win:'単勝',place:'複勝',umaren:'馬連',wide:'ワイド',sanrenpuku:'三連複',rmse:'RMSE',roi_win:'単勝回収%',roi_place:'複勝回収%'};
  const pc=new Set(['win','place','umaren','wide','sanrenpuku']);

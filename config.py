@@ -92,20 +92,55 @@ DAY_BUDGET = 10000          # 1日の購入金額の上限(円)
 RUSH_WINDOW_MIN = 20        # 発走の何分前から1分おきに監視するか
 RUSH_LOOKBACK_MIN = 15      # 「急落」を見る時間(直近の分)
 RUSH_DROP = 0.07            # この割合以上オッズが下がったら「急落」とみなす
-RUSH_EV = 1.2               # 急落した馬を軸にした馬券を提案する期待値の下限
+RUSH_EV = 1.17               # 急落した馬を軸にした馬券を提案する期待値の下限
 RUSH_CHECKPOINTS = (15, 8, 4)   # 発走の何分前に、買い目を決め直すか
 
 # --- 1レースの買い目の点数 ---
-MAX_POINTS_PER_RACE = 3     # 主軸の1点 + 追加で最大2点(券種の違う候補から。1日5レース・1万円の上限は変わらない)
+MAX_POINTS_PER_RACE = 3                # 主軸の1点 + 追加で最大2点(券種の違う候補から。1日5レース・1万円の上限は変わらない)
+BET_TYPES = ("tan", "fuku", "umaren", "wide")   # 買い目にする券種(三連複は確率の誤差が大きいので外している。戻すときは "sanrenpuku" を足す)
+TRAIN_TIME_MODELS = False              # True: 毎回、従来のタイム回帰モデル(3種+Optuna+アンサンブル)も学習する。勝率モデルが使えないときの代用に残してある
+BUY_GRADES = ("S", "A")                  # 買うのは信頼度がこの段階のレースだけ(S 80点〜 / A 60点〜)
+GRADE_MULT = {"S": 1.6, "A": 1.0}       # 金額の倍率(Sは大きく)
+FLOW_HARD = False                      # True: 展開に向かない買い目は買わない(従来) / False: 展開は優先度の足し引きだけ
+RUSH_ACT = True                        # True: 直前の人気急上昇で買い目を変える / False: 記録だけ(効果が確かめられるまで変えない)
+WIN_MIX = 1.0                          # 勝率モデルの出力を、市場とどれだけ混ぜるか(1=モデルのみ)。ウォークフォワードで選ばれた値に自動で置き換わる
 
 # --- 血統(父・母父)を使った特徴量 ---
 PEDIGREE_FEATURES = [
     "sire_n", "sire_venue_top3", "sire_sd_top3", "sire_age_top3", "sire_style",
     "dsire_sd_top3", "dsire_venue_top3", "dsire_style",
 ]
-HISTORY_FEATURES = HISTORY_FEATURES + PEDIGREE_FEATURES
+EXTRA_FEATURES = [
+    "day_variant", "h_sf_last", "h_sf3", "h_sf_best5", "h_sf_all", "h_sf3_rel", "h_sf3_rank",
+    "h_class_last", "class_change", "h_prize_last", "bw_vs_avg", "bias_wk", "jt_top3",
+    "h_pos1_3", "h_pos4_3", "h_gain3", "n_front", "pos1_rank", "pos1_rel",
+]
+HISTORY_FEATURES = HISTORY_FEATURES + EXTRA_FEATURES + PEDIGREE_FEATURES
 
 # --- 締切直前に買い目を変えるかどうかの判断 ---
 RUSH_MKT_GAIN = 0.05        # 市場評価(複勝オッズから見た3着内確率)が、直近15分でこの割合以上上がっていること
 RUSH_MIN_TOP3 = 0.25        # モデル60%+市場40%で見た「3着以内に来る可能性」がこれ以上
 RUSH_ORIG_EV = 1.0          # もともとの期待値(モデルの確率×15分前のオッズ)がこれ以上=市場に流されず、モデルも価値を認めている
+
+
+# --- ウォークフォワード検証で選ばれた設定を自動で反映(ledger/tuned.json。無ければ上の値のまま) ---
+def _apply_tuned():
+    import json
+    f = LEDGER_DIR / "tuned.json"
+    if not f.exists():
+        return
+    try:
+        t = json.loads(f.read_text(encoding="utf-8"))
+        g = globals()
+        if t.get("engine") == "winmodel":
+            g["WIN_MIX"] = float(t["market_model_weight"])
+        else:
+            g["MARKET_MODEL_WEIGHT"] = float(t["market_model_weight"])
+        g["MAX_ODDS_SINGLE"] = int(t["max_odds_single"])
+        g["EV_THRESHOLD"] = max(float(t["ev_threshold"]), 1.05)
+        g["BUY_EV_THRESHOLD"] = max(g["BUY_EV_THRESHOLD"], g["EV_THRESHOLD"] + 0.1)
+    except Exception:
+        pass
+
+
+_apply_tuned()
