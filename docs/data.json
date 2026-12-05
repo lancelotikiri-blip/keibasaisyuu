@@ -490,8 +490,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:20",
-   "updated": "11:12:47",
-   "mtp": 7.2,
+   "updated": "11:15:47",
+   "mtp": 4.2,
    "horses": [
     {
      "um": 1,
@@ -605,13 +605,112 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:12:40",
-   "mtp": 17.3,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:15:40",
+   "mtp": 14.3,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ミリオ",
+     "tan_ref": 10.2,
+     "tan_now": 10.2,
+     "tan_drop": 0.0,
+     "share_ref": 7.722,
+     "share_now": 7.722,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 11,
+     "name": "ロックフォール",
+     "tan_ref": 61.6,
+     "tan_now": 61.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.279,
+     "share_now": 1.279,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "ブロンクス",
+     "tan_ref": 14.0,
+     "tan_now": 14.0,
+     "tan_drop": 0.0,
+     "share_ref": 5.626,
+     "share_now": 5.626,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "ニシノイブシギン",
+     "tan_ref": 5.9,
+     "tan_now": 5.9,
+     "tan_drop": 0.0,
+     "share_ref": 13.35,
+     "share_now": 13.35,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "リキマル",
+     "tan_ref": 12.8,
+     "tan_now": 12.8,
+     "tan_drop": 0.0,
+     "share_ref": 6.153,
+     "share_now": 6.153,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 11.1,
+     "now": 11.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 52.1,
+     "now": 52.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 64.2,
+     "now": 64.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 9.1,
+     "now": 9.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 4.4,
+     "now": 4.4,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -621,7 +720,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 11:12 JST",
+ "updated": "2026-12-05 11:15 JST",
  "perf": {
   "buy": {
    "kpi": {
