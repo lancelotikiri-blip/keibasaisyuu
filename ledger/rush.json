@@ -3411,6 +3411,7 @@
  },
  "202606050112": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -3421,114 +3422,115 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:20",
-   "updated": "16:15:15",
-   "mtp": 4.7,
+   "updated": "16:18:14",
+   "mtp": 1.8,
    "horses": [
     {
-     "um": 1,
-     "name": "レザンノワール",
-     "tan_ref": 20.7,
-     "tan_now": 20.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.829,
-     "share_now": 3.829,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ラミアメンテ",
-     "tan_ref": 4.5,
-     "tan_now": 4.5,
-     "tan_drop": 0.0,
-     "share_ref": 17.615,
-     "share_now": 17.615,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 16,
+     "name": "ウィングブルー",
+     "tan_ref": 9.3,
+     "tan_now": 6.0,
+     "tan_drop": 0.355,
+     "share_ref": 8.523,
+     "share_now": 13.152,
+     "fuku_drop": 0.053,
+     "combo_drop": -0.02,
+     "score": 0.371
     },
     {
      "um": 4,
      "name": "リヴァイ",
      "tan_ref": 3.6,
-     "tan_now": 3.6,
-     "tan_drop": 0.0,
+     "tan_now": 2.8,
+     "tan_drop": 0.222,
      "share_ref": 22.019,
-     "share_now": 22.019,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 28.182,
+     "fuku_drop": 0.278,
+     "combo_drop": 0.024,
+     "score": 0.317
     },
     {
      "um": 5,
      "name": "ハイヤーマーク",
      "tan_ref": 20.3,
-     "tan_now": 20.3,
-     "tan_drop": 0.0,
+     "tan_now": 18.3,
+     "tan_drop": 0.099,
      "share_ref": 3.905,
-     "share_now": 3.905,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.312,
+     "fuku_drop": 0.182,
+     "combo_drop": 0.018,
+     "score": 0.162
     },
     {
-     "um": 6,
-     "name": "ヴィヴァクラウン",
-     "tan_ref": 48.2,
-     "tan_now": 48.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.645,
-     "share_now": 1.645,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "イゾラフェリーチェ",
+     "tan_ref": 4.4,
+     "tan_now": 5.9,
+     "tan_drop": -0.341,
+     "share_ref": 18.015,
+     "share_now": 13.375,
+     "fuku_drop": 0.182,
+     "combo_drop": 0.033,
+     "score": 0.071
+    },
+    {
+     "um": 3,
+     "name": "ラミアメンテ",
+     "tan_ref": 4.5,
+     "tan_now": 4.3,
+     "tan_drop": 0.044,
+     "share_ref": 17.615,
+     "share_now": 18.351,
+     "fuku_drop": 0.059,
+     "combo_drop": 0.012,
+     "score": 0.068
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-6",
-     "ref": 88.8,
-     "now": 88.8,
-     "drop": 0.0
+     "combo": "4-16",
+     "ref": 6.3,
+     "now": 4.2,
+     "drop": 0.333
     },
     {
      "bt": "wide",
-     "combo": "5-7",
-     "ref": 16.5,
-     "now": 16.5,
-     "drop": 0.0
+     "combo": "8-13",
+     "ref": 52.4,
+     "now": 36.1,
+     "drop": 0.311
     },
     {
      "bt": "wide",
-     "combo": "5-8",
-     "ref": 25.6,
-     "now": 25.6,
-     "drop": 0.0
+     "combo": "3-4",
+     "ref": 4.3,
+     "now": 3.1,
+     "drop": 0.279
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-4",
+     "ref": 9.1,
+     "now": 6.6,
+     "drop": 0.275
     },
     {
      "bt": "wide",
-     "combo": "5-9",
-     "ref": 49.1,
-     "now": 49.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-11",
-     "ref": 58.1,
-     "now": 58.1,
-     "drop": 0.0
+     "combo": "13-16",
+     "ref": 29.0,
+     "now": 21.3,
+     "drop": 0.266
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 16番ウィングブルーに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない(3着以内の可能性 モデル24%・市場評価36%→37%、合成29%、もともとの期待値3.84)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 16番ウィングブルーに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない(3着以内の可能性 モデル24%・市場評価36%→37%、合成29%、もともとの期待値3.84)。"
  }
 }
