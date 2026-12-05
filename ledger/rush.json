@@ -2803,10 +2803,107 @@
    "race_no": 11.0,
    "race_name": "飛騨S",
    "post_time": "15:15",
-   "updated": "15:12:14",
-   "mtp": 2.8,
-   "horses": [],
-   "combos": [],
+   "updated": "15:14:14",
+   "mtp": 0.8,
+   "horses": [
+    {
+     "um": 9,
+     "name": "ビップディラン",
+     "tan_ref": 5.8,
+     "tan_now": 4.7,
+     "tan_drop": 0.19,
+     "share_ref": 13.663,
+     "share_now": 16.871,
+     "fuku_drop": 0.222,
+     "combo_drop": 0.019,
+     "score": 0.266
+    },
+    {
+     "um": 5,
+     "name": "ヴォーカライズ",
+     "tan_ref": 8.1,
+     "tan_now": 7.2,
+     "tan_drop": 0.111,
+     "share_ref": 9.783,
+     "share_now": 11.013,
+     "fuku_drop": 0.261,
+     "combo_drop": 0.017,
+     "score": 0.198
+    },
+    {
+     "um": 2,
+     "name": "テラメリタ",
+     "tan_ref": 9.8,
+     "tan_now": 9.1,
+     "tan_drop": 0.071,
+     "share_ref": 8.086,
+     "share_now": 8.714,
+     "fuku_drop": 0.045,
+     "combo_drop": -0.016,
+     "score": 0.085
+    },
+    {
+     "um": 1,
+     "name": "アウフヘーベン",
+     "tan_ref": 6.1,
+     "tan_now": 5.8,
+     "tan_drop": 0.049,
+     "share_ref": 12.991,
+     "share_now": 13.671,
+     "fuku_drop": 0.087,
+     "combo_drop": 0.003,
+     "score": 0.077
+    },
+    {
+     "um": 4,
+     "name": "アンドゥーリル",
+     "tan_ref": 8.1,
+     "tan_now": 8.2,
+     "tan_drop": -0.012,
+     "share_ref": 9.783,
+     "share_now": 9.67,
+     "fuku_drop": -0.083,
+     "combo_drop": 0.009,
+     "score": 0.004
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 5.3,
+     "now": 4.7,
+     "drop": 0.113
+    },
+    {
+     "bt": "wide",
+     "combo": "4-5",
+     "ref": 14.6,
+     "now": 13.0,
+     "drop": 0.11
+    },
+    {
+     "bt": "wide",
+     "combo": "4-6",
+     "ref": 62.9,
+     "now": 56.9,
+     "drop": 0.095
+    },
+    {
+     "bt": "wide",
+     "combo": "1-9",
+     "ref": 5.4,
+     "now": 4.9,
+     "drop": 0.093
+    },
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 6.6,
+     "now": 6.0,
+     "drop": 0.091
+    }
+   ],
    "cps": [
     4,
     8,
@@ -2817,7 +2914,9 @@
   }
  },
  "202609050111": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050111",
    "date": "2026-12-05",
@@ -2825,13 +2924,113 @@
    "race_no": 11.0,
    "race_name": "鳴尾記念",
    "post_time": "15:30",
-   "updated": "15:12:21",
-   "mtp": 17.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "15:15:14",
+   "mtp": 14.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ホウオウビスケッツ",
+     "tan_ref": 6.8,
+     "tan_now": 6.8,
+     "tan_drop": 0.0,
+     "share_ref": 11.667,
+     "share_now": 11.667,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ファーヴェント",
+     "tan_ref": 26.0,
+     "tan_now": 26.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.051,
+     "share_now": 3.051,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "メイショウハチコウ",
+     "tan_ref": 25.5,
+     "tan_now": 25.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.111,
+     "share_now": 3.111,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "レディネス",
+     "tan_ref": 8.6,
+     "tan_now": 8.6,
+     "tan_drop": 0.0,
+     "share_ref": 9.225,
+     "share_now": 9.225,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "レガーロデルシエロ",
+     "tan_ref": 19.4,
+     "tan_now": 19.4,
+     "tan_drop": 0.0,
+     "share_ref": 4.089,
+     "share_now": 4.089,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 7.9,
+     "now": 7.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 19.0,
+     "now": 19.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 10.1,
+     "now": 10.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-18",
+     "ref": 90.7,
+     "now": 90.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 57.8,
+     "now": 57.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
