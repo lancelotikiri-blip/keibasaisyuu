@@ -1144,6 +1144,7 @@
  },
  "202607040106": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -1154,115 +1155,116 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:30",
-   "updated": "12:25:40",
-   "mtp": 4.3,
+   "updated": "12:28:41",
+   "mtp": 1.3,
    "horses": [
     {
-     "um": 1,
-     "name": "ウォーターエルピス",
-     "tan_ref": 48.1,
-     "tan_now": 48.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.638,
-     "share_now": 1.638,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "カシノスパーク",
+     "tan_ref": 77.3,
+     "tan_now": 45.3,
+     "tan_drop": 0.414,
+     "share_ref": 1.019,
+     "share_now": 1.755,
+     "fuku_drop": 0.159,
+     "combo_drop": -0.044,
+     "score": 0.462
+    },
+    {
+     "um": 10,
+     "name": "ブルーメサンライズ",
+     "tan_ref": 5.3,
+     "tan_now": 4.3,
+     "tan_drop": 0.189,
+     "share_ref": 14.866,
+     "share_now": 18.492,
+     "fuku_drop": 0.3,
+     "combo_drop": 0.106,
+     "score": 0.332
     },
     {
      "um": 3,
      "name": "フォーオール",
      "tan_ref": 17.5,
-     "tan_now": 17.5,
-     "tan_drop": 0.0,
+     "tan_now": 14.3,
+     "tan_drop": 0.183,
      "share_ref": 4.502,
-     "share_now": 4.502,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.561,
+     "fuku_drop": 0.312,
+     "combo_drop": 0.033,
+     "score": 0.293
     },
     {
-     "um": 4,
-     "name": "ソナタン",
-     "tan_ref": 28.9,
-     "tan_now": 28.9,
-     "tan_drop": 0.0,
-     "share_ref": 2.726,
-     "share_now": 2.726,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "サヴマ",
-     "tan_ref": 15.2,
-     "tan_now": 15.2,
-     "tan_drop": 0.0,
-     "share_ref": 5.183,
-     "share_now": 5.183,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "ステイアンビシャス",
+     "tan_ref": 7.5,
+     "tan_now": 5.8,
+     "tan_drop": 0.227,
+     "share_ref": 10.505,
+     "share_now": 13.71,
+     "fuku_drop": 0.222,
+     "combo_drop": -0.031,
+     "score": 0.293
     },
     {
      "um": 6,
      "name": "ヴァルカンテソーロ",
      "tan_ref": 29.2,
-     "tan_now": 29.2,
-     "tan_drop": 0.0,
+     "tan_now": 24.3,
+     "tan_drop": 0.168,
      "share_ref": 2.698,
-     "share_now": 2.698,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 3.272,
+     "fuku_drop": -0.229,
+     "combo_drop": 0.118,
+     "score": 0.227
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 65.9,
-     "now": 65.9,
-     "drop": 0.0
+     "combo": "8-10",
+     "ref": 10.7,
+     "now": 6.3,
+     "drop": 0.411
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-10",
+     "ref": 78.9,
+     "now": 48.1,
+     "drop": 0.39
+    },
+    {
+     "bt": "wide",
+     "combo": "3-8",
+     "ref": 21.1,
+     "now": 13.7,
+     "drop": 0.351
+    },
+    {
+     "bt": "wide",
+     "combo": "3-10",
+     "ref": 11.3,
+     "now": 7.4,
+     "drop": 0.345
     },
     {
      "bt": "wide",
      "combo": "6-10",
      "ref": 21.5,
-     "now": 21.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 92.0,
-     "now": 92.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 90.1,
-     "now": 90.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 26.8,
-     "now": 26.8,
-     "drop": 0.0
+     "now": 14.7,
+     "drop": 0.316
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番カシノスパークに資金が集まっているが、買い目は変更しない。理由: もともとの期待値0.97が基準1.0未満(人気に乗るだけになる)、3着以内に来る可能性12%が基準25%未満、展開に向きにくい馬(3着以内の可能性 モデル14%・市場評価8%→10%、合成12%、もともとの期待値0.97)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 12番カシノスパークに資金が集まっているが、買い目は変更しない。理由: もともとの期待値0.97が基準1.0未満(人気に乗るだけになる)、3着以内に来る可能性12%が基準25%未満、展開に向きにくい馬(3着以内の可能性 モデル14%・市場評価8%→10%、合成12%、もともとの期待値0.97)。"
  },
  "202609050106": {
   "cps": [
@@ -1275,8 +1277,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:25:47",
-   "mtp": 14.2,
+   "updated": "12:28:48",
+   "mtp": 11.2,
    "horses": [
     {
      "um": 1,
