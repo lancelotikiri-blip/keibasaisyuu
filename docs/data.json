@@ -2827,8 +2827,8 @@
    "race_no": 11.0,
    "race_name": "ステイヤーズS",
    "post_time": "15:45",
-   "updated": "15:30:14",
-   "mtp": 14.8,
+   "updated": "15:33:15",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
@@ -2838,6 +2838,18 @@
      "tan_drop": 0.0,
      "share_ref": 6.379,
      "share_now": 6.379,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "シルブロン",
+     "tan_ref": 102.6,
+     "tan_now": 102.6,
+     "tan_drop": 0.0,
+     "share_ref": 0.771,
+     "share_now": 0.771,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -2874,18 +2886,6 @@
      "tan_drop": 0.0,
      "share_ref": 1.132,
      "share_now": 1.132,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ヴェルミセル",
-     "tan_ref": 47.1,
-     "tan_now": 47.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.679,
-     "share_now": 1.679,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -2942,7 +2942,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 15:30 JST",
+ "updated": "2026-12-05 15:33 JST",
  "perf": {
   "buy": {
    "kpi": {
