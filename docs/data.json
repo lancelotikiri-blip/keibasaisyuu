@@ -1534,8 +1534,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:10",
-   "updated": "12:58:47",
-   "mtp": 11.2,
+   "updated": "13:01:47",
+   "mtp": 8.2,
    "horses": [
     {
      "um": 1,
@@ -1545,6 +1545,18 @@
      "tan_drop": 0.0,
      "share_ref": 5.289,
      "share_now": 5.289,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ピエナオルフェ",
+     "tan_ref": 147.6,
+     "tan_now": 147.6,
+     "tan_drop": 0.0,
+     "share_ref": 0.538,
+     "share_now": 0.538,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1581,18 +1593,6 @@
      "tan_drop": 0.0,
      "share_ref": 1.858,
      "share_now": 1.858,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ゲタリア",
-     "tan_ref": 2.1,
-     "tan_now": 2.1,
-     "tan_drop": 0.0,
-     "share_ref": 37.781,
-     "share_now": 37.781,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1640,6 +1640,118 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050107",
+   "date": "2026-12-05",
+   "venue": "中山",
+   "race_no": 7.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:20",
+   "updated": "13:01:40",
+   "mtp": 18.3,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ラルフテソーロ",
+     "tan_ref": 10.2,
+     "tan_now": 10.2,
+     "tan_drop": 0.0,
+     "share_ref": 7.803,
+     "share_now": 7.803,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ケイツープラ",
+     "tan_ref": 36.1,
+     "tan_now": 36.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.205,
+     "share_now": 2.205,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "トモジャシーマ",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 13.047,
+     "share_now": 13.047,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ベアハンドキャッチ",
+     "tan_ref": 19.2,
+     "tan_now": 19.2,
+     "tan_drop": 0.0,
+     "share_ref": 4.145,
+     "share_now": 4.145,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "チケットトゥヘブン",
+     "tan_ref": 27.3,
+     "tan_now": 27.3,
+     "tan_drop": 0.0,
+     "share_ref": 2.915,
+     "share_now": 2.915,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 28.6,
+     "now": 28.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 59.8,
+     "now": 59.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 71.5,
+     "now": 71.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 32.4,
+     "now": 32.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 17.0,
+     "now": 17.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -1649,7 +1761,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 12:58 JST",
+ "updated": "2026-12-05 13:01 JST",
  "perf": {
   "buy": {
    "kpi": {
