@@ -142,8 +142,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:39:40",
-   "mtp": 10.3,
+   "updated": "10:42:47",
+   "mtp": 7.2,
    "horses": [
     {
      "um": 3,
@@ -208,10 +208,17 @@
    ],
    "combos": [
     {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 29.1,
+     "now": 29.1,
+     "drop": 0.0
+    },
+    {
      "bt": "umaren",
-     "combo": "2-3",
-     "ref": 34.7,
-     "now": 34.7,
+     "combo": "2-7",
+     "ref": 4.3,
+     "now": 4.3,
      "drop": 0.0
     },
     {
@@ -234,20 +241,29 @@
      "ref": 78.0,
      "now": 78.0,
      "drop": 0.0
-    },
-    {
-     "bt": "umaren",
-     "combo": "3-9",
-     "ref": 75.5,
-     "now": 75.5,
-     "drop": 0.0
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050103",
+   "date": "2026-12-05",
+   "venue": "中山",
+   "race_no": 3.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:00",
+   "updated": "10:42:40",
+   "mtp": 17.3,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -257,7 +273,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 10:39 JST",
+ "updated": "2026-12-05 10:42 JST",
  "perf": {
   "buy": {
    "kpi": {
