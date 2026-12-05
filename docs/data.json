@@ -142,8 +142,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:45:47",
-   "mtp": 4.2,
+   "updated": "10:48:47",
+   "mtp": 1.2,
    "horses": [
     {
      "um": 2,
@@ -244,11 +244,12 @@
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 2番ジュンヴァグネルに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない(3着以内の可能性 モデル58%・市場評価61%→61%、合成59%、もともとの期待値1.19)。"
   },
   {
    "race_id": "202606050103",
@@ -257,8 +258,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:45:40",
-   "mtp": 14.3,
+   "updated": "10:48:40",
+   "mtp": 11.3,
    "horses": [
     {
      "um": 1,
@@ -268,6 +269,18 @@
      "tan_drop": 0.0,
      "share_ref": 0.53,
      "share_now": 0.53,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "チェンジオブペース",
+     "tan_ref": 5.3,
+     "tan_now": 5.3,
+     "tan_drop": 0.0,
+     "share_ref": 15.018,
+     "share_now": 15.018,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -304,18 +317,6 @@
      "tan_drop": 0.0,
      "share_ref": 3.387,
      "share_now": 3.387,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "コスモティタノ",
-     "tan_ref": 8.6,
-     "tan_now": 8.6,
-     "tan_drop": 0.0,
-     "share_ref": 9.255,
-     "share_now": 9.255,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -372,7 +373,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 10:45 JST",
+ "updated": "2026-12-05 10:48 JST",
  "perf": {
   "buy": {
    "kpi": {
