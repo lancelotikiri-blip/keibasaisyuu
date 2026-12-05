@@ -28,6 +28,7 @@ import strategy
 import winmodel
 import netkeiba
 import pedigree
+import graded_races
 import preprocess
 
 log = logging.getLogger("keiba")
@@ -72,8 +73,13 @@ def build_rows(info, horses, over):
     if "class_rank" not in info or pd.isna(info.get("class_rank")):
         txt = str(info.get("class_text", "")) + str(info.get("race_name", "")) + "(" + str(info.get("grade", "")) + ")"
         cr = next((v for k, v in CLASS_RANK if k in txt), np.nan)
-        if info.get("grade") in GRADE_RANK:
-            cr = GRADE_RANK[info["grade"]]
+        gl_ = graded_races.lookup(info.get("race_name", ""))
+        if gl_:
+            cr = {"G1": 8, "G2": 7, "G3": 6}[gl_]
+        elif info.get("grade") == "L":
+            cr = 5
+        elif cr in (6, 7, 8):
+            cr = 5                      # 一覧に無いレースは重賞として扱わない(オープン止まり)
         d["class_rank"] = cr
     d["age_up"] = d.get("age_up", pd.Series(1 if "以上" in str(info.get("class_text", "")) else 0, index=d.index))
     d["fillies_only"] = 1 if "牝" in str(info.get("class_text", "")) else 0
@@ -439,20 +445,13 @@ def _tan_odds_from_horses(horses, odds):
 
 
 def grade_label(info, x):
-    """G1/G2/G3(重賞でなければ空)。ページの印 → 馬の格(class_rank) の順に決める"""
-    g = {"GI": "G1", "GII": "G2", "GIII": "G3"}.get(str(info.get("grade", "")))
-    if g:
-        return g
-    try:
-        cr = float(x["class_rank"].iloc[0])
-    except Exception:
-        return ""
-    return {8: "G1", 7: "G2", 6: "G3"}.get(int(cr), "") if cr == cr else ""
+    """G1/G2/G3(重賞でなければ空)。graded_races.py の一覧にあるレース名だけを重賞とする"""
+    return graded_races.lookup(info.get("race_name", ""))
 
 
 def graded_race(info, x):
-    cr = x["class_rank"].iloc[0] if "class_rank" in x else np.nan
-    return bool(pd.notna(cr) and cr >= 6) or str(info.get("grade", "")) in ("GI", "GII", "GIII")
+    return bool(grade_label(info, x))
+
 
 
 def make_ifbuy(p, why):
@@ -621,7 +620,16 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                    "difficult": prof["difficult"], "ability": {str(k): round(v, 1) for k, v in ab.items()}}
         fl.write_text(json.dumps(fj, ensure_ascii=False), encoding="utf-8")
 
-        if graded_race(info, x):
+        if not grade_label(info, x):
+            try:                                  # 重賞でないレースが前の版で混ざっていたら取り除く
+                dp0 = ledger.path("diagnosis.json")
+                if dp0.exists():
+                    dj0 = json.loads(dp0.read_text(encoding="utf-8"))
+                    if dj0.pop(rid, None) is not None:
+                        dp0.write_text(json.dumps(dj0, ensure_ascii=False), encoding="utf-8")
+            except Exception:
+                pass
+        if grade_label(info, x):
             try:
                 dg = diagnosis.diagnose(x, hist, {"surface": surf, "distance": dist, "venue": x["venue"].iloc[0], "going": info.get("going", ""),
                                                   "class_rank": x["class_rank"].iloc[0] if "class_rank" in x else 0, "bias": prof["bias"]})
