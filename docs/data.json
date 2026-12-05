@@ -490,113 +490,114 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:20",
-   "updated": "11:15:47",
-   "mtp": 4.2,
+   "updated": "11:18:47",
+   "mtp": 1.2,
    "horses": [
     {
-     "um": 1,
-     "name": "エフティヒア",
-     "tan_ref": 4.9,
-     "tan_now": 4.9,
-     "tan_drop": 0.0,
-     "share_ref": 16.127,
-     "share_now": 16.127,
+     "um": 2,
+     "name": "フィネスブレード",
+     "tan_ref": 2.1,
+     "tan_now": 1.5,
+     "tan_drop": 0.286,
+     "share_ref": 37.63,
+     "share_now": 51.375,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "レガリアフォリア",
-     "tan_ref": 28.9,
-     "tan_now": 28.9,
-     "tan_drop": 0.0,
-     "share_ref": 2.734,
-     "share_now": 2.734,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "マイネルブラントン",
-     "tan_ref": 82.9,
-     "tan_now": 82.9,
-     "tan_drop": 0.0,
-     "share_ref": 0.953,
-     "share_now": 0.953,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.071,
+     "score": 0.286
     },
     {
      "um": 6,
      "name": "ディアサンライズ",
      "tan_ref": 9.8,
-     "tan_now": 9.8,
-     "tan_drop": 0.0,
+     "tan_now": 9.0,
+     "tan_drop": 0.082,
      "share_ref": 8.064,
-     "share_now": 8.064,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 8.562,
+     "fuku_drop": 0.35,
+     "combo_drop": 0.087,
+     "score": 0.23
     },
     {
-     "um": 5,
-     "name": "ジーティーギャング",
-     "tan_ref": 2.6,
-     "tan_now": 2.6,
-     "tan_drop": 0.0,
-     "share_ref": 30.393,
-     "share_now": 30.393,
+     "um": 1,
+     "name": "エフティヒア",
+     "tan_ref": 4.9,
+     "tan_now": 4.5,
+     "tan_drop": 0.082,
+     "share_ref": 16.127,
+     "share_now": 17.125,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.015,
+     "score": 0.082
+    },
+    {
+     "um": 8,
+     "name": "レガリアフォリア",
+     "tan_ref": 28.9,
+     "tan_now": 30.1,
+     "tan_drop": -0.042,
+     "share_ref": 2.734,
+     "share_now": 2.56,
+     "fuku_drop": -0.032,
+     "combo_drop": 0.009,
+     "score": 0.004
+    },
+    {
+     "um": 7,
+     "name": "マイネルブラントン",
+     "tan_ref": 82.9,
+     "tan_now": 115.6,
+     "tan_drop": -0.394,
+     "share_ref": 0.953,
+     "share_now": 0.667,
+     "fuku_drop": -1.633,
+     "combo_drop": -0.29,
      "score": 0.0
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 11.8,
-     "now": 11.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 41.7,
-     "now": 41.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-8",
-     "ref": 8.6,
-     "now": 8.6,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-7",
-     "ref": 27.5,
-     "now": 27.5,
-     "drop": 0.0
+     "combo": "1-6",
+     "ref": 3.7,
+     "now": 2.6,
+     "drop": 0.297
     },
     {
      "bt": "wide",
      "combo": "5-6",
      "ref": 4.2,
-     "now": 4.2,
-     "drop": 0.0
+     "now": 3.0,
+     "drop": 0.286
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-6",
+     "ref": 19.5,
+     "now": 14.7,
+     "drop": 0.246
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-6",
+     "ref": 8.1,
+     "now": 6.4,
+     "drop": 0.21
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-8",
+     "ref": 67.7,
+     "now": 54.6,
+     "drop": 0.194
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 2番フィネスブレードに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない(3着以内の可能性 モデル68%・市場評価63%→63%、合成66%、もともとの期待値1.04)。"
   },
   {
    "race_id": "202606050104",
@@ -605,8 +606,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:15:40",
-   "mtp": 14.3,
+   "updated": "11:18:40",
+   "mtp": 11.3,
    "horses": [
     {
      "um": 1,
@@ -720,7 +721,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 11:15 JST",
+ "updated": "2026-12-05 11:18 JST",
  "perf": {
   "buy": {
    "kpi": {
