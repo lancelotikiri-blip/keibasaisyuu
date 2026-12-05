@@ -1764,6 +1764,7 @@
  },
  "202606050107": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -1774,65 +1775,187 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:20",
-   "updated": "13:13:41",
-   "mtp": 6.3,
+   "updated": "13:16:40",
+   "mtp": 3.3,
+   "horses": [
+    {
+     "um": 7,
+     "name": "ブーケドリス",
+     "tan_ref": 7.5,
+     "tan_now": 3.9,
+     "tan_drop": 0.48,
+     "share_ref": 10.612,
+     "share_now": 20.411,
+     "fuku_drop": 0.273,
+     "combo_drop": 0.076,
+     "score": 0.6
+    },
+    {
+     "um": 13,
+     "name": "ミッキーサウザンド",
+     "tan_ref": 7.1,
+     "tan_now": 4.8,
+     "tan_drop": 0.324,
+     "share_ref": 11.21,
+     "share_now": 16.584,
+     "fuku_drop": -0.059,
+     "combo_drop": 0.096,
+     "score": 0.372
+    },
+    {
+     "um": 4,
+     "name": "トモジャシーマ",
+     "tan_ref": 6.1,
+     "tan_now": 6.4,
+     "tan_drop": -0.049,
+     "share_ref": 13.047,
+     "share_now": 12.438,
+     "fuku_drop": 0.333,
+     "combo_drop": 0.057,
+     "score": 0.128
+    },
+    {
+     "um": 8,
+     "name": "シェリアドレ",
+     "tan_ref": 4.3,
+     "tan_now": 5.1,
+     "tan_drop": -0.186,
+     "share_ref": 18.509,
+     "share_now": 15.609,
+     "fuku_drop": 0.222,
+     "combo_drop": -0.015,
+     "score": 0.067
+    },
+    {
+     "um": 10,
+     "name": "バルジール",
+     "tan_ref": 9.4,
+     "tan_now": 15.1,
+     "tan_drop": -0.606,
+     "share_ref": 8.467,
+     "share_now": 5.272,
+     "fuku_drop": 0.128,
+     "combo_drop": -0.068,
+     "score": 0.038
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "4-13",
+     "ref": 7.0,
+     "now": 4.8,
+     "drop": 0.314
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 6.1,
+     "now": 4.2,
+     "drop": 0.311
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-7-13",
+     "ref": 35.5,
+     "now": 24.6,
+     "drop": 0.307
+    },
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 9.0,
+     "now": 6.3,
+     "drop": 0.3
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-7-8",
+     "ref": 24.2,
+     "now": 18.0,
+     "drop": 0.256
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 7番ブーケドリスに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開にも向く買い目で期待値1.2以上のものがない(3着以内の可能性 モデル27%・市場評価32%→41%、合成33%)。"
+  },
+  "note": "4分前の確認: 7番ブーケドリスに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開にも向く買い目で期待値1.2以上のものがない(3着以内の可能性 モデル27%・市場評価32%→41%、合成33%)。"
+ },
+ "202607040108": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202607040108",
+   "date": "2026-12-05",
+   "venue": "中京",
+   "race_no": 8.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:30",
+   "updated": "13:16:47",
+   "mtp": 13.2,
    "horses": [
     {
      "um": 1,
-     "name": "ラルフテソーロ",
-     "tan_ref": 10.2,
-     "tan_now": 10.2,
+     "name": "グランツローゼ",
+     "tan_ref": 47.5,
+     "tan_now": 47.5,
      "tan_drop": 0.0,
-     "share_ref": 7.803,
-     "share_now": 7.803,
+     "share_ref": 1.674,
+     "share_now": 1.674,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "ケイツープラ",
-     "tan_ref": 36.1,
-     "tan_now": 36.1,
+     "name": "リアルセンター",
+     "tan_ref": 39.3,
+     "tan_now": 39.3,
      "tan_drop": 0.0,
-     "share_ref": 2.205,
-     "share_now": 2.205,
+     "share_ref": 2.024,
+     "share_now": 2.024,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "トモジャシーマ",
-     "tan_ref": 6.1,
-     "tan_now": 6.1,
+     "name": "ジャグアール",
+     "tan_ref": 59.9,
+     "tan_now": 59.9,
      "tan_drop": 0.0,
-     "share_ref": 13.047,
-     "share_now": 13.047,
+     "share_ref": 1.328,
+     "share_now": 1.328,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "ベアハンドキャッチ",
-     "tan_ref": 19.2,
-     "tan_now": 19.2,
+     "name": "ハーディジェナー",
+     "tan_ref": 63.7,
+     "tan_now": 63.7,
      "tan_drop": 0.0,
-     "share_ref": 4.145,
-     "share_now": 4.145,
+     "share_ref": 1.249,
+     "share_now": 1.249,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "チケットトゥヘブン",
-     "tan_ref": 27.3,
-     "tan_now": 27.3,
+     "name": "ウインマニフィーク",
+     "tan_ref": 17.0,
+     "tan_now": 17.0,
      "tan_drop": 0.0,
-     "share_ref": 2.915,
-     "share_now": 2.915,
+     "share_ref": 4.679,
+     "share_now": 4.679,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1841,65 +1964,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-13",
-     "ref": 28.6,
-     "now": 28.6,
+     "combo": "7-15",
+     "ref": 66.0,
+     "now": 66.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 59.8,
-     "now": 59.8,
+     "combo": "7-17",
+     "ref": 74.9,
+     "now": 74.9,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 71.5,
-     "now": 71.5,
+     "combo": "8-9",
+     "ref": 44.6,
+     "now": 44.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 32.4,
-     "now": 32.4,
+     "combo": "8-10",
+     "ref": 91.6,
+     "now": 91.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-8",
+     "combo": "8-13",
      "ref": 17.0,
      "now": 17.0,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202607040108": {
-  "cps": [],
-  "last": {
-   "race_id": "202607040108",
-   "date": "2026-12-05",
-   "venue": "中京",
-   "race_no": 8.0,
-   "race_name": "3歳以上1勝クラス",
-   "post_time": "13:30",
-   "updated": "13:13:47",
-   "mtp": 16.2,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
