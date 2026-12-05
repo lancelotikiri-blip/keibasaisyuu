@@ -1418,113 +1418,114 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:00",
-   "updated": "12:55:40",
-   "mtp": 4.3,
+   "updated": "12:58:40",
+   "mtp": 1.3,
    "horses": [
-    {
-     "um": 1,
-     "name": "ジーティートゥルー",
-     "tan_ref": 34.1,
-     "tan_now": 34.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.331,
-     "share_now": 2.331,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "メイショウテリオス",
-     "tan_ref": 15.3,
-     "tan_now": 15.3,
-     "tan_drop": 0.0,
-     "share_ref": 5.195,
-     "share_now": 5.195,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 4,
      "name": "ラッキーバック",
      "tan_ref": 10.3,
-     "tan_now": 10.3,
-     "tan_drop": 0.0,
+     "tan_now": 5.9,
+     "tan_drop": 0.427,
      "share_ref": 7.717,
-     "share_now": 7.717,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 13.418,
+     "fuku_drop": 0.414,
+     "combo_drop": 0.159,
+     "score": 0.631
     },
     {
-     "um": 5,
-     "name": "タイガーロード",
-     "tan_ref": 6.2,
-     "tan_now": 6.2,
-     "tan_drop": 0.0,
-     "share_ref": 12.821,
-     "share_now": 12.821,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "ディヴァインスカイ",
+     "tan_ref": 19.7,
+     "tan_now": 13.7,
+     "tan_drop": 0.305,
+     "share_ref": 4.035,
+     "share_now": 5.779,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.145,
+     "score": 0.427
+    },
+    {
+     "um": 14,
+     "name": "ゼンノフォトン",
+     "tan_ref": 4.7,
+     "tan_now": 3.8,
+     "tan_drop": 0.191,
+     "share_ref": 16.912,
+     "share_now": 20.834,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.025,
+     "score": 0.234
     },
     {
      "um": 6,
      "name": "スリーコーズ",
      "tan_ref": 5.3,
-     "tan_now": 5.3,
-     "tan_drop": 0.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.057,
      "share_ref": 14.998,
-     "share_now": 14.998,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 15.834,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.049,
+     "score": 0.156
+    },
+    {
+     "um": 12,
+     "name": "ディーエストッキー",
+     "tan_ref": 8.4,
+     "tan_now": 9.0,
+     "tan_drop": -0.071,
+     "share_ref": 9.463,
+     "share_now": 8.796,
+     "fuku_drop": 0.207,
+     "combo_drop": 0.072,
+     "score": 0.098
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-13",
-     "ref": 18.7,
-     "now": 18.7,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "4-6-7",
+     "ref": 91.8,
+     "now": 50.2,
+     "drop": 0.453
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-12",
+     "ref": 54.5,
+     "now": 31.0,
+     "drop": 0.431
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-7",
+     "ref": 56.0,
+     "now": 32.2,
+     "drop": 0.425
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-6-12",
+     "ref": 68.0,
+     "now": 44.7,
+     "drop": 0.343
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 6.8,
-     "now": 6.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 12.9,
-     "now": 12.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 89.1,
-     "now": 89.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 8.8,
-     "now": 8.8,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 16.3,
+     "now": 10.8,
+     "drop": 0.337
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
   },
   {
    "race_id": "202609050107",
@@ -1533,8 +1534,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:10",
-   "updated": "12:55:47",
-   "mtp": 14.2,
+   "updated": "12:58:47",
+   "mtp": 11.2,
    "horses": [
     {
      "um": 1,
@@ -1544,18 +1545,6 @@
      "tan_drop": 0.0,
      "share_ref": 5.289,
      "share_now": 5.289,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ピエナオルフェ",
-     "tan_ref": 147.6,
-     "tan_now": 147.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.538,
-     "share_now": 0.538,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1592,6 +1581,18 @@
      "tan_drop": 0.0,
      "share_ref": 1.858,
      "share_now": 1.858,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ゲタリア",
+     "tan_ref": 2.1,
+     "tan_now": 2.1,
+     "tan_drop": 0.0,
+     "share_ref": 37.781,
+     "share_now": 37.781,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1648,7 +1649,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 12:55 JST",
+ "updated": "2026-12-05 12:58 JST",
  "perf": {
   "buy": {
    "kpi": {
