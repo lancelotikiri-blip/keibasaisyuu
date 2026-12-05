@@ -90,7 +90,7 @@ def collect():
             al = pend_all[pend_all["race_id"].astype(str) == rid]
             upcoming.append({
                 "race_id": rid, "grade": (gj.get(rid) or {}).get("grade"), "score": (gj.get(rid) or {}).get("score"), "gparts": (gj.get(rid) or {}).get("parts"),
-                "gnote": (gj.get(rid) or {}).get("why"), "gmode": (gj.get(rid) or {}).get("mode"), "date": h.get("date"), "venue": h.get("venue"), "race_no": _f(h.get("race_no")),
+                "gnote": (gj.get(rid) or {}).get("why"), "ifbuy": (gj.get(rid) or {}).get("ifbuy"), "gmode": (gj.get(rid) or {}).get("mode"), "date": h.get("date"), "venue": h.get("venue"), "race_no": _f(h.get("race_no")),
                 "race_name": h.get("race_name") if pd.notna(h.get("race_name")) else "", "post_time": h.get("post_time") if pd.notna(h.get("post_time")) else "",
                 "course": h.get("course") if pd.notna(h.get("course")) else "",
                 "horses": [{"um": int(r.um), "name": r.name, "jockey": r.jockey if pd.notna(r.jockey) else "", "odds": _f(r.odds, 1),
@@ -166,7 +166,14 @@ def collect():
                                   "roi": round(pay_ / stake_ * 100, 1) if stake_ else None, "hit": round(float((s_["payout"].fillna(0) > 0).mean() * 100), 1)})
     except Exception:
         gperf = []
-    return {"gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
+    diag = []
+    try:
+        dj = json.loads((config.LEDGER_DIR / "diagnosis.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "diagnosis.json").exists() else {}
+        lim = (datetime.now(JST) - timedelta(days=14)).strftime("%Y-%m-%d")
+        diag = sorted([{"race_id": k, **v} for k, v in dj.items() if str(v.get("date")) >= lim], key=lambda v: (str(v["date"]), str(v["venue"]), v.get("race_no") or 0))
+    except Exception:
+        diag = []
+    return {"diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
             "history": history, "upcoming": upcoming,
             "repo": os.environ.get("GITHUB_REPOSITORY") or config.REPO, "model": model, "data": data_info, "pending_bets": int(len(pend))}
 
@@ -259,6 +266,15 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 .note{font-size:12px;color:var(--muted);border-left:3px solid var(--vi);padding:6px 12px;margin:14px 0;background:rgba(139,92,246,.08);border-radius:0 8px 8px 0}
 .rush .hl{display:inline-block;padding:0 6px;border-radius:5px;background:rgba(52,211,153,.14);color:var(--pos);font-weight:700}
 .prop{margin-top:10px;border:1px solid rgba(251,191,36,.5);background:rgba(251,191,36,.07);border-radius:12px;padding:10px 14px;font-size:13px}
+.nav nav a.on{color:var(--cy);border-color:var(--cy)}
+.phead+section .sh{display:none}.phead{padding:26px 0 4px}.phead h1{font-family:var(--head);font-size:30px;margin:0 0 4px}.phead p{margin:0;color:var(--muted);font-size:13.5px}
+.dtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.dtabs button{font:inherit;font-size:13px;color:var(--fg);background:#0a1324;border:1px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer}.dtabs button.on{border-color:var(--cy);color:var(--cy);background:rgba(34,211,238,.08)}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
+.hc{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.02)}.hc.top{border-color:rgba(34,211,238,.5)}
+.hc .hh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.hc .hn{font-weight:700;font-size:14px}.hc .ht{font-family:var(--head);font-size:30px;font-weight:700;color:var(--cy);line-height:1}.hc .ht small{font-size:11px;color:var(--muted);font-weight:400}
+.hc svg{display:block;margin:2px auto}
+.hc ul{margin:6px 0 0;padding-left:16px;font-size:12px;color:#c3cde6;line-height:1.7}
+.axlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px 18px;font-size:12px;color:var(--muted);margin:8px 0 0}.axlist b{color:var(--fg)}
 .foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 @media (max-width:560px){.stat b{font-size:25px}.plan .rt{font-size:21px}}
 </style>
@@ -268,7 +284,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 <div class="hero">
 <div class="eyebrow">AI × DATA × HORSE RACING</div>
 <h1>勝てるレースを、<span>データ</span>で選ぶ。</h1>
-<p class="lead">全レースを予想し、期待値が高いレースだけを1日5レース・1万円までに絞って買う。重賞は必ず1レースに数える。締切前のオッズの動きも見て、買い目を更新します。</p>
+<p class="lead">全レースを予想し、展開と能力指数で本命を選ぶ。買うのは信頼度がSとAのレースだけ(1日5レース・1万円まで)。締切前のオッズの動きも見て、買い目を更新します。</p>
 <div style="display:flex;gap:10px 14px;flex-wrap:wrap;align-items:center"><a class="btn" id="runbtn" target="_blank" rel="noopener">⟳ 今すぐ更新(GitHub)</a><span class="upd" id="upd"></span></div>
 <div class="stats" id="stats"></div>
 </div>
@@ -286,6 +302,8 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 <div class="card"><h3 style="margin:0 0 8px;font-size:14px">日別</h3><div class="scroll" id="byday"></div></div>
 </section>
 
+<section id="diag"><div class="sh"><h2>全頭診断(重賞)</h2><p>出走馬すべてを5つの軸で採点。そのレースの出走馬の中での相対評価です</p></div><div id="diagbox"></div></section>
+
 <section id="all"><div class="sh"><h2>全レースの予想</h2><p>勝率・3着内・オッズ(予想上位6頭)</p></div><div id="upcoming"></div></section>
 
 <section id="hist"><div class="sh"><h2>買い目と回収の履歴</h2><p>これまでのすべて</p></div><div class="filters" id="filters"></div><div class="card"><div class="scroll" id="histtbl"></div></div><div class="filters" id="pager"></div></section>
@@ -298,7 +316,8 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent);
-const el=id=>document.getElementById(id);
+const DUM={style:{},classList:{add(){},remove(){}},addEventListener(){},set innerHTML(v){},set textContent(v){},set href(v){}};
+const el=id=>document.getElementById(id)||DUM;
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const yen=v=>v==null?'-':'¥'+Math.round(v).toLocaleString('ja-JP');
 const sgn=v=>v==null?'-':(v>0?'+':v<0?'-':'')+'¥'+Math.abs(Math.round(v)).toLocaleString('ja-JP');
@@ -364,7 +383,30 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const gb=r.grade?`<span class="badge g${r.grade}">信頼度 ${r.grade} ・ ${Math.round(r.score)}点</span>`:'';
  const buy=gb+(r.bets.length?`<span class="badge l">購入 ${r.bets.map(b=>esc(b.type+' '+b.combo)).join(' / ')}</span>`:'<span class="badge">見送り</span>');
  const bb=!r.bets.length&&r.base&&r.base.length?`<div class="upd" style="margin-top:6px">見送り(記録用の1点): ${esc(r.base[0].type)} ${esc(r.base[0].combo)} ${yen(r.base[0].stake)}(オッズ${r.base[0].odds})</div>`:'';
- return `<details class="card"><summary style="font-size:14px"><b style="font-family:var(--head);font-size:18px">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> ${buy}</summary>${hs}${bb}</details>`}).join(''):'<div class="empty">予想済みで結果待ちのレースはありません。開催の前日20:00に自動で予想が出ます。</div>';
+ const ib=!r.bets.length&&r.ifbuy?`<div class="note" style="margin:8px 0 0">もし買うなら: 本命 <b>${r.ifbuy.horse}番${esc(r.ifbuy.name)}</b> ・ ${esc(r.ifbuy.type)} ${esc(r.ifbuy.combo)}(${r.ifbuy.odds}倍・確率${r.ifbuy.prob}%・期待値${r.ifbuy.ev}) ─ ${esc(r.ifbuy.why)}<details><summary>もし買うなら、の理由を見る</summary><div class="why">${fmtWhy(r.ifbuy.reason)}</div></details></div>`:(!r.bets.length&&r.gnote?`<div class="note" style="margin:8px 0 0">見送りの理由: ${esc(r.gnote)}</div>`:'');
+ return `<details class="card"><summary style="font-size:14px"><b style="font-family:var(--head);font-size:18px">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> ${buy}</summary>${hs}${bb}${ib}</details>`}).join(''):'<div class="empty">予想済みで結果待ちのレースはありません。開催の前日20:00に自動で予想が出ます。</div>';
+// ---- 全頭診断
+(function(){const L=D.diag||[];
+ if(!L.length){el('diagbox').innerHTML='<div class="empty">診断する重賞(G1・G2・G3)の出走表が出ると、ここに全頭の診断が出ます。</div>';return}
+ const AX=['前走内容','瞬発力','持続力','コース適性','パワー'];
+ const radar=(sc,size)=>{const c=size/2,R=size/2-30,pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/5;return [c+R*v/5*Math.cos(a),c+R*v/5*Math.sin(a)]};
+  let g='';for(let k=1;k<=5;k++)g+=`<polygon points="${AX.map((_,i)=>pt(i,k).join(',')).join(' ')}" fill="none" stroke="#24324f" stroke-width="1"/>`;
+  AX.forEach((a,i)=>{const [x,y]=pt(i,5),[lx,ly]=pt(i,6.3);g+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#24324f"/><text x="${lx}" y="${ly+4}" text-anchor="${Math.abs(lx-c)<4?'middle':lx>c?'start':'end'}" style="font-size:10px">${a}</text>`});
+  const poly=AX.map((a,i)=>pt(i,sc[a]).join(',')).join(' ');
+  return `<svg viewBox="-24 0 ${size+48} ${size}" width="100%" style="max-width:${size+48}px">${g}<polygon points="${poly}" fill="rgba(34,211,238,.25)" stroke="#22d3ee" stroke-width="2"/>${AX.map((a,i)=>{const [x,y]=pt(i,sc[a]);return `<circle cx="${x}" cy="${y}" r="2.6" fill="#22d3ee"/>`}).join('')}</svg>`};
+ let cur=Math.max(0,L.findIndex(r=>String(r.date)>=new Date(Date.now()+9*3600e3).toISOString().slice(0,10)));
+ const draw=()=>{const r=L[cur];
+  const tabs='<div class="dtabs">'+L.map((x,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${String(x.date).slice(5)} ${esc(x.venue)}${x.race_no?Math.round(x.race_no)+'R':''} ${esc(x.race_name)}</button>`).join('')+'</div>';
+  const pace={front:'前に行きたい馬が少なく、前残りの想定',back:'前に行きたい馬が多く、差し有利の想定',mid:'平均的なペースの想定'}[r.bias]||'展開は未判定';
+  const head=`<div class="card"><div class="rt" style="font-family:var(--head);font-size:22px;font-weight:700">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''} ${esc(r.race_name)} <span class="badge g">${esc(r.grade||'重賞')}</span></div><div class="upd">${esc(r.date)} ${esc(r.post_time||'')}発走 ・ ${esc(r.course)} ・ 馬場${esc(r.going||'不明')} ・ ${pace}</div>
+  <div class="axlist"><span><b>前走内容</b> 着順・勝ち馬との差・前走のクラス・走破指数</span><span><b>瞬発力</b> 終いで上げた順位・上がり勝負での着順</span><span><b>持続力</b> 前半が速いレースや長い距離での着順・先行して粘る力</span><span><b>コース適性</b> 同じ競馬場・距離での3着内率と血統</span><span><b>パワー</b> 馬体重・道悪での着順</span></div>
+  <p class="upd" style="margin:10px 0 0">各軸は0〜5点(出走馬の平均が2.5点)、総合評価は0〜100点の相対評価です。各馬の上がり3Fのデータは無いため、瞬発力・持続力は着順などから見た代理の指標です。追い切り(調教)は取得していません。</p></div>`;
+  const hs=r.horses;
+  const rank='<div class="card" style="margin-top:14px"><div class="scroll"><table><thead><tr><th>順位</th><th>馬</th><th class="r">総合</th>'+AX.map(a=>`<th class="r">${a}</th>`).join('')+'<th class="r">単勝</th></tr></thead><tbody>'+hs.map(h=>`<tr><td>${h.rank}</td><td>${h.um} ${esc(h.name)}<br><span class="upd">${esc(h.jockey||'')}</span></td><td class="r"><b>${h.total}</b></td>${AX.map(a=>`<td class="r">${h.scores[a].toFixed(1)}</td>`).join('')}<td class="r">${h.odds==null?'-':h.odds}</td></tr>`).join('')+'</tbody></table></div></div>';
+  const grid='<div class="dgrid">'+hs.map(h=>`<div class="hc ${h.rank<=3?'top':''}"><div class="hh"><span class="hn">${h.rank}位 ${h.um}番 ${esc(h.name)}</span><span class="ht">${h.total}<small>/100</small></span></div>${radar(h.scores,230)}<details><summary>補足の根拠</summary><ul>${h.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details></div>`).join('')+'</div>';
+  el('diagbox').innerHTML=tabs+head+rank+grid;
+  document.querySelectorAll('#diagbox .dtabs button').forEach(bt=>bt.onclick=()=>{cur=+bt.dataset.i;draw()})};
+ draw();})();
 // ---- 履歴
 (function(){const H=D.history,PS=40;let page=0;
  const months=[...new Set(H.map(h=>String(h.date).slice(0,7)))],types=[...new Set(H.map(h=>h.type))];
@@ -406,18 +448,53 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
 '''
 
 
+PAGES = [
+    ("index.html", "今日", "今日の買い目", "買うレース・馬券・金額・理由と、締切直前の動き", ["plan", "rush"], {"repo", "updated", "data", "plan_sum", "upcoming", "rush", "perf"}),
+    ("races.html", "全レース", "全レースの予想", "信頼度(S〜D)・勝率・3着内。見送ったレースは『もし買うなら』も見られます", ["all"], {"repo", "updated", "data", "upcoming"}),
+    ("diag.html", "全頭診断", "重賞の全頭診断", "G1・G2・G3の出走馬すべてを5つの軸で採点", ["diag"], {"repo", "updated", "data", "diag"}),
+    ("results.html", "収益・履歴", "収益と履歴", "買ったレースの収益と、これまでの買い目すべて", ["perf", "hist"], {"repo", "updated", "data", "perf", "history"}),
+    ("model.html", "モデル・検証", "モデルと検証", "モデルの精度・ウォークフォワード検証・オッズ変動の分析", ["model", "walk", "odds"],
+     {"repo", "updated", "data", "gperf", "winm", "walk", "tuned", "odds_calib", "model"}),
+]
+
+
+def _wrap_js(js):
+    """ページに無い部品を触ってもほかの部品が止まらないよう、// ---- ごとに try で囲む"""
+    parts = js.split("\n// ---- ")
+    out = [parts[0]]
+    import re as _re
+    for p in parts[1:]:
+        m = _re.search(r"el\('(\w+)'\)", p)
+        guard = f"if(document.getElementById('{m.group(1)}'))" if m else ""
+        out.append("try{" + guard + "{// ---- " + p.rstrip() + "\n}}catch(e){console.error(e)}")
+    return "\n".join(out)
+
+
 def build(out_dir=None):
+    import re
     out = out_dir or config.SITE_DIR
     out.mkdir(parents=True, exist_ok=True)
     data = collect()
-    js = json.dumps(data, ensure_ascii=False, allow_nan=False).replace("</", "<\\/")
     head, body = PAGE.split('<header class="nav">', 1)
-    html = ("<!doctype html><html lang=\"ja\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">"
-            + head + "</head><body><header class=\"nav\">" + body.replace("__DATA__", js) + "</body></html>")
-    (out / "index.html").write_text(html, encoding="utf-8")
+    head = re.sub(r"<title>.*?</title>", "", head, flags=re.S)
+    hero = re.search(r'<div class="hero">.*?<div class="stats" id="stats"></div>\n</div>', body, re.S).group(0)
+    secs = {m.group(1): m.group(0) for m in re.finditer(r'<section id="(\w+)"[^>]*>.*?</section>', body, re.S)}
+    foot = re.search(r'<div class="foot">.*?</div>', body, re.S).group(0)
+    mjs = re.search(r"<script>\n(const D=.*?)</script>", body, re.S).group(1)
+    mjs = _wrap_js(mjs)
+    for fname, label, title, sub, ids, keys in PAGES:
+        nav = ('<header class="nav"><div class="wrap"><a class="logo" href="index.html"><i>AI</i>KEIBA AI DATA LAB</a><nav>'
+               + "".join(f'<a href="{f}"{" class=on" if f == fname else ""}>{l}</a>' for f, l, *_ in PAGES) + "</nav></div></header>")
+        top = hero if fname == "index.html" else f'<div class="phead"><h1>{title}</h1><p>{sub}</p></div>'
+        js = json.dumps({k: v for k, v in data.items() if k in keys}, ensure_ascii=False, allow_nan=False).replace("</", "<\\/")
+        html = ("<!doctype html><html lang=\"ja\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">"
+                f"<title>{label} | 競馬AI DATA LAB</title>" + head + "</head><body>" + nav + '<div class="wrap" id="top">' + top
+                + "".join(secs[i] for i in ids) + foot + "</div>"
+                + f'<script id="data" type="application/json">{js}</script><script>\n{mjs}</script></body></html>')
+        (out / fname).write_text(html, encoding="utf-8")
     (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
-    log.info("ホームページを更新しました: %s", out / "index.html")
+    log.info("ホームページを更新しました: %s (%dページ)", out / "index.html", len(PAGES))
     return data
 
 

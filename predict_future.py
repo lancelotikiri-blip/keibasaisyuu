@@ -23,6 +23,7 @@ import ledger
 import models
 import names
 import odds_track
+import diagnosis
 import strategy
 import winmodel
 import netkeiba
@@ -437,6 +438,43 @@ def _tan_odds_from_horses(horses, odds):
     return odds
 
 
+def graded_race(info, x):
+    cr = x["class_rank"].iloc[0] if "class_rank" in x else np.nan
+    return bool(pd.notna(cr) and cr >= 6) or str(info.get("grade", "")) in ("GI", "GII", "GIII")
+
+
+def make_ifbuy(p, why):
+    """見送るレースの『もし買うなら』: 本命の馬と買う馬券、その理由(期待値の基準は問わない)"""
+    pl = p["plan0"]
+    if not pl.get("pts"):
+        return None
+    t = dict(pl["main"])
+    fi = p["finfo"].get((t["bet_type"], t["combo"]))
+    ctx = {"graded": p["graded"], "day_rank": 0, "plan": pl, "grade": p["grade"], "score": p["score"], "parts": p["parts"], "ab": p["ab"], "prof": p["prof"],
+           "mult": 1.0, "odds_text": odds_text(p["x"], p["odds"], p["cands"]),
+           "trend": odds_track.trend_text(fi[0], t["odds"], t["ofin"], fi[1]) if fi else "", "day_n": 0, "day_total": 0, "race_total": config.MIN_BET, "n_points": 1,
+           "flow": strategy.flow_text(p["x"], p["prof"], p["ab"], p["surf"], p["dist"], p["going"],
+                                      sorted({int(u) for q in pl["pts"][:1] for u in str(q["combo"]).split("-")}), pl["mode"])}
+    full = bet_reason({**t, "stake": config.MIN_BET}, p["xi"], 0, ctx)
+    keep = [ln for ln in full.split("\n") if ln.startswith(("【候補の馬券】", "【オッズの分析】", "【展開の予想】"))]
+    h = pl["honmei"]
+    nm = p["xi"].loc[h]["name"] if h in p["xi"].index else ""
+    keep.append(f"【もし買うなら】本命は{h}番{nm}(能力指数{p['ab'].get(h, float('nan')):.0f})。{BTJ[t['bet_type']]} {t['combo']}を買う"
+                f"(確率{t['prob'] * 100:.1f}%、いま{t['odds']:g}倍→最終予想{t['ofin']:.1f}倍、期待値{t['ev']:.2f})。信頼度{p['grade']}({p['score']:.0f}点)。")
+    keep.append("【見送る理由】" + why)
+    return {"ticket": t, "reason": "\n".join(keep), "horse": int(h), "name": nm, "why": why}
+
+
+def skip_reason(p, n_races=None):
+    t = p["plan0"]["pts"][0] if p["plan0"].get("pts") else None
+    ev = f"(この買い目の期待値は{t['ev']:.2f}で、基準{config.EV_THRESHOLD}に" + ("届かない)" if t["ev"] < config.EV_THRESHOLD else "届いている)") if t else ""
+    if p["grade"] not in config.BUY_GRADES:
+        return f"信頼度が{p['grade']}({p['score']:.0f}点)で、買うのはSとAだけ。{ev}"
+    if not p["plan"]["pts"]:
+        return p["plan"]["note"] + "。" + ev
+    return f"信頼度は{p['grade']}だが、この日の購入枠({config.MAX_RACES_PER_DAY}レース・{config.DAY_BUDGET:,}円)の外になった。"
+
+
 def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=None):
     """items: [{'info','horses','odds','over'}...] → 各レースの予想を作って台帳に保存。結果のlistを返す"""
     hist, maps = get_history()
@@ -571,6 +609,21 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                    "difficult": prof["difficult"], "ability": {str(k): round(v, 1) for k, v in ab.items()}}
         fl.write_text(json.dumps(fj, ensure_ascii=False), encoding="utf-8")
 
+        if graded_race(info, x):
+            try:
+                dg = diagnosis.diagnose(x, hist, {"surface": surf, "distance": dist, "venue": x["venue"].iloc[0], "going": info.get("going", ""),
+                                                  "class_rank": x["class_rank"].iloc[0] if "class_rank" in x else 0, "bias": prof["bias"]})
+                dp = ledger.path("diagnosis.json")
+                dj = json.loads(dp.read_text(encoding="utf-8")) if dp.exists() else {}
+                dj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": x["venue"].iloc[0], "race_no": float(x["race_no"].iloc[0]),
+                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "grade": str(info.get("grade", "")),
+                           "bias": prof["bias"], "front": [int(u) for u in prof.get("front", [])],
+                           "horses": [{**d, "odds": float(x.loc[x["um"] == d["um"], "odds"].iloc[0]) if (x["um"] == d["um"]).any() and pd.notna(x.loc[x["um"] == d["um"], "odds"].iloc[0]) else None,
+                                       "jockey": str(x.loc[x["um"] == d["um"], "jockey"].iloc[0]) if (x["um"] == d["um"]).any() else ""} for d in dg]}
+                dp.write_text(json.dumps(dj, ensure_ascii=False), encoding="utf-8")
+            except Exception as e:
+                log.warning("全頭診断に失敗 %s: %s", rid, e)
+
         def add(bt, combo, p, o):
             if bt not in config.BET_TYPES:
                 return
@@ -599,6 +652,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         cr = x["class_rank"].iloc[0] if "class_rank" in x else np.nan
         graded = bool(pd.notna(cr) and cr >= 6) or str(info.get("grade", "")) in ("GI", "GII", "GIII")
         plan = strategy.plan_race(cands, prof, ab, config.EV_THRESHOLD)
+        plan0 = strategy.plan_race(cands, prof, ab, 0.0)            # 見送るレースの『もし買うなら』用(期待値の基準なし)
         score, parts, buyable = strategy.reliability(plan, cands, prof, ab, n)
         grade = strategy.grade_of(score)
         try:
@@ -656,7 +710,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         pres.append({"rid": rid, "date": date_s, "race_name": info.get("race_name", ""), "x": x, "xi": x.set_index(x["um"].astype(int)),
                      "cands": cands, "odds": odds, "sty": sty, "prof": prof, "finfo": finfo, "surf": surf, "dist": dist, "going": info.get("going", ""),
                      "graded": graded, "class_rank": float(cr) if pd.notna(cr) else 0.0, "normal": None, "forced": None,
-                     "plan": plan, "score": score, "grade": grade, "parts": parts, "ab": ab,
+                     "plan": plan, "plan0": plan0, "score": score, "grade": grade, "parts": parts, "ab": ab,
                      "text": text, "cand": None, "stake": 0})
         results.append({"rid": rid, "text": text, "n_bets": 0})
 
@@ -698,20 +752,39 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                     newrows.append(r0)
                     a0 = dict(r0); a0["track"] = "all"; newrows.append(a0)
             chosen = {p["rid"] for p in sel}
+            gp = ledger.path("grades.json")
+            try:
+                gj = json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else {}
+            except Exception:
+                gj = {}
             for p in day:
                 if p["rid"] in chosen:
+                    continue
+                why = skip_reason(p)
+                ib = make_ifbuy(p, why)
+                if ib:
+                    c2 = {k: v for k, v in ib["ticket"].items() if k not in ("alts", "f")}
+                    c2.update(race_id=p["rid"], race_name=p["race_name"], status="pending", date=date_s, payout=np.nan, profit=np.nan, stake=config.MIN_BET, track="all",
+                              reason=ib["reason"])
+                    newrows.append(c2)
+                    t = ib["ticket"]
+                    gj.setdefault(p["rid"], {})["ifbuy"] = {"horse": ib["horse"], "name": ib["name"], "type": BTJ[t["bet_type"]], "combo": t["combo"], "odds": round(float(t["odds"]), 1),
+                                                           "prob": round(float(t["prob"]) * 100, 1), "ev": round(float(t["ev"]), 2), "reason": ib["reason"], "why": why}
                     continue
                 c = p["cands"]
                 ok_set = set(p["prof"].get("style_ok") or [])
                 if c is not None and len(c) and ok_set:
-                    c = c[[all(int(u) in ok_set for u in str(k).split("-")) for k in c["combo"]]]       # 脚質データのない馬は買い目に入れない
+                    c = c[[all(int(u) in ok_set for u in str(k).split("-")) for k in c["combo"]]]
                 if c is not None and len(c):
                     c2 = c.sort_values("ev", ascending=False).iloc[0].to_dict()
-                    c2.update(race_id=p["rid"], race_name=p["race_name"], status="pending", date=date_s, payout=np.nan, profit=np.nan,
-                              stake=config.MIN_BET, track="all",
-                              reason=f"見送りのレース(信頼度{p['grade']}・{p['score']:.0f}点。買うのはSとAだけで、期待値{config.EV_THRESHOLD}以上の買い目があり、この日の{config.MAX_RACES_PER_DAY}レースの枠内のもの)。"
-                                     f"「すべての予想」の記録用に、期待値が最も高かった{BTJ[c2['bet_type']]} {c2['combo']}(期待値{c2['ev']:.2f})を{config.MIN_BET}円で記録。")
+                    c2.update(race_id=p["rid"], race_name=p["race_name"], status="pending", date=date_s, payout=np.nan, profit=np.nan, stake=config.MIN_BET, track="all",
+                              reason=f"見送りのレース。{why} 展開に向く本命の馬券を作れなかったため、「すべての予想」の記録用に、期待値が最も高かった{BTJ[c2['bet_type']]} {c2['combo']}(期待値{c2['ev']:.2f})を{config.MIN_BET}円で記録。")
                     newrows.append(c2)
+                gj.setdefault(p["rid"], {})["ifbuy"] = None
+            try:
+                gp.write_text(json.dumps(gj, ensure_ascii=False), encoding="utf-8")
+            except Exception:
+                pass
             for p in day:
                 for r in results:
                     if r["rid"] == p["rid"]:

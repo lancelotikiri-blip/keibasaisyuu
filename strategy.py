@@ -150,7 +150,7 @@ def plan_race(cands, prof, ab, min_ev, axis=None, min_fit=None):
                 o = o[o["bet_type"] != bt]
         if o.empty:
             continue
-        o = o.sort_values("f", ascending=False)
+        o = o.sort_values(["f", "ev"], ascending=False)
         main = o.iloc[0].to_dict()
         pts = [main]
         if main["bet_type"] in ("umaren", "wide"):

@@ -148,7 +148,11 @@ def fetch_shutuba(race):
             h["odds"] = _num(o.get_text())
         horses.append(h)
     if not horses:
-        log.warning("  出馬表の読み取りに失敗 %s\n%s", rid, _structure_hint(soup))
+        linked = [tr for tr in rows if tr.select_one('a[href*="/horse/"]')]
+        if linked:      # 馬は載っているが馬番・枠が空 = 枠順がまだ確定していない(翌日以降のレースで起こる)
+            log.info("  %s: 枠順(馬番)が未確定のため、確定後に予想します", rid)
+        else:
+            log.warning("  出馬表の読み取りに失敗 %s\n%s", rid, _structure_hint(soup))
     log.info("出馬表: %s %s  %d頭", rid, info.get("race_name", ""), len(horses))
     return info, horses
 
