@@ -1898,8 +1898,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:30",
-   "updated": "13:22:40",
-   "mtp": 7.3,
+   "updated": "13:25:41",
+   "mtp": 4.3,
    "horses": [
     {
      "um": 1,
@@ -2007,5 +2007,120 @@
    "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050108": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050108",
+   "date": "2026-12-05",
+   "venue": "阪神",
+   "race_no": 8.0,
+   "race_name": "さざんか賞",
+   "post_time": "13:45",
+   "updated": "13:25:47",
+   "mtp": 19.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ゴールドショーマン",
+     "tan_ref": 4.6,
+     "tan_now": 4.6,
+     "tan_drop": 0.0,
+     "share_ref": 17.289,
+     "share_now": 17.289,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ヒメハッカ",
+     "tan_ref": 3.1,
+     "tan_now": 3.1,
+     "tan_drop": 0.0,
+     "share_ref": 25.654,
+     "share_now": 25.654,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "タケル",
+     "tan_ref": 7.5,
+     "tan_now": 7.5,
+     "tan_drop": 0.0,
+     "share_ref": 10.604,
+     "share_now": 10.604,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "アンミツ",
+     "tan_ref": 16.7,
+     "tan_now": 16.7,
+     "tan_drop": 0.0,
+     "share_ref": 4.762,
+     "share_now": 4.762,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "アオイイト",
+     "tan_ref": 25.4,
+     "tan_now": 25.4,
+     "tan_drop": 0.0,
+     "share_ref": 3.131,
+     "share_now": 3.131,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-6",
+     "ref": 16.8,
+     "now": 16.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-5",
+     "ref": 48.5,
+     "now": 48.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-3",
+     "ref": 5.7,
+     "now": 5.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 5.2,
+     "now": 5.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 9.0,
+     "now": 9.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
