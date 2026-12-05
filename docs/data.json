@@ -722,113 +722,114 @@
    "race_no": 5.0,
    "race_name": "2歳未勝利",
    "post_time": "12:00",
-   "updated": "11:55:41",
-   "mtp": 4.3,
+   "updated": "11:58:41",
+   "mtp": 1.3,
    "horses": [
     {
-     "um": 1,
-     "name": "スロノス",
-     "tan_ref": 4.8,
-     "tan_now": 4.8,
-     "tan_drop": 0.0,
-     "share_ref": 16.595,
-     "share_now": 16.595,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ミラクルケリー",
-     "tan_ref": 96.6,
-     "tan_now": 96.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.825,
-     "share_now": 0.825,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ハワイミソロジー",
-     "tan_ref": 29.1,
-     "tan_now": 29.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.737,
-     "share_now": 2.737,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 17,
+     "name": "エコロリンド",
+     "tan_ref": 13.5,
+     "tan_now": 9.5,
+     "tan_drop": 0.296,
+     "share_ref": 5.901,
+     "share_now": 8.355,
+     "fuku_drop": 0.474,
+     "combo_drop": 0.065,
+     "score": 0.471
     },
     {
      "um": 5,
      "name": "シャーロットタウン",
      "tan_ref": 20.7,
-     "tan_now": 20.7,
-     "tan_drop": 0.0,
+     "tan_now": 13.5,
+     "tan_drop": 0.348,
      "share_ref": 3.848,
-     "share_now": 3.848,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.879,
+     "fuku_drop": 0.302,
+     "combo_drop": 0.046,
+     "score": 0.462
     },
     {
-     "um": 6,
-     "name": "フェリシタル",
-     "tan_ref": 9.7,
-     "tan_now": 9.7,
-     "tan_drop": 0.0,
-     "share_ref": 8.212,
-     "share_now": 8.212,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "サトノセブンス",
+     "tan_ref": 4.2,
+     "tan_now": 2.8,
+     "tan_drop": 0.333,
+     "share_ref": 18.966,
+     "share_now": 28.347,
+     "fuku_drop": 0.278,
+     "combo_drop": 0.021,
+     "score": 0.427
+    },
+    {
+     "um": 7,
+     "name": "プリームスリール",
+     "tan_ref": 11.8,
+     "tan_now": 8.8,
+     "tan_drop": 0.254,
+     "share_ref": 6.751,
+     "share_now": 9.02,
+     "fuku_drop": 0.172,
+     "combo_drop": 0.027,
+     "score": 0.32
+    },
+    {
+     "um": 10,
+     "name": "コスモフラムオット",
+     "tan_ref": 33.4,
+     "tan_now": 28.8,
+     "tan_drop": 0.138,
+     "share_ref": 2.385,
+     "share_now": 2.756,
+     "fuku_drop": -0.02,
+     "combo_drop": 0.017,
+     "score": 0.146
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-17",
-     "ref": 12.2,
-     "now": 12.2,
-     "drop": 0.0
+     "combo": "15-17",
+     "ref": 5.5,
+     "now": 3.3,
+     "drop": 0.4
     },
     {
      "bt": "wide",
-     "combo": "6-18",
-     "ref": 70.9,
-     "now": 70.9,
-     "drop": 0.0
+     "combo": "2-17",
+     "ref": 26.7,
+     "now": 16.2,
+     "drop": 0.393
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 19.4,
-     "now": 19.4,
-     "drop": 0.0
+     "combo": "2-15",
+     "ref": 13.9,
+     "now": 8.8,
+     "drop": 0.367
+    },
+    {
+     "bt": "umaren",
+     "combo": "2-15",
+     "ref": 36.1,
+     "now": 23.2,
+     "drop": 0.357
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 78.9,
-     "now": 78.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 43.0,
-     "now": 43.0,
-     "drop": 0.0
+     "combo": "17-18",
+     "ref": 36.7,
+     "now": 24.1,
+     "drop": 0.343
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
   },
   {
    "race_id": "202609050105",
@@ -837,8 +838,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:55:47",
-   "mtp": 14.2,
+   "updated": "11:58:47",
+   "mtp": 11.2,
    "horses": [
     {
      "um": 1,
@@ -952,7 +953,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 11:55 JST",
+ "updated": "2026-12-05 11:58 JST",
  "perf": {
   "buy": {
    "kpi": {
