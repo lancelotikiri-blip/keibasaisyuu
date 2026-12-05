@@ -648,6 +648,7 @@
  },
  "202606050104": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -658,114 +659,115 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:24:40",
-   "mtp": 5.3,
+   "updated": "11:27:40",
+   "mtp": 2.3,
    "horses": [
     {
-     "um": 1,
-     "name": "ミリオ",
-     "tan_ref": 10.2,
-     "tan_now": 10.2,
-     "tan_drop": 0.0,
-     "share_ref": 7.722,
-     "share_now": 7.722,
+     "um": 4,
+     "name": "ルボワ",
+     "tan_ref": 2.2,
+     "tan_now": 1.5,
+     "tan_drop": 0.318,
+     "share_ref": 35.801,
+     "share_now": 52.276,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 11,
-     "name": "ロックフォール",
-     "tan_ref": 61.6,
-     "tan_now": 61.6,
-     "tan_drop": 0.0,
-     "share_ref": 1.279,
-     "share_now": 1.279,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.018,
+     "score": 0.327
     },
     {
      "um": 10,
      "name": "ブロンクス",
      "tan_ref": 14.0,
-     "tan_now": 14.0,
-     "tan_drop": 0.0,
+     "tan_now": 13.1,
+     "tan_drop": 0.064,
      "share_ref": 5.626,
-     "share_now": 5.626,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 9,
-     "name": "ニシノイブシギン",
-     "tan_ref": 5.9,
-     "tan_now": 5.9,
-     "tan_drop": 0.0,
-     "share_ref": 13.35,
-     "share_now": 13.35,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.986,
+     "fuku_drop": 0.37,
+     "combo_drop": 0.074,
+     "score": 0.212
     },
     {
      "um": 8,
      "name": "リキマル",
      "tan_ref": 12.8,
-     "tan_now": 12.8,
-     "tan_drop": 0.0,
+     "tan_now": 18.9,
+     "tan_drop": -0.477,
      "share_ref": 6.153,
-     "share_now": 6.153,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.149,
+     "fuku_drop": -0.273,
+     "combo_drop": 0.196,
+     "score": 0.098
+    },
+    {
+     "um": 1,
+     "name": "ミリオ",
+     "tan_ref": 10.2,
+     "tan_now": 10.0,
+     "tan_drop": 0.02,
+     "share_ref": 7.722,
+     "share_now": 7.841,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.028,
+     "score": 0.08
+    },
+    {
+     "um": 9,
+     "name": "ニシノイブシギン",
+     "tan_ref": 5.9,
+     "tan_now": 6.4,
+     "tan_drop": -0.085,
+     "share_ref": 13.35,
+     "share_now": 12.252,
+     "fuku_drop": 0.067,
+     "combo_drop": -0.149,
+     "score": 0.02
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 11.1,
-     "now": 11.1,
-     "drop": 0.0
+     "combo": "6-8",
+     "ref": 15.1,
+     "now": 7.9,
+     "drop": 0.477
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-8",
+     "ref": 27.2,
+     "now": 14.3,
+     "drop": 0.474
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 52.1,
-     "now": 52.1,
-     "drop": 0.0
+     "combo": "8-10",
+     "ref": 28.2,
+     "now": 15.6,
+     "drop": 0.447
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 64.2,
-     "now": 64.2,
-     "drop": 0.0
+     "combo": "1-8",
+     "ref": 23.2,
+     "now": 13.1,
+     "drop": 0.435
     },
     {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 9.1,
-     "now": 9.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 4.4,
-     "now": 4.4,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "4-8-10",
+     "ref": 73.3,
+     "now": 41.4,
+     "drop": 0.435
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 4番ルボワに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない(3着以内の可能性 モデル69%・市場評価60%→61%、合成66%、もともとの期待値1.52)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 4番ルボワに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない(3着以内の可能性 モデル69%・市場評価60%→61%、合成66%、もともとの期待値1.52)。"
  }
 }
