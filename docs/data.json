@@ -2368,8 +2368,8 @@
    "race_no": 9.0,
    "race_name": "葉牡丹賞",
    "post_time": "14:31",
-   "updated": "14:19:40",
-   "mtp": 11.3,
+   "updated": "14:22:40",
+   "mtp": 8.3,
    "horses": [
     {
      "um": 1,
@@ -2474,6 +2474,118 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040110",
+   "date": "2026-12-05",
+   "venue": "中京",
+   "race_no": 10.0,
+   "race_name": "中京日経賞",
+   "post_time": "14:40",
+   "updated": "14:22:47",
+   "mtp": 17.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ラヴアンドライク",
+     "tan_ref": 16.0,
+     "tan_now": 16.0,
+     "tan_drop": 0.0,
+     "share_ref": 4.974,
+     "share_now": 4.974,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "プウスカンドゥール",
+     "tan_ref": 54.6,
+     "tan_now": 54.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.458,
+     "share_now": 1.458,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "セレーノ",
+     "tan_ref": 25.2,
+     "tan_now": 25.2,
+     "tan_drop": 0.0,
+     "share_ref": 3.158,
+     "share_now": 3.158,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "カルミアクラウン",
+     "tan_ref": 17.5,
+     "tan_now": 17.5,
+     "tan_drop": 0.0,
+     "share_ref": 4.548,
+     "share_now": 4.548,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ヴァンアグレアブル",
+     "tan_ref": 11.2,
+     "tan_now": 11.2,
+     "tan_drop": 0.0,
+     "share_ref": 7.106,
+     "share_now": 7.106,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 20.1,
+     "now": 20.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 7.1,
+     "now": 7.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 63.0,
+     "now": 63.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-16",
+     "ref": 39.4,
+     "now": 39.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 10.9,
+     "now": 10.9,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -2483,7 +2595,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 14:19 JST",
+ "updated": "2026-12-05 14:22 JST",
  "perf": {
   "buy": {
    "kpi": {
