@@ -287,8 +287,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:57:40",
-   "mtp": 2.3,
+   "updated": "10:58:40",
+   "mtp": 1.3,
    "horses": [
     {
      "um": 9,
@@ -409,8 +409,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "10:57:47",
-   "mtp": 12.2,
+   "updated": "11:00:40",
+   "mtp": 9.3,
    "horses": [
     {
      "um": 1,
@@ -517,5 +517,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050104": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050104",
+   "date": "2026-12-05",
+   "venue": "阪神",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:20",
+   "updated": "11:00:47",
+   "mtp": 19.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "エフティヒア",
+     "tan_ref": 4.9,
+     "tan_now": 4.9,
+     "tan_drop": 0.0,
+     "share_ref": 16.127,
+     "share_now": 16.127,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "レガリアフォリア",
+     "tan_ref": 28.9,
+     "tan_now": 28.9,
+     "tan_drop": 0.0,
+     "share_ref": 2.734,
+     "share_now": 2.734,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "マイネルブラントン",
+     "tan_ref": 82.9,
+     "tan_now": 82.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.953,
+     "share_now": 0.953,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ディアサンライズ",
+     "tan_ref": 9.8,
+     "tan_now": 9.8,
+     "tan_drop": 0.0,
+     "share_ref": 8.064,
+     "share_now": 8.064,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ジーティーギャング",
+     "tan_ref": 2.6,
+     "tan_now": 2.6,
+     "tan_drop": 0.0,
+     "share_ref": 30.393,
+     "share_now": 30.393,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 11.8,
+     "now": 11.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 41.7,
+     "now": 41.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 8.6,
+     "now": 8.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 27.5,
+     "now": 27.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-6",
+     "ref": 4.2,
+     "now": 4.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
