@@ -1186,8 +1186,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:31:47",
-   "mtp": 8.2,
+   "updated": "12:34:47",
+   "mtp": 5.2,
    "horses": [
     {
      "um": 1,
@@ -1288,10 +1288,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202606050106",
@@ -1300,8 +1301,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:31:40",
-   "mtp": 18.3,
+   "updated": "12:34:40",
+   "mtp": 15.3,
    "horses": [
     {
      "um": 1,
@@ -1311,6 +1312,18 @@
      "tan_drop": 0.0,
      "share_ref": 1.22,
      "share_now": 1.22,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "マルコチョール",
+     "tan_ref": 66.9,
+     "tan_now": 66.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.177,
+     "share_now": 1.177,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1347,18 +1360,6 @@
      "tan_drop": 0.0,
      "share_ref": 5.746,
      "share_now": 5.746,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ツリートッパー",
-     "tan_ref": 2.2,
-     "tan_now": 2.2,
-     "tan_drop": 0.0,
-     "share_ref": 35.78,
-     "share_now": 35.78,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1413,7 +1414,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 12:31 JST",
+ "updated": "2026-12-05 12:34 JST",
  "perf": {
   "buy": {
    "kpi": {
