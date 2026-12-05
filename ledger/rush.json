@@ -2283,6 +2283,7 @@
  },
  "202607040109": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -2293,114 +2294,156 @@
    "race_no": 9.0,
    "race_name": "こうやまき賞",
    "post_time": "14:05",
-   "updated": "13:58:40",
-   "mtp": 6.3,
+   "updated": "14:01:41",
+   "mtp": 3.3,
    "horses": [
+    {
+     "um": 7,
+     "name": "スーサンコルティナ",
+     "tan_ref": 6.3,
+     "tan_now": 5.1,
+     "tan_drop": 0.19,
+     "share_ref": 12.597,
+     "share_now": 15.392,
+     "fuku_drop": 0.188,
+     "combo_drop": 0.023,
+     "score": 0.258
+    },
+    {
+     "um": 4,
+     "name": "インテルラゴス",
+     "tan_ref": 2.5,
+     "tan_now": 2.1,
+     "tan_drop": 0.16,
+     "share_ref": 31.743,
+     "share_now": 37.38,
+     "fuku_drop": 0.083,
+     "combo_drop": -0.027,
+     "score": 0.185
+    },
+    {
+     "um": 3,
+     "name": "メイショウセイクウ",
+     "tan_ref": 6.9,
+     "tan_now": 6.5,
+     "tan_drop": 0.058,
+     "share_ref": 11.501,
+     "share_now": 12.077,
+     "fuku_drop": 0.188,
+     "combo_drop": -0.029,
+     "score": 0.114
+    },
     {
      "um": 1,
      "name": "キムケンシーサー",
      "tan_ref": 19.0,
-     "tan_now": 19.0,
-     "tan_drop": 0.0,
+     "tan_now": 28.5,
+     "tan_drop": -0.5,
      "share_ref": 4.177,
-     "share_now": 4.177,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 2.754,
+     "fuku_drop": -0.192,
+     "combo_drop": -0.205,
      "score": 0.0
     },
     {
      "um": 8,
      "name": "トップレイアー",
      "tan_ref": 3.0,
-     "tan_now": 3.0,
-     "tan_drop": 0.0,
+     "tan_now": 3.6,
+     "tan_drop": -0.2,
      "share_ref": 26.453,
-     "share_now": 26.453,
+     "share_now": 21.805,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "スーサンコルティナ",
-     "tan_ref": 6.3,
-     "tan_now": 6.3,
-     "tan_drop": 0.0,
-     "share_ref": 12.597,
-     "share_now": 12.597,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ベルヴェール",
-     "tan_ref": 31.1,
-     "tan_now": 31.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.552,
-     "share_now": 2.552,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "サウンズオーサム",
-     "tan_ref": 8.8,
-     "tan_now": 8.8,
-     "tan_drop": 0.0,
-     "share_ref": 9.018,
-     "share_now": 9.018,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.141,
      "score": 0.0
     }
    ],
    "combos": [
     {
      "bt": "sanrenpuku",
-     "combo": "1-3-5",
-     "ref": 65.4,
-     "now": 65.4,
-     "drop": 0.0
+     "combo": "3-4-7",
+     "ref": 10.0,
+     "now": 7.1,
+     "drop": 0.29
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "1-3-4",
-     "ref": 30.9,
-     "now": 30.9,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "4-7",
+     "ref": 8.5,
+     "now": 6.1,
+     "drop": 0.282
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-7",
+     "ref": 11.5,
+     "now": 8.3,
+     "drop": 0.278
+    },
+    {
+     "bt": "wide",
+     "combo": "3-4",
+     "ref": 3.4,
+     "now": 2.6,
+     "drop": 0.235
     },
     {
      "bt": "wide",
      "combo": "7-8",
      "ref": 3.0,
-     "now": 3.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 15.0,
-     "now": 15.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 19.0,
-     "now": 19.0,
-     "drop": 0.0
+     "now": 2.3,
+     "drop": 0.233
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
-   "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "proposal": {
+    "type": "ワイド",
+    "combo": "4-6",
+    "stake": 2100,
+    "points": 3,
+    "odds": 22.4,
+    "ofin": 22.48,
+    "ev": 2.1,
+    "driver": "7番スーサンコルティナ",
+    "at": "14:01",
+    "mtp": 3
+   },
+   "note": "4分前: 7番スーサンコルティナの人気上昇を受けて買い目を更新。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前: 7番スーサンコルティナの人気上昇を受けて買い目を更新。",
+  "proposal": {
+   "type": "ワイド",
+   "combo": "4-6",
+   "stake": 2100,
+   "points": 3,
+   "odds": 22.4,
+   "ofin": 22.48,
+   "ev": 2.1,
+   "driver": "7番スーサンコルティナ",
+   "at": "14:01",
+   "mtp": 3
+  }
+ },
+ "202609050109": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050109",
+   "date": "2026-12-05",
+   "venue": "阪神",
+   "race_no": 9.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "14:20",
+   "updated": "14:01:48",
+   "mtp": 18.2,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
