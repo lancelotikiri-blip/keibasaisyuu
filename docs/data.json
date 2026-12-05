@@ -1070,8 +1070,8 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:30",
-   "updated": "12:22:40",
-   "mtp": 7.3,
+   "updated": "12:25:40",
+   "mtp": 4.3,
    "horses": [
     {
      "um": 1,
@@ -1185,13 +1185,112 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:22:47",
-   "mtp": 17.2,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:25:47",
+   "mtp": 14.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ホーショプレート",
+     "tan_ref": 4.5,
+     "tan_now": 4.5,
+     "tan_drop": 0.0,
+     "share_ref": 17.526,
+     "share_now": 17.526,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "タガノビハール",
+     "tan_ref": 18.3,
+     "tan_now": 18.3,
+     "tan_drop": 0.0,
+     "share_ref": 4.31,
+     "share_now": 4.31,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "モグモグモグ",
+     "tan_ref": 3.7,
+     "tan_now": 3.7,
+     "tan_drop": 0.0,
+     "share_ref": 21.315,
+     "share_now": 21.315,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ミネルヴァ",
+     "tan_ref": 5.3,
+     "tan_now": 5.3,
+     "tan_drop": 0.0,
+     "share_ref": 14.88,
+     "share_now": 14.88,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "モズノブリン",
+     "tan_ref": 5.2,
+     "tan_now": 5.2,
+     "tan_drop": 0.0,
+     "share_ref": 15.166,
+     "share_now": 15.166,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-7",
+     "ref": 49.8,
+     "now": 49.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-6",
+     "ref": 72.5,
+     "now": 72.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-8",
+     "ref": 37.8,
+     "now": 37.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-7",
+     "ref": 27.5,
+     "now": 27.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-6",
+     "ref": 33.9,
+     "now": 33.9,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -1201,7 +1300,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 12:22 JST",
+ "updated": "2026-12-05 12:25 JST",
  "perf": {
   "buy": {
    "kpi": {
