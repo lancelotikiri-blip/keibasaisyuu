@@ -1882,8 +1882,8 @@
    "race_no": 8.0,
    "race_name": "さざんか賞",
    "post_time": "13:45",
-   "updated": "13:34:40",
-   "mtp": 10.3,
+   "updated": "13:37:47",
+   "mtp": 7.2,
    "horses": [
     {
      "um": 1,
@@ -1984,10 +1984,26 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050108",
+   "date": "2026-12-05",
+   "venue": "中山",
+   "race_no": 8.0,
+   "race_name": "イルミネーションJS",
+   "post_time": "13:55",
+   "updated": "13:37:40",
+   "mtp": 17.3,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -1997,7 +2013,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 13:34 JST",
+ "updated": "2026-12-05 13:37 JST",
  "perf": {
   "buy": {
    "kpi": {
