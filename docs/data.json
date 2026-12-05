@@ -258,8 +258,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:51:40",
-   "mtp": 8.3,
+   "updated": "10:54:41",
+   "mtp": 5.3,
    "horses": [
     {
      "um": 1,
@@ -360,10 +360,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202607040104",
@@ -372,10 +373,107 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "10:51:47",
-   "mtp": 18.2,
-   "horses": [],
-   "combos": [],
+   "updated": "10:54:48",
+   "mtp": 15.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ホウキフジ",
+     "tan_ref": 10.5,
+     "tan_now": 10.5,
+     "tan_drop": 0.0,
+     "share_ref": 7.577,
+     "share_now": 7.577,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "エクセルブリーズ",
+     "tan_ref": 50.4,
+     "tan_now": 50.4,
+     "tan_drop": 0.0,
+     "share_ref": 1.578,
+     "share_now": 1.578,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ジーティーイレブン",
+     "tan_ref": 13.0,
+     "tan_now": 13.0,
+     "tan_drop": 0.0,
+     "share_ref": 6.12,
+     "share_now": 6.12,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ロインクロス",
+     "tan_ref": 6.3,
+     "tan_now": 6.3,
+     "tan_drop": 0.0,
+     "share_ref": 12.628,
+     "share_now": 12.628,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ハクアイソー",
+     "tan_ref": 29.5,
+     "tan_now": 29.5,
+     "tan_drop": 0.0,
+     "share_ref": 2.697,
+     "share_now": 2.697,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 12.4,
+     "now": 12.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 6.7,
+     "now": 6.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 16.3,
+     "now": 16.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 6.8,
+     "now": 6.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 3.0,
+     "now": 3.0,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -388,7 +486,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 10:51 JST",
+ "updated": "2026-12-05 10:54 JST",
  "perf": {
   "buy": {
    "kpi": {
