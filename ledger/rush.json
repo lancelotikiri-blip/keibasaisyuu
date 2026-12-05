@@ -3421,8 +3421,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:20",
-   "updated": "16:12:15",
-   "mtp": 7.7,
+   "updated": "16:15:15",
+   "mtp": 4.7,
    "horses": [
     {
      "um": 1,
@@ -3432,18 +3432,6 @@
      "tan_drop": 0.0,
      "share_ref": 3.829,
      "share_now": 3.829,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "マキシマムドライブ",
-     "tan_ref": 14.8,
-     "tan_now": 14.8,
-     "tan_drop": 0.0,
-     "share_ref": 5.356,
-     "share_now": 5.356,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -3480,6 +3468,18 @@
      "tan_drop": 0.0,
      "share_ref": 3.905,
      "share_now": 3.905,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ヴィヴァクラウン",
+     "tan_ref": 48.2,
+     "tan_now": 48.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.645,
+     "share_now": 1.645,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
