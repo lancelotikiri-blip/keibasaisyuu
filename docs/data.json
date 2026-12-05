@@ -954,56 +954,32 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:13:40",
-   "mtp": 6.3,
+   "updated": "12:16:40",
+   "mtp": 3.3,
    "horses": [
     {
-     "um": 1,
-     "name": "クインテッサ",
-     "tan_ref": 30.3,
-     "tan_now": 30.3,
-     "tan_drop": 0.0,
-     "share_ref": 2.598,
-     "share_now": 2.598,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 10,
-     "name": "ソルティエタニティ",
-     "tan_ref": 8.2,
-     "tan_now": 8.2,
-     "tan_drop": 0.0,
-     "share_ref": 9.602,
-     "share_now": 9.602,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "サンクリストヴァン",
+     "tan_ref": 24.1,
+     "tan_now": 21.0,
+     "tan_drop": 0.129,
+     "share_ref": 3.267,
+     "share_now": 3.758,
+     "fuku_drop": 0.172,
+     "combo_drop": -0.033,
+     "score": 0.18
     },
     {
      "um": 9,
      "name": "ディノフェリス",
      "tan_ref": 2.4,
-     "tan_now": 2.4,
-     "tan_drop": 0.0,
+     "tan_now": 2.2,
+     "tan_drop": 0.083,
      "share_ref": 32.806,
-     "share_now": 32.806,
+     "share_now": 35.871,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "エデンクライマー",
-     "tan_ref": 39.9,
-     "tan_now": 39.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.973,
-     "share_now": 1.973,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.007,
+     "score": 0.083
     },
     {
      "um": 7,
@@ -1012,55 +988,80 @@
      "tan_now": 5.3,
      "tan_drop": 0.0,
      "share_ref": 14.855,
-     "share_now": 14.855,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 14.89,
+     "fuku_drop": 0.176,
+     "combo_drop": -0.097,
+     "score": 0.053
+    },
+    {
+     "um": 10,
+     "name": "ソルティエタニティ",
+     "tan_ref": 8.2,
+     "tan_now": 9.0,
+     "tan_drop": -0.098,
+     "share_ref": 9.602,
+     "share_now": 8.768,
+     "fuku_drop": 0.05,
+     "combo_drop": 0.066,
+     "score": 0.048
+    },
+    {
+     "um": 4,
+     "name": "サンリットブーケ",
+     "tan_ref": 3.7,
+     "tan_now": 3.7,
+     "tan_drop": 0.0,
+     "share_ref": 21.279,
+     "share_now": 21.329,
+     "fuku_drop": 0.143,
+     "combo_drop": 0.006,
+     "score": 0.046
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 8.4,
-     "now": 8.4,
-     "drop": 0.0
+     "combo": "4-10",
+     "ref": 6.4,
+     "now": 4.6,
+     "drop": 0.281
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-9-10",
+     "ref": 14.6,
+     "now": 11.5,
+     "drop": 0.212
+    },
+    {
+     "bt": "umaren",
+     "combo": "9-10",
+     "ref": 13.5,
+     "now": 10.7,
+     "drop": 0.207
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-6-10",
+     "ref": 36.6,
+     "now": 29.3,
+     "drop": 0.199
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 2.9,
-     "now": 2.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 23.6,
-     "now": 23.6,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 7.0,
-     "now": 7.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 2.7,
-     "now": 2.7,
-     "drop": 0.0
+     "combo": "3-4",
+     "ref": 7.7,
+     "now": 6.2,
+     "drop": 0.195
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
   },
   {
    "race_id": "202607040106",
@@ -1069,13 +1070,112 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:30",
-   "updated": "12:13:47",
-   "mtp": 16.2,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:16:47",
+   "mtp": 13.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ウォーターエルピス",
+     "tan_ref": 48.1,
+     "tan_now": 48.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.638,
+     "share_now": 1.638,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "フォーオール",
+     "tan_ref": 17.5,
+     "tan_now": 17.5,
+     "tan_drop": 0.0,
+     "share_ref": 4.502,
+     "share_now": 4.502,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ソナタン",
+     "tan_ref": 28.9,
+     "tan_now": 28.9,
+     "tan_drop": 0.0,
+     "share_ref": 2.726,
+     "share_now": 2.726,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "サヴマ",
+     "tan_ref": 15.2,
+     "tan_now": 15.2,
+     "tan_drop": 0.0,
+     "share_ref": 5.183,
+     "share_now": 5.183,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ヴァルカンテソーロ",
+     "tan_ref": 29.2,
+     "tan_now": 29.2,
+     "tan_drop": 0.0,
+     "share_ref": 2.698,
+     "share_now": 2.698,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 65.9,
+     "now": 65.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 21.5,
+     "now": 21.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 92.0,
+     "now": 92.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 90.1,
+     "now": 90.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 26.8,
+     "now": 26.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -1085,7 +1185,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 12:13 JST",
+ "updated": "2026-12-05 12:16 JST",
  "perf": {
   "buy": {
    "kpi": {
