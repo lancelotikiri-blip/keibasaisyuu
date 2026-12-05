@@ -2943,8 +2943,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:01",
-   "updated": "15:57:14",
-   "mtp": 3.8,
+   "updated": "16:00:21",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 4,
@@ -3003,8 +3003,8 @@
      "share_ref": 13.237,
      "share_now": 11.707,
      "fuku_drop": 0.276,
-     "combo_drop": 0.089,
-     "score": 0.127
+     "combo_drop": 0.086,
+     "score": 0.126
     }
    ],
    "combos": [
@@ -3059,8 +3059,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:10",
-   "updated": "15:57:21",
-   "mtp": 12.6,
+   "updated": "16:00:28",
+   "mtp": 9.5,
    "horses": [
     {
      "um": 1,
@@ -3165,6 +3165,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050112",
+   "date": "2026-12-05",
+   "venue": "中山",
+   "race_no": 12.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "16:20",
+   "updated": "16:00:14",
+   "mtp": 19.8,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -3174,7 +3189,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 15:57 JST",
+ "updated": "2026-12-05 16:00 JST",
  "perf": {
   "buy": {
    "kpi": {
