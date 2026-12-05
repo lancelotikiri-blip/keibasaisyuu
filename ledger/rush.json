@@ -2012,6 +2012,7 @@
  },
  "202609050108": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -2022,115 +2023,139 @@
    "race_no": 8.0,
    "race_name": "さざんか賞",
    "post_time": "13:45",
-   "updated": "13:40:47",
-   "mtp": 4.2,
+   "updated": "13:43:47",
+   "mtp": 1.2,
    "horses": [
     {
-     "um": 1,
-     "name": "ゴールドショーマン",
-     "tan_ref": 4.6,
-     "tan_now": 4.6,
-     "tan_drop": 0.0,
-     "share_ref": 17.289,
-     "share_now": 17.289,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "ヒメハッカ",
-     "tan_ref": 3.1,
-     "tan_now": 3.1,
-     "tan_drop": 0.0,
-     "share_ref": 25.654,
-     "share_now": 25.654,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "ウォータージェード",
+     "tan_ref": 3.3,
+     "tan_now": 2.1,
+     "tan_drop": 0.364,
+     "share_ref": 24.1,
+     "share_now": 37.472,
+     "fuku_drop": 0.125,
+     "combo_drop": 0.059,
+     "score": 0.431
     },
     {
      "um": 6,
      "name": "タケル",
      "tan_ref": 7.5,
-     "tan_now": 7.5,
-     "tan_drop": 0.0,
+     "tan_now": 8.6,
+     "tan_drop": -0.147,
      "share_ref": 10.604,
-     "share_now": 10.604,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 9.15,
+     "fuku_drop": 0.176,
+     "combo_drop": -0.056,
+     "score": 0.053
     },
     {
-     "um": 5,
-     "name": "アンミツ",
-     "tan_ref": 16.7,
-     "tan_now": 16.7,
-     "tan_drop": 0.0,
-     "share_ref": 4.762,
-     "share_now": 4.762,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 1,
+     "name": "ゴールドショーマン",
+     "tan_ref": 4.6,
+     "tan_now": 4.8,
+     "tan_drop": -0.043,
+     "share_ref": 17.289,
+     "share_now": 16.394,
+     "fuku_drop": 0.15,
+     "combo_drop": -0.066,
+     "score": 0.045
     },
     {
-     "um": 4,
-     "name": "アオイイト",
-     "tan_ref": 25.4,
-     "tan_now": 25.4,
-     "tan_drop": 0.0,
-     "share_ref": 3.131,
-     "share_now": 3.131,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "um": 2,
+     "name": "ミハテヌユメ",
+     "tan_ref": 5.5,
+     "tan_now": 5.9,
+     "tan_drop": -0.073,
+     "share_ref": 14.46,
+     "share_now": 13.338,
+     "fuku_drop": 0.115,
+     "combo_drop": -0.133,
+     "score": 0.035
+    },
+    {
+     "um": 7,
+     "name": "ヒメハッカ",
+     "tan_ref": 3.1,
+     "tan_now": 4.0,
+     "tan_drop": -0.29,
+     "share_ref": 25.654,
+     "share_now": 19.673,
+     "fuku_drop": -0.125,
+     "combo_drop": -0.164,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-6",
-     "ref": 16.8,
-     "now": 16.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-2-5",
-     "ref": 48.5,
-     "now": 48.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-2-3",
-     "ref": 5.7,
-     "now": 5.7,
-     "drop": 0.0
-    },
-    {
      "bt": "wide",
      "combo": "6-7",
      "ref": 5.2,
-     "now": 5.2,
-     "drop": 0.0
+     "now": 3.6,
+     "drop": 0.308
     },
     {
      "bt": "wide",
-     "combo": "5-7",
-     "ref": 9.0,
-     "now": 9.0,
-     "drop": 0.0
+     "combo": "3-6",
+     "ref": 3.9,
+     "now": 2.7,
+     "drop": 0.308
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-5-6",
+     "ref": 57.6,
+     "now": 42.1,
+     "drop": 0.269
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-6",
+     "ref": 10.5,
+     "now": 8.0,
+     "drop": 0.238
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-6",
+     "ref": 10.9,
+     "now": 8.5,
+     "drop": 0.22
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
-   "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "proposal": {
+    "type": "馬連",
+    "combo": "3-5",
+    "stake": 500,
+    "points": 2,
+    "odds": 30.6,
+    "ofin": 30.63,
+    "ev": 1.42,
+    "driver": "3番ウォータージェード",
+    "at": "13:41",
+    "mtp": 3
+   },
+   "note": "4分前: 3番ウォータージェードの人気上昇を受けて買い目を更新。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前: 3番ウォータージェードの人気上昇を受けて買い目を更新。",
+  "proposal": {
+   "type": "馬連",
+   "combo": "3-5",
+   "stake": 500,
+   "points": 2,
+   "odds": 30.6,
+   "ofin": 30.63,
+   "ev": 1.42,
+   "driver": "3番ウォータージェード",
+   "at": "13:41",
+   "mtp": 3
+  }
  },
  "202606050108": {
   "cps": [
@@ -2143,8 +2168,8 @@
    "race_no": 8.0,
    "race_name": "イルミネーションJS",
    "post_time": "13:55",
-   "updated": "13:40:40",
-   "mtp": 14.3,
+   "updated": "13:43:40",
+   "mtp": 11.3,
    "horses": [
     {
      "um": 1,
