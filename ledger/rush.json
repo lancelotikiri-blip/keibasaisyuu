@@ -2429,7 +2429,9 @@
   }
  },
  "202609050109": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050109",
    "date": "2026-12-05",
@@ -2437,13 +2439,113 @@
    "race_no": 9.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "14:20",
-   "updated": "14:04:40",
-   "mtp": 15.3,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "14:07:41",
+   "mtp": 12.3,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ビービーシナジー",
+     "tan_ref": 2.9,
+     "tan_now": 2.9,
+     "tan_drop": 0.0,
+     "share_ref": 27.399,
+     "share_now": 27.399,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "セルヴァンス",
+     "tan_ref": 46.1,
+     "tan_now": 46.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.724,
+     "share_now": 1.724,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ヨシノヤッタルデー",
+     "tan_ref": 74.2,
+     "tan_now": 74.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.071,
+     "share_now": 1.071,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "レイワサンサン",
+     "tan_ref": 33.6,
+     "tan_now": 33.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.365,
+     "share_now": 2.365,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "レッドスティンガー",
+     "tan_ref": 3.9,
+     "tan_now": 3.9,
+     "tan_drop": 0.0,
+     "share_ref": 20.374,
+     "share_now": 20.374,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 29.4,
+     "now": 29.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 12.7,
+     "now": 12.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 80.4,
+     "now": 80.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-16",
+     "ref": 13.1,
+     "now": 13.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 69.9,
+     "now": 69.9,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
