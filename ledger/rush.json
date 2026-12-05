@@ -285,8 +285,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:48:40",
-   "mtp": 11.3,
+   "updated": "10:51:40",
+   "mtp": 8.3,
    "horses": [
     {
      "um": 1,
@@ -296,18 +296,6 @@
      "tan_drop": 0.0,
      "share_ref": 0.53,
      "share_now": 0.53,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "チェンジオブペース",
-     "tan_ref": 5.3,
-     "tan_now": 5.3,
-     "tan_drop": 0.0,
-     "share_ref": 15.018,
-     "share_now": 15.018,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -344,6 +332,18 @@
      "tan_drop": 0.0,
      "share_ref": 3.387,
      "share_now": 3.387,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "コスモティタノ",
+     "tan_ref": 8.6,
+     "tan_now": 8.6,
+     "tan_drop": 0.0,
+     "share_ref": 9.255,
+     "share_now": 9.255,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -393,5 +393,23 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040104": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040104",
+   "date": "2026-12-05",
+   "venue": "中京",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:10",
+   "updated": "10:51:47",
+   "mtp": 18.2,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
