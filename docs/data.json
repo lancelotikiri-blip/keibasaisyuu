@@ -838,113 +838,114 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "12:04:47",
-   "mtp": 5.2,
+   "updated": "12:07:47",
+   "mtp": 2.2,
    "horses": [
+    {
+     "um": 4,
+     "name": "エアヘンドリックス",
+     "tan_ref": 5.8,
+     "tan_now": 4.3,
+     "tan_drop": 0.259,
+     "share_ref": 13.518,
+     "share_now": 18.241,
+     "fuku_drop": 0.143,
+     "combo_drop": 0.066,
+     "score": 0.334
+    },
+    {
+     "um": 6,
+     "name": "レポゼ",
+     "tan_ref": 6.1,
+     "tan_now": 5.7,
+     "tan_drop": 0.066,
+     "share_ref": 12.853,
+     "share_now": 13.761,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.097,
+     "score": 0.126
+    },
+    {
+     "um": 3,
+     "name": "ヴェレアモー",
+     "tan_ref": 5.3,
+     "tan_now": 5.3,
+     "tan_drop": 0.0,
+     "share_ref": 14.793,
+     "share_now": 14.799,
+     "fuku_drop": 0.211,
+     "combo_drop": 0.049,
+     "score": 0.088
+    },
     {
      "um": 1,
      "name": "ダノンフィガロ",
      "tan_ref": 5.7,
-     "tan_now": 5.7,
-     "tan_drop": 0.0,
+     "tan_now": 6.4,
+     "tan_drop": -0.123,
      "share_ref": 13.755,
-     "share_now": 13.755,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 12.256,
+     "fuku_drop": -0.125,
+     "combo_drop": -0.054,
      "score": 0.0
     },
     {
      "um": 8,
      "name": "カレンチェイル",
      "tan_ref": 23.7,
-     "tan_now": 23.7,
-     "tan_drop": 0.0,
+     "tan_now": 45.3,
+     "tan_drop": -0.911,
      "share_ref": 3.308,
-     "share_now": 3.308,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "ディーエスエトゥ",
-     "tan_ref": 23.8,
-     "tan_now": 23.8,
-     "tan_drop": 0.0,
-     "share_ref": 3.294,
-     "share_now": 3.294,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "レポゼ",
-     "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
-     "share_ref": 12.853,
-     "share_now": 12.853,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ドラゴンファントム",
-     "tan_ref": 2.2,
-     "tan_now": 2.2,
-     "tan_drop": 0.0,
-     "share_ref": 35.638,
-     "share_now": 35.638,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 1.731,
+     "fuku_drop": -1.452,
+     "combo_drop": -0.124,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-3-5",
-     "ref": 12.4,
-     "now": 12.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-3-4",
-     "ref": 21.5,
-     "now": 21.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-2-5",
-     "ref": 43.3,
-     "now": 43.3,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "3-4",
+     "ref": 4.5,
+     "now": 2.9,
+     "drop": 0.356
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 57.5,
-     "now": 57.5,
-     "drop": 0.0
+     "combo": "4-8",
+     "ref": 20.0,
+     "now": 14.0,
+     "drop": 0.3
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-4",
+     "ref": 15.1,
+     "now": 11.2,
+     "drop": 0.258
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 28.6,
-     "now": 28.6,
-     "drop": 0.0
+     "combo": "4-6",
+     "ref": 4.0,
+     "now": 3.1,
+     "drop": 0.225
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-4-5",
+     "ref": 10.4,
+     "now": 8.2,
+     "drop": 0.212
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202606050105",
@@ -953,8 +954,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:04:40",
-   "mtp": 15.3,
+   "updated": "12:07:40",
+   "mtp": 12.3,
    "horses": [
     {
      "um": 1,
@@ -1054,9 +1055,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -1066,7 +1069,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 12:04 JST",
+ "updated": "2026-12-05 12:07 JST",
  "perf": {
   "buy": {
    "kpi": {
