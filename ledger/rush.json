@@ -1392,6 +1392,7 @@
  },
  "202606050106": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -1402,65 +1403,187 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:43:40",
-   "mtp": 6.3,
+   "updated": "12:46:40",
+   "mtp": 3.3,
+   "horses": [
+    {
+     "um": 11,
+     "name": "ニューマン",
+     "tan_ref": 10.5,
+     "tan_now": 7.5,
+     "tan_drop": 0.286,
+     "share_ref": 7.497,
+     "share_now": 10.607,
+     "fuku_drop": 0.136,
+     "combo_drop": 0.047,
+     "score": 0.35
+    },
+    {
+     "um": 12,
+     "name": "ワイングラスビーチ",
+     "tan_ref": 5.4,
+     "tan_now": 4.1,
+     "tan_drop": 0.241,
+     "share_ref": 14.577,
+     "share_now": 19.404,
+     "fuku_drop": 0.133,
+     "combo_drop": -0.085,
+     "score": 0.281
+    },
+    {
+     "um": 10,
+     "name": "ブランレガーロ",
+     "tan_ref": 14.2,
+     "tan_now": 14.1,
+     "tan_drop": 0.007,
+     "share_ref": 5.543,
+     "share_now": 5.642,
+     "fuku_drop": 0.276,
+     "combo_drop": -0.074,
+     "score": 0.09
+    },
+    {
+     "um": 6,
+     "name": "ツリートッパー",
+     "tan_ref": 2.2,
+     "tan_now": 2.1,
+     "tan_drop": 0.045,
+     "share_ref": 35.78,
+     "share_now": 37.883,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.07,
+     "score": 0.08
+    },
+    {
+     "um": 3,
+     "name": "エコロジャンヌ",
+     "tan_ref": 15.0,
+     "tan_now": 15.2,
+     "tan_drop": -0.013,
+     "share_ref": 5.248,
+     "share_now": 5.234,
+     "fuku_drop": 0.103,
+     "combo_drop": -0.001,
+     "score": 0.031
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-6-11",
+     "ref": 32.4,
+     "now": 20.5,
+     "drop": 0.367
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 5.5,
+     "now": 3.6,
+     "drop": 0.345
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-4-6",
+     "ref": 44.2,
+     "now": 29.5,
+     "drop": 0.333
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-5-6",
+     "ref": 43.0,
+     "now": 32.0,
+     "drop": 0.256
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-6-11",
+     "ref": 41.9,
+     "now": 31.4,
+     "drop": 0.251
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
+  },
+  "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
+ },
+ "202607040107": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202607040107",
+   "date": "2026-12-05",
+   "venue": "中京",
+   "race_no": 7.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:00",
+   "updated": "12:46:47",
+   "mtp": 13.2,
    "horses": [
     {
      "um": 1,
-     "name": "デルマシナノ",
-     "tan_ref": 64.5,
-     "tan_now": 64.5,
+     "name": "ジーティートゥルー",
+     "tan_ref": 34.1,
+     "tan_now": 34.1,
      "tan_drop": 0.0,
-     "share_ref": 1.22,
-     "share_now": 1.22,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "マルコチョール",
-     "tan_ref": 66.9,
-     "tan_now": 66.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.177,
-     "share_now": 1.177,
+     "share_ref": 2.331,
+     "share_now": 2.331,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "エコロジャンヌ",
-     "tan_ref": 15.0,
-     "tan_now": 15.0,
+     "name": "メイショウテリオス",
+     "tan_ref": 15.3,
+     "tan_now": 15.3,
      "tan_drop": 0.0,
-     "share_ref": 5.248,
-     "share_now": 5.248,
+     "share_ref": 5.195,
+     "share_now": 5.195,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "アンニンチャン",
-     "tan_ref": 5.2,
-     "tan_now": 5.2,
+     "name": "ラッキーバック",
+     "tan_ref": 10.3,
+     "tan_now": 10.3,
      "tan_drop": 0.0,
-     "share_ref": 15.138,
-     "share_now": 15.138,
+     "share_ref": 7.717,
+     "share_now": 7.717,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "ホッコーエテルネル",
-     "tan_ref": 13.7,
-     "tan_now": 13.7,
+     "name": "タイガーロード",
+     "tan_ref": 6.2,
+     "tan_now": 6.2,
      "tan_drop": 0.0,
-     "share_ref": 5.746,
-     "share_now": 5.746,
+     "share_ref": 12.821,
+     "share_now": 12.821,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "スリーコーズ",
+     "tan_ref": 5.3,
+     "tan_now": 5.3,
+     "tan_drop": 0.0,
+     "share_ref": 14.998,
+     "share_now": 14.998,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1469,65 +1592,46 @@
    "combos": [
     {
      "bt": "wide",
+     "combo": "5-13",
+     "ref": 18.7,
+     "now": 18.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 6.8,
+     "now": 6.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
      "combo": "6-7",
-     "ref": 13.3,
-     "now": 13.3,
+     "ref": 12.9,
+     "now": 12.9,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-8",
-     "ref": 11.2,
-     "now": 11.2,
+     "ref": 89.1,
+     "now": 89.1,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-9",
-     "ref": 24.8,
-     "now": 24.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 5.1,
-     "now": 5.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 5.5,
-     "now": 5.5,
+     "ref": 8.8,
+     "now": 8.8,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202607040107": {
-  "cps": [],
-  "last": {
-   "race_id": "202607040107",
-   "date": "2026-12-05",
-   "venue": "中京",
-   "race_no": 7.0,
-   "race_name": "3歳以上1勝クラス",
-   "post_time": "13:00",
-   "updated": "12:43:47",
-   "mtp": 16.2,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
