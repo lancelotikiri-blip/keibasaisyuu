@@ -782,8 +782,8 @@
    "race_no": 5.0,
    "race_name": "2歳未勝利",
    "post_time": "12:00",
-   "updated": "11:52:41",
-   "mtp": 7.3,
+   "updated": "11:55:41",
+   "mtp": 4.3,
    "horses": [
     {
      "um": 1,
@@ -893,7 +893,9 @@
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202609050105": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050105",
    "date": "2026-12-05",
@@ -901,13 +903,113 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:52:47",
-   "mtp": 17.2,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:55:47",
+   "mtp": 14.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ダノンフィガロ",
+     "tan_ref": 5.7,
+     "tan_now": 5.7,
+     "tan_drop": 0.0,
+     "share_ref": 13.755,
+     "share_now": 13.755,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "カレンチェイル",
+     "tan_ref": 23.7,
+     "tan_now": 23.7,
+     "tan_drop": 0.0,
+     "share_ref": 3.308,
+     "share_now": 3.308,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ディーエスエトゥ",
+     "tan_ref": 23.8,
+     "tan_now": 23.8,
+     "tan_drop": 0.0,
+     "share_ref": 3.294,
+     "share_now": 3.294,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "レポゼ",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 12.853,
+     "share_now": 12.853,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ドラゴンファントム",
+     "tan_ref": 2.2,
+     "tan_now": 2.2,
+     "tan_drop": 0.0,
+     "share_ref": 35.638,
+     "share_now": 35.638,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-5",
+     "ref": 12.4,
+     "now": 12.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-4",
+     "ref": 21.5,
+     "now": 21.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-5",
+     "ref": 43.3,
+     "now": 43.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 57.5,
+     "now": 57.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 28.6,
+     "now": 28.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
