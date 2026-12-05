@@ -438,6 +438,18 @@ def _tan_odds_from_horses(horses, odds):
     return odds
 
 
+def grade_label(info, x):
+    """G1/G2/G3(重賞でなければ空)。ページの印 → 馬の格(class_rank) の順に決める"""
+    g = {"GI": "G1", "GII": "G2", "GIII": "G3"}.get(str(info.get("grade", "")))
+    if g:
+        return g
+    try:
+        cr = float(x["class_rank"].iloc[0])
+    except Exception:
+        return ""
+    return {8: "G1", 7: "G2", 6: "G3"}.get(int(cr), "") if cr == cr else ""
+
+
 def graded_race(info, x):
     cr = x["class_rank"].iloc[0] if "class_rank" in x else np.nan
     return bool(pd.notna(cr) and cr >= 6) or str(info.get("grade", "")) in ("GI", "GII", "GIII")
@@ -616,7 +628,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                 dp = ledger.path("diagnosis.json")
                 dj = json.loads(dp.read_text(encoding="utf-8")) if dp.exists() else {}
                 dj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": x["venue"].iloc[0], "race_no": float(x["race_no"].iloc[0]),
-                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "grade": str(info.get("grade", "")),
+                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "grade": grade_label(info, x),
                            "bias": prof["bias"], "front": [int(u) for u in prof.get("front", [])],
                            "horses": [{**d, "odds": float(x.loc[x["um"] == d["um"], "odds"].iloc[0]) if (x["um"] == d["um"]).any() and pd.notna(x.loc[x["um"] == d["um"], "odds"].iloc[0]) else None,
                                        "jockey": str(x.loc[x["um"] == d["um"], "jockey"].iloc[0]) if (x["um"] == d["um"]).any() else ""} for d in dg]}

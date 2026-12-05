@@ -73,9 +73,15 @@ def _parse_info(soup, rid):
     if m:
         info["going"] = m.group(1)
     html_title = str(soup.select_one(".RaceList_Item02") or soup.select_one(".RaceName") or "")
-    for key, val in (("GradeType1", "GI"), ("GradeType2", "GII"), ("GradeType3", "GIII"), ("GradeType15", "L")):
-        if f"Icon_{key}" in html_title:
-            info["grade"] = val
+    gt = {"1": "GI", "2": "GII", "3": "GIII", "15": "L"}
+    for g_ in re.findall(r"Icon_GradeType(\d+)(?!\d)", html_title):
+        if g_ in gt:
+            info["grade"] = gt[g_]
+    if "grade" not in info:
+        mg = re.search(r"[\(（]\s*(G\s*[1-3１-３]|GIII|GII|GI|Ｇ[1-3１-３])\s*[\)）]", str(name) + str(d2))
+        if mg:
+            k_ = re.sub(r"[^0-9１-３IG]", "", mg.group(1)).replace("１", "1").replace("２", "2").replace("３", "3")
+            info["grade"] = {"G1": "GI", "G2": "GII", "G3": "GIII"}.get(k_, k_)
     m = re.search(r"(\d+)回\s*(\S+?)\s*(\d+)日目", d2)
     if m:
         info["kai"], info["venue"], info["kaisai_day"] = int(m.group(1)), m.group(2), int(m.group(3))

@@ -21,8 +21,18 @@ def _z(s):
     return ((s - s.mean()) / max(sd, 1e-6)).fillna(0.0)
 
 
+def _std(s):
+    """合成した値を、そのレースの出走馬の中で平均0・ばらつき1にそろえる(軸ごとに差がはっきり出る)"""
+    s = pd.Series(s, dtype=float)
+    sd = s.std(ddof=0)
+    if not sd or np.isnan(sd) or sd < 1e-9:
+        return pd.Series(0.0, index=s.index)
+    return (s - s.mean()) / sd
+
+
 def _score(z):
-    return (2.5 + 1.0 * z).clip(0.5, 5.0).round(1)
+    """0〜5点。平均2.5点、1標準偏差で1.2点動く(最高5.0・最低0.0)"""
+    return (2.5 + 1.2 * _std(z)).clip(0.0, 5.0).round(1)
 
 
 def _mmss(t):
@@ -89,8 +99,12 @@ def diagnose(x, hist, race):
     sc["コース適性"] = _score(0.3 * z["venue_t3"] + 0.3 * z["sd_t3"] + 0.2 * z["sire_sd"] + 0.2 * z["sire_v"])
     sc["パワー"] = _score(0.4 * z["bw"] - 0.6 * z["fp_heavy"]) if M["fp_heavy"].notna().any() else _score(0.8 * z["bw"])
     sc.loc[M["n"] == 0, AXES] = 2.0                                     # 過去データがない馬(初出走など)は、低めの中立
-    tot = sum(sc[a] * w for a, w in WEIGHTS.items()) / 5.0 * 100
-    M["total"] = tot.round(0)
+    # 総合評価: 5つの軸の(丸める前の)得点を重みで足し、出走馬の中でばらつきをそろえて 50点±20点 に直す。
+    # 平均50点・上位は70〜90点・下位は10〜30点になり、軸の差がそのまま総合点の差になる。
+    zc = pd.DataFrame({a: (sc[a] - 2.5) / 1.2 for a in AXES})
+    zc.loc[M["n"] == 0, :] = -1.5
+    raw = sum(zc[a] * w for a, w in WEIGHTS.items())
+    M["total"] = (50 + 20 * _std(raw)).clip(0, 100).round(0)
     M["rank"] = M["total"].rank(ascending=False, method="min").astype(int)
     front = race.get("bias")
     out = []
@@ -126,6 +140,9 @@ def diagnose(x, hist, race):
                 st += ("、" if st else "") + f"前半が速いレースでは上位{r['fp_fast'] * 100:.0f}%"
             if st:
                 notes.append(f"前残りか上がり勝負か: {st}。今回の想定は" + {"front": "前残り(前に行く馬が少ない)", "back": "差し有利(前に行く馬が多い)", "mid": "平均的なペース"}.get(front, "不明") + "。")
-        out.append({"um": int(r["um"]), "name": r["name"], "scores": {a: float(sc.loc[i, a]) for a in AXES}, "total": int(r["total"]), "rank": int(r["rank"]),
+        s_ = sorted(AXES, key=lambda a: -sc.loc[i, a])
+        strong = [a for a in s_ if sc.loc[i, a] >= 3.5][:2]
+        weak = [a for a in s_[::-1] if sc.loc[i, a] <= 1.5][:2]
+        out.append({"strong": strong, "weak": weak, "um": int(r["um"]), "name": r["name"], "scores": {a: float(sc.loc[i, a]) for a in AXES}, "total": int(r["total"]), "rank": int(r["rank"]),
                     "notes": notes, "n": int(r["n"])})
     return sorted(out, key=lambda d: (d["rank"], d["um"]))
