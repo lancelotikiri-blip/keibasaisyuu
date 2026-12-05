@@ -1392,6 +1392,7 @@
  },
  "202606050106": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -1401,8 +1402,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:40:40",
-   "mtp": 9.3,
+   "updated": "12:43:40",
+   "mtp": 6.3,
    "horses": [
     {
      "um": 1,
@@ -1412,6 +1413,18 @@
      "tan_drop": 0.0,
      "share_ref": 1.22,
      "share_now": 1.22,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "マルコチョール",
+     "tan_ref": 66.9,
+     "tan_now": 66.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.177,
+     "share_now": 1.177,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1448,18 +1461,6 @@
      "tan_drop": 0.0,
      "share_ref": 5.746,
      "share_now": 5.746,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ツリートッパー",
-     "tan_ref": 2.2,
-     "tan_now": 2.2,
-     "tan_drop": 0.0,
-     "share_ref": 35.78,
-     "share_now": 35.78,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -1503,12 +1504,13 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202607040107": {
   "cps": [],
@@ -1519,8 +1521,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:00",
-   "updated": "12:40:47",
-   "mtp": 19.2,
+   "updated": "12:43:47",
+   "mtp": 16.2,
    "horses": [],
    "combos": [],
    "cps": [],
