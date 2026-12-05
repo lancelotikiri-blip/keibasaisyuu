@@ -3287,6 +3287,7 @@
  },
  "202609050112": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -3297,65 +3298,187 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:10",
-   "updated": "16:03:21",
-   "mtp": 6.6,
+   "updated": "16:06:21",
+   "mtp": 3.6,
    "horses": [
+    {
+     "um": 2,
+     "name": "ティタノマキア",
+     "tan_ref": 5.9,
+     "tan_now": 3.3,
+     "tan_drop": 0.441,
+     "share_ref": 13.435,
+     "share_now": 23.895,
+     "fuku_drop": 0.391,
+     "combo_drop": 0.113,
+     "score": 0.615
+    },
+    {
+     "um": 7,
+     "name": "ピカキウイ",
+     "tan_ref": 4.4,
+     "tan_now": 3.3,
+     "tan_drop": 0.25,
+     "share_ref": 18.015,
+     "share_now": 23.895,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.083,
+     "score": 0.293
+    },
+    {
+     "um": 9,
+     "name": "マイリトルヒーロー",
+     "tan_ref": 4.6,
+     "tan_now": 4.2,
+     "tan_drop": 0.087,
+     "share_ref": 17.232,
+     "share_now": 18.774,
+     "fuku_drop": 0.176,
+     "combo_drop": -0.052,
+     "score": 0.14
+    },
+    {
+     "um": 6,
+     "name": "ソングオブザバード",
+     "tan_ref": 10.7,
+     "tan_now": 11.8,
+     "tan_drop": -0.103,
+     "share_ref": 7.408,
+     "share_now": 6.682,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.001,
+     "score": 0.001
+    },
     {
      "um": 1,
      "name": "マカナアネラ",
      "tan_ref": 11.8,
-     "tan_now": 11.8,
-     "tan_drop": 0.0,
+     "tan_now": 16.9,
+     "tan_drop": -0.432,
      "share_ref": 6.717,
-     "share_now": 6.717,
+     "share_now": 4.666,
+     "fuku_drop": -0.222,
+     "combo_drop": -0.101,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "2-6",
+     "ref": 14.0,
+     "now": 6.6,
+     "drop": 0.529
+    },
+    {
+     "bt": "wide",
+     "combo": "2-8",
+     "ref": 7.6,
+     "now": 4.5,
+     "drop": 0.408
+    },
+    {
+     "bt": "wide",
+     "combo": "2-9",
+     "ref": 6.2,
+     "now": 4.2,
+     "drop": 0.323
+    },
+    {
+     "bt": "wide",
+     "combo": "2-5",
+     "ref": 13.9,
+     "now": 9.8,
+     "drop": 0.295
+    },
+    {
+     "bt": "umaren",
+     "combo": "2-6",
+     "ref": 34.0,
+     "now": 25.6,
+     "drop": 0.247
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 2番ティタノマキアに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開にも向く買い目で期待値1.2以上のものがない(3着以内の可能性 モデル33%・市場評価29%→48%、合成39%)。"
+  },
+  "note": "4分前の確認: 2番ティタノマキアに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開にも向く買い目で期待値1.2以上のものがない(3着以内の可能性 モデル33%・市場評価29%→48%、合成39%)。"
+ },
+ "202606050112": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202606050112",
+   "date": "2026-12-05",
+   "venue": "中山",
+   "race_no": 12.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "16:20",
+   "updated": "16:06:14",
+   "mtp": 13.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "レザンノワール",
+     "tan_ref": 20.7,
+     "tan_now": 20.7,
+     "tan_drop": 0.0,
+     "share_ref": 3.829,
+     "share_now": 3.829,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "マキシマムドライブ",
+     "tan_ref": 14.8,
+     "tan_now": 14.8,
+     "tan_drop": 0.0,
+     "share_ref": 5.356,
+     "share_now": 5.356,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "レイワノキセキ",
-     "tan_ref": 24.0,
-     "tan_now": 24.0,
+     "name": "ラミアメンテ",
+     "tan_ref": 4.5,
+     "tan_now": 4.5,
      "tan_drop": 0.0,
-     "share_ref": 3.303,
-     "share_now": 3.303,
+     "share_ref": 17.615,
+     "share_now": 17.615,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "アージュドール",
-     "tan_ref": 56.2,
-     "tan_now": 56.2,
+     "name": "リヴァイ",
+     "tan_ref": 3.6,
+     "tan_now": 3.6,
      "tan_drop": 0.0,
-     "share_ref": 1.41,
-     "share_now": 1.41,
+     "share_ref": 22.019,
+     "share_now": 22.019,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "オープンザパンドラ",
-     "tan_ref": 12.4,
-     "tan_now": 12.4,
+     "name": "ハイヤーマーク",
+     "tan_ref": 20.3,
+     "tan_now": 20.3,
      "tan_drop": 0.0,
-     "share_ref": 6.392,
-     "share_now": 6.392,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ソングオブザバード",
-     "tan_ref": 10.7,
-     "tan_now": 10.7,
-     "tan_drop": 0.0,
-     "share_ref": 7.408,
-     "share_now": 7.408,
+     "share_ref": 3.905,
+     "share_now": 3.905,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -3364,65 +3487,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 10.6,
-     "now": 10.6,
+     "combo": "5-6",
+     "ref": 88.8,
+     "now": 88.8,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 92.5,
-     "now": 92.5,
+     "combo": "5-7",
+     "ref": 16.5,
+     "now": 16.5,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 77.0,
-     "now": 77.0,
+     "combo": "5-8",
+     "ref": 25.6,
+     "now": 25.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 5.2,
-     "now": 5.2,
+     "combo": "5-9",
+     "ref": 49.1,
+     "now": 49.1,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 3.0,
-     "now": 3.0,
+     "combo": "5-11",
+     "ref": 58.1,
+     "now": 58.1,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202606050112": {
-  "cps": [],
-  "last": {
-   "race_id": "202606050112",
-   "date": "2026-12-05",
-   "venue": "中山",
-   "race_no": 12.0,
-   "race_name": "3歳以上2勝クラス",
-   "post_time": "16:20",
-   "updated": "16:03:14",
-   "mtp": 16.8,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
