@@ -2711,113 +2711,129 @@
    "race_no": 11.0,
    "race_name": "鳴尾記念",
    "post_time": "15:30",
-   "updated": "15:24:15",
-   "mtp": 5.7,
+   "updated": "15:27:21",
+   "mtp": 2.6,
    "horses": [
     {
-     "um": 1,
-     "name": "ホウオウビスケッツ",
-     "tan_ref": 6.8,
-     "tan_now": 6.8,
-     "tan_drop": 0.0,
-     "share_ref": 11.667,
-     "share_now": 11.667,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "ゾロアストロ",
+     "tan_ref": 3.7,
+     "tan_now": 3.1,
+     "tan_drop": 0.162,
+     "share_ref": 21.442,
+     "share_now": 25.625,
+     "fuku_drop": 0.125,
+     "combo_drop": 0.031,
+     "score": 0.215
     },
     {
-     "um": 3,
-     "name": "ファーヴェント",
-     "tan_ref": 26.0,
-     "tan_now": 26.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.051,
-     "share_now": 3.051,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "デビットバローズ",
+     "tan_ref": 9.1,
+     "tan_now": 7.9,
+     "tan_drop": 0.132,
+     "share_ref": 8.718,
+     "share_now": 10.055,
+     "fuku_drop": 0.192,
+     "combo_drop": 0.031,
+     "score": 0.205
     },
     {
-     "um": 4,
-     "name": "メイショウハチコウ",
-     "tan_ref": 25.5,
-     "tan_now": 25.5,
-     "tan_drop": 0.0,
-     "share_ref": 3.111,
-     "share_now": 3.111,
+     "um": 15,
+     "name": "サトノシャイニング",
+     "tan_ref": 5.9,
+     "tan_now": 5.4,
+     "tan_drop": 0.085,
+     "share_ref": 13.447,
+     "share_now": 14.71,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.003,
+     "score": 0.085
     },
     {
      "um": 5,
      "name": "レディネス",
      "tan_ref": 8.6,
-     "tan_now": 8.6,
-     "tan_drop": 0.0,
+     "tan_now": 9.2,
+     "tan_drop": -0.07,
      "share_ref": 9.225,
-     "share_now": 9.225,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 8.634,
+     "fuku_drop": 0.074,
+     "combo_drop": 0.028,
+     "score": 0.036
     },
     {
-     "um": 6,
-     "name": "レガーロデルシエロ",
-     "tan_ref": 19.4,
-     "tan_now": 19.4,
-     "tan_drop": 0.0,
-     "share_ref": 4.089,
-     "share_now": 4.089,
+     "um": 3,
+     "name": "ファーヴェント",
+     "tan_ref": 26.0,
+     "tan_now": 27.8,
+     "tan_drop": -0.069,
+     "share_ref": 3.051,
+     "share_now": 2.857,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.036,
+     "score": 0.018
     }
    ],
    "combos": [
     {
      "bt": "wide",
+     "combo": "3-9",
+     "ref": 28.4,
+     "now": 22.9,
+     "drop": 0.194
+    },
+    {
+     "bt": "wide",
+     "combo": "13-15",
+     "ref": 4.3,
+     "now": 3.5,
+     "drop": 0.186
+    },
+    {
+     "bt": "wide",
+     "combo": "9-15",
+     "ref": 7.9,
+     "now": 6.7,
+     "drop": 0.152
+    },
+    {
+     "bt": "wide",
      "combo": "5-13",
      "ref": 7.9,
-     "now": 7.9,
-     "drop": 0.0
+     "now": 6.8,
+     "drop": 0.139
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 19.0,
-     "now": 19.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-15",
-     "ref": 10.1,
-     "now": 10.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-18",
-     "ref": 90.7,
-     "now": 90.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 57.8,
-     "now": 57.8,
-     "drop": 0.0
+     "combo": "9-13",
+     "ref": 5.8,
+     "now": 5.0,
+     "drop": 0.138
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 13番ゾロアストロに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開にも向く買い目で期待値1.2以上のものがない(3着以内の可能性 モデル34%・市場評価42%→48%、合成39%)。"
+  },
+  {
+   "race_id": "202606050111",
+   "date": "2026-12-05",
+   "venue": "中山",
+   "race_no": 11.0,
+   "race_name": "ステイヤーズS",
+   "post_time": "15:45",
+   "updated": "15:27:14",
+   "mtp": 17.8,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -2827,7 +2843,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 15:24 JST",
+ "updated": "2026-12-05 15:27 JST",
  "perf": {
   "buy": {
    "kpi": {
