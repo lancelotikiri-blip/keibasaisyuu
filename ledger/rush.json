@@ -3163,6 +3163,7 @@
  },
  "202607040112": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -3173,118 +3174,121 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:01",
-   "updated": "15:54:14",
-   "mtp": 6.8,
+   "updated": "15:57:14",
+   "mtp": 3.8,
    "horses": [
-    {
-     "um": 1,
-     "name": "フロンティエール",
-     "tan_ref": 7.5,
-     "tan_now": 7.5,
-     "tan_drop": 0.0,
-     "share_ref": 10.589,
-     "share_now": 10.589,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "テルケンレンスキー",
-     "tan_ref": 59.3,
-     "tan_now": 59.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.339,
-     "share_now": 1.339,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "フルールジェンヌ",
-     "tan_ref": 4.0,
-     "tan_now": 4.0,
-     "tan_drop": 0.0,
-     "share_ref": 19.855,
-     "share_now": 19.855,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 4,
      "name": "ゴッドアイ",
      "tan_ref": 8.2,
-     "tan_now": 8.2,
-     "tan_drop": 0.0,
+     "tan_now": 4.9,
+     "tan_drop": 0.402,
      "share_ref": 9.685,
-     "share_now": 9.685,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 16.246,
+     "fuku_drop": 0.441,
+     "combo_drop": 0.031,
+     "score": 0.55
     },
     {
-     "um": 5,
-     "name": "ダングラール",
-     "tan_ref": 134.0,
-     "tan_now": 134.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.593,
-     "share_now": 0.593,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 1,
+     "name": "フロンティエール",
+     "tan_ref": 7.5,
+     "tan_now": 5.1,
+     "tan_drop": 0.32,
+     "share_ref": 10.589,
+     "share_now": 15.609,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.002,
+     "score": 0.396
+    },
+    {
+     "um": 11,
+     "name": "チュウワメロディー",
+     "tan_ref": 8.4,
+     "tan_now": 6.5,
+     "tan_drop": 0.226,
+     "share_ref": 9.455,
+     "share_now": 12.247,
+     "fuku_drop": 0.25,
+     "combo_drop": -0.021,
+     "score": 0.301
+    },
+    {
+     "um": 18,
+     "name": "サリュエ",
+     "tan_ref": 17.7,
+     "tan_now": 14.5,
+     "tan_drop": 0.181,
+     "share_ref": 4.487,
+     "share_now": 5.49,
+     "fuku_drop": 0.14,
+     "combo_drop": -0.067,
+     "score": 0.223
+    },
+    {
+     "um": 10,
+     "name": "エグジスタンス",
+     "tan_ref": 6.0,
+     "tan_now": 6.8,
+     "tan_drop": -0.133,
+     "share_ref": 13.237,
+     "share_now": 11.707,
+     "fuku_drop": 0.276,
+     "combo_drop": 0.089,
+     "score": 0.127
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-18",
-     "ref": 53.6,
-     "now": 53.6,
-     "drop": 0.0
+     "combo": "4-10",
+     "ref": 10.9,
+     "now": 6.0,
+     "drop": 0.45
+    },
+    {
+     "bt": "wide",
+     "combo": "4-11",
+     "ref": 6.5,
+     "now": 4.3,
+     "drop": 0.338
+    },
+    {
+     "bt": "wide",
+     "combo": "10-11",
+     "ref": 9.8,
+     "now": 6.5,
+     "drop": 0.337
+    },
+    {
+     "bt": "wide",
+     "combo": "1-10",
+     "ref": 8.1,
+     "now": 5.7,
+     "drop": 0.296
     },
     {
      "bt": "wide",
      "combo": "7-10",
      "ref": 53.7,
-     "now": 53.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-11",
-     "ref": 47.7,
-     "now": 47.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-12",
-     "ref": 57.2,
-     "now": 57.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-16",
-     "ref": 39.6,
-     "now": 39.6,
-     "drop": 0.0
+     "now": 41.2,
+     "drop": 0.233
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前: 提案はあるが反映できない(1日の購入レース数の上限に達している)。"
  },
  "202609050112": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050112",
    "date": "2026-12-05",
@@ -3292,8 +3296,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:10",
-   "updated": "15:54:21",
-   "mtp": 15.6,
+   "updated": "15:57:21",
+   "mtp": 12.6,
    "horses": [
     {
      "um": 1,
@@ -3393,9 +3397,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
