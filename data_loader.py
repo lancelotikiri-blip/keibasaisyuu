@@ -39,14 +39,26 @@ def resolve_path(p):
     raise FileNotFoundError(f"データが見つかりません: {p}  (data/ フォルダに ml_dataset.csv.gz を置いてください)")
 
 
+# 使わない(結果から作られた)列は読み込まない: メモリを半分近く減らす
+DROP_PREFIXES = ("sales_", "votes_", "ninki_", "winvotes_", "lap_")
+
+
+def _slim(df):
+    df = df.drop(columns=[c for c in df.columns if c.startswith(DROP_PREFIXES)])
+    f = df.select_dtypes("float64").columns
+    df[f] = df[f].astype("float32")
+    return df
+
+
 def load_data(path=None):
     path = resolve_path(path or config.DATA_PATH)
     log.info("データ読み込み: %s", path)
-    df = pd.read_csv(path, low_memory=False)
+    df = pd.read_csv(path, low_memory=False, usecols=lambda c: not c.startswith(DROP_PREFIXES))
+    df = _slim(df)
     log.info("  %s 行 × %s 列", f"{len(df):,}", len(df.columns))
     led = Path(config.LEDGER_DIR) / "new_ml_rows.csv"
     if led.exists():                       # 予想→結果確定したレースは次回から既知データとして使う
-        extra = pd.read_csv(led, low_memory=False)
+        extra = _slim(pd.read_csv(led, low_memory=False, usecols=lambda c: not c.startswith(DROP_PREFIXES)))
         extra = extra[~extra["race_id"].isin(df["race_id"])]
         if len(extra):
             df = pd.concat([df, extra], ignore_index=True)

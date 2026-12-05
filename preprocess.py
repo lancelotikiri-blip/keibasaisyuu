@@ -119,9 +119,80 @@ def add_features(d):
         r[name] = cs_ / cn_
     d = d.merge(r[["race_id", "cond_time", "cond_time_g"]], on="race_id", how="left")
     d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
+    d = _speed_index(d, r)
+    d = _extra_features(d)
     import pedigree_feat
     d = pedigree_feat.add(d)                    # 血統(父・母父)の特徴量。血統データが無ければNaN
     d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
+    return d
+
+
+def _race_cum(d, keys, val, prior, k):
+    """keys(列名のリスト)ごとに『前のレースまで』の val の累積平均(ベイズ縮約 k)。同じレースの他馬の結果は使わない"""
+    agg = d.groupby(keys + ["race_id"], sort=False).agg(s=(val, "sum"), c=(val, "count"), _dt=("date", "first"),
+                                                       _vn=("venue", "first"), _rn=("race_no", "first")).reset_index()
+    agg = agg.sort_values(["_dt", "_vn", "_rn"])
+    agg["cs"] = agg.groupby(keys, sort=False)["s"].cumsum() - agg["s"]
+    agg["cc"] = agg.groupby(keys, sort=False)["c"].cumsum() - agg["c"]
+    agg["out"] = (agg["cs"] + prior * k) / (agg["cc"] + k)
+    m = d[keys + ["race_id"]].merge(agg[keys + ["race_id", "out"]], on=keys + ["race_id"], how="left")
+    return m["out"].values
+
+
+def _speed_index(d, r):
+    """走破指数: 同条件の標準タイムとの差を、その日の馬場の速さ(同じ日・同じ競馬場・同じ芝/ダートの先に終わったレースの傾向)で補正し、
+    1600m あたりの秒に直したもの(大きいほど速い)。後のレースの『過去の指数』として使う"""
+    r = r.copy()
+    base = r["cond_time_g"].fillna(r["cond_time"])
+    rr = (r["wt"] - base)
+    r["rr0"] = rr.fillna(0.0)
+    r["rhas"] = rr.notna().astype(float)
+    r = r.sort_values(["date", "venue", "race_no"]).reset_index(drop=True)
+    g = r.groupby(["date", "venue", "surf"], sort=False)
+    cs = g["rr0"].cumsum() - r["rr0"]
+    cn = (g["rhas"].cumsum() - r["rhas"]).replace(0, np.nan)
+    r["day_variant"] = (cs / cn).clip(-3, 3)
+    r["base_time"] = base
+    d = d.merge(r[["race_id", "day_variant", "base_time"]], on="race_id", how="left")
+    sf = -(d["time_sec"] - d["base_time"] - d["day_variant"].fillna(0.0)) * 1600.0 / d["distance"]
+    d["_sf"] = sf.clip(-6, 3)
+    d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
+    h = d.groupby("horse_key", sort=False)
+    d["h_sf_last"] = h["_sf"].shift(1)
+    d["h_sf3"] = _prev_mean(h, "_sf")
+    d["h_sf_best5"] = np.nanmax(np.vstack([h["_sf"].shift(k).values for k in (1, 2, 3, 4, 5)]), axis=0) if len(d) else np.nan
+    d["_sf0"] = d["_sf"].fillna(0.0)
+    d["_sfh"] = d["_sf"].notna().astype(float)
+    cnt = (d.groupby("horse_key", sort=False)["_sfh"].cumsum() - d["_sfh"]).replace(0, np.nan)
+    d["h_sf_all"] = (d.groupby("horse_key", sort=False)["_sf0"].cumsum() - d["_sf0"]) / cnt
+    # レース内での相対(そのレースの出走馬の中でどれだけ速い実績か)
+    gr = d.groupby("race_id")
+    d["h_sf3_rel"] = d["h_sf3"] - gr["h_sf3"].transform("mean")
+    d["h_sf3_rank"] = gr["h_sf3"].rank(ascending=False, method="min")
+    return d
+
+
+def _extra_features(d):
+    """クラス変化・枠順のコース別の偏り・騎手×調教師・脚質(前に行く馬の多さ=展開)"""
+    n = d["field_size"].astype(float)
+    h = d.groupby("horse_key", sort=False)
+    d["h_class_last"] = h["class_rank"].shift(1)
+    d["class_change"] = d["class_rank"] - d["h_class_last"]
+    d["h_prize_last"] = h["prize_1"].shift(1)
+    # 馬体重の長期的な変化
+    d["bw_vs_avg"] = d["body_weight"] - h["body_weight"].transform(lambda s: s.shift(1).expanding().mean())
+    # 枠順のコース別の偏り: (3着内 − 期待値3/頭数) の累積平均。同じ競馬場・芝ダ・距離・枠
+    d["_t3x"] = d["is_top3_"] - np.minimum(3.0 / n, 1.0)
+    d["bias_wk"] = _race_cum(d, ["venue", "surface", "distance", "wk"], "_t3x", 0.0, 60.0)
+    d["jt_top3"] = _race_cum(d, ["jockey", "trainer"], "_t3x", 0.0, 20.0)
+    # 脚質と展開
+    d["h_pos1_3"] = _prev_mean(h, "pos_pct_c1")
+    d["h_pos4_3"] = _prev_mean(h, "pos_pct_c4")
+    d["h_gain3"] = _prev_mean(h, "pos_gain")
+    gr = d.groupby("race_id")
+    d["n_front"] = (d["h_pos1_3"] < 0.25).groupby(d["race_id"]).transform("sum")
+    d["pos1_rank"] = gr["h_pos1_3"].rank(method="min")
+    d["pos1_rel"] = d["h_pos1_3"] - gr["h_pos1_3"].transform("mean")
     return d
 
 
@@ -141,6 +212,7 @@ class Encoder:
 
     def fit(self, train):
         self.nums, self.cats = feature_names()
+        self.empty = [c for c in self.nums if c in train and train[c].isna().all()]   # 学習データに値が1つも無い列(血統CSV未作成など)
         self.maps, self.freq = {}, {}
         for c in self.cats:
             if c in config.HIGH_CARD:
@@ -151,6 +223,8 @@ class Encoder:
 
     def transform(self, df, mode="num"):
         X = df[self.nums].astype("float64").copy()
+        for c in getattr(self, "empty", []):
+            X[c] = 0.0
         if mode == "num":
             for c in self.cats:
                 if c in self.freq:

@@ -268,9 +268,19 @@ def cmd_pedigree(a):
     build_site.build()
 
 
+def cmd_walkforward(a):
+    """ウォークフォワード検証で、期待値の基準・オッズの上限・市場とのブレンドを選び直す(時間がかかる)"""
+    import walkforward
+    walkforward.main([])
+    build_site.build()
+
+
 def cmd_retrain(a):
-    import train_model
-    train_model.main(["--trials", str(a.trials)] if a.trials else [])
+    import winmodel
+    winmodel.main([])                                   # 勝率・3着内率を直接予測する市場補正型モデル(予想はこれを使う)
+    if config.TRAIN_TIME_MODELS or not winmodel.exists():
+        import train_model                              # 従来のタイム回帰(3モデル+Optuna+アンサンブル)。既定では学習しない
+        train_model.main(["--trials", str(a.trials)] if a.trials else [])
     build_site.build()
 
 
@@ -291,12 +301,13 @@ def main(argv=None):
     pg = sub.add_parser("pedigree")
     pg.add_argument("--minutes", type=float, default=150)
     pg.add_argument("--since", default="2025-01-01")
+    sub.add_parser("walkforward")
     w = sub.add_parser("watch")
     w.add_argument("--until", default="16:50", help="監視を終える時刻(日本時間 HH:MM)")
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":
