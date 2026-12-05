@@ -108,7 +108,7 @@ def _kelly(c):
 
 def plan_race(cands, prof, ab, min_ev, axis=None, min_fit=None):
     """そのレースの買い目を決める。
-    返り値 dict: mode('flow' 展開と能力指数で選んだ / 'ev' 展開に向く候補がなく期待値を優先 / 'none' 買える候補なし), honmei, pts(買い目のリスト。先頭が本命), note
+    返り値 dict: mode('flow' 展開と能力指数で選んだ / 'none' 買える候補なし(見送り)), honmei, pts(買い目のリスト。先頭が本命), note
     axis: 軸の馬を指定(直前の提案用)。min_fit: 軸に必要な展開の適性(1なら『向く』馬だけ)"""
     out = {"mode": "none", "honmei": None, "pts": [], "note": "", "order": [], "partners": []}
     if cands is None or cands.empty:
@@ -174,22 +174,8 @@ def plan_race(cands, prof, ab, min_ev, axis=None, min_fit=None):
     if axis is not None:
         out["note"] = "軸の馬を含み、展開に向く買い目で期待値の基準を満たすものがない"
         return out
-    # 展開に向く候補がない(または期待値の基準に届かない) → 期待値を優先(脚質データがある馬だけ)
-    e = c[c["ev"] >= min_ev].sort_values("f", ascending=False)
-    if e.empty:
-        out["note"] = "期待値の基準に届く買い目がない"
-        return out
-    main = e.iloc[0].to_dict()
-    pts, seen = [main], {main["bet_type"]}
-    for r in e.iloc[1:].to_dict("records"):
-        if len(pts) >= config.MAX_POINTS_PER_RACE:
-            break
-        if r["bet_type"] not in seen:
-            pts.append(r)
-            seen.add(r["bet_type"])
-    main["alts"] = [r for r in e.to_dict("records") if not (r["bet_type"] == main["bet_type"] and r["combo"] == main["combo"])][:8]
-    out.update(mode="ev", honmei=None, pts=pts, main=main,
-               note="展開に向く候補がない(または期待値の基準に届かない)ため、期待値を優先して選んだ(脚質のデータがある馬だけ)")
+    out["note"] = ("展開が読みにくいレースだが、能力指数が高い馬を軸にした買い目で期待値の基準を満たすものがない" if prof.get("difficult")
+                   else ("展開に向く馬がいない、または展開に向く馬を軸にした買い目で期待値の基準を満たすものがない"))
     return out
 
 
@@ -211,9 +197,7 @@ def reliability(plan, cands, prof, ab, n_horses):
     parts["期待値の余裕"] = min(max(float(main["ev"]) - 1.0, 0) / 0.4, 1.0) * 20
     h = plan.get("honmei")
     fits = prof.get("fits", {})
-    if plan["mode"] == "ev":
-        flow = 3.0
-    elif prof.get("difficult"):
+    if prof.get("difficult"):
         flow = 6.0
     elif h is not None and fits.get(h, 0) > 0:
         flow = 20.0 if prof.get("bias") in ("front", "back") else 10.0

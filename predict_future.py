@@ -389,10 +389,7 @@ def bet_reason(row, xi, bank, ctx):
     why = (f"信頼度{ctx['grade']}({ctx['score']:.0f}点。内訳: " + "、".join(f"{k}{v:g}" for k, v in ctx["parts"].items()) + ")。"
            f" {BTJ[row['bet_type']]} {row['combo']}は{what}確率をモデルが{row['prob'] * 100:.1f}%と推定。いまのオッズ{row['odds']:g}倍、締切時は{of:.1f}倍と予想"
            f"(市場の確率{mk:.1f}%)。確率×最終オッズ予想の期待値は{row['ev']:.2f}(基準{config.EV_THRESHOLD}以上)。")
-    if pl["mode"] == "ev":
-        why += " 展開に向く候補がなかったため、期待値を優先して選んだ。"
-    else:
-        why += " " + pl["note"] + "。"
+    why += " " + pl["note"] + "。"
     why += f" この日の{ctx['day_rank']}番目に信頼度が高いレース(1日{config.MAX_RACES_PER_DAY}レースまで)。"
     parts.append("【買う理由】" + why + (" 根拠: " + " / ".join(notes) + "。" if notes else ""))
     n = ctx.get("n_points", 1)
