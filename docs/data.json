@@ -722,8 +722,8 @@
    "race_no": 5.0,
    "race_name": "2歳未勝利",
    "post_time": "12:00",
-   "updated": "11:49:41",
-   "mtp": 10.3,
+   "updated": "11:52:41",
+   "mtp": 7.3,
    "horses": [
     {
      "um": 1,
@@ -824,10 +824,26 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050105",
+   "date": "2026-12-05",
+   "venue": "阪神",
+   "race_no": 5.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:10",
+   "updated": "11:52:47",
+   "mtp": 17.2,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -837,7 +853,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 11:49 JST",
+ "updated": "2026-12-05 11:52 JST",
  "perf": {
   "buy": {
    "kpi": {
