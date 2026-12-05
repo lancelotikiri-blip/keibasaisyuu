@@ -26,8 +26,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:40",
-   "updated": "10:36:40",
-   "mtp": 3.3,
+   "updated": "10:38:41",
+   "mtp": 1.3,
    "horses": [
     {
      "um": 11,
@@ -142,8 +142,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:36:47",
-   "mtp": 13.2,
+   "updated": "10:39:40",
+   "mtp": 10.3,
    "horses": [
     {
      "um": 3,
@@ -208,17 +208,10 @@
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "8-9",
-     "ref": 29.1,
-     "now": 29.1,
-     "drop": 0.0
-    },
-    {
      "bt": "umaren",
-     "combo": "2-7",
-     "ref": 4.3,
-     "now": 4.3,
+     "combo": "2-3",
+     "ref": 34.7,
+     "now": 34.7,
      "drop": 0.0
     },
     {
@@ -241,6 +234,13 @@
      "ref": 78.0,
      "now": 78.0,
      "drop": 0.0
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-9",
+     "ref": 75.5,
+     "now": 75.5,
+     "drop": 0.0
     }
    ],
    "cps": [
@@ -257,7 +257,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-05 10:36 JST",
+ "updated": "2026-12-05 10:39 JST",
  "perf": {
   "buy": {
    "kpi": {
