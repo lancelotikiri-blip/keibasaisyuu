@@ -9,6 +9,7 @@ import numpy as np
 import pandas as pd
 
 import config
+import graded_races
 import ledger
 import odds_track
 
@@ -170,7 +171,7 @@ def collect():
     try:
         dj = json.loads((config.LEDGER_DIR / "diagnosis.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "diagnosis.json").exists() else {}
         lim = (datetime.now(JST) - timedelta(days=14)).strftime("%Y-%m-%d")
-        diag = sorted([{"race_id": k, **v} for k, v in dj.items() if str(v.get("date")) >= lim and str(v.get("grade")) in ("G1", "G2", "G3")], key=lambda v: (str(v["date"]), str(v["venue"]), v.get("race_no") or 0))
+        diag = sorted([{"race_id": k, **{**v, "grade": graded_races.lookup(v.get("race_name", ""))}} for k, v in dj.items() if str(v.get("date")) >= lim and graded_races.lookup(v.get("race_name", ""))], key=lambda v: (str(v["date"]), str(v["venue"]), v.get("race_no") or 0))
     except Exception:
         diag = []
     return {"diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
