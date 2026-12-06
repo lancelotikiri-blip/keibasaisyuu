@@ -2926,8 +2926,8 @@
    "race_no": 9.0,
    "race_name": "南総S",
    "post_time": "14:10",
-   "updated": "14:02:15",
-   "mtp": 7.7,
+   "updated": "14:05:15",
+   "mtp": 4.7,
    "horses": [
     {
      "um": 1,
@@ -3041,13 +3041,112 @@
    "race_no": 9.0,
    "race_name": "栄特別",
    "post_time": "14:20",
-   "updated": "14:02:22",
-   "mtp": 17.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "14:05:22",
+   "mtp": 14.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ギオンバヤシ",
+     "tan_ref": 22.2,
+     "tan_now": 22.2,
+     "tan_drop": 0.0,
+     "share_ref": 3.566,
+     "share_now": 3.566,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "オプレントジュエル",
+     "tan_ref": 11.5,
+     "tan_now": 11.5,
+     "tan_drop": 0.0,
+     "share_ref": 6.884,
+     "share_now": 6.884,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ダイシンラー",
+     "tan_ref": 54.6,
+     "tan_now": 54.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.45,
+     "share_now": 1.45,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "テンダーワーズ",
+     "tan_ref": 28.6,
+     "tan_now": 28.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.768,
+     "share_now": 2.768,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "マジックファイヤー",
+     "tan_ref": 71.6,
+     "tan_now": 71.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.106,
+     "share_now": 1.106,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 34.0,
+     "now": 34.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 4.9,
+     "now": 4.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 16.6,
+     "now": 16.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 33.3,
+     "now": 33.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 69.1,
+     "now": 69.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -3135,7 +3234,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 14:02 JST",
+ "updated": "2026-12-06 14:05 JST",
  "perf": {
   "buy": {
    "kpi": {
