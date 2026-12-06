@@ -6542,8 +6542,8 @@
    "race_no": 11.0,
    "race_name": "ラピスラズリS",
    "post_time": "15:20",
-   "updated": "15:18:35",
-   "mtp": 1.4,
+   "updated": "15:19:35",
+   "mtp": 0.4,
    "horses": [
     {
      "um": 10,
@@ -6677,6 +6677,24 @@
    ],
    "proposal": null,
    "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  }
+ },
+ "202607040211": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040211",
+   "date": "2026-12-06",
+   "venue": "中京",
+   "race_no": 11.0,
+   "race_name": "チャンピオンズC",
+   "post_time": "15:40",
+   "updated": "15:21:35",
+   "mtp": 18.4,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  }
 }
