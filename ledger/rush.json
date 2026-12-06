@@ -6938,8 +6938,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:15",
-   "updated": "16:00:35",
-   "mtp": 14.4,
+   "updated": "16:03:35",
+   "mtp": 11.4,
    "horses": [
     {
      "um": 1,
@@ -6966,13 +6966,13 @@
      "score": 0.0
     },
     {
-     "um": 4,
-     "name": "アルマグラース",
-     "tan_ref": 90.4,
-     "tan_now": 90.4,
+     "um": 3,
+     "name": "モンスターラッシュ",
+     "tan_ref": 4.6,
+     "tan_now": 4.6,
      "tan_drop": 0.0,
-     "share_ref": 0.88,
-     "share_now": 0.88,
+     "share_ref": 17.297,
+     "share_now": 17.297,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
