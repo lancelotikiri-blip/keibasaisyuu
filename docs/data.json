@@ -3042,113 +3042,129 @@
    "race_no": 9.0,
    "race_name": "栄特別",
    "post_time": "14:20",
-   "updated": "14:14:15",
-   "mtp": 5.7,
+   "updated": "14:17:15",
+   "mtp": 2.7,
    "horses": [
     {
-     "um": 1,
-     "name": "ギオンバヤシ",
-     "tan_ref": 22.2,
-     "tan_now": 22.2,
-     "tan_drop": 0.0,
-     "share_ref": 3.566,
-     "share_now": 3.566,
-     "fuku_drop": 0.0,
+     "um": 18,
+     "name": "ボンドマティーニ",
+     "tan_ref": 8.1,
+     "tan_now": 6.0,
+     "tan_drop": 0.259,
+     "share_ref": 9.774,
+     "share_now": 13.216,
+     "fuku_drop": 0.394,
+     "combo_drop": 0.003,
+     "score": 0.379
+    },
+    {
+     "um": 15,
+     "name": "レッドレグルス",
+     "tan_ref": 8.5,
+     "tan_now": 5.8,
+     "tan_drop": 0.318,
+     "share_ref": 9.314,
+     "share_now": 13.672,
+     "fuku_drop": -0.05,
+     "combo_drop": 0.038,
+     "score": 0.336
+    },
+    {
+     "um": 8,
+     "name": "エイシンイグニース",
+     "tan_ref": 4.9,
+     "tan_now": 3.7,
+     "tan_drop": 0.245,
+     "share_ref": 16.157,
+     "share_now": 21.432,
+     "fuku_drop": 0.1,
+     "combo_drop": -0.007,
+     "score": 0.275
+    },
+    {
+     "um": 13,
+     "name": "ケナゲ",
+     "tan_ref": 110.1,
+     "tan_now": 82.2,
+     "tan_drop": 0.253,
+     "share_ref": 0.719,
+     "share_now": 0.965,
+     "fuku_drop": -0.17,
      "combo_drop": 0.0,
-     "score": 0.0
+     "score": 0.253
     },
     {
      "um": 2,
      "name": "オプレントジュエル",
      "tan_ref": 11.5,
-     "tan_now": 11.5,
-     "tan_drop": 0.0,
+     "tan_now": 9.6,
+     "tan_drop": 0.165,
      "share_ref": 6.884,
-     "share_now": 6.884,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ダイシンラー",
-     "tan_ref": 54.6,
-     "tan_now": 54.6,
-     "tan_drop": 0.0,
-     "share_ref": 1.45,
-     "share_now": 1.45,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "テンダーワーズ",
-     "tan_ref": 28.6,
-     "tan_now": 28.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.768,
-     "share_now": 2.768,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "マジックファイヤー",
-     "tan_ref": 71.6,
-     "tan_now": 71.6,
-     "tan_drop": 0.0,
-     "share_ref": 1.106,
-     "share_now": 1.106,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 8.26,
+     "fuku_drop": 0.074,
+     "combo_drop": -0.061,
+     "score": 0.187
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 34.0,
-     "now": 34.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "6-8",
      "ref": 4.9,
-     "now": 4.9,
-     "drop": 0.0
+     "now": 2.7,
+     "drop": 0.449
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 16.6,
-     "now": 16.6,
-     "drop": 0.0
+     "combo": "6-18",
+     "ref": 9.7,
+     "now": 6.8,
+     "drop": 0.299
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 33.3,
-     "now": 33.3,
-     "drop": 0.0
+     "combo": "15-18",
+     "ref": 9.6,
+     "now": 7.0,
+     "drop": 0.271
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 69.1,
-     "now": 69.1,
-     "drop": 0.0
+     "combo": "15-16",
+     "ref": 11.8,
+     "now": 8.7,
+     "drop": 0.263
+    },
+    {
+     "bt": "wide",
+     "combo": "8-16",
+     "ref": 10.1,
+     "now": 7.5,
+     "drop": 0.257
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 18番ボンドマティーニに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル26%・市場評価21%→36%、合成30%)。"
+  },
+  {
+   "race_id": "202609050210",
+   "date": "2026-12-06",
+   "venue": "阪神",
+   "race_no": 10.0,
+   "race_name": "元町S",
+   "post_time": "14:35",
+   "updated": "14:17:22",
+   "mtp": 17.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -3236,7 +3252,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 14:14 JST",
+ "updated": "2026-12-06 14:17 JST",
  "perf": {
   "buy": {
    "kpi": {
