@@ -3757,8 +3757,8 @@
    "race_no": 12.0,
    "race_name": "鳴海特別",
    "post_time": "16:25",
-   "updated": "16:21:35",
-   "mtp": 3.4,
+   "updated": "16:24:35",
+   "mtp": 0.4,
    "horses": [
     {
      "um": 3,
@@ -3769,8 +3769,8 @@
      "share_ref": 8.153,
      "share_now": 12.425,
      "fuku_drop": 0.357,
-     "combo_drop": 0.11,
-     "score": 0.503
+     "combo_drop": 0.104,
+     "score": 0.5
     },
     {
      "um": 8,
@@ -3781,8 +3781,8 @@
      "share_ref": 14.378,
      "share_now": 18.073,
      "fuku_drop": 0.273,
-     "combo_drop": 0.062,
-     "score": 0.313
+     "combo_drop": 0.059,
+     "score": 0.311
     },
     {
      "um": 12,
@@ -3793,7 +3793,7 @@
      "share_ref": 19.288,
      "share_now": 25.652,
      "fuku_drop": 0.133,
-     "combo_drop": -0.014,
+     "combo_drop": -0.013,
      "score": 0.284
     },
     {
@@ -3817,7 +3817,7 @@
      "share_ref": 2.375,
      "share_now": 1.795,
      "fuku_drop": 0.159,
-     "combo_drop": -0.099,
+     "combo_drop": -0.091,
      "score": 0.048
     }
    ],
@@ -3952,7 +3952,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 16:21 JST",
+ "updated": "2026-12-06 16:24 JST",
  "perf": {
   "buy": {
    "kpi": {
