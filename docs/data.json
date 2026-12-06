@@ -1059,8 +1059,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "11:02:22",
-   "mtp": 7.6,
+   "updated": "11:05:22",
+   "mtp": 4.6,
    "horses": [
     {
      "um": 1,
@@ -1174,13 +1174,112 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:20",
-   "updated": "11:02:15",
-   "mtp": 17.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:05:15",
+   "mtp": 14.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "コトブキヘスペラス",
+     "tan_ref": 12.7,
+     "tan_now": 12.7,
+     "tan_drop": 0.0,
+     "share_ref": 6.212,
+     "share_now": 6.212,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "ゴールデンルーキー",
+     "tan_ref": 19.1,
+     "tan_now": 19.1,
+     "tan_drop": 0.0,
+     "share_ref": 4.131,
+     "share_now": 4.131,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "エマージングロール",
+     "tan_ref": 127.5,
+     "tan_now": 127.5,
+     "tan_drop": 0.0,
+     "share_ref": 0.619,
+     "share_now": 0.619,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "ロードラビリンス",
+     "tan_ref": 24.9,
+     "tan_now": 24.9,
+     "tan_drop": 0.0,
+     "share_ref": 3.168,
+     "share_now": 3.168,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "フラムリンガム",
+     "tan_ref": 32.9,
+     "tan_now": 32.9,
+     "tan_drop": 0.0,
+     "share_ref": 2.398,
+     "share_now": 2.398,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 86.9,
+     "now": 86.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 42.9,
+     "now": 42.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 25.2,
+     "now": 25.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 83.5,
+     "now": 83.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 31.8,
+     "now": 31.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -1268,7 +1367,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 11:02 JST",
+ "updated": "2026-12-06 11:05 JST",
  "perf": {
   "buy": {
    "kpi": {
