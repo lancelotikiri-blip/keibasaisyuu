@@ -280,6 +280,23 @@ def _strip_region(s):
     return re.sub(r"^[\[\(（]?[東西美栗地外][\]\)）]?\s*", "", s)
 
 
+_RESULT_KEYS = ("着順", "枠", "馬番", "馬名", "性齢", "斤量", "騎手", "タイム", "人気", "単勝", "厩舎", "馬体重")
+# 見出しの表記ゆれ → 内部キー(「後3F」「上り」「上がり3F」「コーナー通過順」「通過」など)
+_RESULT_ALIASES = (("後3F", "後3F"), ("上り", "後3F"), ("上がり", "後3F"), ("コーナー", "コーナー"), ("通過", "コーナー"))
+
+
+def _map_result_head(col, i, h):
+    h = unicodedata.normalize("NFKC", h)
+    for key in _RESULT_KEYS:
+        if h.startswith(key) and key not in col:
+            col[key] = i
+            return
+    for pre, key in _RESULT_ALIASES:
+        if h.startswith(pre) and key not in col:
+            col[key] = i
+            return
+
+
 def fetch_result_full(race, date=None):
     """結果ページ → (レース情報, 馬ごとの全情報(着順・タイム含む), 払戻list)。過去レースの取り込み用"""
     rid = race_id_from(race)
@@ -291,17 +308,13 @@ def fetch_result_full(race, date=None):
     heads = [th.get_text(strip=True) for th in tbl.select("thead th")] if tbl else []
     col = {}
     for i, h in enumerate(heads):
-        for key in ("着順", "枠", "馬番", "馬名", "性齢", "斤量", "騎手", "タイム", "人気", "単勝", "厩舎", "馬体重"):
-            if h.startswith(key) and key not in col:
-                col[key] = i
+        _map_result_head(col, i, h)
     horses = []
     if not tbl:
         tbl = next((t for t in soup.select("table") if t.select_one('a[href*="/horse/"]')), None)
         heads = [th.get_text(strip=True) for th in tbl.select("th")][:20] if tbl else []
         for i, h in enumerate(heads):
-            for key in ("着順", "枠", "馬番", "馬名", "性齢", "斤量", "騎手", "タイム", "人気", "単勝", "厩舎", "馬体重"):
-                if h.startswith(key) and key not in col:
-                    col[key] = i
+            _map_result_head(col, i, h)
     for tr in (tbl.select("tr.HorseList") or [t for t in tbl.select("tr") if t.select_one('a[href*="/horse/"]')] if tbl else []):
         tds = tr.find_all("td")
         if len(tds) < len(heads) or "馬番" not in col:
@@ -325,6 +338,8 @@ def fetch_result_full(race, date=None):
         m = re.search(r"(\d{3})\s*\(([+-]?\d+)\)", g("馬体重"))
         if m:
             h["body_weight"], h["bw_change"] = int(m.group(1)), int(m.group(2))
+        h["agari"] = _num(g("後3F"))                       # 馬ごとの上がり3F(秒)。取消・中止などは None
+        h["corners"] = re.sub(r"\s+", "", g("コーナー"))   # コーナー通過順 例 "11-10"
         horses.append(h)
     if not horses:
         log.warning("  結果表の読み取りに失敗 %s 見出し=%s\n%s", rid, heads, _structure_hint(soup))

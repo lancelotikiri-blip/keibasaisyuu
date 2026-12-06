@@ -268,6 +268,12 @@ def cmd_pedigree(a):
     build_site.build()
 
 
+def cmd_agari(a):
+    """過去レースの馬ごとの上がり3F・コーナー通過順をnetkeibaから取得して ledger/horse_agari.csv に貯める。続きは次回"""
+    import agari
+    agari.build_job(a.minutes, a.since)
+
+
 def cmd_walkforward(a):
     """ウォークフォワード検証で、期待値の基準・オッズの上限・市場とのブレンドを選び直す(時間がかかる)"""
     import walkforward
@@ -301,13 +307,16 @@ def main(argv=None):
     pg = sub.add_parser("pedigree")
     pg.add_argument("--minutes", type=float, default=150)
     pg.add_argument("--since", default="2025-01-01")
+    ag = sub.add_parser("agari")
+    ag.add_argument("--minutes", type=float, default=150)
+    ag.add_argument("--since", default="2023-01-01")
     sub.add_parser("walkforward")
     w = sub.add_parser("watch")
     w.add_argument("--until", default="16:50", help="監視を終える時刻(日本時間 HH:MM)")
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":
