@@ -3641,8 +3641,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:15",
-   "updated": "16:12:35",
-   "mtp": 2.4,
+   "updated": "16:14:35",
+   "mtp": 0.4,
    "horses": [
     {
      "um": 11,
@@ -3653,7 +3653,7 @@
      "share_ref": 18.084,
      "share_now": 26.551,
      "fuku_drop": 0.133,
-     "combo_drop": 0.01,
+     "combo_drop": 0.009,
      "score": 0.363
     },
     {
@@ -3701,8 +3701,8 @@
      "share_ref": 7.957,
      "share_now": 9.597,
      "fuku_drop": 0.154,
-     "combo_drop": 0.102,
-     "score": 0.267
+     "combo_drop": 0.098,
+     "score": 0.265
     }
    ],
    "combos": [
@@ -3757,8 +3757,8 @@
    "race_no": 12.0,
    "race_name": "鳴海特別",
    "post_time": "16:25",
-   "updated": "16:12:42",
-   "mtp": 12.3,
+   "updated": "16:15:35",
+   "mtp": 9.4,
    "horses": [
     {
      "um": 1,
@@ -3950,7 +3950,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 16:12 JST",
+ "updated": "2026-12-06 16:15 JST",
  "perf": {
   "buy": {
    "kpi": {
