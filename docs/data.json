@@ -3158,8 +3158,8 @@
    "race_no": 10.0,
    "race_name": "元町S",
    "post_time": "14:35",
-   "updated": "14:23:15",
-   "mtp": 11.7,
+   "updated": "14:24:15",
+   "mtp": 10.7,
    "horses": [
     {
      "um": 1,
@@ -3351,7 +3351,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 14:23 JST",
+ "updated": "2026-12-06 14:25 JST",
  "perf": {
   "buy": {
    "kpi": {
