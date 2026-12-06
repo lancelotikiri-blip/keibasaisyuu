@@ -1291,113 +1291,114 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:23:15",
-   "mtp": 6.7,
+   "updated": "11:26:15",
+   "mtp": 3.7,
    "horses": [
     {
-     "um": 1,
-     "name": "コパノアクション",
-     "tan_ref": 94.7,
-     "tan_now": 94.7,
-     "tan_drop": 0.0,
-     "share_ref": 0.836,
-     "share_now": 0.836,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 17,
+     "name": "フォルトゥナロッサ",
+     "tan_ref": 7.1,
+     "tan_now": 3.9,
+     "tan_drop": 0.451,
+     "share_ref": 11.155,
+     "share_now": 20.365,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.103,
+     "score": 0.562
     },
     {
-     "um": 2,
-     "name": "ベルジャンブ",
-     "tan_ref": 7.2,
-     "tan_now": 7.2,
-     "tan_drop": 0.0,
-     "share_ref": 11.0,
-     "share_now": 11.0,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "メジェグレイス",
-     "tan_ref": 13.2,
-     "tan_now": 13.2,
-     "tan_drop": 0.0,
-     "share_ref": 6.0,
-     "share_now": 6.0,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ポッドトリガー",
-     "tan_ref": 13.0,
-     "tan_now": 13.0,
-     "tan_drop": 0.0,
-     "share_ref": 6.092,
-     "share_now": 6.092,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "レディシャンス",
+     "tan_ref": 29.5,
+     "tan_now": 18.9,
+     "tan_drop": 0.359,
+     "share_ref": 2.685,
+     "share_now": 4.202,
+     "fuku_drop": 0.316,
+     "combo_drop": 0.198,
+     "score": 0.553
     },
     {
      "um": 5,
      "name": "メガエラ",
      "tan_ref": 13.7,
-     "tan_now": 13.7,
-     "tan_drop": 0.0,
+     "tan_now": 11.9,
+     "tan_drop": 0.131,
      "share_ref": 5.781,
-     "share_now": 5.781,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 6.674,
+     "fuku_drop": 0.15,
+     "combo_drop": 0.063,
+     "score": 0.208
+    },
+    {
+     "um": 11,
+     "name": "アルテクィーン",
+     "tan_ref": 21.7,
+     "tan_now": 21.1,
+     "tan_drop": 0.028,
+     "share_ref": 3.65,
+     "share_now": 3.764,
+     "fuku_drop": 0.19,
+     "combo_drop": 0.037,
+     "score": 0.103
+    },
+    {
+     "um": 18,
+     "name": "コルベータ",
+     "tan_ref": 6.4,
+     "tan_now": 6.4,
+     "tan_drop": 0.0,
+     "share_ref": 12.375,
+     "share_now": 12.41,
+     "fuku_drop": 0.259,
+     "combo_drop": 0.013,
+     "score": 0.084
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-13",
-     "ref": 11.3,
-     "now": 11.3,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "9-17",
+     "ref": 60.7,
+     "now": 36.1,
+     "drop": 0.405
     },
     {
      "bt": "wide",
-     "combo": "5-17",
-     "ref": 11.2,
-     "now": 11.2,
-     "drop": 0.0
+     "combo": "9-17",
+     "ref": 20.1,
+     "now": 12.2,
+     "drop": 0.393
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "9-13-17",
+     "ref": 70.0,
+     "now": 47.0,
+     "drop": 0.329
     },
     {
      "bt": "wide",
-     "combo": "5-18",
-     "ref": 19.0,
-     "now": 19.0,
-     "drop": 0.0
+     "combo": "9-13",
+     "ref": 18.8,
+     "now": 12.7,
+     "drop": 0.324
     },
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 33.0,
-     "now": 33.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-17",
-     "ref": 51.5,
-     "now": 51.5,
-     "drop": 0.0
+     "combo": "11-17",
+     "ref": 17.9,
+     "now": 12.3,
+     "drop": 0.313
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 17番フォルトゥナロッサに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル31%・市場評価35%→43%、合成36%)。"
   }
  ],
  "odds_calib": {
@@ -1485,7 +1486,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 11:23 JST",
+ "updated": "2026-12-06 11:26 JST",
  "perf": {
   "buy": {
    "kpi": {
