@@ -2578,8 +2578,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:40",
-   "updated": "13:38:15",
-   "mtp": 1.7,
+   "updated": "13:39:15",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 7,
@@ -2694,8 +2694,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:50",
-   "updated": "13:38:22",
-   "mtp": 11.6,
+   "updated": "13:41:15",
+   "mtp": 8.7,
    "horses": [
     {
      "um": 1,
@@ -2800,6 +2800,118 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050209",
+   "date": "2026-12-06",
+   "venue": "阪神",
+   "race_no": 9.0,
+   "race_name": "豊中特別",
+   "post_time": "14:01",
+   "updated": "13:41:22",
+   "mtp": 19.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ユメハハテシナク",
+     "tan_ref": 9.2,
+     "tan_now": 9.2,
+     "tan_drop": 0.0,
+     "share_ref": 8.585,
+     "share_now": 8.585,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "シャドウマスター",
+     "tan_ref": 6.5,
+     "tan_now": 6.5,
+     "tan_drop": 0.0,
+     "share_ref": 12.151,
+     "share_now": 12.151,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ハイディージェン",
+     "tan_ref": 16.7,
+     "tan_now": 16.7,
+     "tan_drop": 0.0,
+     "share_ref": 4.729,
+     "share_now": 4.729,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "グレーヌドジョワ",
+     "tan_ref": 4.0,
+     "tan_now": 4.0,
+     "tan_drop": 0.0,
+     "share_ref": 19.745,
+     "share_now": 19.745,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ウインリベラシオン",
+     "tan_ref": 10.0,
+     "tan_now": 10.0,
+     "tan_drop": 0.0,
+     "share_ref": 7.898,
+     "share_now": 7.898,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-5",
+     "ref": 16.0,
+     "now": 16.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-3",
+     "ref": 55.2,
+     "now": 55.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 16.8,
+     "now": 16.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 3.6,
+     "now": 3.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 5.2,
+     "now": 5.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -2887,7 +2999,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 13:38 JST",
+ "updated": "2026-12-06 13:41 JST",
  "perf": {
   "buy": {
    "kpi": {
