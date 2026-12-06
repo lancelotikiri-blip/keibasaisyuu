@@ -2578,113 +2578,114 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:40",
-   "updated": "13:35:15",
-   "mtp": 4.7,
+   "updated": "13:38:15",
+   "mtp": 1.7,
    "horses": [
     {
-     "um": 1,
-     "name": "ヤマメキング",
-     "tan_ref": 43.4,
-     "tan_now": 43.4,
-     "tan_drop": 0.0,
-     "share_ref": 1.817,
-     "share_now": 1.817,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "ショウナンタハティ",
+     "tan_ref": 10.3,
+     "tan_now": 5.8,
+     "tan_drop": 0.437,
+     "share_ref": 7.658,
+     "share_now": 13.615,
+     "fuku_drop": 0.333,
+     "combo_drop": 0.064,
+     "score": 0.569
     },
     {
-     "um": 2,
-     "name": "バシレイア",
-     "tan_ref": 17.9,
-     "tan_now": 17.9,
-     "tan_drop": 0.0,
-     "share_ref": 4.406,
-     "share_now": 4.406,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "パープルナイト",
+     "tan_ref": 35.2,
+     "tan_now": 23.8,
+     "tan_drop": 0.324,
+     "share_ref": 2.241,
+     "share_now": 3.318,
+     "fuku_drop": 0.295,
+     "combo_drop": 0.232,
+     "score": 0.528
     },
     {
-     "um": 4,
-     "name": "ホウオウプレミア",
-     "tan_ref": 30.1,
-     "tan_now": 30.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.62,
-     "share_now": 2.62,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "エリカマユーリ",
+     "tan_ref": 2.8,
+     "tan_now": 2.0,
+     "tan_drop": 0.286,
+     "share_ref": 28.17,
+     "share_now": 39.483,
+     "fuku_drop": 0.154,
+     "combo_drop": -0.009,
+     "score": 0.332
+    },
+    {
+     "um": 16,
+     "name": "タイセイピューマ",
+     "tan_ref": 52.5,
+     "tan_now": 56.7,
+     "tan_drop": -0.08,
+     "share_ref": 1.502,
+     "share_now": 1.393,
+     "fuku_drop": 0.198,
+     "combo_drop": 0.139,
+     "score": 0.129
     },
     {
      "um": 5,
      "name": "ルーフオブヘヴン",
      "tan_ref": 17.8,
-     "tan_now": 17.8,
-     "tan_drop": 0.0,
+     "tan_now": 21.0,
+     "tan_drop": -0.18,
      "share_ref": 4.431,
-     "share_now": 4.431,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ルイステソーロ",
-     "tan_ref": 5.2,
-     "tan_now": 5.2,
-     "tan_drop": 0.0,
-     "share_ref": 15.168,
-     "share_now": 15.168,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 3.76,
+     "fuku_drop": 0.22,
+     "combo_drop": 0.027,
+     "score": 0.079
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 65.7,
-     "now": 65.7,
-     "drop": 0.0
+     "combo": "6-15",
+     "ref": 45.0,
+     "now": 23.0,
+     "drop": 0.489
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 41.1,
-     "now": 41.1,
-     "drop": 0.0
+     "combo": "10-15",
+     "ref": 67.8,
+     "now": 40.4,
+     "drop": 0.404
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 20.2,
-     "now": 20.2,
-     "drop": 0.0
+     "combo": "5-15",
+     "ref": 70.4,
+     "now": 45.3,
+     "drop": 0.357
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 28.2,
-     "now": 28.2,
-     "drop": 0.0
+     "combo": "4-15",
+     "ref": 90.4,
+     "now": 60.6,
+     "drop": 0.33
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 18.7,
-     "now": 18.7,
-     "drop": 0.0
+     "combo": "5-7",
+     "ref": 14.9,
+     "now": 10.4,
+     "drop": 0.302
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 7番ショウナンタハティに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル28%・市場評価31%→44%、合成35%)。"
   },
   {
    "race_id": "202607040208",
@@ -2693,8 +2694,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:50",
-   "updated": "13:35:22",
-   "mtp": 14.6,
+   "updated": "13:38:22",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
@@ -2886,7 +2887,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 13:35 JST",
+ "updated": "2026-12-06 13:38 JST",
  "perf": {
   "buy": {
    "kpi": {
