@@ -4651,6 +4651,7 @@
  },
  "202606050205": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -4661,115 +4662,116 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "12:05:15",
-   "mtp": 4.7,
+   "updated": "12:08:15",
+   "mtp": 1.7,
    "horses": [
     {
-     "um": 1,
-     "name": "ショウユーブライト",
-     "tan_ref": 33.2,
-     "tan_now": 33.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.383,
-     "share_now": 2.383,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "ソーンブッシュ",
+     "tan_ref": 11.4,
+     "tan_now": 7.3,
+     "tan_drop": 0.36,
+     "share_ref": 6.939,
+     "share_now": 10.841,
+     "fuku_drop": 0.345,
+     "combo_drop": 0.069,
+     "score": 0.497
     },
     {
-     "um": 2,
-     "name": "キョウエイマクフィ",
-     "tan_ref": 41.5,
-     "tan_now": 41.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.906,
-     "share_now": 1.906,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "グランシュシュ",
-     "tan_ref": 42.0,
-     "tan_now": 42.0,
-     "tan_drop": 0.0,
-     "share_ref": 1.884,
-     "share_now": 1.884,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "サザンファンタスト",
-     "tan_ref": 84.0,
-     "tan_now": 84.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.942,
-     "share_now": 0.942,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "エリーオブロンドン",
+     "tan_ref": 5.7,
+     "tan_now": 4.5,
+     "tan_drop": 0.211,
+     "share_ref": 13.879,
+     "share_now": 17.587,
+     "fuku_drop": 0.211,
+     "combo_drop": 0.184,
+     "score": 0.366
     },
     {
      "um": 6,
      "name": "サンショウ",
      "tan_ref": 4.2,
-     "tan_now": 4.2,
-     "tan_drop": 0.0,
+     "tan_now": 4.5,
+     "tan_drop": -0.071,
      "share_ref": 18.835,
-     "share_now": 18.835,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 17.587,
+     "fuku_drop": 0.222,
+     "combo_drop": 0.019,
+     "score": 0.076
+    },
+    {
+     "um": 5,
+     "name": "サザンファンタスト",
+     "tan_ref": 84.0,
+     "tan_now": 89.4,
+     "tan_drop": -0.064,
+     "share_ref": 0.942,
+     "share_now": 0.885,
+     "fuku_drop": 0.028,
+     "combo_drop": 0.061,
+     "score": 0.039
+    },
+    {
+     "um": 3,
+     "name": "キャリングユー",
+     "tan_ref": 3.1,
+     "tan_now": 3.1,
+     "tan_drop": 0.0,
+     "share_ref": 25.519,
+     "share_now": 25.529,
+     "fuku_drop": 0.067,
+     "combo_drop": -0.078,
+     "score": 0.02
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 44.2,
-     "now": 44.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 11.4,
-     "now": 11.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 6.2,
-     "now": 6.2,
-     "drop": 0.0
+     "combo": "10-11",
+     "ref": 12.0,
+     "now": 5.8,
+     "drop": 0.517
     },
     {
      "bt": "wide",
      "combo": "6-11",
      "ref": 8.1,
-     "now": 8.1,
-     "drop": 0.0
+     "now": 4.4,
+     "drop": 0.457
+    },
+    {
+     "bt": "umaren",
+     "combo": "10-11",
+     "ref": 30.8,
+     "now": 17.8,
+     "drop": 0.422
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-10-11",
+     "ref": 45.7,
+     "now": 26.8,
+     "drop": 0.414
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 6.0,
-     "now": 6.0,
-     "drop": 0.0
+     "combo": "5-11",
+     "ref": 72.1,
+     "now": 43.3,
+     "drop": 0.399
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 10番ソーンブッシュに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル36%・市場評価24%→36%、合成36%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 10番ソーンブッシュに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル36%・市場評価24%→36%、合成36%)。"
  },
  "202607040205": {
   "cps": [
@@ -4782,8 +4784,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:05:22",
-   "mtp": 14.6,
+   "updated": "12:08:22",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
@@ -4856,6 +4858,13 @@
     },
     {
      "bt": "sanrenpuku",
+     "combo": "1-2-7",
+     "ref": 51.3,
+     "now": 51.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
      "combo": "1-2-6",
      "ref": 38.3,
      "now": 38.3,
@@ -4873,13 +4882,6 @@
      "combo": "7-9",
      "ref": 3.8,
      "now": 3.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 25.1,
-     "now": 25.1,
      "drop": 0.0
     }
    ],
