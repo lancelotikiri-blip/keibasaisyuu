@@ -5666,6 +5666,7 @@
  },
  "202609050208": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -5676,65 +5677,187 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:30",
-   "updated": "13:23:22",
-   "mtp": 6.6,
+   "updated": "13:26:22",
+   "mtp": 3.6,
+   "horses": [
+    {
+     "um": 10,
+     "name": "ロードアマルフィ",
+     "tan_ref": 7.9,
+     "tan_now": 7.3,
+     "tan_drop": 0.076,
+     "share_ref": 10.013,
+     "share_now": 10.916,
+     "fuku_drop": 0.182,
+     "combo_drop": 0.108,
+     "score": 0.185
+    },
+    {
+     "um": 4,
+     "name": "シーミハットク",
+     "tan_ref": 5.7,
+     "tan_now": 5.1,
+     "tan_drop": 0.105,
+     "share_ref": 13.877,
+     "share_now": 15.625,
+     "fuku_drop": 0.111,
+     "combo_drop": 0.01,
+     "score": 0.144
+    },
+    {
+     "um": 5,
+     "name": "キープシャイニング",
+     "tan_ref": 12.5,
+     "tan_now": 11.8,
+     "tan_drop": 0.056,
+     "share_ref": 6.328,
+     "share_now": 6.753,
+     "fuku_drop": 0.214,
+     "combo_drop": -0.037,
+     "score": 0.12
+    },
+    {
+     "um": 12,
+     "name": "チュウワカーネギー",
+     "tan_ref": 2.6,
+     "tan_now": 2.4,
+     "tan_drop": 0.077,
+     "share_ref": 30.423,
+     "share_now": 33.203,
+     "fuku_drop": -0.091,
+     "combo_drop": 0.027,
+     "score": 0.091
+    },
+    {
+     "um": 6,
+     "name": "バロンドール",
+     "tan_ref": 18.8,
+     "tan_now": 22.3,
+     "tan_drop": -0.186,
+     "share_ref": 4.208,
+     "share_now": 3.573,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.091,
+     "score": 0.046
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 34.2,
+     "now": 22.2,
+     "drop": 0.351
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-6-12",
+     "ref": 75.7,
+     "now": 51.9,
+     "drop": 0.314
+    },
+    {
+     "bt": "wide",
+     "combo": "10-12",
+     "ref": 5.1,
+     "now": 3.6,
+     "drop": 0.294
+    },
+    {
+     "bt": "umaren",
+     "combo": "10-12",
+     "ref": 13.7,
+     "now": 9.7,
+     "drop": 0.292
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 12.9,
+     "now": 9.7,
+     "drop": 0.248
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 10番ロードアマルフィに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル33%・市場評価30%→38%、合成35%)。"
+  },
+  "note": "4分前の確認: 10番ロードアマルフィに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル33%・市場評価30%→38%、合成35%)。"
+ },
+ "202606050208": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202606050208",
+   "date": "2026-12-06",
+   "venue": "中山",
+   "race_no": 8.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "13:40",
+   "updated": "13:26:15",
+   "mtp": 13.7,
    "horses": [
     {
      "um": 1,
-     "name": "ケンタッキーホーム",
-     "tan_ref": 5.0,
-     "tan_now": 5.0,
+     "name": "ヤマメキング",
+     "tan_ref": 43.4,
+     "tan_now": 43.4,
      "tan_drop": 0.0,
-     "share_ref": 15.82,
-     "share_now": 15.82,
+     "share_ref": 1.817,
+     "share_now": 1.817,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 2,
-     "name": "クリノフィガロ",
-     "tan_ref": 32.9,
-     "tan_now": 32.9,
+     "name": "バシレイア",
+     "tan_ref": 17.9,
+     "tan_now": 17.9,
      "tan_drop": 0.0,
-     "share_ref": 2.404,
-     "share_now": 2.404,
+     "share_ref": 4.406,
+     "share_now": 4.406,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 3,
-     "name": "サイモンコーラル",
-     "tan_ref": 91.3,
-     "tan_now": 91.3,
+     "um": 4,
+     "name": "ホウオウプレミア",
+     "tan_ref": 30.1,
+     "tan_now": 30.1,
      "tan_drop": 0.0,
-     "share_ref": 0.866,
-     "share_now": 0.866,
+     "share_ref": 2.62,
+     "share_now": 2.62,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "キープシャイニング",
-     "tan_ref": 12.5,
-     "tan_now": 12.5,
+     "name": "ルーフオブヘヴン",
+     "tan_ref": 17.8,
+     "tan_now": 17.8,
      "tan_drop": 0.0,
-     "share_ref": 6.328,
-     "share_now": 6.328,
+     "share_ref": 4.431,
+     "share_now": 4.431,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "バロンドール",
-     "tan_ref": 18.8,
-     "tan_now": 18.8,
+     "name": "ルイステソーロ",
+     "tan_ref": 5.2,
+     "tan_now": 5.2,
      "tan_drop": 0.0,
-     "share_ref": 4.208,
-     "share_now": 4.208,
+     "share_ref": 15.168,
+     "share_now": 15.168,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -5744,64 +5867,45 @@
     {
      "bt": "wide",
      "combo": "6-8",
-     "ref": 55.5,
-     "now": 55.5,
+     "ref": 65.7,
+     "now": 65.7,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-9",
-     "ref": 79.2,
-     "now": 79.2,
+     "ref": 41.1,
+     "now": 41.1,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-10",
-     "ref": 34.2,
-     "now": 34.2,
+     "ref": 20.2,
+     "now": 20.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-11",
-     "ref": 43.3,
-     "now": 43.3,
+     "ref": 28.2,
+     "now": 28.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-12",
-     "ref": 9.8,
-     "now": 9.8,
+     "ref": 18.7,
+     "now": 18.7,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202606050208": {
-  "cps": [],
-  "last": {
-   "race_id": "202606050208",
-   "date": "2026-12-06",
-   "venue": "中山",
-   "race_no": 8.0,
-   "race_name": "3歳以上2勝クラス",
-   "post_time": "13:40",
-   "updated": "13:23:15",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
