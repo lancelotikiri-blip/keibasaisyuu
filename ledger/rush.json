@@ -3907,6 +3907,7 @@
  },
  "202606050203": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -3916,8 +3917,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:41:15",
-   "mtp": 8.7,
+   "updated": "10:44:15",
+   "mtp": 5.7,
    "horses": [
     {
      "um": 1,
@@ -4018,12 +4019,13 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202607040203": {
   "cps": [],
@@ -4034,10 +4036,107 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:00",
-   "updated": "10:41:22",
-   "mtp": 18.6,
-   "horses": [],
-   "combos": [],
+   "updated": "10:44:22",
+   "mtp": 15.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ギンケイ",
+     "tan_ref": 18.1,
+     "tan_now": 18.1,
+     "tan_drop": 0.0,
+     "share_ref": 4.375,
+     "share_now": 4.375,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "サクラパステル",
+     "tan_ref": 20.4,
+     "tan_now": 20.4,
+     "tan_drop": 0.0,
+     "share_ref": 3.882,
+     "share_now": 3.882,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "サウンドルーチェ",
+     "tan_ref": 8.7,
+     "tan_now": 8.7,
+     "tan_drop": 0.0,
+     "share_ref": 9.102,
+     "share_now": 9.102,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "メイショウバスク",
+     "tan_ref": 90.6,
+     "tan_now": 90.6,
+     "tan_drop": 0.0,
+     "share_ref": 0.874,
+     "share_now": 0.874,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "グランコネクシオン",
+     "tan_ref": 14.9,
+     "tan_now": 14.9,
+     "tan_drop": 0.0,
+     "share_ref": 5.315,
+     "share_now": 5.315,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 4.9,
+     "now": 4.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 3.6,
+     "now": 3.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 41.9,
+     "now": 41.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 4.8,
+     "now": 4.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 4.7,
+     "now": 4.7,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
