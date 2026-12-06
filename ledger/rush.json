@@ -5914,6 +5914,7 @@
  },
  "202607040208": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -5924,118 +5925,121 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:50",
-   "updated": "13:44:15",
-   "mtp": 5.7,
+   "updated": "13:47:15",
+   "mtp": 2.7,
    "horses": [
     {
-     "um": 1,
-     "name": "パワポケグッド",
-     "tan_ref": 75.0,
-     "tan_now": 75.0,
-     "tan_drop": 0.0,
-     "share_ref": 1.044,
-     "share_now": 1.044,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "ホールオブミラーズ",
+     "tan_ref": 4.5,
+     "tan_now": 3.4,
+     "tan_drop": 0.244,
+     "share_ref": 17.407,
+     "share_now": 22.962,
+     "fuku_drop": 0.154,
+     "combo_drop": -0.047,
+     "score": 0.291
     },
     {
-     "um": 11,
-     "name": "オブシディアン",
-     "tan_ref": 56.5,
-     "tan_now": 56.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.386,
-     "share_now": 1.386,
+     "um": 5,
+     "name": "ココロヅヨサ",
+     "tan_ref": 2.0,
+     "tan_now": 1.7,
+     "tan_drop": 0.15,
+     "share_ref": 39.165,
+     "share_now": 45.924,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.021,
+     "score": 0.15
+    },
+    {
+     "um": 6,
+     "name": "キタノエピックアン",
+     "tan_ref": 12.9,
+     "tan_now": 17.5,
+     "tan_drop": -0.357,
+     "share_ref": 6.072,
+     "share_now": 4.461,
+     "fuku_drop": 0.136,
+     "combo_drop": 0.047,
+     "score": 0.064
     },
     {
      "um": 10,
      "name": "シーリュウシー",
      "tan_ref": 21.4,
-     "tan_now": 21.4,
-     "tan_drop": 0.0,
+     "tan_now": 29.1,
+     "tan_drop": -0.36,
      "share_ref": 3.66,
-     "share_now": 3.66,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 2.683,
+     "fuku_drop": 0.074,
+     "combo_drop": 0.06,
+     "score": 0.052
     },
     {
-     "um": 9,
-     "name": "トーアケルキラ",
-     "tan_ref": 17.5,
-     "tan_now": 17.5,
-     "tan_drop": 0.0,
-     "share_ref": 4.476,
-     "share_now": 4.476,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "キングプロフィット",
-     "tan_ref": 72.9,
-     "tan_now": 72.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.074,
-     "share_now": 1.074,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "オブシディアン",
+     "tan_ref": 56.5,
+     "tan_now": 100.1,
+     "tan_drop": -0.772,
+     "share_ref": 1.386,
+     "share_now": 0.78,
+     "fuku_drop": -0.073,
+     "combo_drop": 0.092,
+     "score": 0.046
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "2-3-5",
-     "ref": 75.4,
-     "now": 75.4,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 12.3,
+     "now": 7.6,
+     "drop": 0.382
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 9.0,
+     "now": 5.9,
+     "drop": 0.344
     },
     {
      "bt": "wide",
      "combo": "9-11",
      "ref": 88.5,
-     "now": 88.5,
-     "drop": 0.0
+     "now": 66.8,
+     "drop": 0.245
     },
     {
      "bt": "wide",
-     "combo": "9-10",
-     "ref": 16.9,
-     "now": 16.9,
-     "drop": 0.0
+     "combo": "7-11",
+     "ref": 32.4,
+     "now": 24.6,
+     "drop": 0.241
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 9.8,
-     "now": 9.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 46.4,
-     "now": 46.4,
-     "drop": 0.0
+     "combo": "6-10",
+     "ref": 18.8,
+     "now": 14.5,
+     "drop": 0.229
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番ホールオブミラーズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル54%・市場評価49%→59%、合成56%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 3番ホールオブミラーズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル54%・市場評価49%→59%、合成56%)。"
  },
  "202609050209": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050209",
    "date": "2026-12-06",
@@ -6043,8 +6047,8 @@
    "race_no": 9.0,
    "race_name": "豊中特別",
    "post_time": "14:01",
-   "updated": "13:44:22",
-   "mtp": 16.6,
+   "updated": "13:47:22",
+   "mtp": 13.6,
    "horses": [
     {
      "um": 1,
@@ -6144,9 +6148,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
