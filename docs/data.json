@@ -394,7 +394,44 @@
  "winm": null,
  "walk": null,
  "tuned": null,
- "rush": [],
+ "rush": [
+  {
+   "race_id": "202606050202",
+   "date": "2026-12-06",
+   "venue": "中山",
+   "race_no": 2.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:20",
+   "updated": "10:17:15",
+   "mtp": 2.7,
+   "horses": [],
+   "combos": [],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040202",
+   "date": "2026-12-06",
+   "venue": "中京",
+   "race_no": 2.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "10:30",
+   "updated": "10:17:22",
+   "mtp": 12.6,
+   "horses": [],
+   "combos": [],
+   "cps": [
+    15
+   ],
+   "proposal": null,
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  }
+ ],
  "odds_calib": {
   "rows": [
    {
@@ -480,7 +517,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 08:11 JST",
+ "updated": "2026-12-06 10:17 JST",
  "perf": {
   "buy": {
    "kpi": {
