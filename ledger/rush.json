@@ -4155,6 +4155,7 @@
  },
  "202609050204": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -4165,115 +4166,116 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "11:05:22",
-   "mtp": 4.6,
+   "updated": "11:08:22",
+   "mtp": 1.6,
    "horses": [
-    {
-     "um": 1,
-     "name": "セブンサークル",
-     "tan_ref": 16.1,
-     "tan_now": 16.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.947,
-     "share_now": 4.947,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 11,
-     "name": "ノーブルキングダム",
-     "tan_ref": 40.5,
-     "tan_now": 40.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.967,
-     "share_now": 1.967,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 10,
      "name": "ホウオウビースト",
      "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
+     "tan_now": 4.2,
+     "tan_drop": 0.311,
      "share_ref": 13.058,
-     "share_now": 13.058,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 18.946,
+     "fuku_drop": 0.278,
+     "combo_drop": 0.051,
+     "score": 0.42
     },
     {
-     "um": 9,
-     "name": "トップランキング",
-     "tan_ref": 7.3,
-     "tan_now": 7.3,
-     "tan_drop": 0.0,
-     "share_ref": 10.911,
-     "share_now": 10.911,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 5,
+     "name": "テールルージュ",
+     "tan_ref": 10.8,
+     "tan_now": 7.9,
+     "tan_drop": 0.269,
+     "share_ref": 7.375,
+     "share_now": 10.072,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.137,
+     "score": 0.329
     },
     {
-     "um": 8,
-     "name": "プラトーローザ",
-     "tan_ref": 17.9,
-     "tan_now": 17.9,
+     "um": 3,
+     "name": "ルーモマカーリ",
+     "tan_ref": 6.5,
+     "tan_now": 5.5,
+     "tan_drop": 0.154,
+     "share_ref": 12.254,
+     "share_now": 14.468,
+     "fuku_drop": -0.462,
+     "combo_drop": -0.037,
+     "score": 0.154
+    },
+    {
+     "um": 7,
+     "name": "サンティエリュール",
+     "tan_ref": 4.8,
+     "tan_now": 4.8,
      "tan_drop": 0.0,
-     "share_ref": 4.45,
-     "share_now": 4.45,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_ref": 16.594,
+     "share_now": 16.578,
+     "fuku_drop": 0.222,
+     "combo_drop": -0.003,
+     "score": 0.067
+    },
+    {
+     "um": 6,
+     "name": "ロードラムセス",
+     "tan_ref": 3.1,
+     "tan_now": 3.6,
+     "tan_drop": -0.161,
+     "share_ref": 25.694,
+     "share_now": 22.103,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.011,
+     "score": 0.038
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "9-10",
-     "ref": 5.9,
-     "now": 5.9,
-     "drop": 0.0
+     "combo": "6-8",
+     "ref": 16.5,
+     "now": 11.1,
+     "drop": 0.327
     },
     {
      "bt": "wide",
-     "combo": "8-10",
-     "ref": 12.7,
-     "now": 12.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-9",
-     "ref": 15.7,
-     "now": 15.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-11",
-     "ref": 31.6,
-     "now": 31.6,
-     "drop": 0.0
+     "combo": "6-7",
+     "ref": 4.9,
+     "now": 3.4,
+     "drop": 0.306
     },
     {
      "bt": "wide",
      "combo": "7-10",
      "ref": 4.1,
-     "now": 4.1,
-     "drop": 0.0
+     "now": 3.0,
+     "drop": 0.268
+    },
+    {
+     "bt": "wide",
+     "combo": "3-10",
+     "ref": 4.7,
+     "now": 3.5,
+     "drop": 0.255
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-9-10",
+     "ref": 23.8,
+     "now": 19.0,
+     "drop": 0.202
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 10番ホウオウビーストに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル40%・市場評価38%→53%、合成45%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 10番ホウオウビーストに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル40%・市場評価38%→53%、合成45%)。"
  },
  "202606050204": {
   "cps": [
@@ -4286,8 +4288,8 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:20",
-   "updated": "11:05:15",
-   "mtp": 14.7,
+   "updated": "11:08:15",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
