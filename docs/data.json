@@ -2694,8 +2694,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:50",
-   "updated": "13:47:15",
-   "mtp": 2.7,
+   "updated": "13:49:15",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 3,
@@ -2810,8 +2810,8 @@
    "race_no": 9.0,
    "race_name": "豊中特別",
    "post_time": "14:01",
-   "updated": "13:47:22",
-   "mtp": 13.6,
+   "updated": "13:50:22",
+   "mtp": 10.6,
    "horses": [
     {
      "um": 1,
@@ -2916,6 +2916,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050209",
+   "date": "2026-12-06",
+   "venue": "中山",
+   "race_no": 9.0,
+   "race_name": "南総S",
+   "post_time": "14:10",
+   "updated": "13:50:15",
+   "mtp": 19.7,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -3003,7 +3018,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 13:47 JST",
+ "updated": "2026-12-06 13:50 JST",
  "perf": {
   "buy": {
    "kpi": {
