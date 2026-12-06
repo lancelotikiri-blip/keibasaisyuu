@@ -3659,6 +3659,7 @@
  },
  "202607040202": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -3669,118 +3670,121 @@
    "race_no": 2.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:30",
-   "updated": "10:23:15",
-   "mtp": 6.7,
+   "updated": "10:26:15",
+   "mtp": 3.7,
    "horses": [
     {
-     "um": 1,
-     "name": "ソリッドベーシス",
-     "tan_ref": 100.3,
-     "tan_now": 100.3,
-     "tan_drop": 0.0,
-     "share_ref": 0.788,
-     "share_now": 0.788,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "ランスオブキング",
+     "tan_ref": 5.6,
+     "tan_now": 3.9,
+     "tan_drop": 0.304,
+     "share_ref": 14.122,
+     "share_now": 20.216,
+     "fuku_drop": 0.118,
+     "combo_drop": -0.019,
+     "score": 0.339
+    },
+    {
+     "um": 12,
+     "name": "ワイルドブッター",
+     "tan_ref": 20.7,
+     "tan_now": 14.8,
+     "tan_drop": 0.285,
+     "share_ref": 3.82,
+     "share_now": 5.327,
+     "fuku_drop": -0.273,
+     "combo_drop": 0.074,
+     "score": 0.322
+    },
+    {
+     "um": 7,
+     "name": "アイアンナックル",
+     "tan_ref": 26.4,
+     "tan_now": 22.6,
+     "tan_drop": 0.144,
+     "share_ref": 2.996,
+     "share_now": 3.489,
+     "fuku_drop": 0.18,
+     "combo_drop": -0.012,
+     "score": 0.198
+    },
+    {
+     "um": 9,
+     "name": "テイクイットオール",
+     "tan_ref": 38.6,
+     "tan_now": 41.2,
+     "tan_drop": -0.067,
+     "share_ref": 2.049,
+     "share_now": 1.914,
+     "fuku_drop": 0.192,
+     "combo_drop": 0.227,
+     "score": 0.171
     },
     {
      "um": 2,
      "name": "メイショウイブキ",
      "tan_ref": 31.3,
-     "tan_now": 31.3,
-     "tan_drop": 0.0,
+     "tan_now": 28.4,
+     "tan_drop": 0.093,
      "share_ref": 2.527,
-     "share_now": 2.527,
+     "share_now": 2.776,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "グレイトソン",
-     "tan_ref": 4.7,
-     "tan_now": 4.7,
-     "tan_drop": 0.0,
-     "share_ref": 16.826,
-     "share_now": 16.826,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "タイセイドゥマーニ",
-     "tan_ref": 38.2,
-     "tan_now": 38.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.07,
-     "share_now": 2.07,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "グランルーチェ",
-     "tan_ref": 86.8,
-     "tan_now": 86.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.911,
-     "share_now": 0.911,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.037,
+     "score": 0.111
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-9",
-     "ref": 96.3,
-     "now": 96.3,
-     "drop": 0.0
+     "combo": "8-12",
+     "ref": 10.2,
+     "now": 6.2,
+     "drop": 0.392
     },
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 25.2,
-     "now": 25.2,
-     "drop": 0.0
+     "combo": "9-12",
+     "ref": 50.0,
+     "now": 32.2,
+     "drop": 0.356
     },
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 24.5,
-     "now": 24.5,
-     "drop": 0.0
+     "combo": "7-12",
+     "ref": 36.7,
+     "now": 25.1,
+     "drop": 0.316
     },
     {
-     "bt": "wide",
-     "combo": "5-12",
-     "ref": 64.8,
-     "now": 64.8,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "8-9",
+     "ref": 87.3,
+     "now": 60.9,
+     "drop": 0.302
     },
     {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 45.3,
-     "now": 45.3,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "8-9-11",
+     "ref": 97.8,
+     "now": 68.4,
+     "drop": 0.301
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 10番ランスオブキングに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル34%・市場評価40%→46%、合成39%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 10番ランスオブキングに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル34%・市場評価40%→46%、合成39%)。"
  },
  "202609050203": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050203",
    "date": "2026-12-06",
@@ -3788,8 +3792,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:40",
-   "updated": "10:23:22",
-   "mtp": 16.6,
+   "updated": "10:26:22",
+   "mtp": 13.6,
    "horses": [
     {
      "um": 1,
@@ -3889,9 +3893,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
