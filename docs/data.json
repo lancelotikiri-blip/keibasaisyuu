@@ -1175,8 +1175,8 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:20",
-   "updated": "11:17:15",
-   "mtp": 2.7,
+   "updated": "11:19:15",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 1,
@@ -1291,8 +1291,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:17:22",
-   "mtp": 12.6,
+   "updated": "11:20:15",
+   "mtp": 9.7,
    "horses": [
     {
      "um": 1,
@@ -1484,7 +1484,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 11:17 JST",
+ "updated": "2026-12-06 11:20 JST",
  "perf": {
   "buy": {
    "kpi": {
