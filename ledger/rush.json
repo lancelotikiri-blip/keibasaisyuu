@@ -6162,6 +6162,7 @@
  },
  "202606050209": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -6172,115 +6173,116 @@
    "race_no": 9.0,
    "race_name": "南総S",
    "post_time": "14:10",
-   "updated": "14:05:15",
-   "mtp": 4.7,
+   "updated": "14:08:15",
+   "mtp": 1.7,
    "horses": [
     {
-     "um": 1,
-     "name": "タツダイヤモンド",
-     "tan_ref": 130.8,
-     "tan_now": 130.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.608,
-     "share_now": 0.608,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "カウンターセブン",
+     "tan_ref": 13.6,
+     "tan_now": 10.3,
+     "tan_drop": 0.243,
+     "share_ref": 5.848,
+     "share_now": 7.708,
+     "fuku_drop": 0.323,
+     "combo_drop": 0.068,
+     "score": 0.374
     },
     {
-     "um": 2,
-     "name": "アメリカンマーチ",
-     "tan_ref": 11.8,
-     "tan_now": 11.8,
-     "tan_drop": 0.0,
-     "share_ref": 6.74,
-     "share_now": 6.74,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "クリエープキー",
-     "tan_ref": 48.5,
-     "tan_now": 48.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.64,
-     "share_now": 1.64,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "サトノワーグナー",
+     "tan_ref": 3.1,
+     "tan_now": 2.3,
+     "tan_drop": 0.258,
+     "share_ref": 25.654,
+     "share_now": 34.52,
+     "fuku_drop": 0.143,
+     "combo_drop": 0.046,
+     "score": 0.324
     },
     {
      "um": 4,
      "name": "モンシュマン",
      "tan_ref": 9.9,
-     "tan_now": 9.9,
-     "tan_drop": 0.0,
+     "tan_now": 16.4,
+     "tan_drop": -0.657,
      "share_ref": 8.033,
-     "share_now": 8.033,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.841,
+     "fuku_drop": 0.294,
+     "combo_drop": -0.052,
+     "score": 0.088
     },
     {
-     "um": 5,
-     "name": "ルーフ",
-     "tan_ref": 25.0,
-     "tan_now": 25.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.181,
-     "share_now": 3.181,
+     "um": 8,
+     "name": "ミニョンマルーン",
+     "tan_ref": 11.4,
+     "tan_now": 11.1,
+     "tan_drop": 0.026,
+     "share_ref": 6.976,
+     "share_now": 7.153,
+     "fuku_drop": 0.097,
+     "combo_drop": -0.09,
+     "score": 0.055
+    },
+    {
+     "um": 7,
+     "name": "カーヌスティ",
+     "tan_ref": 4.2,
+     "tan_now": 4.0,
+     "tan_drop": 0.048,
+     "share_ref": 18.935,
+     "share_now": 19.849,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.051,
+     "score": 0.048
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 36.4,
-     "now": 36.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-14",
-     "ref": 36.5,
-     "now": 36.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 5.0,
-     "now": 5.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 21.0,
-     "now": 21.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "6-9",
      "ref": 5.8,
-     "now": 5.8,
-     "drop": 0.0
+     "now": 4.1,
+     "drop": 0.293
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 42.1,
+     "now": 31.5,
+     "drop": 0.252
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 27.2,
+     "now": 21.0,
+     "drop": 0.228
+    },
+    {
+     "bt": "umaren",
+     "combo": "7-9",
+     "ref": 4.0,
+     "now": 3.1,
+     "drop": 0.225
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 23.3,
+     "now": 18.2,
+     "drop": 0.219
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 6番カウンターセブンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル23%・市場評価21%→30%、合成26%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 6番カウンターセブンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル23%・市場評価21%→30%、合成26%)。"
  },
  "202607040209": {
   "cps": [
@@ -6293,8 +6295,8 @@
    "race_no": 9.0,
    "race_name": "栄特別",
    "post_time": "14:20",
-   "updated": "14:05:22",
-   "mtp": 14.6,
+   "updated": "14:08:22",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
