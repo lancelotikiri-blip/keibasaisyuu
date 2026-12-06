@@ -943,8 +943,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:00",
-   "updated": "10:56:15",
-   "mtp": 3.7,
+   "updated": "10:59:15",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 8,
@@ -1059,8 +1059,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "10:56:22",
-   "mtp": 13.6,
+   "updated": "10:59:22",
+   "mtp": 10.6,
    "horses": [
     {
      "um": 1,
@@ -1252,7 +1252,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 10:56 JST",
+ "updated": "2026-12-06 10:59 JST",
  "perf": {
   "buy": {
    "kpi": {
