@@ -827,8 +827,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:47:15",
-   "mtp": 2.7,
+   "updated": "10:49:15",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 2,
@@ -943,8 +943,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:00",
-   "updated": "10:47:22",
-   "mtp": 12.6,
+   "updated": "10:50:15",
+   "mtp": 9.7,
    "horses": [
     {
      "um": 1,
@@ -1049,6 +1049,118 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050204",
+   "date": "2026-12-06",
+   "venue": "阪神",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:10",
+   "updated": "10:50:22",
+   "mtp": 19.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "セブンサークル",
+     "tan_ref": 16.1,
+     "tan_now": 16.1,
+     "tan_drop": 0.0,
+     "share_ref": 4.947,
+     "share_now": 4.947,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 11,
+     "name": "ノーブルキングダム",
+     "tan_ref": 40.5,
+     "tan_now": 40.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.967,
+     "share_now": 1.967,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "ホウオウビースト",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 13.058,
+     "share_now": 13.058,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "トップランキング",
+     "tan_ref": 7.3,
+     "tan_now": 7.3,
+     "tan_drop": 0.0,
+     "share_ref": 10.911,
+     "share_now": 10.911,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "プラトーローザ",
+     "tan_ref": 17.9,
+     "tan_now": 17.9,
+     "tan_drop": 0.0,
+     "share_ref": 4.45,
+     "share_now": 4.45,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "9-10",
+     "ref": 5.9,
+     "now": 5.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 12.7,
+     "now": 12.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 15.7,
+     "now": 15.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 31.6,
+     "now": 31.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 4.1,
+     "now": 4.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -1136,7 +1248,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 10:47 JST",
+ "updated": "2026-12-06 10:50 JST",
  "perf": {
   "buy": {
    "kpi": {
