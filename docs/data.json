@@ -3525,8 +3525,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:01",
-   "updated": "15:57:42",
-   "mtp": 3.3,
+   "updated": "16:00:42",
+   "mtp": 0.3,
    "horses": [
     {
      "um": 2,
@@ -3537,8 +3537,8 @@
      "share_ref": 18.966,
      "share_now": 30.551,
      "fuku_drop": 0.364,
-     "combo_drop": 0.062,
-     "score": 0.521
+     "combo_drop": 0.06,
+     "score": 0.52
     },
     {
      "um": 11,
@@ -3549,8 +3549,8 @@
      "share_ref": 11.544,
      "share_now": 14.184,
      "fuku_drop": 0.333,
-     "combo_drop": 0.047,
-     "score": 0.312
+     "combo_drop": 0.046,
+     "score": 0.311
     },
     {
      "um": 6,
@@ -3561,7 +3561,7 @@
      "share_ref": 3.793,
      "share_now": 4.271,
      "fuku_drop": 0.244,
-     "combo_drop": -0.098,
+     "combo_drop": -0.094,
      "score": 0.188
     },
     {
@@ -3573,8 +3573,8 @@
      "share_ref": 10.083,
      "share_now": 10.055,
      "fuku_drop": 0.257,
-     "combo_drop": 0.064,
-     "score": 0.109
+     "combo_drop": 0.06,
+     "score": 0.107
     },
     {
      "um": 1,
@@ -3585,8 +3585,8 @@
      "share_ref": 8.658,
      "share_now": 7.494,
      "fuku_drop": 0.188,
-     "combo_drop": 0.1,
-     "score": 0.106
+     "combo_drop": 0.097,
+     "score": 0.105
     }
    ],
    "combos": [
@@ -3641,13 +3641,112 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:15",
-   "updated": "15:57:35",
-   "mtp": 17.4,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "16:00:35",
+   "mtp": 14.4,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ルシャルムール",
+     "tan_ref": 3.8,
+     "tan_now": 3.8,
+     "tan_drop": 0.0,
+     "share_ref": 20.939,
+     "share_now": 20.939,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ホノボノ",
+     "tan_ref": 12.5,
+     "tan_now": 12.5,
+     "tan_drop": 0.0,
+     "share_ref": 6.365,
+     "share_now": 6.365,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "アルマグラース",
+     "tan_ref": 90.4,
+     "tan_now": 90.4,
+     "tan_drop": 0.0,
+     "share_ref": 0.88,
+     "share_now": 0.88,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "サラサチャチャチャ",
+     "tan_ref": 10.2,
+     "tan_now": 10.2,
+     "tan_drop": 0.0,
+     "share_ref": 7.801,
+     "share_now": 7.801,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "メトロポリターナ",
+     "tan_ref": 72.8,
+     "tan_now": 72.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.093,
+     "share_now": 1.093,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 75.2,
+     "now": 75.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 33.3,
+     "now": 33.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 20.3,
+     "now": 20.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 28.8,
+     "now": 28.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 6.8,
+     "now": 6.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -3735,7 +3834,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 15:57 JST",
+ "updated": "2026-12-06 16:00 JST",
  "perf": {
   "buy": {
    "kpi": {
