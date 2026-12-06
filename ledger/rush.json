@@ -4534,10 +4534,107 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:01",
-   "updated": "11:41:15",
-   "mtp": 19.7,
-   "horses": [],
-   "combos": [],
+   "updated": "11:44:15",
+   "mtp": 16.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "レイナキティ",
+     "tan_ref": 13.2,
+     "tan_now": 13.2,
+     "tan_drop": 0.0,
+     "share_ref": 6.02,
+     "share_now": 6.02,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ベラジオフェリス",
+     "tan_ref": 7.3,
+     "tan_now": 7.3,
+     "tan_drop": 0.0,
+     "share_ref": 10.886,
+     "share_now": 10.886,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ニホンピロオーラム",
+     "tan_ref": 3.8,
+     "tan_now": 3.8,
+     "tan_drop": 0.0,
+     "share_ref": 20.913,
+     "share_now": 20.913,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ラフミエル",
+     "tan_ref": 17.6,
+     "tan_now": 17.6,
+     "tan_drop": 0.0,
+     "share_ref": 4.515,
+     "share_now": 4.515,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "セレニティマリン",
+     "tan_ref": 3.4,
+     "tan_now": 3.4,
+     "tan_drop": 0.0,
+     "share_ref": 23.373,
+     "share_now": 23.373,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 43.9,
+     "now": 43.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 40.9,
+     "now": 40.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 30.7,
+     "now": 30.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 14.7,
+     "now": 14.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 17.0,
+     "now": 17.0,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
