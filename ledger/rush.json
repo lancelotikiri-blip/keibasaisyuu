@@ -4899,6 +4899,7 @@
  },
  "202609050206": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -4908,8 +4909,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:30",
-   "updated": "12:20:22",
-   "mtp": 9.6,
+   "updated": "12:23:22",
+   "mtp": 6.6,
    "horses": [
     {
      "um": 1,
@@ -5010,12 +5011,13 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202606050206": {
   "cps": [],
@@ -5026,107 +5028,10 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:20:15",
-   "mtp": 19.7,
-   "horses": [
-    {
-     "um": 1,
-     "name": "キングボーイ",
-     "tan_ref": 12.9,
-     "tan_now": 12.9,
-     "tan_drop": 0.0,
-     "share_ref": 6.144,
-     "share_now": 6.144,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 10,
-     "name": "イチザハッピー",
-     "tan_ref": 23.7,
-     "tan_now": 23.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.344,
-     "share_now": 3.344,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 9,
-     "name": "コテパン",
-     "tan_ref": 16.8,
-     "tan_now": 16.8,
-     "tan_drop": 0.0,
-     "share_ref": 4.718,
-     "share_now": 4.718,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "マザーバタフライ",
-     "tan_ref": 1.4,
-     "tan_now": 1.4,
-     "tan_drop": 0.0,
-     "share_ref": 56.612,
-     "share_now": 56.612,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "メビウスノワ",
-     "tan_ref": 62.3,
-     "tan_now": 62.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.272,
-     "share_now": 1.272,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    }
-   ],
-   "combos": [
-    {
-     "bt": "wide",
-     "combo": "8-10",
-     "ref": 4.9,
-     "now": 4.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-9",
-     "ref": 6.3,
-     "now": 6.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 73.0,
-     "now": 73.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 51.8,
-     "now": 51.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 14.9,
-     "now": 14.9,
-     "drop": 0.0
-    }
-   ],
+   "updated": "12:23:15",
+   "mtp": 16.7,
+   "horses": [],
+   "combos": [],
    "cps": [],
    "proposal": null,
    "note": ""
