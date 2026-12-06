@@ -4537,105 +4537,105 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:01",
-   "updated": "11:53:22",
-   "mtp": 7.6,
+   "updated": "11:56:22",
+   "mtp": 4.6,
    "horses": [
     {
-     "um": 1,
-     "name": "レイナキティ",
-     "tan_ref": 13.2,
-     "tan_now": 13.2,
-     "tan_drop": 0.0,
-     "share_ref": 6.02,
-     "share_now": 6.02,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ベラジオフェリス",
-     "tan_ref": 7.3,
-     "tan_now": 7.3,
-     "tan_drop": 0.0,
-     "share_ref": 10.886,
-     "share_now": 10.886,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ニホンピロオーラム",
-     "tan_ref": 3.8,
-     "tan_now": 3.8,
-     "tan_drop": 0.0,
-     "share_ref": 20.913,
-     "share_now": 20.913,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ラフミエル",
-     "tan_ref": 17.6,
-     "tan_now": 17.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.515,
-     "share_now": 4.515,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "シャンスノワール",
+     "tan_ref": 8.5,
+     "tan_now": 5.9,
+     "tan_drop": 0.306,
+     "share_ref": 9.349,
+     "share_now": 13.311,
+     "fuku_drop": 0.348,
+     "combo_drop": 0.061,
+     "score": 0.44
     },
     {
      "um": 5,
      "name": "セレニティマリン",
      "tan_ref": 3.4,
-     "tan_now": 3.4,
-     "tan_drop": 0.0,
+     "tan_now": 2.4,
+     "tan_drop": 0.294,
      "share_ref": 23.373,
-     "share_now": 23.373,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 32.722,
+     "fuku_drop": 0.368,
+     "combo_drop": 0.057,
+     "score": 0.433
+    },
+    {
+     "um": 2,
+     "name": "ベラジオフェリス",
+     "tan_ref": 7.3,
+     "tan_now": 6.5,
+     "tan_drop": 0.11,
+     "share_ref": 10.886,
+     "share_now": 12.082,
+     "fuku_drop": 0.1,
+     "combo_drop": -0.067,
+     "score": 0.14
+    },
+    {
+     "um": 7,
+     "name": "ノーブルウインズ",
+     "tan_ref": 31.5,
+     "tan_now": 35.4,
+     "tan_drop": -0.124,
+     "share_ref": 2.523,
+     "share_now": 2.218,
+     "fuku_drop": 0.364,
+     "combo_drop": 0.006,
+     "score": 0.112
+    },
+    {
+     "um": 3,
+     "name": "ニホンピロオーラム",
+     "tan_ref": 3.8,
+     "tan_now": 4.0,
+     "tan_drop": -0.053,
+     "share_ref": 20.913,
+     "share_now": 19.633,
+     "fuku_drop": 0.278,
+     "combo_drop": 0.011,
+     "score": 0.089
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 43.9,
-     "now": 43.9,
-     "drop": 0.0
+     "combo": "5-7",
+     "ref": 20.2,
+     "now": 11.8,
+     "drop": 0.416
+    },
+    {
+     "bt": "umaren",
+     "combo": "5-11",
+     "ref": 13.8,
+     "now": 8.3,
+     "drop": 0.399
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 40.9,
-     "now": 40.9,
-     "drop": 0.0
+     "combo": "5-11",
+     "ref": 4.8,
+     "now": 3.1,
+     "drop": 0.354
     },
     {
-     "bt": "wide",
-     "combo": "7-11",
-     "ref": 30.7,
-     "now": 30.7,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "1-5-11",
+     "ref": 73.6,
+     "now": 47.9,
+     "drop": 0.349
     },
     {
-     "bt": "wide",
-     "combo": "8-9",
-     "ref": 14.7,
-     "now": 14.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-10",
-     "ref": 17.0,
-     "now": 17.0,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "5-7",
+     "ref": 75.1,
+     "now": 51.2,
+     "drop": 0.318
     }
    ],
    "cps": [
@@ -4648,7 +4648,9 @@
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202606050205": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050205",
    "date": "2026-12-06",
@@ -4656,13 +4658,113 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:53:15",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:56:15",
+   "mtp": 13.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ショウユーブライト",
+     "tan_ref": 33.2,
+     "tan_now": 33.2,
+     "tan_drop": 0.0,
+     "share_ref": 2.383,
+     "share_now": 2.383,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "キョウエイマクフィ",
+     "tan_ref": 41.5,
+     "tan_now": 41.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.906,
+     "share_now": 1.906,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "グランシュシュ",
+     "tan_ref": 42.0,
+     "tan_now": 42.0,
+     "tan_drop": 0.0,
+     "share_ref": 1.884,
+     "share_now": 1.884,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "サザンファンタスト",
+     "tan_ref": 84.0,
+     "tan_now": 84.0,
+     "tan_drop": 0.0,
+     "share_ref": 0.942,
+     "share_now": 0.942,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "サンショウ",
+     "tan_ref": 4.2,
+     "tan_now": 4.2,
+     "tan_drop": 0.0,
+     "share_ref": 18.835,
+     "share_now": 18.835,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 44.2,
+     "now": 44.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 11.4,
+     "now": 11.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 6.2,
+     "now": 6.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 8.1,
+     "now": 8.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 6.0,
+     "now": 6.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
