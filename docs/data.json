@@ -1407,8 +1407,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:01",
-   "updated": "11:59:22",
-   "mtp": 1.6,
+   "updated": "12:00:29",
+   "mtp": 0.5,
    "horses": [
     {
      "um": 11,
@@ -1419,7 +1419,7 @@
      "share_ref": 9.349,
      "share_now": 13.311,
      "fuku_drop": 0.348,
-     "combo_drop": 0.061,
+     "combo_drop": 0.059,
      "score": 0.44
     },
     {
@@ -1431,7 +1431,7 @@
      "share_ref": 23.373,
      "share_now": 32.722,
      "fuku_drop": 0.368,
-     "combo_drop": 0.057,
+     "combo_drop": 0.056,
      "score": 0.433
     },
     {
@@ -1523,8 +1523,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:59:15",
-   "mtp": 10.7,
+   "updated": "12:02:15",
+   "mtp": 7.7,
    "horses": [
     {
      "um": 1,
@@ -1625,10 +1625,26 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040205",
+   "date": "2026-12-06",
+   "venue": "中京",
+   "race_no": 5.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:20",
+   "updated": "12:02:22",
+   "mtp": 17.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -1716,7 +1732,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 11:59 JST",
+ "updated": "2026-12-06 12:02 JST",
  "perf": {
   "buy": {
    "kpi": {
