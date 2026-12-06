@@ -711,8 +711,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:40",
-   "updated": "10:29:22",
-   "mtp": 10.6,
+   "updated": "10:32:22",
+   "mtp": 7.6,
    "horses": [
     {
      "um": 1,
@@ -813,10 +813,26 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050203",
+   "date": "2026-12-06",
+   "venue": "中山",
+   "race_no": 3.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:50",
+   "updated": "10:32:15",
+   "mtp": 17.7,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -904,7 +920,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 10:29 JST",
+ "updated": "2026-12-06 10:32 JST",
  "perf": {
   "buy": {
    "kpi": {
