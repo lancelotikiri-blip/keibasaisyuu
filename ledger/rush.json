@@ -5395,6 +5395,7 @@
  },
  "202606050207": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -5405,115 +5406,139 @@
    "race_no": 7.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:10",
-   "updated": "13:05:15",
-   "mtp": 4.7,
+   "updated": "13:08:15",
+   "mtp": 1.7,
    "horses": [
-    {
-     "um": 1,
-     "name": "アスクデッドヒート",
-     "tan_ref": 3.3,
-     "tan_now": 3.3,
-     "tan_drop": 0.0,
-     "share_ref": 24.03,
-     "share_now": 24.03,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "ビップチェイス",
-     "tan_ref": 7.1,
-     "tan_now": 7.1,
-     "tan_drop": 0.0,
-     "share_ref": 11.169,
-     "share_now": 11.169,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "リッチブラック",
-     "tan_ref": 26.7,
-     "tan_now": 26.7,
-     "tan_drop": 0.0,
-     "share_ref": 2.97,
-     "share_now": 2.97,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 6,
      "name": "ダノンハドソン",
      "tan_ref": 4.6,
-     "tan_now": 4.6,
-     "tan_drop": 0.0,
+     "tan_now": 3.8,
+     "tan_drop": 0.174,
      "share_ref": 17.239,
-     "share_now": 17.239,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 20.826,
+     "fuku_drop": 0.133,
+     "combo_drop": 0.065,
+     "score": 0.246
     },
     {
      "um": 5,
      "name": "キングズトゥルー",
      "tan_ref": 3.7,
-     "tan_now": 3.7,
-     "tan_drop": 0.0,
+     "tan_now": 2.8,
+     "tan_drop": 0.243,
      "share_ref": 21.432,
-     "share_now": 21.432,
+     "share_now": 28.264,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.099,
+     "score": 0.243
+    },
+    {
+     "um": 2,
+     "name": "ラーシャローム",
+     "tan_ref": 5.0,
+     "tan_now": 4.6,
+     "tan_drop": 0.08,
+     "share_ref": 15.86,
+     "share_now": 17.204,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.003,
+     "score": 0.08
+    },
+    {
+     "um": 8,
+     "name": "ビップチェイス",
+     "tan_ref": 7.1,
+     "tan_now": 16.7,
+     "tan_drop": -1.352,
+     "share_ref": 11.169,
+     "share_now": 4.739,
+     "fuku_drop": 0.111,
+     "combo_drop": -0.014,
+     "score": 0.033
+    },
+    {
+     "um": 1,
+     "name": "アスクデッドヒート",
+     "tan_ref": 3.3,
+     "tan_now": 3.7,
+     "tan_drop": -0.121,
+     "share_ref": 24.03,
+     "share_now": 21.389,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.081,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-3-6",
-     "ref": 26.1,
-     "now": 26.1,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 14.0,
+     "now": 8.7,
+     "drop": 0.379
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-3-5",
-     "ref": 13.7,
-     "now": 13.7,
-     "drop": 0.0
+     "combo": "1-6-8",
+     "ref": 45.5,
+     "now": 34.0,
+     "drop": 0.253
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-2-8",
-     "ref": 43.3,
-     "now": 43.3,
-     "drop": 0.0
+     "combo": "2-6-8",
+     "ref": 57.6,
+     "now": 43.9,
+     "drop": 0.238
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-7",
-     "ref": 75.5,
-     "now": 75.5,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "6-8",
+     "ref": 49.0,
+     "now": 37.7,
+     "drop": 0.231
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-6",
-     "ref": 9.7,
-     "now": 9.7,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "2-8",
+     "ref": 11.6,
+     "now": 9.2,
+     "drop": 0.207
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
-   "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "proposal": {
+    "type": "ワイド",
+    "combo": "6-7",
+    "stake": 1800,
+    "points": 2,
+    "odds": 26.1,
+    "ofin": 26.13,
+    "ev": 1.83,
+    "driver": "6番ダノンハドソン",
+    "at": "13:06",
+    "mtp": 4
+   },
+   "note": "4分前: 6番ダノンハドソンの人気上昇を受けて買い目を更新。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前: 6番ダノンハドソンの人気上昇を受けて買い目を更新。",
+  "proposal": {
+   "type": "ワイド",
+   "combo": "6-7",
+   "stake": 1800,
+   "points": 2,
+   "odds": 26.1,
+   "ofin": 26.13,
+   "ev": 1.83,
+   "driver": "6番ダノンハドソン",
+   "at": "13:06",
+   "mtp": 4
+  }
  },
  "202607040207": {
   "cps": [
@@ -5526,8 +5551,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:20",
-   "updated": "13:05:22",
-   "mtp": 14.6,
+   "updated": "13:08:22",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
