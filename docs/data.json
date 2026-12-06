@@ -943,113 +943,114 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:00",
-   "updated": "10:53:15",
-   "mtp": 6.7,
+   "updated": "10:56:15",
+   "mtp": 3.7,
    "horses": [
     {
-     "um": 1,
-     "name": "ギンケイ",
-     "tan_ref": 18.1,
-     "tan_now": 18.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.375,
-     "share_now": 4.375,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "ナムラヒナギク",
+     "tan_ref": 5.5,
+     "tan_now": 3.4,
+     "tan_drop": 0.382,
+     "share_ref": 14.398,
+     "share_now": 23.434,
+     "fuku_drop": 0.294,
+     "combo_drop": 0.041,
+     "score": 0.49
     },
     {
-     "um": 2,
-     "name": "サクラパステル",
-     "tan_ref": 20.4,
-     "tan_now": 20.4,
-     "tan_drop": 0.0,
-     "share_ref": 3.882,
-     "share_now": 3.882,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "サウンドルーチェ",
-     "tan_ref": 8.7,
-     "tan_now": 8.7,
-     "tan_drop": 0.0,
-     "share_ref": 9.102,
-     "share_now": 9.102,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "メイショウバスク",
-     "tan_ref": 90.6,
-     "tan_now": 90.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.874,
-     "share_now": 0.874,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "ミティリーニ",
+     "tan_ref": 8.6,
+     "tan_now": 7.6,
+     "tan_drop": 0.116,
+     "share_ref": 9.208,
+     "share_now": 10.484,
+     "fuku_drop": 0.048,
+     "combo_drop": 0.025,
+     "score": 0.143
     },
     {
      "um": 5,
      "name": "グランコネクシオン",
      "tan_ref": 14.9,
-     "tan_now": 14.9,
-     "tan_drop": 0.0,
+     "tan_now": 18.9,
+     "tan_drop": -0.268,
      "share_ref": 5.315,
-     "share_now": 5.315,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.216,
+     "fuku_drop": 0.125,
+     "combo_drop": 0.028,
+     "score": 0.051
+    },
+    {
+     "um": 6,
+     "name": "デルマホダカ",
+     "tan_ref": 9.3,
+     "tan_now": 12.5,
+     "tan_drop": -0.344,
+     "share_ref": 8.515,
+     "share_now": 6.374,
+     "fuku_drop": 0.054,
+     "combo_drop": -0.021,
+     "score": 0.016
+    },
+    {
+     "um": 9,
+     "name": "アルビオン",
+     "tan_ref": 53.5,
+     "tan_now": 95.0,
+     "tan_drop": -0.776,
+     "share_ref": 1.48,
+     "share_now": 0.839,
+     "fuku_drop": -0.431,
+     "combo_drop": 0.025,
+     "score": 0.012
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "8-11",
-     "ref": 4.9,
-     "now": 4.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-10",
-     "ref": 3.6,
-     "now": 3.6,
-     "drop": 0.0
+     "combo": "5-8",
+     "ref": 11.3,
+     "now": 8.2,
+     "drop": 0.274
     },
     {
      "bt": "wide",
      "combo": "8-9",
      "ref": 41.9,
-     "now": 41.9,
-     "drop": 0.0
+     "now": 31.4,
+     "drop": 0.251
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-8-10",
+     "ref": 51.2,
+     "now": 39.2,
+     "drop": 0.234
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 4.8,
-     "now": 4.8,
-     "drop": 0.0
+     "combo": "1-11",
+     "ref": 16.0,
+     "now": 13.1,
+     "drop": 0.181
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 4.7,
-     "now": 4.7,
-     "drop": 0.0
+     "combo": "8-10",
+     "ref": 3.6,
+     "now": 3.0,
+     "drop": 0.167
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 8番ナムラヒナギクに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル40%・市場評価40%→56%、合成46%)。"
   },
   {
    "race_id": "202609050204",
@@ -1058,8 +1059,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "10:53:22",
-   "mtp": 16.6,
+   "updated": "10:56:22",
+   "mtp": 13.6,
    "horses": [
     {
      "um": 1,
@@ -1159,9 +1160,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -1249,7 +1252,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 10:53 JST",
+ "updated": "2026-12-06 10:56 JST",
  "perf": {
   "buy": {
    "kpi": {
