@@ -2810,105 +2810,105 @@
    "race_no": 9.0,
    "race_name": "豊中特別",
    "post_time": "14:01",
-   "updated": "13:53:22",
-   "mtp": 7.6,
+   "updated": "13:56:22",
+   "mtp": 4.6,
    "horses": [
+    {
+     "um": 2,
+     "name": "アンジュドジョワ",
+     "tan_ref": 2.0,
+     "tan_now": 1.6,
+     "tan_drop": 0.2,
+     "share_ref": 39.491,
+     "share_now": 49.191,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.084,
+     "score": 0.2
+    },
     {
      "um": 1,
      "name": "ユメハハテシナク",
      "tan_ref": 9.2,
-     "tan_now": 9.2,
-     "tan_drop": 0.0,
+     "tan_now": 10.4,
+     "tan_drop": -0.13,
      "share_ref": 8.585,
-     "share_now": 8.585,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 7.568,
+     "fuku_drop": 0.211,
+     "combo_drop": 0.027,
+     "score": 0.077
     },
     {
      "um": 8,
      "name": "シャドウマスター",
      "tan_ref": 6.5,
-     "tan_now": 6.5,
-     "tan_drop": 0.0,
+     "tan_now": 6.7,
+     "tan_drop": -0.031,
      "share_ref": 12.151,
-     "share_now": 12.151,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "ハイディージェン",
-     "tan_ref": 16.7,
-     "tan_now": 16.7,
-     "tan_drop": 0.0,
-     "share_ref": 4.729,
-     "share_now": 4.729,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "グレーヌドジョワ",
-     "tan_ref": 4.0,
-     "tan_now": 4.0,
-     "tan_drop": 0.0,
-     "share_ref": 19.745,
-     "share_now": 19.745,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 11.747,
+     "fuku_drop": 0.062,
+     "combo_drop": 0.074,
+     "score": 0.056
     },
     {
      "um": 5,
      "name": "ウインリベラシオン",
      "tan_ref": 10.0,
-     "tan_now": 10.0,
-     "tan_drop": 0.0,
+     "tan_now": 11.6,
+     "tan_drop": -0.16,
      "share_ref": 7.898,
-     "share_now": 7.898,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 6.785,
+     "fuku_drop": -0.067,
+     "combo_drop": 0.06,
+     "score": 0.03
+    },
+    {
+     "um": 6,
+     "name": "グレーヌドジョワ",
+     "tan_ref": 4.0,
+     "tan_now": 4.3,
+     "tan_drop": -0.075,
+     "share_ref": 19.745,
+     "share_now": 18.304,
+     "fuku_drop": -0.091,
+     "combo_drop": 0.004,
+     "score": 0.002
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-5",
-     "ref": 16.0,
-     "now": 16.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-2-3",
-     "ref": 55.2,
-     "now": 55.2,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "5-6",
+     "ref": 24.3,
+     "now": 16.9,
+     "drop": 0.305
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 16.8,
-     "now": 16.8,
-     "drop": 0.0
+     "combo": "1-8",
+     "ref": 5.8,
+     "now": 4.1,
+     "drop": 0.293
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 3.6,
-     "now": 3.6,
-     "drop": 0.0
+     "combo": "5-8",
+     "ref": 8.7,
+     "now": 6.3,
+     "drop": 0.276
     },
     {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 5.2,
-     "now": 5.2,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "5-8",
+     "ref": 34.8,
+     "now": 26.7,
+     "drop": 0.233
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-6",
+     "ref": 16.1,
+     "now": 12.6,
+     "drop": 0.217
     }
    ],
    "cps": [
@@ -2925,13 +2925,112 @@
    "race_no": 9.0,
    "race_name": "南総S",
    "post_time": "14:10",
-   "updated": "13:53:15",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "13:56:15",
+   "mtp": 13.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "タツダイヤモンド",
+     "tan_ref": 130.8,
+     "tan_now": 130.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.608,
+     "share_now": 0.608,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "アメリカンマーチ",
+     "tan_ref": 11.8,
+     "tan_now": 11.8,
+     "tan_drop": 0.0,
+     "share_ref": 6.74,
+     "share_now": 6.74,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "クリエープキー",
+     "tan_ref": 48.5,
+     "tan_now": 48.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.64,
+     "share_now": 1.64,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "モンシュマン",
+     "tan_ref": 9.9,
+     "tan_now": 9.9,
+     "tan_drop": 0.0,
+     "share_ref": 8.033,
+     "share_now": 8.033,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ルーフ",
+     "tan_ref": 25.0,
+     "tan_now": 25.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.181,
+     "share_now": 3.181,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 36.4,
+     "now": 36.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 36.5,
+     "now": 36.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 5.0,
+     "now": 5.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 21.0,
+     "now": 21.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 5.8,
+     "now": 5.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -3019,7 +3118,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 13:53 JST",
+ "updated": "2026-12-06 13:56 JST",
  "perf": {
   "buy": {
    "kpi": {
