@@ -4527,6 +4527,7 @@
  },
  "202609050205": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -4536,8 +4537,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:01",
-   "updated": "11:50:22",
-   "mtp": 10.6,
+   "updated": "11:53:22",
+   "mtp": 7.6,
    "horses": [
     {
      "um": 1,
@@ -4638,12 +4639,13 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202606050205": {
   "cps": [],
@@ -4654,107 +4656,10 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:50:15",
-   "mtp": 19.7,
-   "horses": [
-    {
-     "um": 1,
-     "name": "ショウユーブライト",
-     "tan_ref": 33.2,
-     "tan_now": 33.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.383,
-     "share_now": 2.383,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "キョウエイマクフィ",
-     "tan_ref": 41.5,
-     "tan_now": 41.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.906,
-     "share_now": 1.906,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "グランシュシュ",
-     "tan_ref": 42.0,
-     "tan_now": 42.0,
-     "tan_drop": 0.0,
-     "share_ref": 1.884,
-     "share_now": 1.884,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "サザンファンタスト",
-     "tan_ref": 84.0,
-     "tan_now": 84.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.942,
-     "share_now": 0.942,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "サンショウ",
-     "tan_ref": 4.2,
-     "tan_now": 4.2,
-     "tan_drop": 0.0,
-     "share_ref": 18.835,
-     "share_now": 18.835,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    }
-   ],
-   "combos": [
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 44.2,
-     "now": 44.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 11.4,
-     "now": 11.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 6.2,
-     "now": 6.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 8.1,
-     "now": 8.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 6.0,
-     "now": 6.0,
-     "drop": 0.0
-    }
-   ],
+   "updated": "11:53:15",
+   "mtp": 16.7,
+   "horses": [],
+   "combos": [],
    "cps": [],
    "proposal": null,
    "note": ""
