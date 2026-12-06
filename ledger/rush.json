@@ -6530,10 +6530,11 @@
  },
  "202606050211": {
   "cps": [
+   4,
    8,
    15
   ],
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。",
+  "note": "4分前の確認: 10番ロジケープに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル37%・市場評価35%→44%、合成40%)。",
   "last": {
    "race_id": "202606050211",
    "date": "2026-12-06",
@@ -6541,113 +6542,114 @@
    "race_no": 11.0,
    "race_name": "ラピスラズリS",
    "post_time": "15:20",
-   "updated": "15:15:35",
-   "mtp": 4.4,
+   "updated": "15:18:35",
+   "mtp": 1.4,
    "horses": [
     {
-     "um": 1,
-     "name": "ロードフォアエース",
-     "tan_ref": 5.6,
-     "tan_now": 5.6,
-     "tan_drop": 0.0,
-     "share_ref": 14.193,
-     "share_now": 14.193,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "サウザンサニー",
-     "tan_ref": 79.3,
-     "tan_now": 79.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.002,
-     "share_now": 1.002,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "レッドエヴァンス",
-     "tan_ref": 4.6,
-     "tan_now": 4.6,
-     "tan_drop": 0.0,
-     "share_ref": 17.278,
-     "share_now": 17.278,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "ロジケープ",
+     "tan_ref": 5.2,
+     "tan_now": 4.1,
+     "tan_drop": 0.212,
+     "share_ref": 15.285,
+     "share_now": 19.394,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.043,
+     "score": 0.308
     },
     {
      "um": 5,
      "name": "ヒシアイラ",
      "tan_ref": 7.3,
-     "tan_now": 7.3,
-     "tan_drop": 0.0,
+     "tan_now": 6.2,
+     "tan_drop": 0.151,
      "share_ref": 10.888,
-     "share_now": 10.888,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 12.825,
+     "fuku_drop": 0.208,
+     "combo_drop": -0.014,
+     "score": 0.213
     },
     {
-     "um": 6,
-     "name": "マサノカナリア",
-     "tan_ref": 22.3,
-     "tan_now": 22.3,
-     "tan_drop": 0.0,
-     "share_ref": 3.564,
-     "share_now": 3.564,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "ブラックチャリス",
+     "tan_ref": 14.8,
+     "tan_now": 14.2,
+     "tan_drop": 0.041,
+     "share_ref": 5.37,
+     "share_now": 5.6,
+     "fuku_drop": 0.205,
+     "combo_drop": -0.008,
+     "score": 0.102
+    },
+    {
+     "um": 4,
+     "name": "レッドエヴァンス",
+     "tan_ref": 4.6,
+     "tan_now": 4.3,
+     "tan_drop": 0.065,
+     "share_ref": 17.278,
+     "share_now": 18.492,
+     "fuku_drop": 0.062,
+     "combo_drop": -0.009,
+     "score": 0.084
+    },
+    {
+     "um": 1,
+     "name": "ロードフォアエース",
+     "tan_ref": 5.6,
+     "tan_now": 6.0,
+     "tan_drop": -0.071,
+     "share_ref": 14.193,
+     "share_now": 13.253,
+     "fuku_drop": 0.045,
+     "combo_drop": 0.024,
+     "score": 0.026
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 36.3,
-     "now": 36.3,
-     "drop": 0.0
+     "combo": "1-10",
+     "ref": 6.9,
+     "now": 5.5,
+     "drop": 0.203
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 24.3,
-     "now": 24.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 39.8,
-     "now": 39.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 56.7,
-     "now": 56.7,
-     "drop": 0.0
+     "combo": "4-10",
+     "ref": 4.7,
+     "now": 3.8,
+     "drop": 0.191
     },
     {
      "bt": "wide",
      "combo": "6-10",
      "ref": 19.1,
-     "now": 19.1,
-     "drop": 0.0
+     "now": 15.7,
+     "drop": 0.178
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 56.7,
+     "now": 48.0,
+     "drop": 0.153
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-6-10",
+     "ref": 82.4,
+     "now": 70.6,
+     "drop": 0.143
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 10番ロジケープに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル37%・市場評価35%→44%、合成40%)。"
   }
  },
  "202609050211": {
