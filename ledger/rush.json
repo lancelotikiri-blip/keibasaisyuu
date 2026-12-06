@@ -3547,10 +3547,107 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:20",
-   "updated": "10:17:15",
-   "mtp": 2.7,
-   "horses": [],
-   "combos": [],
+   "updated": "10:19:15",
+   "mtp": 0.7,
+   "horses": [
+    {
+     "um": 14,
+     "name": "スーパーユタカ",
+     "tan_ref": 2.6,
+     "tan_now": 2.0,
+     "tan_drop": 0.231,
+     "share_ref": 30.344,
+     "share_now": 39.162,
+     "fuku_drop": 0.083,
+     "combo_drop": -0.001,
+     "score": 0.256
+    },
+    {
+     "um": 4,
+     "name": "ショーツヨシ",
+     "tan_ref": 50.3,
+     "tan_now": 60.4,
+     "tan_drop": -0.201,
+     "share_ref": 1.568,
+     "share_now": 1.297,
+     "fuku_drop": 0.033,
+     "combo_drop": 0.307,
+     "score": 0.163
+    },
+    {
+     "um": 3,
+     "name": "ニシノツムジカゼ",
+     "tan_ref": 43.0,
+     "tan_now": 53.7,
+     "tan_drop": -0.249,
+     "share_ref": 1.835,
+     "share_now": 1.459,
+     "fuku_drop": 0.111,
+     "combo_drop": 0.159,
+     "score": 0.113
+    },
+    {
+     "um": 10,
+     "name": "ジーティーカグラ",
+     "tan_ref": 5.2,
+     "tan_now": 4.9,
+     "tan_drop": 0.058,
+     "share_ref": 15.172,
+     "share_now": 15.985,
+     "fuku_drop": 0.133,
+     "combo_drop": 0.004,
+     "score": 0.1
+    },
+    {
+     "um": 1,
+     "name": "ベヒル",
+     "tan_ref": 99.6,
+     "tan_now": 90.9,
+     "tan_drop": 0.087,
+     "share_ref": 0.792,
+     "share_now": 0.862,
+     "fuku_drop": -0.026,
+     "combo_drop": -0.097,
+     "score": 0.087
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "4-10",
+     "ref": 49.7,
+     "now": 22.9,
+     "drop": 0.539
+    },
+    {
+     "bt": "wide",
+     "combo": "4-9",
+     "ref": 58.4,
+     "now": 31.4,
+     "drop": 0.462
+    },
+    {
+     "bt": "wide",
+     "combo": "4-14",
+     "ref": 23.3,
+     "now": 15.3,
+     "drop": 0.343
+    },
+    {
+     "bt": "wide",
+     "combo": "9-10",
+     "ref": 6.1,
+     "now": 4.2,
+     "drop": 0.311
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-10-14",
+     "ref": 63.3,
+     "now": 43.8,
+     "drop": 0.308
+    }
+   ],
    "cps": [
     4,
     8,
@@ -3571,10 +3668,107 @@
    "race_no": 2.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:30",
-   "updated": "10:17:22",
-   "mtp": 12.6,
-   "horses": [],
-   "combos": [],
+   "updated": "10:20:15",
+   "mtp": 9.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ソリッドベーシス",
+     "tan_ref": 100.3,
+     "tan_now": 100.3,
+     "tan_drop": 0.0,
+     "share_ref": 0.788,
+     "share_now": 0.788,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "メイショウイブキ",
+     "tan_ref": 31.3,
+     "tan_now": 31.3,
+     "tan_drop": 0.0,
+     "share_ref": 2.527,
+     "share_now": 2.527,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "グレイトソン",
+     "tan_ref": 4.7,
+     "tan_now": 4.7,
+     "tan_drop": 0.0,
+     "share_ref": 16.826,
+     "share_now": 16.826,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "タイセイドゥマーニ",
+     "tan_ref": 38.2,
+     "tan_now": 38.2,
+     "tan_drop": 0.0,
+     "share_ref": 2.07,
+     "share_now": 2.07,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "グランルーチェ",
+     "tan_ref": 86.8,
+     "tan_now": 86.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.911,
+     "share_now": 0.911,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 96.3,
+     "now": 96.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 25.2,
+     "now": 25.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 24.5,
+     "now": 24.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 64.8,
+     "now": 64.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 45.3,
+     "now": 45.3,
+     "drop": 0.0
+    }
+   ],
    "cps": [
     15
    ],
@@ -3582,5 +3776,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050203": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050203",
+   "date": "2026-12-06",
+   "venue": "阪神",
+   "race_no": 3.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:40",
+   "updated": "10:20:22",
+   "mtp": 19.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "タイセイプリュム",
+     "tan_ref": 48.0,
+     "tan_now": 48.0,
+     "tan_drop": 0.0,
+     "share_ref": 1.65,
+     "share_now": 1.65,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ニシノカモミール",
+     "tan_ref": 86.8,
+     "tan_now": 86.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.912,
+     "share_now": 0.912,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ベルセルク",
+     "tan_ref": 16.0,
+     "tan_now": 16.0,
+     "tan_drop": 0.0,
+     "share_ref": 4.949,
+     "share_now": 4.949,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ポーラールート",
+     "tan_ref": 9.1,
+     "tan_now": 9.1,
+     "tan_drop": 0.0,
+     "share_ref": 8.701,
+     "share_now": 8.701,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ナムラキャロル",
+     "tan_ref": 19.2,
+     "tan_now": 19.2,
+     "tan_drop": 0.0,
+     "share_ref": 4.124,
+     "share_now": 4.124,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 49.4,
+     "now": 49.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 24.3,
+     "now": 24.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 32.8,
+     "now": 32.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 58.6,
+     "now": 58.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 61.6,
+     "now": 61.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
