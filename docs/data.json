@@ -3409,10 +3409,107 @@
    "race_no": 11.0,
    "race_name": "チャンピオンズC",
    "post_time": "15:40",
-   "updated": "15:21:35",
-   "mtp": 18.4,
-   "horses": [],
-   "combos": [],
+   "updated": "15:24:35",
+   "mtp": 15.4,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ヴァルツァーシャル",
+     "tan_ref": 32.6,
+     "tan_now": 32.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.422,
+     "share_now": 2.422,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "テンカジョウ",
+     "tan_ref": 101.5,
+     "tan_now": 101.5,
+     "tan_drop": 0.0,
+     "share_ref": 0.778,
+     "share_now": 0.778,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "パイロマンサー",
+     "tan_ref": 20.5,
+     "tan_now": 20.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.852,
+     "share_now": 3.852,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "シルバーレシオ",
+     "tan_ref": 7.1,
+     "tan_now": 7.1,
+     "tan_drop": 0.0,
+     "share_ref": 11.123,
+     "share_now": 11.123,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "カズタンジャー",
+     "tan_ref": 206.9,
+     "tan_now": 206.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.382,
+     "share_now": 0.382,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 59.0,
+     "now": 59.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 21.8,
+     "now": 21.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-12",
+     "ref": 40.3,
+     "now": 40.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-13",
+     "ref": 41.3,
+     "now": 41.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "9-11",
+     "ref": 56.5,
+     "now": 56.5,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -3503,7 +3600,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 15:21 JST",
+ "updated": "2026-12-06 15:24 JST",
  "perf": {
   "buy": {
    "kpi": {
