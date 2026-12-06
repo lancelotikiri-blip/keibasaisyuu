@@ -3641,113 +3641,114 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:15",
-   "updated": "16:09:35",
-   "mtp": 5.4,
+   "updated": "16:12:35",
+   "mtp": 2.4,
    "horses": [
     {
-     "um": 1,
-     "name": "ルシャルムール",
-     "tan_ref": 3.8,
-     "tan_now": 3.8,
-     "tan_drop": 0.0,
-     "share_ref": 20.939,
-     "share_now": 20.939,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ホノボノ",
-     "tan_ref": 12.5,
-     "tan_now": 12.5,
-     "tan_drop": 0.0,
-     "share_ref": 6.365,
-     "share_now": 6.365,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "モンスターラッシュ",
-     "tan_ref": 4.6,
-     "tan_now": 4.6,
-     "tan_drop": 0.0,
-     "share_ref": 17.297,
-     "share_now": 17.297,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "レボルシオン",
+     "tan_ref": 4.4,
+     "tan_now": 3.0,
+     "tan_drop": 0.318,
+     "share_ref": 18.084,
+     "share_now": 26.551,
+     "fuku_drop": 0.133,
+     "combo_drop": 0.01,
+     "score": 0.363
     },
     {
      "um": 5,
      "name": "サラサチャチャチャ",
      "tan_ref": 10.2,
-     "tan_now": 10.2,
-     "tan_drop": 0.0,
+     "tan_now": 7.4,
+     "tan_drop": 0.275,
      "share_ref": 7.801,
-     "share_now": 7.801,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 10.764,
+     "fuku_drop": 0.292,
+     "combo_drop": -0.005,
+     "score": 0.362
     },
     {
-     "um": 6,
-     "name": "メトロポリターナ",
-     "tan_ref": 72.8,
-     "tan_now": 72.8,
-     "tan_drop": 0.0,
-     "share_ref": 1.093,
-     "share_now": 1.093,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "ロードフロリゼル",
+     "tan_ref": 26.8,
+     "tan_now": 21.1,
+     "tan_drop": 0.213,
+     "share_ref": 2.969,
+     "share_now": 3.775,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.035,
+     "score": 0.305
+    },
+    {
+     "um": 3,
+     "name": "モンスターラッシュ",
+     "tan_ref": 4.6,
+     "tan_now": 3.5,
+     "tan_drop": 0.239,
+     "share_ref": 17.297,
+     "share_now": 22.758,
+     "fuku_drop": 0.133,
+     "combo_drop": 0.009,
+     "score": 0.284
+    },
+    {
+     "um": 7,
+     "name": "ワンダーブリッツ",
+     "tan_ref": 10.0,
+     "tan_now": 8.3,
+     "tan_drop": 0.17,
+     "share_ref": 7.957,
+     "share_now": 9.597,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.102,
+     "score": 0.267
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 75.2,
-     "now": 75.2,
-     "drop": 0.0
+     "combo": "5-7",
+     "ref": 14.2,
+     "now": 9.0,
+     "drop": 0.366
+    },
+    {
+     "bt": "umaren",
+     "combo": "7-11",
+     "ref": 24.4,
+     "now": 15.6,
+     "drop": 0.361
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 33.3,
-     "now": 33.3,
-     "drop": 0.0
+     "combo": "3-5",
+     "ref": 5.6,
+     "now": 3.7,
+     "drop": 0.339
     },
     {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 20.3,
-     "now": 20.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 28.8,
-     "now": 28.8,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "3-7",
+     "ref": 22.8,
+     "now": 15.3,
+     "drop": 0.329
     },
     {
      "bt": "wide",
      "combo": "7-11",
      "ref": 6.8,
-     "now": 6.8,
-     "drop": 0.0
+     "now": 4.7,
+     "drop": 0.309
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 11番レボルシオンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル42%・市場評価45%→50%、合成45%)。"
   },
   {
    "race_id": "202607040212",
@@ -3756,8 +3757,8 @@
    "race_no": 12.0,
    "race_name": "鳴海特別",
    "post_time": "16:25",
-   "updated": "16:09:42",
-   "mtp": 15.3,
+   "updated": "16:12:42",
+   "mtp": 12.3,
    "horses": [
     {
      "um": 1,
@@ -3857,9 +3858,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -3947,7 +3950,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 16:09 JST",
+ "updated": "2026-12-06 16:12 JST",
  "perf": {
   "buy": {
    "kpi": {
