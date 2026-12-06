@@ -6805,6 +6805,7 @@
  },
  "202609050212": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -6815,114 +6816,133 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:01",
-   "updated": "15:54:35",
-   "mtp": 6.4,
+   "updated": "15:57:42",
+   "mtp": 3.3,
    "horses": [
-    {
-     "um": 1,
-     "name": "アムールリーベ",
-     "tan_ref": 9.2,
-     "tan_now": 9.2,
-     "tan_drop": 0.0,
-     "share_ref": 8.658,
-     "share_now": 8.658,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 2,
      "name": "マーゴットラヴミー",
      "tan_ref": 4.2,
-     "tan_now": 4.2,
-     "tan_drop": 0.0,
+     "tan_now": 2.6,
+     "tan_drop": 0.381,
      "share_ref": 18.966,
-     "share_now": 18.966,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 30.551,
+     "fuku_drop": 0.364,
+     "combo_drop": 0.062,
+     "score": 0.521
     },
     {
-     "um": 3,
-     "name": "サディーク",
-     "tan_ref": 10.6,
+     "um": 11,
+     "name": "ネッタイヤライ",
+     "tan_ref": 6.9,
+     "tan_now": 5.6,
+     "tan_drop": 0.188,
+     "share_ref": 11.544,
+     "share_now": 14.184,
+     "fuku_drop": 0.333,
+     "combo_drop": 0.047,
+     "score": 0.312
+    },
+    {
+     "um": 6,
+     "name": "ワインクーラー",
+     "tan_ref": 21.0,
+     "tan_now": 18.6,
+     "tan_drop": 0.114,
+     "share_ref": 3.793,
+     "share_now": 4.271,
+     "fuku_drop": 0.244,
+     "combo_drop": -0.098,
+     "score": 0.188
+    },
+    {
+     "um": 10,
+     "name": "リアライズブラーヴ",
+     "tan_ref": 7.9,
+     "tan_now": 7.9,
+     "tan_drop": 0.0,
+     "share_ref": 10.083,
+     "share_now": 10.055,
+     "fuku_drop": 0.257,
+     "combo_drop": 0.064,
+     "score": 0.109
+    },
+    {
+     "um": 1,
+     "name": "アムールリーベ",
+     "tan_ref": 9.2,
      "tan_now": 10.6,
-     "tan_drop": 0.0,
-     "share_ref": 7.515,
-     "share_now": 7.515,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ラブディーヴァ",
-     "tan_ref": 36.9,
-     "tan_now": 36.9,
-     "tan_drop": 0.0,
-     "share_ref": 2.159,
-     "share_now": 2.159,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "トウカイエルデ",
-     "tan_ref": 16.6,
-     "tan_now": 16.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.799,
-     "share_now": 4.799,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "tan_drop": -0.152,
+     "share_ref": 8.658,
+     "share_now": 7.494,
+     "fuku_drop": 0.188,
+     "combo_drop": 0.1,
+     "score": 0.106
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 32.7,
-     "now": 32.7,
-     "drop": 0.0
+     "combo": "2-10",
+     "ref": 10.9,
+     "now": 5.8,
+     "drop": 0.468
     },
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 14.5,
-     "now": 14.5,
-     "drop": 0.0
+     "combo": "10-11",
+     "ref": 14.1,
+     "now": 8.7,
+     "drop": 0.383
     },
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 94.4,
-     "now": 94.4,
-     "drop": 0.0
+     "combo": "1-16",
+     "ref": 60.9,
+     "now": 39.4,
+     "drop": 0.353
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-10",
+     "ref": 64.5,
+     "now": 42.4,
+     "drop": 0.343
     },
     {
      "bt": "wide",
-     "combo": "5-17",
-     "ref": 28.5,
-     "now": 28.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 28.4,
-     "now": 28.4,
-     "drop": 0.0
+     "combo": "2-11",
+     "ref": 5.0,
+     "now": 3.5,
+     "drop": 0.3
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 2番マーゴットラヴミーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル31%・市場評価32%→48%、合成38%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 2番マーゴットラヴミーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル31%・市場評価32%→48%、合成38%)。"
+ },
+ "202606050212": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050212",
+   "date": "2026-12-06",
+   "venue": "中山",
+   "race_no": 12.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "16:15",
+   "updated": "15:57:35",
+   "mtp": 17.4,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
