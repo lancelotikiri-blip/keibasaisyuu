@@ -3757,113 +3757,114 @@
    "race_no": 12.0,
    "race_name": "鳴海特別",
    "post_time": "16:25",
-   "updated": "16:18:35",
-   "mtp": 6.4,
+   "updated": "16:21:35",
+   "mtp": 3.4,
    "horses": [
-    {
-     "um": 1,
-     "name": "ドンパッショーネ",
-     "tan_ref": 33.3,
-     "tan_now": 33.3,
-     "tan_drop": 0.0,
-     "share_ref": 2.375,
-     "share_now": 2.375,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ソリスクラヴィス",
-     "tan_ref": 70.7,
-     "tan_now": 70.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.119,
-     "share_now": 1.119,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 3,
      "name": "マーゴットサンズ",
      "tan_ref": 9.7,
-     "tan_now": 9.7,
-     "tan_drop": 0.0,
+     "tan_now": 6.4,
+     "tan_drop": 0.34,
      "share_ref": 8.153,
-     "share_now": 8.153,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 12.425,
+     "fuku_drop": 0.357,
+     "combo_drop": 0.11,
+     "score": 0.503
     },
     {
-     "um": 5,
-     "name": "ワイズギャング",
-     "tan_ref": 23.8,
-     "tan_now": 23.8,
-     "tan_drop": 0.0,
-     "share_ref": 3.323,
-     "share_now": 3.323,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "ジャックナダル",
+     "tan_ref": 5.5,
+     "tan_now": 4.4,
+     "tan_drop": 0.2,
+     "share_ref": 14.378,
+     "share_now": 18.073,
+     "fuku_drop": 0.273,
+     "combo_drop": 0.062,
+     "score": 0.313
     },
     {
-     "um": 6,
-     "name": "サンコンクエスト",
-     "tan_ref": 84.3,
-     "tan_now": 84.3,
-     "tan_drop": 0.0,
-     "share_ref": 0.938,
-     "share_now": 0.938,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "ルビドゥソレイユ",
+     "tan_ref": 4.1,
+     "tan_now": 3.1,
+     "tan_drop": 0.244,
+     "share_ref": 19.288,
+     "share_now": 25.652,
+     "fuku_drop": 0.133,
+     "combo_drop": -0.014,
+     "score": 0.284
+    },
+    {
+     "um": 10,
+     "name": "シルフズミスチーフ",
+     "tan_ref": 22.5,
+     "tan_now": 22.1,
+     "tan_drop": 0.018,
+     "share_ref": 3.515,
+     "share_now": 3.598,
+     "fuku_drop": 0.229,
+     "combo_drop": -0.117,
+     "score": 0.087
+    },
+    {
+     "um": 1,
+     "name": "ドンパッショーネ",
+     "tan_ref": 33.3,
+     "tan_now": 44.3,
+     "tan_drop": -0.33,
+     "share_ref": 2.375,
+     "share_now": 1.795,
+     "fuku_drop": 0.159,
+     "combo_drop": -0.099,
+     "score": 0.048
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 90.4,
-     "now": 90.4,
-     "drop": 0.0
+     "combo": "3-12",
+     "ref": 5.9,
+     "now": 3.5,
+     "drop": 0.407
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 75.7,
-     "now": 75.7,
-     "drop": 0.0
+     "combo": "3-8",
+     "ref": 6.5,
+     "now": 3.9,
+     "drop": 0.4
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-8",
+     "ref": 16.4,
+     "now": 10.4,
+     "drop": 0.366
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 57.1,
-     "now": 57.1,
-     "drop": 0.0
+     "combo": "8-12",
+     "ref": 4.3,
+     "now": 2.8,
+     "drop": 0.349
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 23.6,
-     "now": 23.6,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 46.9,
-     "now": 46.9,
-     "drop": 0.0
+     "combo": "3-16",
+     "ref": 12.8,
+     "now": 8.7,
+     "drop": 0.32
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番マーゴットサンズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル24%・市場評価25%→37%、合成29%)。"
   }
  ],
  "odds_calib": {
@@ -3951,7 +3952,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 16:18 JST",
+ "updated": "2026-12-06 16:21 JST",
  "perf": {
   "buy": {
    "kpi": {
