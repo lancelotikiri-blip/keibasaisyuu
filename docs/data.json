@@ -711,8 +711,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:40",
-   "updated": "10:38:22",
-   "mtp": 1.6,
+   "updated": "10:39:22",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 6,
@@ -827,8 +827,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:38:15",
-   "mtp": 11.7,
+   "updated": "10:41:15",
+   "mtp": 8.7,
    "horses": [
     {
      "um": 1,
@@ -855,13 +855,13 @@
      "score": 0.0
     },
     {
-     "um": 3,
-     "name": "セレスタイト",
-     "tan_ref": 102.5,
-     "tan_now": 102.5,
+     "um": 4,
+     "name": "シャインシュネル",
+     "tan_ref": 223.6,
+     "tan_now": 223.6,
      "tan_drop": 0.0,
-     "share_ref": 0.765,
-     "share_now": 0.765,
+     "share_ref": 0.351,
+     "share_now": 0.351,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -933,6 +933,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040203",
+   "date": "2026-12-06",
+   "venue": "中京",
+   "race_no": 3.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "11:00",
+   "updated": "10:41:22",
+   "mtp": 18.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -1020,7 +1035,7 @@
   "min_n": 30,
   "last": "2026-12-06"
  },
- "updated": "2026-12-06 10:38 JST",
+ "updated": "2026-12-06 10:41 JST",
  "perf": {
   "buy": {
    "kpi": {
