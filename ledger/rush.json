@@ -5281,105 +5281,105 @@
    "race_no": 7.0,
    "race_name": "2歳1勝クラス",
    "post_time": "13:01",
-   "updated": "12:53:22",
-   "mtp": 7.6,
+   "updated": "12:56:22",
+   "mtp": 4.6,
    "horses": [
     {
      "um": 1,
      "name": "アワードリームス",
      "tan_ref": 10.5,
-     "tan_now": 10.5,
-     "tan_drop": 0.0,
+     "tan_now": 5.9,
+     "tan_drop": 0.438,
      "share_ref": 7.593,
-     "share_now": 7.593,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 13.186,
+     "fuku_drop": 0.222,
+     "combo_drop": -0.001,
+     "score": 0.505
     },
     {
-     "um": 7,
-     "name": "モーモーコネクト",
-     "tan_ref": 22.2,
-     "tan_now": 22.2,
-     "tan_drop": 0.0,
-     "share_ref": 3.591,
-     "share_now": 3.591,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 2,
+     "name": "スクワミッシュ",
+     "tan_ref": 12.7,
+     "tan_now": 10.6,
+     "tan_drop": 0.165,
+     "share_ref": 6.277,
+     "share_now": 7.339,
+     "fuku_drop": -0.111,
+     "combo_drop": -0.055,
+     "score": 0.165
     },
     {
-     "um": 6,
-     "name": "ジゼルアリーナ",
-     "tan_ref": 25.7,
-     "tan_now": 25.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.102,
-     "share_now": 3.102,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ロングテールテット",
-     "tan_ref": 22.7,
-     "tan_now": 22.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.512,
-     "share_now": 3.512,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "フィリップヴィル",
+     "tan_ref": 4.2,
+     "tan_now": 3.7,
+     "tan_drop": 0.119,
+     "share_ref": 18.981,
+     "share_now": 21.026,
+     "fuku_drop": 0.071,
+     "combo_drop": -0.108,
+     "score": 0.14
     },
     {
      "um": 4,
      "name": "ノリヤンモーニン",
      "tan_ref": 1.4,
-     "tan_now": 1.4,
-     "tan_drop": 0.0,
+     "tan_now": 1.5,
+     "tan_drop": -0.071,
      "share_ref": 56.944,
-     "share_now": 56.944,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 51.865,
+     "fuku_drop": 0.083,
+     "combo_drop": -0.069,
+     "score": 0.025
+    },
+    {
+     "um": 7,
+     "name": "モーモーコネクト",
+     "tan_ref": 22.2,
+     "tan_now": 33.9,
+     "tan_drop": -0.527,
+     "share_ref": 3.591,
+     "share_now": 2.295,
+     "fuku_drop": -0.246,
+     "combo_drop": -0.178,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-3-6",
-     "ref": 45.5,
-     "now": 45.5,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "1-2",
+     "ref": 4.4,
+     "now": 2.8,
+     "drop": 0.364
     },
     {
      "bt": "sanrenpuku",
      "combo": "1-3-4",
      "ref": 3.6,
-     "now": 3.6,
-     "drop": 0.0
+     "now": 2.7,
+     "drop": 0.25
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-7",
-     "ref": 78.1,
-     "now": 78.1,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "1-4",
+     "ref": 2.0,
+     "now": 1.7,
+     "drop": 0.15
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-6",
-     "ref": 72.2,
-     "now": 72.2,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "2-4",
+     "ref": 2.8,
+     "now": 2.4,
+     "drop": 0.143
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-5",
-     "ref": 81.4,
-     "now": 81.4,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "1-5",
+     "ref": 13.2,
+     "now": 11.5,
+     "drop": 0.129
     }
    ],
    "cps": [
@@ -5392,7 +5392,9 @@
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202606050207": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050207",
    "date": "2026-12-06",
@@ -5400,13 +5402,113 @@
    "race_no": 7.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:10",
-   "updated": "12:53:15",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:56:15",
+   "mtp": 13.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "アスクデッドヒート",
+     "tan_ref": 3.3,
+     "tan_now": 3.3,
+     "tan_drop": 0.0,
+     "share_ref": 24.03,
+     "share_now": 24.03,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "ビップチェイス",
+     "tan_ref": 7.1,
+     "tan_now": 7.1,
+     "tan_drop": 0.0,
+     "share_ref": 11.169,
+     "share_now": 11.169,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "リッチブラック",
+     "tan_ref": 26.7,
+     "tan_now": 26.7,
+     "tan_drop": 0.0,
+     "share_ref": 2.97,
+     "share_now": 2.97,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ダノンハドソン",
+     "tan_ref": 4.6,
+     "tan_now": 4.6,
+     "tan_drop": 0.0,
+     "share_ref": 17.239,
+     "share_now": 17.239,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "キングズトゥルー",
+     "tan_ref": 3.7,
+     "tan_now": 3.7,
+     "tan_drop": 0.0,
+     "share_ref": 21.432,
+     "share_now": 21.432,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-6",
+     "ref": 26.1,
+     "now": 26.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-5",
+     "ref": 13.7,
+     "now": 13.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-8",
+     "ref": 43.3,
+     "now": 43.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-7",
+     "ref": 75.5,
+     "now": 75.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-6",
+     "ref": 9.7,
+     "now": 9.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
