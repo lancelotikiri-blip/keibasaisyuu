@@ -5023,6 +5023,7 @@
  },
  "202606050206": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -5033,9 +5034,33 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:35:15",
-   "mtp": 4.7,
+   "updated": "12:38:15",
+   "mtp": 1.7,
    "horses": [
+    {
+     "um": 4,
+     "name": "ヴェルデノヴァ",
+     "tan_ref": 10.4,
+     "tan_now": 6.2,
+     "tan_drop": 0.404,
+     "share_ref": 7.621,
+     "share_now": 12.679,
+     "fuku_drop": 0.421,
+     "combo_drop": 0.137,
+     "score": 0.599
+    },
+    {
+     "um": 8,
+     "name": "マザーバタフライ",
+     "tan_ref": 1.4,
+     "tan_now": 1.2,
+     "tan_drop": 0.143,
+     "share_ref": 56.612,
+     "share_now": 65.507,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.036,
+     "score": 0.143
+    },
     {
      "um": 1,
      "name": "キングボーイ",
@@ -5043,105 +5068,82 @@
      "tan_now": 12.9,
      "tan_drop": 0.0,
      "share_ref": 6.144,
-     "share_now": 6.144,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 6.094,
+     "fuku_drop": 0.263,
+     "combo_drop": -0.089,
+     "score": 0.079
     },
     {
      "um": 10,
      "name": "イチザハッピー",
      "tan_ref": 23.7,
-     "tan_now": 23.7,
-     "tan_drop": 0.0,
+     "tan_now": 38.0,
+     "tan_drop": -0.603,
      "share_ref": 3.344,
-     "share_now": 3.344,
+     "share_now": 2.069,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.047,
      "score": 0.0
     },
     {
      "um": 9,
      "name": "コテパン",
      "tan_ref": 16.8,
-     "tan_now": 16.8,
-     "tan_drop": 0.0,
+     "tan_now": 37.2,
+     "tan_drop": -1.214,
      "share_ref": 4.718,
-     "share_now": 4.718,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "マザーバタフライ",
-     "tan_ref": 1.4,
-     "tan_now": 1.4,
-     "tan_drop": 0.0,
-     "share_ref": 56.612,
-     "share_now": 56.612,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "メビウスノワ",
-     "tan_ref": 62.3,
-     "tan_now": 62.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.272,
-     "share_now": 1.272,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 2.113,
+     "fuku_drop": -0.292,
+     "combo_drop": -0.143,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "8-10",
-     "ref": 4.9,
-     "now": 4.9,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "4-8",
+     "ref": 4.5,
+     "now": 2.8,
+     "drop": 0.378
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 6.3,
-     "now": 6.3,
-     "drop": 0.0
+     "combo": "4-9",
+     "ref": 23.6,
+     "now": 14.8,
+     "drop": 0.373
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-8-9",
+     "ref": 43.9,
+     "now": 29.1,
+     "drop": 0.337
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 73.0,
-     "now": 73.0,
-     "drop": 0.0
+     "combo": "1-4",
+     "ref": 6.5,
+     "now": 4.4,
+     "drop": 0.323
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 51.8,
-     "now": 51.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 14.9,
-     "now": 14.9,
-     "drop": 0.0
+     "combo": "4-8",
+     "ref": 2.2,
+     "now": 1.5,
+     "drop": 0.318
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 4番ヴェルデノヴァに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル38%・市場評価35%→58%、合成46%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 4番ヴェルデノヴァに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル38%・市場評価35%→58%、合成46%)。"
  },
  "202607040206": {
   "cps": [
@@ -5154,8 +5156,8 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:50",
-   "updated": "12:35:22",
-   "mtp": 14.6,
+   "updated": "12:38:22",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
@@ -5182,13 +5184,13 @@
      "score": 0.0
     },
     {
-     "um": 3,
-     "name": "ブライティアブーケ",
-     "tan_ref": 43.9,
-     "tan_now": 43.9,
+     "um": 4,
+     "name": "オリビアサンライズ",
+     "tan_ref": 23.5,
+     "tan_now": 23.5,
      "tan_drop": 0.0,
-     "share_ref": 1.803,
-     "share_now": 1.803,
+     "share_ref": 3.369,
+     "share_now": 3.369,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
