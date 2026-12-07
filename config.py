@@ -115,7 +115,10 @@ EXTRA_FEATURES = [
     "h_class_last", "class_change", "h_prize_last", "bw_vs_avg", "bias_wk", "jt_top3",
     "h_pos1_3", "h_pos4_3", "h_gain3", "n_front", "pos1_rank", "pos1_rel",
 ]
-HISTORY_FEATURES = HISTORY_FEATURES + EXTRA_FEATURES + PEDIGREE_FEATURES
+# 血統特徴量は学習に使わない: ledger/horse_pedigree.csv は「2025年以降に走った馬」だけを取得しているため、
+# 過去のレースでは『血統がある = その後も現役を続けた(=強い)馬』という未来情報になる(2023年: 血統あり 勝率/市場=1.25, なし 0.82)。
+# 全期間の出走馬の血統がそろったら、PEDIGREE_FEATURES を足して keiba-analysis の leakage_scan (チェックG) で確認してから戻す。
+HISTORY_FEATURES = HISTORY_FEATURES + EXTRA_FEATURES
 
 # --- 締切直前に買い目を変えるかどうかの判断 ---
 RUSH_MKT_GAIN = 0.05        # 市場評価(複勝オッズから見た3着内確率)が、直近15分でこの割合以上上がっていること

@@ -65,6 +65,15 @@ def fit_predict(d, year, name, max_rows=None, iters=None):
     return te, sigma
 
 
+def _complete(te):
+    """出走馬の行が欠けたレース(取り込み漏れ・中止馬の除外などで sum(1/単勝オッズ) が控除率から見て小さすぎる)を除く。
+    欠けたレースでは残った馬の確率がレース内正規化で過大になり(1頭だけなら100%)、期待値と回収率が水増しされる。"""
+    ov = (1.0 / te["odds"]).groupby(te["race_id"]).transform("sum")
+    n = te.groupby("race_id")["race_id"].transform("size")
+    ok = (ov >= 1.15) & (n >= 0.8 * te["field_size"].astype(float).fillna(n))
+    return te[ok].reset_index(drop=True)
+
+
 def fit_predict_win(d, year, name, max_rows=None, iters=None):
     """市場補正型の勝率モデル: year より前だけで学習し、year の各馬の勝率を直接予測する。返り値: (year のデータ + pw, 成績の辞書)"""
     tr = d[d["date"] < pd.Timestamp(f"{year}-01-01")]
@@ -76,7 +85,7 @@ def fit_predict_win(d, year, name, max_rows=None, iters=None):
     tr = tr.reset_index(drop=True)
     b, rep = winmodel.train_on(tr, name, iters=iters)
     te = te.dropna(subset=["odds", "win_return"])
-    te = te[te["odds"] > 1.0].reset_index(drop=True)
+    te = _complete(te[te["odds"] > 1.0].reset_index(drop=True))
     pw, p3 = winmodel.predict_bundle(b, te)
     te["pm"] = pw
     inv = 1.0 / te["odds"]
@@ -105,7 +114,7 @@ def win_probs(te, sigma, seed=42):
 
 def prep_bets(te, sigma):
     te = te.dropna(subset=["odds", "win_return"]).copy()
-    te = te[te["odds"] > 1.0]
+    te = _complete(te[te["odds"] > 1.0])
     te["pm"] = win_probs(te, sigma)
     te["pm"] = te["pm"] / te.groupby("race_id")["pm"].transform("sum")
     inv = 1.0 / te["odds"]

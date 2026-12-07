@@ -1,0 +1,205 @@
+# keiba-ml-loop 設定 (このリポジトリ用)。特徴量リストは config.py の NUMERIC/HISTORY/CAT_FEATURES と同じ
+data:
+  path: analysis/features.csv.gz   # tools/keiba_loop/export_features.py の出力
+  race_id: race_id
+  date: date
+  horse_id: horse_key
+  umaban: um
+  finish: finish_rank
+  field_size: field_size
+  win_odds: odds                   # 確定単勝オッズ (data_loader.data_report の注記どおり)
+model:
+  target: win
+  market_offset: true              # winmodel.py と同じく市場の log 確率を初期値にし、市場とのズレだけ学習
+  params: {n_estimators: 300, learning_rate: 0.04, num_leaves: 31, min_child_samples: 80, colsample_bytree: 0.7, reg_lambda: 5.0}
+# 血統8特徴量 (sire_*/dsire_*) は除外: horse_pedigree.csv が「2025年以降も走った馬」だけに付いており、過去のレースでは未来情報になる
+features:
+  - wk
+  - um
+  - um_rel
+  - age
+  - wt_carried
+  - wt_base
+  - wt_reduction
+  - body_weight
+  - bw_change
+  - distance
+  - field_size
+  - odds
+  - log_odds
+  - popularity
+  - pop_rel
+  - mkt_prob
+  - month
+  - kaisai_day
+  - race_no
+  - post_hour
+  - class_rank
+  - prize_1
+  - age_min
+  - age_up
+  - fillies_only
+  - wt_type_handicap
+  - blinker
+  - mark_glyph
+  - h_n
+  - h_win_rate
+  - h_top3_rate
+  - h_last_fin
+  - h_fin3
+  - h_rest_days
+  - h_z_last
+  - h_z3
+  - h_z_all
+  - h_surf_z
+  - h_dist_z
+  - h_tdiff3
+  - h_dist_diff
+  - j_win
+  - j_top3
+  - t_win
+  - t_top3
+  - cond_time
+  - cond_time_g
+  - day_variant
+  - h_sf_last
+  - h_sf3
+  - h_sf_best5
+  - h_sf_all
+  - h_sf3_rel
+  - h_sf3_rank
+  - h_class_last
+  - class_change
+  - h_prize_last
+  - bw_vs_avg
+  - bias_wk
+  - jt_top3
+  - h_pos1_3
+  - h_pos4_3
+  - h_gain3
+  - n_front
+  - pos1_rank
+  - pos1_rel
+  - sex
+  - surface
+  - going
+  - weather
+  - venue
+  - course_dir
+  - course_ring
+  - grade
+  - apprentice_mark
+  - color
+  - birth_region
+  - jockey
+  - trainer
+# いつ確定する情報か: pre_entry / pre_race_day / race_morning / race_close / post_race
+#  race_close: 確定オッズ由来。購入 (締切15分前) 時点の値とは違う
+#  race_morning: 当日の馬体重・馬場・天候。前日予想では使えない
+#  day_variant は同日の先行レース結果から作る (当日の途中から分かる) ため race_morning 扱い
+availability:
+  wk: pre_entry
+  um: pre_entry
+  um_rel: pre_entry
+  age: pre_entry
+  wt_carried: pre_entry
+  wt_base: pre_entry
+  wt_reduction: pre_entry
+  body_weight: race_morning
+  bw_change: race_morning
+  distance: pre_entry
+  field_size: pre_entry
+  odds: race_close
+  log_odds: race_close
+  popularity: race_close
+  pop_rel: race_close
+  mkt_prob: race_close
+  month: pre_entry
+  kaisai_day: pre_entry
+  race_no: pre_entry
+  post_hour: pre_entry
+  class_rank: pre_entry
+  prize_1: pre_entry
+  age_min: pre_entry
+  age_up: pre_entry
+  fillies_only: pre_entry
+  wt_type_handicap: pre_entry
+  blinker: pre_entry
+  mark_glyph: pre_entry
+  h_n: pre_entry
+  h_win_rate: pre_entry
+  h_top3_rate: pre_entry
+  h_last_fin: pre_entry
+  h_fin3: pre_entry
+  h_rest_days: pre_entry
+  h_z_last: pre_entry
+  h_z3: pre_entry
+  h_z_all: pre_entry
+  h_surf_z: pre_entry
+  h_dist_z: pre_entry
+  h_tdiff3: pre_entry
+  h_dist_diff: pre_entry
+  j_win: pre_entry
+  j_top3: pre_entry
+  t_win: pre_entry
+  t_top3: pre_entry
+  cond_time: pre_entry
+  cond_time_g: pre_entry
+  day_variant: race_morning
+  h_sf_last: pre_entry
+  h_sf3: pre_entry
+  h_sf_best5: pre_entry
+  h_sf_all: pre_entry
+  h_sf3_rel: pre_entry
+  h_sf3_rank: pre_entry
+  h_class_last: pre_entry
+  class_change: pre_entry
+  h_prize_last: pre_entry
+  bw_vs_avg: race_morning
+  bias_wk: pre_entry
+  jt_top3: pre_entry
+  h_pos1_3: pre_entry
+  h_pos4_3: pre_entry
+  h_gain3: pre_entry
+  n_front: pre_entry
+  pos1_rank: pre_entry
+  pos1_rel: pre_entry
+  sire_n: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  sire_venue_top3: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  sire_sd_top3: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  sire_age_top3: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  sire_style: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  dsire_sd_top3: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  dsire_venue_top3: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  dsire_style: post_race   # 生存バイアス: 2025年以降に走った馬にだけ血統がある (leakage_scan G)
+  sex: pre_entry
+  surface: pre_entry
+  going: race_morning
+  weather: race_morning
+  venue: pre_entry
+  course_dir: pre_entry
+  course_ring: pre_entry
+  grade: pre_entry
+  apprentice_mark: pre_entry
+  color: pre_entry
+  birth_region: pre_entry
+  jockey: pre_entry
+  trainer: pre_entry
+eval:
+  n_folds: 3
+  test_months: 12
+  min_train_months: 36
+  embargo_days: 0
+  holdout_months: 11               # 2026年分は採用判断の最終確認まで触らない (walkforward.py の holdout と同じ考え方)
+  ev_thresholds: [1.0, 1.1, 1.2, 1.3]
+  bet_timing: race_minus_15min     # RUSH_CHECKPOINTS の 15分前判断
+agari3f:
+  last3f: agari_3f
+  condition_cols: [venue, surface, distance, going]
+  corner_first: pos_c1
+  field_size: field_size
+  front_threshold: 0.25
+bets:
+  ev_thresholds: [1.05, 1.15, 1.3]
+  max_tickets: {tansho: 1, fukusho: 1, umaren: 2, wide: 2, umatan: 3, sanrenpuku: 3, sanrentan: 6}
+  min_prob: {tansho: 0.03, fukusho: 0.10, umaren: 0.01, wide: 0.03, umatan: 0.005, sanrenpuku: 0.003, sanrentan: 0.001}

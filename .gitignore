@@ -1,3 +1,7 @@
 models/
 __pycache__/
 *.pyc
+
+# keiba-ml-loop 分析
+analysis/features.csv.gz
+**/oof.csv

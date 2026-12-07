@@ -1,0 +1,59 @@
+name: keiba-improve-loop
+# Claude Code が改善サイクル (.claude/skills/keiba-improve-loop) を1周回し、結果を PR にする。
+# 必要: Settings → Secrets and variables → Actions に ANTHROPIC_API_KEY (または CLAUDE_CODE_OAUTH_TOKEN)
+# PR は自動マージしない。人がレビューしてマージする。
+on:
+  schedule:
+    - cron: "0 9 * * 1"        # 毎週月曜 18:00 JST (keiba-analysis の後)
+  workflow_dispatch:
+    inputs:
+      hypothesis:
+        description: "今回試したい仮説 (任意。例: 上がり3Fの前走以前の値を追加)"
+        required: false
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+concurrency:
+  group: keiba-improve-loop
+  cancel-in-progress: false
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: secret の確認
+        id: chk
+        env:
+          K1: ${{ secrets.ANTHROPIC_API_KEY }}
+          K2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$K1$K2" ]; then echo "::warning::ANTHROPIC_API_KEY / CLAUDE_CODE_OAUTH_TOKEN が未設定のためスキップ"; echo "ok=false" >> "$GITHUB_OUTPUT"; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.chk.outputs.ok == 'true'
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        if: steps.chk.outputs.ok == 'true'
+        with:
+          python-version: "3.11"
+          cache: pip
+      - if: steps.chk.outputs.ok == 'true'
+        run: |
+          pip install -r requirements.txt pyyaml
+          python tools/keiba_loop/export_features.py --out analysis/features.csv.gz
+      - uses: anthropics/claude-code-action@v1
+        if: steps.chk.outputs.ok == 'true'
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            keiba-improve-loop スキルに従って改善サイクルを1周回してください。
+            - 設定: keiba_loop.yaml (特徴量データは analysis/features.csv.gz に書き出し済み)
+            - 最新の定期診断: analysis/reports/ の一番新しい日付のフォルダ
+            - 実験台帳: experiments/ledger.md (過去の仮説を読み、繰り返さない)
+            - 今回の仮説 (指定があれば優先): ${{ github.event.inputs.hypothesis }}
+            作業ブランチ loop/<日付> を作り、変更・レポート・台帳をコミットして PR を作成すること。
+            analysis/features.csv.gz と oof.csv はコミットしない。main へ直接 push しない。マージしない。
+            お金を賭ける判断は人が行うので、PR では推奨と根拠 (区間・fold数) を示すだけにする。
+          claude_args: "--max-turns 120 --allowedTools Bash,Read,Write,Edit,Glob,Grep"
