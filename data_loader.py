@@ -63,6 +63,26 @@ def load_data(path=None):
         if len(extra):
             df = pd.concat([df, extra], ignore_index=True)
             log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
+    return attach_horse_agari(df)
+
+
+def attach_horse_agari(df):
+    """ledger/horse_agari.csv(netkeibaの結果ページの『後3F』と通過順。馬ごと)を agari_h / corners_h として結合する。
+    ※ ml_dataset の agari_3f は『レース全体のラップの上がり』(全馬同じ値)で、馬ごとの上がりではない。
+    ※ どちらも当該レースの結果(レース後の情報)なので、preprocess では前走以前の値(shift)としてだけ使う。"""
+    f = Path(config.LEDGER_DIR) / "horse_agari.csv"
+    df["agari_h"], df["corners_h"] = np.nan, None
+    if not f.exists():
+        return df
+    a = pd.read_csv(f, dtype={"race_id": str, "corners": str}, encoding="utf-8-sig")
+    a["um"] = pd.to_numeric(a["um"], errors="coerce")
+    a = a.dropna(subset=["um"]).drop_duplicates(["race_id", "um"], keep="last")
+    key = pd.DataFrame({"race_id": df["race_id"].astype(str).str.replace(r"\.0$", "", regex=True),
+                        "um": pd.to_numeric(df["um"], errors="coerce")})
+    m = key.merge(a.rename(columns={"agari": "agari_h", "corners": "corners_h"}), on=["race_id", "um"], how="left")
+    df["agari_h"] = pd.to_numeric(m["agari_h"], errors="coerce").values
+    df["corners_h"] = m["corners_h"].values
+    log.info("  馬ごとの上がり3F(horse_agari.csv)を結合: %.1f%% の行に値あり", 100 * df["agari_h"].notna().mean())
     return df
 
 

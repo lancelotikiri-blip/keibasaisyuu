@@ -98,6 +98,20 @@ features:
 #  race_morning: 当日の馬体重・馬場・天候。前日予想では使えない
 #  day_variant は同日の先行レース結果から作る (当日の途中から分かる) ため race_morning 扱い
 availability:
+  a_fld_last: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_fld3: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_rk_last: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_rk3: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_rk_best5: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_adj3: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_adj_best5: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_c1p3: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_c4p3: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_gain3: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_fld3_rank: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_c1p3_rank: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_n_front: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
+  a_tenkai: pre_entry   # 上がり3F・通過順の前走以前の値 (horse_agari.csv)
   wk: pre_entry
   um: pre_entry
   um_rel: pre_entry

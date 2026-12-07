@@ -30,7 +30,8 @@ def main():
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", stream=sys.stdout)
     d = preprocess.add_features(preprocess.filter_rows(data_loader.load_data()))
     nums, cats = preprocess.feature_names()
-    cols = list(dict.fromkeys(KEEP + [c for c in nums + cats if c in d.columns]))
+    extra = [c for c in getattr(config, "AGARI_FEATURES", []) if c in d.columns]   # 評価用(学習に使っていなくても書き出す)
+    cols = list(dict.fromkeys(KEEP + [c for c in nums + cats + extra if c in d.columns]))
     d = d[cols]
     if a.since:
         d = d[d["date"] >= a.since]

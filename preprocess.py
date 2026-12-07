@@ -121,6 +121,7 @@ def add_features(d):
     d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
     d = _speed_index(d, r)
     d = _extra_features(d)
+    d = _agari_features(d)
     import pedigree_feat
     d = pedigree_feat.add(d)                    # 血統(父・母父)の特徴量。血統データが無ければNaN
     d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
@@ -194,6 +195,61 @@ def _extra_features(d):
     d["pos1_rank"] = gr["h_pos1_3"].rank(method="min")
     d["pos1_rel"] = d["h_pos1_3"] - gr["h_pos1_3"].transform("mean")
     return d
+
+
+def _agari_features(d):
+    """馬ごとの上がり3F(agari_h)と通過順(corners_h)から作る特徴量。当該レースの値は使わず、前走以前の値だけ。
+
+    当該レースでの値(後のレースの『過去の値』になる。レース後の情報なので特徴量には直接入れない):
+      _ag_fld : 上がり − そのレースの出走馬の中央値(ペースの影響を相殺。マイナス=速い)
+      _ag_rk  : レース内の上がり順位(0=最速 〜 1=最遅)
+      _ag_adj : 上がり − 同じ競馬場・芝ダ・距離・馬場の『それより前のレース』の平均
+      _c1p/_c4p : 最初/最後のコーナーの位置(0=先頭 〜 1=最後方)。ml_dataset の通過順は2026年分が無いので、こちらで全期間そろえる
+    前走以前の値: a_fld_last / a_fld3 / a_rk_last / a_rk3 / a_rk_best5 / a_adj3 / a_adj_best5 / a_c1p3 / a_c4p3 / a_gain3
+    当日のメンバー内: a_fld3_rank(上がり能力の順位) / a_c1p3_rank(先行力の順位) / a_n_front(先行馬の数) / a_tenkai(展開適性)
+    """
+    if "agari_h" not in d.columns:
+        return d
+    n = d["field_size"].astype(float)
+    ag = pd.to_numeric(d["agari_h"], errors="coerce")
+    d["_ag"] = ag.where((ag > 30) & (ag < 46))
+    gr = d.groupby("race_id")["_ag"]
+    d["_ag_fld"] = d["_ag"] - gr.transform("median")
+    d["_ag_rk"] = (gr.rank(method="average") - 1) / (gr.transform("count") - 1).replace(0, np.nan)
+    d["_ag_adj"] = d["_ag"] - _race_cum(d, ["venue", "surface", "distance", "going"], "_ag", 35.5, 20.0)
+    cs = d["corners_h"].astype("object").where(d["corners_h"].notna(), "").astype(str).str.split("-")
+    first = pd.to_numeric(cs.str[0], errors="coerce")
+    last = pd.to_numeric(cs.str[-1], errors="coerce")
+    d["_c1p"] = ((first - 1) / (n - 1)).clip(0, 1)
+    d["_c4p"] = ((last - 1) / (n - 1)).clip(0, 1)
+    d["_cgain"] = d["_c1p"] - d["_c4p"]
+    h = d.groupby("horse_key", sort=False)
+
+    def best(col, k=5, fn=np.nanmin):
+        arr = np.vstack([h[col].shift(i).values for i in range(1, k + 1)])
+        with np.errstate(all="ignore"):
+            import warnings
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore", RuntimeWarning)
+                return fn(arr, axis=0)
+
+    d["a_fld_last"] = h["_ag_fld"].shift(1)
+    d["a_fld3"] = _prev_mean(h, "_ag_fld")
+    d["a_rk_last"] = h["_ag_rk"].shift(1)
+    d["a_rk3"] = _prev_mean(h, "_ag_rk")
+    d["a_rk_best5"] = best("_ag_rk")
+    d["a_adj3"] = _prev_mean(h, "_ag_adj")
+    d["a_adj_best5"] = best("_ag_adj")
+    d["a_c1p3"] = _prev_mean(h, "_c1p")
+    d["a_c4p3"] = _prev_mean(h, "_c4p")
+    d["a_gain3"] = _prev_mean(h, "_cgain")
+    g2 = d.groupby("race_id")
+    d["a_fld3_rank"] = g2["a_fld3"].rank(pct=True)          # 小さい=メンバー内で上がりが速い
+    d["a_c1p3_rank"] = g2["a_c1p3"].rank(pct=True)          # 小さい=メンバー内で前に行く
+    d["a_n_front"] = (d["a_c1p3"] < 0.25).groupby(d["race_id"]).transform("sum") / n
+    pp = d["a_n_front"] - 0.2                               # 先行馬が多い(>0)=ハイペース予想
+    d["a_tenkai"] = np.where(pp > 0, pp * (1 - d["a_fld3_rank"]) * d["a_c1p3_rank"], -pp * (1 - d["a_c1p3_rank"]))
+    return d.drop(columns=["_ag", "_ag_fld", "_ag_rk", "_ag_adj", "_c1p", "_c4p", "_cgain"])
 
 
 def feature_names():

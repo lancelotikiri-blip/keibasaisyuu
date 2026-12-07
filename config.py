@@ -120,6 +120,14 @@ EXTRA_FEATURES = [
 # 全期間の出走馬の血統がそろったら、PEDIGREE_FEATURES を足して keiba-analysis の leakage_scan (チェックG) で確認してから戻す。
 HISTORY_FEATURES = HISTORY_FEATURES + EXTRA_FEATURES
 
+# --- 馬ごとの上がり3F・通過順(ledger/horse_agari.csv)から作る特徴量(preprocess._agari_features)。前走以前の値だけ ---
+# 2026-12-08 の walk-forward では学習に入れても市場に対する改善が無かった(2026年の検証ではむしろ悪化)ため、HISTORY_FEATURES には入れていない。
+# 結果: analysis/AUDIT_2026-12-07.md の「上がり3F」/ experiments/ledger.md。入れるときは HISTORY_FEATURES = HISTORY_FEATURES + AGARI_FEATURES
+AGARI_FEATURES = [
+    "a_fld_last", "a_fld3", "a_rk_last", "a_rk3", "a_rk_best5", "a_adj3", "a_adj_best5",
+    "a_c1p3", "a_c4p3", "a_gain3", "a_fld3_rank", "a_c1p3_rank", "a_n_front", "a_tenkai",
+]
+
 # --- 締切直前に買い目を変えるかどうかの判断 ---
 RUSH_MKT_GAIN = 0.05        # 市場評価(複勝オッズから見た3着内確率)が、直近15分でこの割合以上上がっていること
 RUSH_MIN_TOP3 = 0.25        # モデル60%+市場40%で見た「3着以内に来る可能性」がこれ以上
