@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """データの読み込みと、列・欠損・型の確認レポート"""
 import logging
+import re
 from pathlib import Path
 
 import numpy as np
@@ -61,8 +62,55 @@ def load_data(path=None):
         extra = _slim(pd.read_csv(led, low_memory=False, usecols=lambda c: not c.startswith(DROP_PREFIXES)))
         extra = extra[~extra["race_id"].isin(df["race_id"])]
         if len(extra):
+            extra = fill_positions(extra)
             df = pd.concat([df, extra], ignore_index=True)
             log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
+    return df
+
+
+_POS_SLOTS = {1: (1,), 2: (3, 4), 3: (2, 3, 4), 4: (1, 2, 3, 4)}     # 通過順の数 → 入れる pos_c 列(ml_dataset と同じ並べ方)
+
+
+def fill_positions(df):
+    """通過順の列(pos_c1〜c4, pos_pct_c*, pos_first/last_corner, pos_gain, n_corners)が空の行を、
+    ledger/horse_agari.csv のコーナー通過順から埋める(作り方は ml_dataset と同じ)。new_ml_rows の行に使う"""
+    p = Path(config.LEDGER_DIR) / "horse_agari.csv"
+    if not p.exists() or not len(df):
+        return df
+    try:
+        ag = pd.read_csv(p, usecols=["race_id", "um", "corners"], dtype={"race_id": str, "corners": str}, encoding="utf-8-sig")
+    except Exception as e:
+        log.warning("通過順の読み込みに失敗: %s", e)
+        return df
+    ag = ag.dropna(subset=["corners", "um"]).drop_duplicates(["race_id", "um"])
+    ag["um"] = pd.to_numeric(ag["um"], errors="coerce")
+    cmap = {(r, int(u)): c for r, u, c in zip(ag["race_id"], ag["um"], ag["corners"]) if pd.notna(u)}
+    df = df.copy()
+    cols = [f"pos_c{k}" for k in range(1, 5)] + [f"pos_pct_c{k}" for k in range(1, 5)] + ["pos_first_corner", "pos_last_corner", "pos_gain", "n_corners"]
+    for c in cols:
+        if c not in df:
+            df[c] = np.nan
+    fin = df["finish_pos"] if "finish_pos" in df else df.get("finish_rank")
+    fin = pd.to_numeric(fin, errors="coerce") if fin is not None else pd.Series(np.nan, index=df.index)
+    nfs = pd.to_numeric(df.get("field_size"), errors="coerce")
+    need = df["n_corners"].isna() & df["pos_first_corner"].isna()
+    n_fill = 0
+    for i in df.index[need]:
+        um = pd.to_numeric(df.at[i, "um"], errors="coerce")
+        cs = cmap.get((str(df.at[i, "race_id"]), int(um))) if pd.notna(um) else None
+        pos = [int(v) for v in re.findall(r"\d+", cs)] if isinstance(cs, str) else []
+        if not pos:
+            continue
+        pos = pos[-4:]
+        fs = nfs.at[i] if nfs is not None else np.nan
+        for slot, v in zip(_POS_SLOTS[len(pos)], pos):
+            df.at[i, f"pos_c{slot}"] = v
+            df.at[i, f"pos_pct_c{slot}"] = (v - 1) / (fs - 1) if pd.notna(fs) and fs > 1 else np.nan
+        df.at[i, "pos_first_corner"], df.at[i, "pos_last_corner"], df.at[i, "n_corners"] = pos[0], pos[-1], len(pos)
+        df.at[i, "pos_gain"] = pos[0] - fin.at[i] if pd.notna(fin.at[i]) else np.nan
+        n_fill += 1
+    if n_fill:
+        log.info("  通過順を horse_agari.csv から補完: %s 行", f"{n_fill:,}")
     return df
 
 
