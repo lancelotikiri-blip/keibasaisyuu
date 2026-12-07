@@ -7,6 +7,7 @@
   * 20レースごとに保存。1リクエストの間隔は config.REQUEST_INTERVAL 秒(netkeiba._get が守る)
   * 失敗したら最大3回まで、間隔をあけて再試行する
   * 上がりが1頭も取れないレース(中止など)は飛ばし、同じ回では取りに行かない
+  * 上がりが 30〜45 秒の範囲外なら空にして保存する(clean)
   * rank_table() で馬ごとの「上がり順位」(レース内で速い順, 1=最速)を作れる
 """
 import logging
@@ -24,6 +25,7 @@ COLS = ["race_id", "um", "agari", "corners"]
 SAVE_EVERY = 20
 RETRIES = 3
 PROGRESS_SEC = 180
+AGARI_MIN, AGARI_MAX = 30.0, 45.0   # この範囲外の上がりは空にする(障害戦の約13秒台や、極端に遅い馬)
 
 
 def load():
@@ -48,9 +50,17 @@ def merge(*frames):
     return d.sort_values(["race_id", "um"], ascending=[False, True]).reset_index(drop=True)
 
 
+def clean(d):
+    """上がりが AGARI_MIN〜AGARI_MAX 秒の範囲外なら空(NaN)にする。行とコーナー通過順は残す"""
+    d = d.copy()
+    a = pd.to_numeric(d["agari"], errors="coerce")
+    d["agari"] = a.where(a.between(AGARI_MIN, AGARI_MAX))
+    return d
+
+
 def record(rows):
-    """新しく取った行を台帳に足して保存する。保存後の台帳を返す"""
-    out = merge(load(), pd.DataFrame(rows, columns=COLS))
+    """新しく取った行を台帳に足して保存する(範囲外の上がりは空にする)。保存後の台帳を返す"""
+    out = clean(merge(load(), pd.DataFrame(rows, columns=COLS)))
     _safe_write(out)
     return out
 
