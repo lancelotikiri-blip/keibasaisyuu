@@ -29,6 +29,7 @@ import winmodel
 import netkeiba
 import pedigree
 import graded_races
+import mapchart
 import preprocess
 
 log = logging.getLogger("keiba")
@@ -509,6 +510,11 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
     stats = pedigree.sire_stats(hist)
     h2s = pedigree.horse_to_sire(hist)
     ped_df = pedigree.load_pedigree()
+    try:
+        import agari
+        agari_rank_ = agari.rank_table()
+    except Exception:
+        agari_rank_ = None
     prof = ledger.bankroll()[1]
     bank = bankroll if bankroll else config.INITIAL_BANKROLL + prof     # 未精算の購入額は引かない(全レース同じ資金で計算)
     results = []
@@ -619,6 +625,20 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         fj[rid] = {"bias": prof["bias"], "fits": {str(k): v for k, v in prof["fits"].items()}, "style_ok": prof["style_ok"],
                    "difficult": prof["difficult"], "ability": {str(k): round(v, 1) for k, v in ab.items()}}
         fl.write_text(json.dumps(fj, ensure_ascii=False), encoding="utf-8")
+
+        try:                                                  # 展開マップ(全レース): 位置取り・上がり順位・能力指数
+            mp = mapchart.race_map(allr, rid, agari_rank_)
+            if mp:
+                mpp = ledger.path("map.json")
+                mj = json.loads(mpp.read_text(encoding="utf-8")) if mpp.exists() else {}
+                lim_ = (pd.Timestamp(date_s) - pd.Timedelta(days=10)).strftime("%Y-%m-%d")
+                mj = {k: v for k, v in mj.items() if str(v.get("date")) >= lim_}
+                mj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": x["venue"].iloc[0], "race_no": float(x["race_no"].iloc[0]),
+                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "grade": grade_label(info, x),
+                           "bias": prof["bias"], **mp}
+                mpp.write_text(json.dumps(mj, ensure_ascii=False), encoding="utf-8")
+        except Exception as e:
+            log.warning("展開マップの作成に失敗 %s: %s", rid, e)
 
         if not grade_label(info, x):
             try:                                  # 重賞でないレースが前の版で混ざっていたら取り除く

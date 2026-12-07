@@ -174,7 +174,15 @@ def collect():
         diag = sorted([{"race_id": k, **{**v, "grade": graded_races.lookup(v.get("race_name", ""))}} for k, v in dj.items() if str(v.get("date")) >= lim and graded_races.lookup(v.get("race_name", ""))], key=lambda v: (str(v["date"]), str(v["venue"]), v.get("race_no") or 0))
     except Exception:
         diag = []
-    return {"diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
+    pmap = []
+    try:
+        mpp = config.LEDGER_DIR / "map.json"
+        mj = json.loads(mpp.read_text(encoding="utf-8")) if mpp.exists() else {}
+        lim2 = (datetime.now(JST) - timedelta(days=3)).strftime("%Y-%m-%d")
+        pmap = sorted([{"race_id": k, **v} for k, v in mj.items() if str(v.get("date")) >= lim2], key=lambda v: (str(v["date"]), str(v["venue"]), v.get("race_no") or 0))
+    except Exception:
+        pmap = []
+    return {"pmap": pmap, "diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
             "history": history, "upcoming": upcoming,
             "repo": os.environ.get("GITHUB_REPOSITORY") or config.REPO, "model": model, "data": data_info, "pending_bets": int(len(pend))}
 
@@ -271,6 +279,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 .phead+section .sh{display:none}.phead{padding:26px 0 4px}.phead h1{font-family:var(--head);font-size:30px;margin:0 0 4px}.phead p{margin:0;color:var(--muted);font-size:13.5px}
 .tb{height:5px;background:rgba(148,163,184,.25);border-radius:3px;margin-top:3px;min-width:60px}.tb i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#34d399);border-radius:3px}.badge.gg{font-weight:700}.badge.gg.G1{background:#b45309;color:#fff}.badge.gg.G2{background:#475569;color:#fff}.badge.gg.G3{background:#7c4a2d;color:#fff}
 .dtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.dtabs button{font:inherit;font-size:13px;color:var(--fg);background:#0a1324;border:1px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer}.dtabs button.on{border-color:var(--cy);color:var(--cy);background:rgba(34,211,238,.08)}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-top:14px}.mc{border:1px solid var(--line);border-radius:14px;padding:8px;background:rgba(255,255,255,.02)}.mc svg{width:100%;height:auto;display:block}.mc .mt{font-weight:700;font-size:14px;margin:2px 4px}.mc .md{font-size:12px;color:var(--mute,#94a3b8);margin:0 4px 4px}.msel{background:var(--card,#0f172a);color:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;max-width:100%}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
 .hc{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.02)}.hc.top{border-color:rgba(34,211,238,.5)}
 .hc .hh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.hc .hn{font-weight:700;font-size:14px}.hc .ht{font-family:var(--head);font-size:30px;font-weight:700;color:var(--cy);line-height:1}.hc .ht small{font-size:11px;color:var(--muted);font-weight:400}
@@ -306,6 +315,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 
 <section id="diag"><div class="sh"><h2>全頭診断(重賞)</h2><p>出走馬すべてを5つの軸で採点。そのレースの出走馬の中での相対評価です</p></div><div id="diagbox"></div></section>
 
+<section id="pmap"><div class="sh"><h2>展開マップ</h2><p>各馬の『位置取り』『上がり順位』『能力指数(CSI)』を1頭ずつ点にして、レースの形を見る</p></div><div id="mapbox"></div></section>
 <section id="all"><div class="sh"><h2>全レースの予想</h2><p>勝率・3着内・オッズ(予想上位6頭)</p></div><div id="upcoming"></div></section>
 
 <section id="hist"><div class="sh"><h2>買い目と回収の履歴</h2><p>これまでのすべて</p></div><div class="filters" id="filters"></div><div class="card"><div class="scroll" id="histtbl"></div></div><div class="filters" id="pager"></div></section>
@@ -410,6 +420,66 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   el('diagbox').innerHTML=tabs+head+rank+grid;
   document.querySelectorAll('#diagbox .dtabs button').forEach(bt=>bt.onclick=()=>{cur=+bt.dataset.i;draw()})};
  draw();})();
+// ---- 展開マップ
+(function(){const L=D.pmap||[];
+ if(!L.length){el('mapbox').innerHTML='<div class="empty">出馬表が出ると、ここに全レースの展開マップが出ます。</div>';return}
+ const COL=['#e5e7eb','#475569','#ef4444','#3b82f6','#facc15','#22c55e','#f97316','#f472b6'];
+ const cl=(um)=>COL[(um-1)%8];
+ const rad=v=>v==null?5:Math.max(6,Math.min(24,7+(v-30)/60*17));
+ const bub=(P,o)=>{const W=470,H=360,Lm=46,Rm=14,Tm=30,Bm=44,id='c'+Math.random().toString(36).slice(2,8);
+  const sx=v=>Lm+(v-o.x0)/(o.x1-o.x0)*(W-Lm-Rm),sy=v=>o.yrev?Tm+(v-o.y0)/(o.y1-o.y0)*(H-Tm-Bm):Tm+(o.y1-v)/(o.y1-o.y0)*(H-Tm-Bm);
+  let g='';
+  for(let v=Math.ceil(o.x0/o.xs)*o.xs;v<=o.x1+1e-9;v+=o.xs)g+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${Tm}" y2="${H-Bm}" stroke="rgba(148,163,184,.18)"/><text x="${sx(v)}" y="${H-Bm+14}" font-size="10" fill="#94a3b8" text-anchor="middle">${Math.round(v*10)/10}</text>`;
+  for(let v=Math.ceil(o.y0/o.ys)*o.ys;v<=o.y1+1e-9;v+=o.ys)g+=`<line y1="${sy(v)}" y2="${sy(v)}" x1="${Lm}" x2="${W-Rm}" stroke="rgba(148,163,184,.18)"/><text x="${Lm-5}" y="${sy(v)+3}" font-size="10" fill="#94a3b8" text-anchor="end">${Math.round(v*10)/10}</text>`;
+  let ov='';
+  (o.vl||[]).forEach(a=>{ov+=`<line x1="${sx(a.v)}" x2="${sx(a.v)}" y1="${Tm}" y2="${H-Bm}" stroke="#ef4444" stroke-dasharray="2 3" opacity=".8"/>`+(a.t?`<text x="${sx(a.v)+4}" y="${Tm+12}" font-size="11" fill="#f87171">${a.t}</text>`:'')});
+  (o.hl||[]).forEach(v=>{ov+=`<line y1="${sy(v)}" y2="${sy(v)}" x1="${Lm}" x2="${W-Rm}" stroke="#fb923c" stroke-dasharray="5 4"/>`});
+  (o.vd||[]).forEach(v=>{ov+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${Tm}" y2="${H-Bm}" stroke="#fb923c" stroke-dasharray="5 4"/>`});
+  (o.dg||[]).forEach(c=>{ov+=`<line x1="${sx(c-o.y0)}" y1="${sy(o.y0)}" x2="${sx(c-o.y1)}" y2="${sy(o.y1)}" stroke="#fb923c" stroke-dasharray="6 4" opacity=".8"/>`});
+  (o.tx||[]).forEach(a=>{ov+=`<text x="${sx(a.x)}" y="${Tm+12}" font-size="11" fill="#f87171" text-anchor="${a.a||'start'}">${a.t}</text>`});
+  const pts=P.filter(p=>p.x!=null&&p.y!=null).sort((a,c)=>rad(c.r)-rad(a.r)).map(p=>`<circle cx="${sx(p.x)}" cy="${sy(p.y)}" r="${rad(p.r)}" fill="${cl(p.um)}" fill-opacity=".62" stroke="${p.real===false?'#f59e0b':'#e2e8f0'}" stroke-width="${p.real===false?1.4:.8}" ${p.real===false?'stroke-dasharray="3 2"':''}/><text x="${sx(p.x)}" y="${sy(p.y)+4}" font-size="${rad(p.r)>9?11:9}" font-weight="700" text-anchor="middle" fill="${[0,4].includes((p.um-1)%8)?'#0f172a':'#fff'}">${p.um}</text>`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}"><defs><clipPath id="${id}"><rect x="${Lm}" y="${Tm}" width="${W-Lm-Rm}" height="${H-Tm-Bm}"/></clipPath></defs>${g}<g clip-path="url(#${id})">${ov}</g>${pts}<text x="${(Lm+W-Rm)/2}" y="${H-6}" font-size="11" fill="#cbd5e1" text-anchor="middle">${o.xl}</text><text transform="translate(12 ${(Tm+H-Bm)/2}) rotate(-90)" font-size="11" fill="#cbd5e1" text-anchor="middle">${o.yl}</text></svg>`};
+ const bars=(hs,n)=>{const W=470,H=360,Lm=40,Rm=14,Tm=14,Bm=36,k=Math.max(n,hs.length),bw=(W-Lm-Rm)/k,sy=v=>H-Bm-(v/90)*(H-Tm-Bm);let s='';
+  for(let v=0;v<=90;v+=10)s+=`<line x1="${Lm}" x2="${W-Rm}" y1="${sy(v)}" y2="${sy(v)}" stroke="rgba(148,163,184,.18)"/><text x="${Lm-5}" y="${sy(v)+3}" font-size="10" fill="#94a3b8" text-anchor="end">${v}</text>`;
+  hs.forEach(h=>{const x=Lm+(h.um-1)*bw+bw*.18,w=bw*.64;
+   if(h.pos!=null){const f=(n-h.pos)/Math.max(n-1,1)*70+10;s+=`<rect x="${x}" y="${sy(f)}" width="${w}" height="${sy(0)-sy(f)}" fill="#22d3ee" fill-opacity=".75" stroke="#0e7490"/>`}
+   if(h.csi_min!=null){s+=`<rect x="${x+w*.15}" y="${sy(h.csi_max)}" width="${w*.7}" height="${Math.max(2,sy(h.csi_min)-sy(h.csi_max))}" fill="#facc15" fill-opacity=".85" stroke="#a16207"/><line x1="${x}" x2="${x+w}" y1="${sy(h.csi)}" y2="${sy(h.csi)}" stroke="#ea580c" stroke-width="2"/>`}
+   s+=`<text x="${x+w/2}" y="${H-Bm+14}" font-size="10" fill="#94a3b8" text-anchor="middle">${h.um}</text>`});
+  return `<svg viewBox="0 0 ${W} ${H}">${s}<text x="${(Lm+W-Rm)/2}" y="${H-6}" font-size="11" fill="#cbd5e1" text-anchor="middle">馬番</text></svg>`};
+ const mean=a=>{a=a.filter(v=>v!=null);return a.length?a.reduce((s,v)=>s+v,0)/a.length:null};
+ const days=[...new Set(L.map(r=>r.date))];
+ const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+ let cur=Math.max(0,L.findIndex(r=>String(r.date)>=today));
+ const draw=()=>{const r=L[cur],n=r.n,hs=r.horses,xm=Math.max(18,n);
+  const sel='<select class="msel" id="msel">'+days.map(d=>`<optgroup label="${d}">`+L.map((x,i)=>x.date==d?`<option value="${i}" ${i==cur?'selected':''}>${esc(x.venue)}${x.race_no?Math.round(x.race_no)+'R':''} ${esc(x.race_name)}${x.grade?' ['+x.grade+']':''}</option>`:'').join('')+'</optgroup>').join('')+'</select>';
+  const nreal=r.n_real,anyProxy=nreal<hs.filter(h=>h.n>0).length;
+  const head=`<div class="card"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">${sel}<span class="upd">${esc(r.date)} ${esc(r.post_time||'')}発走 ・ ${esc(r.course)} ・ ${r.bias=='front'?'前残りの想定':r.bias=='back'?'差し有利の想定':'平均的なペースの想定'}</span></div>
+   <p class="upd" style="margin:8px 0 0">円の中の数字は馬番、円の大きさは能力指数(CSI)。${anyProxy?`<b style="color:#f59e0b">黄色の破線の円は『上がり順位』が代用の値</b>(馬ごとの上がり3Fが取れていない馬。本物は ${nreal}頭 / ${hs.length}頭)。`:'上がり順位は、すべて馬ごとの上がり3Fから作った本物の値です。'}過去5走の平均で、データが少ない馬は点が出ません。</p></div>`;
+  const P=(f)=>hs.map(h=>({um:h.um,real:h.real,r:h.csi,...f(h)}));
+  const ZV=[{v:3,t:'先行'},{v:7,t:'差し'},{v:11,t:'追込'}],TX=[{x:.2,t:'逃げ'}];
+  const mA=P(h=>({x:h.pos,y:h.agari})),mD=P(h=>({x:h.pos4,y:h.agari_adj}));
+  const base={x0:0,x1:xm,y0:0,y1:xm,xs:2,ys:2,yrev:true,vl:ZV,tx:TX,dg:[7,11,15]};
+  const cA=bub(mA,{...base,xl:'位置取り(順位・過去5走の平均)',yl:'平均上がり順位'});
+  const cD=bub(mD,{...base,xl:'4角位置取り',yl:'上がり順位(CSI補正)'});
+  const cx=hs.map(h=>h.pos!=null&&h.agari!=null?h.pos-h.agari:null),cy=hs.map(h=>h.pos!=null&&h.agari!=null?(h.pos+h.agari)/2:null);
+  const mC=hs.map((h,i)=>({um:h.um,real:h.real,r:h.csi,x:cx[i],y:cy[i]}));
+  const cC=bub(mC,{x0:-12,x1:14,y0:1,y1:xm,xs:2,ys:2,yrev:true,hl:[mean(cy)||xm/2],vl:[{v:0,t:''}],tx:[{x:-11.7,t:'先行'},{x:13.7,t:'追込',a:'end'}],xl:'平均位置取り順 − 平均上がり順',yl:'(上がり順+位置取り順)の平均'});
+  const mE=P(h=>({x:h.prom,y:h.pos,r:h.csi_min})),mF=P(h=>({x:h.prom,y:h.agari,r:h.csi_min}));
+  const ex={x0:0,x1:50,y0:1,y1:xm,xs:10,ys:2,yrev:true,vd:[25]};
+  const cE=bub(mE,{...ex,hl:[mean(hs.map(h=>h.pos))||xm/2],xl:'CSI中央値の突出度(25=平均)',yl:'位置取り平均'});
+  const cF=bub(mF,{...ex,hl:[mean(hs.map(h=>h.agari))||xm/2],xl:'CSI中央値の突出度(25=平均)',yl:'上がり順位の平均'});
+  const card=(t,d,s)=>`<div class="mc"><div class="mt">${t}</div><div class="md">${d}</div>${s}</div>`;
+  el('mapbox').innerHTML=head+'<div class="mgrid">'
+   +card('A: 位置取り × 上がり順位','右上に近いほど「後ろから速い脚」、左下は「前で粘る馬」。斜めの線は、位置取りと上がりの合計が7・11・15',cA)
+   +card('B: 位置取りとCSI','青い棒は前に行く力(高いほど前)、黄色は直近3走のCSIの幅、オレンジの線は中央値',bars(hs,n))
+   +card('C: 位置取り±上がり順位','左は「前に行って上がりは遅い」(先行型)、右は「後ろから上がりが速い」(追込型)。上ほど両方が良い',cC)
+   +card('D: 4角位置 × 上がり順位(CSI補正)','最終コーナーの位置と、能力で補正した上がり順位。CSIが高い馬ほど上がり順位を良い方に補正',cD)
+   +card('E: CSIと位置取りの平均','右上は「前にいて能力も高い」馬。円の大きさは過去3走のCSIの最小(安定感)',cE)
+   +card('F: CSIと上がり順の平均','右上は「上がりが速くて能力も高い」馬。円の大きさは過去3走のCSIの最小',cF)
+   +'</div>'
+   +`<details class="card" style="margin-top:14px"><summary>数字の作り方</summary><ul class="upd"><li><b>位置取り</b>: 過去5走の最初のコーナー・最終コーナーの位置を平均し、今回の頭数に直した順位(1が先頭)</li><li><b>上がり順位</b>: 過去5走の「その馬の上がり3Fがレースで何番目か」の平均。馬ごとの上がり3Fが取れていない走は、「終いで順位を上げた量」から作った代用の順位</li><li><b>CSI</b>: 走破指数(標準タイムとの差を、その日の馬場の速さで補正)を、50＋8×(1600mあたりの速い秒数) の目盛りにしたもの。Caniさんの指数そのものではなく、このシステムの走破指数です</li><li><b>突出度</b>: 直近3走のCSI中央値が、そのレースの出走馬の中でどれだけ高いか(25が平均、1標準偏差で±8)</li><li><b>D図のCSI補正</b>: 上がり順位から、CSIの偏差×1.2を引いた値(私の定義)</li></ul></details>`;
+  document.getElementById('msel').onchange=e=>{cur=+e.target.value;draw()}};
+ draw();})();
 // ---- 履歴
 (function(){const H=D.history,PS=40;let page=0;
  const months=[...new Set(H.map(h=>String(h.date).slice(0,7)))],types=[...new Set(H.map(h=>h.type))];
@@ -455,6 +525,7 @@ PAGES = [
     ("index.html", "今日", "今日の買い目", "買うレース・馬券・金額・理由と、締切直前の動き", ["plan", "rush"], {"repo", "updated", "data", "plan_sum", "upcoming", "rush", "perf"}),
     ("races.html", "全レース", "全レースの予想", "信頼度(S〜D)・勝率・3着内。見送ったレースは『もし買うなら』も見られます", ["all"], {"repo", "updated", "data", "upcoming"}),
     ("diag.html", "全頭診断", "重賞の全頭診断", "G1・G2・G3の出走馬すべてを5つの軸で採点", ["diag"], {"repo", "updated", "data", "diag"}),
+    ("map.html", "展開マップ", "展開マップ", "位置取り・上がり順位・能力指数(CSI)を、馬ごとに散布図で見る(全レース)", ["pmap"], {"repo", "updated", "data", "pmap"}),
     ("results.html", "収益・履歴", "収益と履歴", "買ったレースの収益と、これまでの買い目すべて", ["perf", "hist"], {"repo", "updated", "data", "perf", "history"}),
     ("model.html", "モデル・検証", "モデルと検証", "モデルの精度・ウォークフォワード検証・オッズ変動の分析", ["model", "walk", "odds"],
      {"repo", "updated", "data", "gperf", "winm", "walk", "tuned", "odds_calib", "model"}),
