@@ -51,8 +51,24 @@ def merge(*frames):
 def record(rows):
     """新しく取った行を台帳に足して保存する。保存後の台帳を返す"""
     out = merge(load(), pd.DataFrame(rows, columns=COLS))
-    ledger.write(out, FILE)
+    _safe_write(out)
     return out
+
+
+def _safe_write(df, tries=10):
+    """一時ファイルに書いてから置き換える。ほかのプログラムが一瞬ファイルを開いていても、間隔をあけて再試行する"""
+    import os
+    p = ledger.path(FILE)
+    tmp = p.with_suffix(".csv.tmp")
+    for k in range(tries):
+        try:
+            df.to_csv(tmp, index=False, encoding="utf-8-sig")
+            os.replace(tmp, p)
+            return
+        except OSError as e:
+            log.warning("  保存失敗(%d/%d) %s", k + 1, tries, e)
+            time.sleep(3 * (k + 1))
+    raise OSError(f"{p} に保存できません")
 
 
 def rank_table(df=None):
