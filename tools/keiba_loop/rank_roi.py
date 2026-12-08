@@ -37,7 +37,10 @@ def logscore(d, col):
         return np.log(p.clip(lower=1e-9))
     if s.between(0, 1).all():  # 確率を出すモデル
         return np.log(s.clip(lower=1e-9))
-    return s  # 順位付けモデルのスコア
+    # 順位付けモデルのスコアは fold (= 年ごとに学習したモデル) ごとに尺度が違うので、モデル単位 (年) で標準化する。
+    # 結果は使わず予想の分布だけで揃えるので、本番でも学習データのスコア分布で同じことができる
+    g = s.groupby(d.date.dt.year)
+    return (s - g.transform("mean")) / g.transform("std")
 
 
 def softmax_p(d, ls, T):
