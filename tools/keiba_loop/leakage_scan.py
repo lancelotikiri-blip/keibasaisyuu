@@ -8,6 +8,7 @@
   E. 当該レース結果との一致: 特徴量 == 着順 / 確定オッズ と高相関
   G. 欠損パターンのリーク: 値が「ある馬」と「無い馬」で、市場の予想以上に勝率が違う
      (例: 後から一括取得した血統・調教データが、その後も現役を続けた馬にだけ付いている = 生存バイアス)
+  H. 学習時と本番時のずれ: 最新の年だけ欠損率が急に増えた特徴量 (本番データの取り込みで列が抜けている)
   F. データ整合: (race_id, horse_id) 重複、レース内頭数のばらつき、日付の欠損
 
 コード側のリーク (ランダム分割・shift 漏れ・全期間での fit) は keiba-leakage-hunter エージェントで grep する。
@@ -155,6 +156,23 @@ def main():
                        "レース内正規化で残った馬の確率が過大になり回収率が水増しされる → 評価から除外 (walkforward_eval は自動除外)"))
     if df[d["date"]].isna().any():
         issues.append(("FAIL", "-", "F", "日付欠損あり。時系列分割が壊れる"))
+
+    # H: 最新の年だけ欠損が増えた特徴量 (train/serve skew)
+    dt = pd.to_datetime(df[d["date"]], errors="coerce")
+    yr = dt.dt.year
+    last = yr.max()
+    if yr.nunique() >= 2:
+        for f in feats:
+            if f not in df:
+                continue
+            na = df[f].isna()
+            r_last = na[yr == last].mean()
+            r_prev = na[yr == last - 1].mean()
+            if r_last - r_prev >= 0.5:
+                issues.append(("FAIL", f, "H", f"{last}年の欠損率 {r_last:.0%} (前年 {r_prev:.0%})。本番データで列が抜けている。"
+                                               "学習時と予想時で値が違うので、取り込みを直すか特徴量から外す"))
+            elif r_last - r_prev >= 0.2:
+                issues.append(("WARN", f, "H", f"{last}年の欠損率 {r_last:.0%} (前年 {r_prev:.0%})"))
 
     order = {"FAIL": 0, "WARN": 1}
     issues.sort(key=lambda t: order[t[0]])
