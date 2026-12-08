@@ -17,6 +17,7 @@ import pandas as pd
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import common as C  # noqa: E402
+from venue_features import VENUE_FEATURES, add_venue_features  # noqa: E402
 from rating_features import PERF_FEATURES, RATING_FEATURES, add_perf_index, add_ratings  # noqa: E402
 
 ODDS_COLS = {"odds", "log_odds", "popularity", "pop_rel", "mkt_prob", "mark_glyph"}
@@ -113,6 +114,7 @@ def main():
     ap.add_argument("--exp", default="all")
     ap.add_argument("--holdout", action="store_true", help="2026 (holdout) で確認する")
     ap.add_argument("--out", default="reports/rank_lab")
+    ap.add_argument("--agari", default="", help="ledger/horse_agari.csv (コースの脚質の偏りに使う)")
     ap.add_argument("--raw", default="", help="タイム差を取る生データ (カンマ区切り)")
     ap.add_argument("--k-horse", type=float, default=24)
     ap.add_argument("--k-person", type=float, default=8)
@@ -139,6 +141,13 @@ def main():
         df = add_perf_index(df)
         print(f"[info] パフォーマンス指数 ({time.time()-t0:.0f}s)")
     print(f"[info] レーティング計算 ({time.time()-t0:.0f}s)")
+    if a.agari:
+        vd, vcols = add_venue_features(df, a.agari)
+        vd["um"] = pd.to_numeric(vd.um, errors="coerce")
+        df["um"] = pd.to_numeric(df.um, errors="coerce")
+        df = df.merge(vd[["race_id", "um"] + vcols].drop_duplicates(["race_id", "um"]), on=["race_id", "um"], how="left")
+        print(f"[info] 競馬場・コース特徴量 ({time.time()-t0:.0f}s) " +
+              ", ".join(f"{c} {df[c].notna().mean():.2f}" for c in vcols), flush=True)
     comp = C.complete_race_mask(df.odds, df.race_id, df.get("field_size"))
     base_feats = [f for f in cfg["features"] if f not in ODDS_COLS and f in df.columns]
     ev = cfg["eval"]
@@ -149,7 +158,8 @@ def main():
         folds = C.time_folds(df.date, ev["n_folds"], ev["test_months"], ev.get("min_train_months", 36),
                              ev.get("embargo_days", 0), ev["holdout_months"])
     PF = [c for c in PERF_FEATURES if c in df]
-    X_all = C.prepare_X(df, base_feats + RATING_FEATURES + PF)
+    VF = [c for c in VENUE_FEATURES if c in df]
+    X_all = C.prepare_X(df, base_feats + RATING_FEATURES + PF + VF)
 
     exps = {
         "win_base": ("win", base_feats),
@@ -163,6 +173,7 @@ def main():
         "win_perf": ("win", base_feats + PF),
         "win_elo_perf": ("win", base_feats + RATING_FEATURES + PF),
         "rank_elo_perf": ("rank_top1", base_feats + RATING_FEATURES + PF),
+        "rank_venue": ("rank_top1", base_feats + RATING_FEATURES + PF + VF),
         "idx_perf_only": ("col:pi_ewm", []),
         "idx_perf_best5": ("col:pi_best5", []),
         "idx_elo_only": ("col:elo_h", []),
