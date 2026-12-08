@@ -92,6 +92,13 @@ def pay_lookup(paths, d):
         pr = _harville(pmap[r], nums, bt)
         if np.isfinite(pr) and pr > 0 and v / 100 > SUSPECT_RATIO * (1 - TAKEOUT[bt]) / pr:
             bad.add(r)
+    # 勝ち馬の馬番が単勝の払戻と一致しないレース (払戻データの馬番ずれ: 札幌・函館・新潟・小倉に多い) も除外
+    tan = p[p.bet_type == "tansho"].groupby("race_id").combo.apply(lambda s: set(s.astype(str)))
+    w = d[d.finish == 1].groupby("race_id").um.apply(lambda s: set(str(int(x)) for x in s))
+    w = w[w.index.isin(tan.index)]
+    mis = {r for r, u in w.items() if not (u & tan[r])}
+    print(f"[info] 勝ち馬の馬番が単勝払戻と一致しないレース {len(mis)} 件を全モデル共通で除外")
+    bad |= mis
     print(f"[info] 払戻が推定配当の {SUSPECT_RATIO:.0f} 倍を超える (読み取りエラーの疑い) レース {len(bad)} 件を全モデル共通で除外")
     p = p[~p.race_id.isin(bad)]
     return {(r, b, c): v for r, b, c, v in zip(p.race_id, p.bet_type, p.combo, p.payout)}, set(p.race_id), len(bad)
@@ -156,7 +163,7 @@ def main():
     models = a.models.split(",") if a.models else [c for c in d.columns if c not in META]
     fit_d = load_scores(a.fit_from) if a.fit_from else d
     lines = [f"# {a.title}", "", f"- レース数 {d.race_id.nunique():,} (払戻データがあるレース)。確定オッズ・確定払戻での計算 (楽観的な上限)",
-             f"- 払戻の読み取りエラーが疑われるレース {nbad} 件は全モデル共通で除外", ""]
+             f"- 払戻の読み取りエラー・馬番ずれが疑われるレース {nbad} 件は全モデル共通で除外", ""]
 
     # 1. 上位をそのまま買う
     lines += ["## 1. 予想の上位をそのまま買った場合 (各 100 円)", ""]
