@@ -20,6 +20,7 @@ import pandas as pd
 import config
 import data_loader
 import ledger
+import ledger_repair
 import models
 import names
 import odds_track
@@ -498,7 +499,9 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         need = [c for c in ("distance", "surface", "venue", "date") if c not in f or f[c].isna().any()]
         if need:
             raise ValueError(f"{info['race_id']}: レース情報が不足 {need} (--set distance=2000 surface=芝 venue=中山 date=2026-12-06)")
-        futs.append(names.canon(f, maps))
+        f["_jmark"] = f["jockey"].map(names.mark_of) if "jockey" in f else None
+        # 出馬表 (netkeiba) には過去データの列の多くが無い → 学習時と同じ形にそろえる (斤量の種類・減量・コースの向き・毛色など)
+        futs.append(ledger_repair.repair(names.canon(f, maps), hist, None))
     fut = pd.concat(futs, ignore_index=True)
     allr = pd.concat([hist, fut], ignore_index=True)
     allr["date"] = pd.to_datetime(allr["date"])

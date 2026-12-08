@@ -61,6 +61,14 @@ def load_data(path=None):
         extra = _slim(pd.read_csv(led, low_memory=False, usecols=lambda c: not c.startswith(DROP_PREFIXES)))
         extra = extra[~extra["race_id"].isin(df["race_id"])]
         if len(extra):
+            # 台帳 (netkeiba 由来) は騎手・調教師が略称で、ml_dataset の列の多くも無い。過去データに合わせてそろえる
+            import ledger_repair
+            import names
+            extra["_jmark"] = extra["jockey"].map(names.mark_of)   # netkeiba は騎手名の頭に減量記号が付く
+            extra = names.canon(extra, names.build_maps(df))
+            fa = Path(config.LEDGER_DIR) / "horse_agari.csv"
+            ag = pd.read_csv(fa, dtype={"race_id": str, "corners": str}, encoding="utf-8-sig") if fa.exists() else None
+            extra = ledger_repair.repair(extra, df, ag)
             df = pd.concat([df, extra], ignore_index=True)
             log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
     return attach_horse_agari(df)
