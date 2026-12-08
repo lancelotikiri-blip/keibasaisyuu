@@ -1,0 +1,16 @@
+{
+ "pi_ewm_rel": 0.186,
+ "pi_best5_rel": 0.243,
+ "pi_mean3_rel": -0.078,
+ "pi_vs_field": 0.189,
+ "elo_j_rel": 0.272,
+ "elo_t": 0.18,
+ "h_fin3": -0.279,
+ "h_top3_rate": 0.095,
+ "h_dist_z": 0.127,
+ "jt_top3": 0.044,
+ "h_rest_days": -0.088,
+ "wt_carried": 0.075,
+ "age": -0.235,
+ "elo_n": -0.109
+}
