@@ -175,7 +175,7 @@ def main():
     }
     if a.exp != "all":
         exps = {k: v for k, v in exps.items() if k in a.exp.split(",")}
-    exps = {"人気(参考)": ("market", [])} | exps
+    exps = {"market": ("market", [])} | exps
 
     rows, preds = {}, {}
     test_idx_all = []
@@ -208,7 +208,7 @@ def main():
     res = pd.DataFrame(rows).T
     tag = "holdout" if a.holdout else "wf"
     res.to_csv(out / f"rank_lab_{tag}.csv", encoding="utf-8-sig")
-    pd.DataFrame(preds).assign(race_id=df.race_id, finish=df.finish_rank).dropna(how="all", subset=list(preds)) \
+    pd.DataFrame(preds).assign(race_id=df.race_id, finish=df.finish_rank, um=df.um, odds=df.odds, date=df.date).dropna(how="all", subset=list(preds)) \
         .to_csv(out / f"rank_lab_{tag}_scores.csv.gz", index=True)
     if w:
         json.dump(w, open(out / f"clogit_weights_{tag}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
