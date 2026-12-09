@@ -44,9 +44,12 @@ def params(n=400):
                 subsample_freq=1, colsample_bytree=0.7, reg_lambda=1.0, verbose=-1)
 
 
-def fit_pred(X, y, tr, te, w=None, n=400):
+S1_PARAMS = None  # --params-json で 1段目の設定を差し替える (hp_tune.py の結果)
+
+
+def fit_pred(X, y, tr, te, w=None, n=400, stage1=False):
     import lightgbm as lgb
-    m = lgb.LGBMClassifier(**params(n))
+    m = lgb.LGBMClassifier(**(S1_PARAMS if stage1 and S1_PARAMS else params(n)))
     m.fit(X[tr], y[tr], sample_weight=None if w is None else w[tr])
     return m.predict_proba(X[te])[:, 1]
 
@@ -100,7 +103,19 @@ def main():
     ap.add_argument("--cache", default="")
     ap.add_argument("--save-preds", default="", help="B の予想 (テスト年) を保存する")
     ap.add_argument("--lam", type=float, default=1.0, help="C の外れの重み (1 + lam)")
+    ap.add_argument("--params-json", default="", help="hp_tune.py の結果 (例: hp/cmaes.json)。1段目の設定に使う")
+    ap.add_argument("--skip-c", action="store_true", help="C (外れの重み付け) を省く")
     a = ap.parse_args()
+    if a.params_json:
+        import json
+        global S1_PARAMS
+        r = json.loads(pathlib.Path(a.params_json).read_text(encoding="utf-8"))
+        b = r["best"]
+        S1_PARAMS = dict(n_estimators=int(r["rounds"]), learning_rate=b["learning_rate"], num_leaves=int(b["num_leaves"]),
+                         min_child_samples=int(b["min_child_samples"]), colsample_bytree=b["feature_fraction"],
+                         subsample=b["bagging_fraction"], subsample_freq=1, reg_lambda=b["lambda_l2"],
+                         reg_alpha=b["lambda_l1"], min_split_gain=b["min_gain_to_split"], verbose=-1)
+        print(f"[info] 1段目の設定: {S1_PARAMS}", flush=True)
     t0 = time.time()
     cfg = C.load_config(a.config)
     df = load(a, cfg)
@@ -124,8 +139,8 @@ def main():
         for Y in OOF_YEARS:
             tr, te = yr < Y, yr == Y
             o = df.loc[te, keep].copy()
-            o["s1_win"] = fit_pred(X, yw, tr, te)
-            o["s1_top3"] = fit_pred(X, y3, tr, te)
+            o["s1_win"] = fit_pred(X, yw, tr, te, stage1=True)
+            o["s1_top3"] = fit_pred(X, y3, tr, te, stage1=True)
             parts.append(o)
             print(f"[info] OOF {Y} ({time.time()-t0:.0f}s)", flush=True)
         oof = pd.concat(parts, ignore_index=True)
@@ -207,6 +222,10 @@ def main():
             res[name][Y] = metrics(d, "s2_rk", pmap)
             if name.startswith("B"):
                 saved.append(d[["race_id", "date", "year", "um", "odds", "finish_rank", "s1_p"]].assign(b_win=pw, b_top3=p3))
+        if a.skip_c:
+            res["C: 外れの重み付けで再学習"][Y] = res["そのまま (1段目)"][Y]
+            print(f"[info] テスト {Y} ({time.time()-t0:.0f}s)", flush=True)
+            continue
         # C: 過去の OOF で外した馬の重みを上げて 1段目を学習し直す
         w = np.ones(len(df))
         key = oof[oof.year < Y].assign(um=lambda x: x.um.astype(int), race_id=lambda x: x.race_id.astype(str)).set_index(["race_id", "um"])
@@ -215,7 +234,7 @@ def main():
         w[idx.isin(miss)] = 1 + a.lam
         trm, tem = yr < Y, yr == Y
         cw = df.loc[tem, ["race_id", "um"]].copy()
-        cw["c"] = fit_pred(X, yw, trm, tem, w=w)
+        cw["c"] = fit_pred(X, yw, trm, tem, w=w, stage1=True)
         dc = d.drop(columns=[c for c in d.columns if c.startswith("c_")], errors="ignore").merge(
             cw.astype({"race_id": str}), on=["race_id", "um"], how="left")
         dc = add_rank(dc, "c", "c")
