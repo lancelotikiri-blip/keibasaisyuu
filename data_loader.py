@@ -69,6 +69,14 @@ def load_data(path=None):
             fa = Path(config.LEDGER_DIR) / "horse_agari.csv"
             ag = pd.read_csv(fa, dtype={"race_id": str, "corners": str}, encoding="utf-8-sig") if fa.exists() else None
             extra = ledger_repair.repair(extra, df, ag)
+            fc = Path(config.LEDGER_DIR) / "race_conditions.csv"       # 馬場・天気 (fetch_race_conditions.py で取得)
+            if fc.exists():
+                rc = pd.read_csv(fc, dtype=str).drop_duplicates("race_id", keep="last").set_index("race_id")
+                rid = extra["race_id"].astype(str).str.replace(r"\.0$", "", regex=True)
+                for c in ("going", "weather", "course_dir", "course_ring"):
+                    if c in rc:
+                        v = rid.map(rc[c])
+                        extra[c] = v.where(v.notna(), extra[c] if c in extra else None)
             df = pd.concat([df, extra], ignore_index=True)
             log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
     return attach_horse_agari(df)

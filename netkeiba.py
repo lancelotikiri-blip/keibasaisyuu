@@ -72,6 +72,23 @@ def _parse_info(soup, rid):
     m = re.search(r"馬場\s*:\s*(\S+)", d1)
     if m:
         info["going"] = m.group(1)
+    # 現在のページは「天候 : 晴」の文字が無く、天気はアイコンの title、馬場は .Item04 に「稍」「不」のような略字で入る
+    rd = soup.select_one(".RaceData01")
+    if rd is not None:
+        ic = next((x for x in rd.select("span[title], span[aria-label]")
+                   if any(c.startswith("Icon_W") for c in (x.get("class") or []))), None)
+        if "weather" not in info and ic is not None:
+            info["weather"] = ic.get("title") or ic.get("aria-label")
+        for it in rd.select("span"):       # 馬場は Item03 / Item04 などクラスが変わるので、中身で探す
+            g = it.get_text(strip=True).replace("馬場:", "").strip()
+            if "going" not in info and g in ("良", "稍", "重", "不", "稍重", "不良"):
+                info["going"] = {"稍": "稍重", "不": "不良"}.get(g, g)
+        if "course_dir" not in info:
+            m = re.search(r"\d{3,4}m\s*(右|左|直線)\s*(外|内|外-内|内-外)?", rd.get_text(" ", strip=True))
+            if m:
+                info["course_dir"] = m.group(1)
+                if m.group(2):
+                    info["course_ring"] = {"外-内": "外内", "内-外": "内外"}.get(m.group(2), m.group(2))
     html_title = str(soup.select_one(".RaceList_Item02") or soup.select_one(".RaceName") or "")
     gt = {"1": "GI", "2": "GII", "3": "GIII", "15": "L"}
     for g_ in re.findall(r"Icon_GradeType(\d+)(?!\d)", html_title):
