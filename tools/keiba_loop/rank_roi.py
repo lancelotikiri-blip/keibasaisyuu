@@ -83,6 +83,8 @@ def _harville(pm, nums, bt):
 def pay_lookup(paths, d):
     """払戻 → dict。単勝オッズから推定した配当の SUSPECT_RATIO 倍を超える払戻 (読み取りエラー) があるレースは除外する。"""
     p = pd.concat([pd.read_csv(x, dtype={"race_id": str}) for x in paths.split(",")])
+    # 馬番 (combo) が抜けた払戻行があるレースは、当たりが 0 円扱いになるので除外する (約1%のレース)
+    nocombo = set(p.loc[p["combo"].isna() & p["payout"].notna(), "race_id"].astype(str))
     p = normalize_payouts(p).drop_duplicates(["race_id", "bet_type", "combo"], keep="last")
     mp = C.market_prob(d.odds, d.race_id)
     pmap = {}
@@ -103,6 +105,8 @@ def pay_lookup(paths, d):
     print(f"[info] 勝ち馬の馬番が単勝払戻と一致しないレース {len(mis)} 件を全モデル共通で除外")
     bad |= mis
     print(f"[info] 払戻が推定配当の {SUSPECT_RATIO:.0f} 倍を超える (読み取りエラーの疑い) レース {len(bad)} 件を全モデル共通で除外")
+    print(f"[info] 払戻の馬番が抜けているレース {len(nocombo)} 件を全モデル共通で除外")
+    bad |= nocombo
     p = p[~p.race_id.isin(bad)]
     return {(r, b, c): v for r, b, c, v in zip(p.race_id, p.bet_type, p.combo, p.payout)}, set(p.race_id), len(bad)
 
