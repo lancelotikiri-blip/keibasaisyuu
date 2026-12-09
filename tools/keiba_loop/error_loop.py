@@ -98,6 +98,7 @@ def main():
     for k in ["config", "raw", "agari", "payouts", "out"]:
         ap.add_argument(f"--{k}", required=True)
     ap.add_argument("--cache", default="")
+    ap.add_argument("--save-preds", default="", help="B の予想 (テスト年) を保存する")
     ap.add_argument("--lam", type=float, default=1.0, help="C の外れの重み (1 + lam)")
     a = ap.parse_args()
     t0 = time.time()
@@ -191,6 +192,7 @@ def main():
     sets = {"A: 1段目 + ずれの履歴だけ": S1 + ERR,
             "B: 補正モデル (1段目 + 条件 + ずれの履歴)": S1 + ERR + [c for c in CTX + CTX_CAT if c in oc]}
     res = {"そのまま (1段目)": {}, **{k: {} for k in sets}, "C: 外れの重み付けで再学習": {}}
+    saved = []
     for Y in TEST_YEARS:
         te = oc.year == Y
         tr = (oc.year < Y)
@@ -203,6 +205,8 @@ def main():
             d["s2"] = pw * 0.5 + p3 / np.minimum(3, d.groupby("race_id").race_id.transform("size")) * 0.5
             d = add_rank(d, "s2", "s2")
             res[name][Y] = metrics(d, "s2_rk", pmap)
+            if name.startswith("B"):
+                saved.append(d[["race_id", "date", "year", "um", "odds", "finish_rank", "s1_p"]].assign(b_win=pw, b_top3=p3))
         # C: 過去の OOF で外した馬の重みを上げて 1段目を学習し直す
         w = np.ones(len(df))
         key = oof[oof.year < Y].assign(um=lambda x: x.um.astype(int), race_id=lambda x: x.race_id.astype(str)).set_index(["race_id", "um"])
@@ -218,6 +222,8 @@ def main():
         res["C: 外れの重み付けで再学習"][Y] = metrics(dc, "c_rk", pmap)
         print(f"[info] テスト {Y} ({time.time()-t0:.0f}s) 外れとして重みを上げた馬 {len(miss):,}", flush=True)
 
+    if a.save_preds:
+        pd.concat(saved).to_csv(a.save_preds, index=False)
     keys = list(next(iter(res.values()))[TEST_YEARS[0]].keys())
     L += ["## 2. 外れ方を使って予想を変えた結果 (テストの年ごと)", ""]
     for k in keys:
