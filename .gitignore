@@ -5,3 +5,4 @@ __pycache__/
 # keiba-ml-loop 分析
 analysis/features.csv.gz
 **/oof.csv
+*.orig.csv.gz
