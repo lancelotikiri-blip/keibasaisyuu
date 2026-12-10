@@ -63,9 +63,22 @@ def load_data(path=None):
         extra = extra[~extra["race_id"].isin(df["race_id"])]
         if len(extra):
             extra = fill_positions(extra)
+            extra = harmonize_new_rows(extra, df)
             df = pd.concat([df, extra], ignore_index=True)
             log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
     return df
+
+
+def harmonize_new_rows(extra, base):
+    """netkeiba から作った行の騎手・調教師の表記、減量・斤量・条件・賞金・天候・馬場・毛色などを ml_dataset と同じ形にそろえる"""
+    try:
+        import harmonize
+        import names
+        extra = names.canon(extra, names.build_maps(base))
+        return harmonize.fix(extra, hist=base)
+    except Exception as e:
+        log.warning("台帳の行の整形に失敗(そのまま使います): %s", e)
+        return extra
 
 
 _POS_SLOTS = {1: (1,), 2: (3, 4), 3: (2, 3, 4), 4: (1, 2, 3, 4)}     # 通過順の数 → 入れる pos_c 列(ml_dataset と同じ並べ方)

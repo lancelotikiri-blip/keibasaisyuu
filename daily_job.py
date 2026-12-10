@@ -274,6 +274,12 @@ def cmd_agari(a):
     agari.build_job(a.minutes, a.since)
 
 
+def cmd_raceinfo(a):
+    """確定済みレースの騎手・調教師の正式名と天候・馬場・回りを db.netkeiba.com から取得して ledger/race_extra.csv に貯める。続きは次回"""
+    import raceinfo
+    raceinfo.build_job(a.minutes, a.since)
+
+
 def cmd_walkforward(a):
     """ウォークフォワード検証で、期待値の基準・オッズの上限・市場とのブレンドを選び直す(時間がかかる)"""
     import walkforward
@@ -284,6 +290,11 @@ def cmd_walkforward(a):
 def cmd_retrain(a):
     import winmodel
     winmodel.main([])                                   # 勝率・3着内率を直接予測する市場補正型モデル(予想はこれを使う)
+    try:
+        import abilitymodel
+        abilitymodel.main([])                           # オッズなしの能力モデル(印・印からの買い目に使う)
+    except Exception as e:
+        print("能力モデル(印)の学習に失敗:", e)
     if config.TRAIN_TIME_MODELS or not winmodel.exists():
         import train_model                              # 従来のタイム回帰(3モデル+Optuna+アンサンブル)。既定では学習しない
         train_model.main(["--trials", str(a.trials)] if a.trials else [])
@@ -310,13 +321,16 @@ def main(argv=None):
     ag = sub.add_parser("agari")
     ag.add_argument("--minutes", type=float, default=150)
     ag.add_argument("--since", default="2023-01-01")
+    ri = sub.add_parser("raceinfo")
+    ri.add_argument("--minutes", type=float, default=120)
+    ri.add_argument("--since", default="2026-01-01")
     sub.add_parser("walkforward")
     w = sub.add_parser("watch")
     w.add_argument("--until", default="16:50", help="監視を終える時刻(日本時間 HH:MM)")
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":

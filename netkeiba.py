@@ -61,7 +61,7 @@ def _parse_info(soup, rid):
     if m:
         info["surface"] = {"芝": "芝", "ダ": "ダート", "障": "障害"}[m.group(1)]
         info["distance"] = int(m.group(2))
-    m = re.search(r"\((右|左|直線)\s*(外|内|外-内|内-外)?", d1)
+    m = re.search(r"\((右|左|直線)\s*(外-内|内-外|外|内)?", d1) or         re.search(r"\d{3,4}m\s*[\(（]?\s*(右|左|直線)\s*(外-内|内-外|外|内)?", d1)      # 今のページは『ダ1800m 左』
     if m:
         info["course_dir"] = m.group(1)
         if m.group(2):
@@ -69,9 +69,9 @@ def _parse_info(soup, rid):
     m = re.search(r"天候\s*:\s*(\S+)", d1)
     if m:
         info["weather"] = m.group(1)
-    m = re.search(r"馬場\s*:\s*(\S+)", d1)
+    m = re.search(r"馬場\s*:\s*(良|稍重?|重|不良?)", d1) or re.search(r"/\s*(良|稍重?|重|不良?)\s*(?:/|$)", d1)   # 今のページは『/ 重 /』『/ 稍』
     if m:
-        info["going"] = m.group(1)
+        info["going"] = {"稍": "稍重", "不": "不良"}.get(m.group(1), m.group(1))
     html_title = str(soup.select_one(".RaceList_Item02") or soup.select_one(".RaceName") or "")
     gt = {"1": "GI", "2": "GII", "3": "GIII", "15": "L"}
     for g_ in re.findall(r"Icon_GradeType(\d+)(?!\d)", html_title):
@@ -85,9 +85,9 @@ def _parse_info(soup, rid):
     m = re.search(r"(\d+)回\s*(\S+?)\s*(\d+)日目", d2)
     if m:
         info["kai"], info["venue"], info["kaisai_day"] = int(m.group(1)), m.group(2), int(m.group(3))
-    m = re.search(r"本賞金:([\d,]+)", d2)
+    m = re.search(r"本賞金\s*:\s*([\d.]+)", d2)          # 『本賞金:15000,6000,…万円』の最初(1着)だけ
     if m:
-        info["prize_1"] = int(m.group(1).replace(",", "")) * 10000
+        info["prize_1"] = int(round(float(m.group(1)) * 10000))
     info["class_text"] = d2
     m = re.search(r"(\d+)R", t(".RaceNum") or "")
     info["race_no"] = int(m.group(1)) if m else int(rid[-2:])

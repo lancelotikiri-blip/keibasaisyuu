@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily / walkforward / pedigree / agari / watch-am / watch-pm / odds / backfill / retrain / site"
+        description: "daily / walkforward / pedigree / agari / raceinfo / watch-am / watch-pm / odds / backfill / retrain / site"
         default: "daily"
       start:
         description: "backfillの開始日 (例 2026-01-01)"
@@ -54,8 +54,10 @@ jobs:
           elif [ "$TASK" = "site" ]; then python daily_job.py site
           elif [ "$TASK" = "pedigree" ]; then
             python daily_job.py pedigree --minutes 190
+            python daily_job.py raceinfo --minutes 20 || echo "騎手・調教師の正式名と天候・馬場の取得は失敗しました"
             python daily_job.py agari --minutes 100 || echo "上がり3Fの取得は失敗しました"
           elif [ "$TASK" = "agari" ]; then python daily_job.py agari --minutes 200
+          elif [ "$TASK" = "raceinfo" ]; then python daily_job.py raceinfo --minutes 200
           elif [ "$TASK" = "watch-am" ] || [ "$TASK" = "watch-pm" ]; then
             if [ ! -f models/winmodel/model.joblib ] && [ ! -f models/comparison.csv ]; then echo "学習済みモデルがありません"; exit 0; fi
             git config user.name "keiba-bot"; git config user.email "keiba-bot@users.noreply.github.com"

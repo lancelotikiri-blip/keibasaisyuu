@@ -30,6 +30,9 @@ import netkeiba
 import pedigree
 import graded_races
 import mapchart
+import harmonize
+import abilitymodel
+import marks
 import preprocess
 
 log = logging.getLogger("keiba")
@@ -487,6 +490,59 @@ def skip_reason(p, n_races=None):
     return f"信頼度は{p['grade']}だが、この日の購入枠({config.MAX_RACES_PER_DAY}レース・{config.DAY_BUDGET:,}円)の外になった。"
 
 
+BET_JA = {"tan": "単勝", "fuku": "複勝", "umaren": "馬連", "wide": "ワイド", "sanrenpuku": "三連複"}
+
+
+def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
+    """オッズなしの能力モデルの順位と人気から印・買い目を作り、ledger/marks.json に保存。予想の本文に足す行を返す"""
+    xa = allr_ab[allr_ab["race_id"].astype(str) == rid].sort_values("um").reset_index(drop=True)
+    pa, p3a = abilitymodel.predict(abundle, xa)
+    aw = dict(zip(xa["um"].astype(int), pa))
+    a3 = dict(zip(xa["um"].astype(int), p3a))
+    um = x["um"].astype(int).values
+    pw = np.array([aw.get(u, np.nan) for u in um])
+    if np.isnan(pw).any():
+        return []
+    odds = x["odds"].astype(float).values if "odds" in x else np.full(len(x), np.nan)
+    mk, mi = marks.assign(pw, odds)
+    bl = marks.bets(um, mk)
+    horses = []
+    for i, u in enumerate(um):
+        horses.append({"um": int(u), "name": str(x["name"].iloc[i]), "jockey": str(x["jockey"].iloc[i]).lstrip("▲△☆◇★") if pd.notna(x["jockey"].iloc[i]) else "",
+                       "odds": None if not np.isfinite(odds[i]) else round(float(odds[i]), 1), "pop": mi["pop"][i], "rank": int(mi["model_rank"][i]),
+                       "pw": round(float(pw[i]) * 100, 1), "p3": round(float(a3.get(int(u), np.nan)) * 100, 1),
+                       "ratio": None if mi["ratio"][i] is None else round(mi["ratio"][i], 2), "mark": mk[i]})
+    mp = ledger.path("marks.json")
+    try:
+        mj = json.loads(mp.read_text(encoding="utf-8")) if mp.exists() else {}
+    except Exception:
+        mj = {}
+    lim = (pd.Timestamp(date_s) - pd.Timedelta(days=14)).strftime("%Y-%m-%d")
+    mj = {k: v for k, v in mj.items() if str(v.get("date")) >= lim}
+    mj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": str(x["venue"].iloc[0]), "race_no": float(x["race_no"].iloc[0]),
+               "post_time": ptime, "course": f"{surf}{int(dist)}m", "grade": grade, "honmei_type": mi["honmei_type"],
+               "has_odds": bool(np.isfinite(odds).all()), "horses": horses, "bets": [{"type": b, "combo": c} for b, c in bl]}
+    mp.write_text(json.dumps(mj, ensure_ascii=False), encoding="utf-8")
+    nm = {int(u): str(x["name"].iloc[i]) for i, u in enumerate(um)}
+    order = sorted(range(len(um)), key=lambda i: marks.MARKS.index(mk[i]) if mk[i] else 99)
+    txt = []
+    for i in order:
+        if not mk[i]:
+            continue
+        pop = f"{mi['pop'][i]}番人気" if mi["pop"][i] else "人気未定"
+        txt.append(f"{mk[i]}{um[i]} {nm[int(um[i])]}(能力{mi['model_rank'][i]}位・{pop})")
+    out = ["\n【印】(オッズなしの能力モデルの順位 × 人気。◎は" + ("能力上位と人気上位が一致" if mi["honmei_type"] == "一致" else "能力1位(人気と一致せず)") + ")",
+           " ".join(txt)]
+    if not np.isfinite(odds).all():
+        out.append("※ オッズが未発表のため、人気を使う ☆(穴)・×(危険な人気馬) はまだ付けていません")
+    if bl:
+        g = {}
+        for b, c in bl:
+            g.setdefault(b, []).append(c)
+        out.append("【印からの買い目】" + " / ".join(f"{BET_JA[b]} {', '.join(cs)}" for b, cs in g.items()))
+    return out
+
+
 def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=None):
     """items: [{'info','horses','odds','over'}...] → 各レースの予想を作って台帳に保存。結果のlistを返す"""
     hist, maps = get_history()
@@ -499,13 +555,22 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         need = [c for c in ("distance", "surface", "venue", "date") if c not in f or f[c].isna().any()]
         if need:
             raise ValueError(f"{info['race_id']}: レース情報が不足 {need} (--set distance=2000 surface=芝 venue=中山 date=2026-12-06)")
-        futs.append(names.canon(f, maps))
+        futs.append(harmonize.fix(names.canon(f, maps), hist=hist))
     fut = pd.concat(futs, ignore_index=True)
     allr = pd.concat([hist, fut], ignore_index=True)
     allr["date"] = pd.to_datetime(allr["date"])
     allr = preprocess.add_features(allr.sort_values(["date", "venue", "race_no", "um"], kind="stable").reset_index(drop=True))
     wbundle = winmodel.load() if winmodel.exists() else None
     mods = [] if wbundle is not None else load_models()
+    abundle, allr_ab = None, None
+    if abilitymodel.exists():                     # オッズなしの能力モデル(印に使う)
+        try:
+            abundle = abilitymodel.load()
+            abilitymodel.USE_MAP = bool(abundle.get("use_map"))
+            allr_ab = abilitymodel.add_features(allr)
+        except Exception as e:
+            log.warning("能力モデル(印)の準備に失敗: %s", e)
+            abundle = None
     sig0 = sigma_ref() if mods else 1.2
     stats = pedigree.sire_stats(hist)
     h2s = pedigree.horse_to_sire(hist)
@@ -717,6 +782,11 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                  f"過去成績を照合できた馬: {nh}/{n}頭" + ("" if nh == n else "  (照合できない馬は初出走か、馬名・年齢の表記が過去データと違う可能性)"),
                  "【各馬の予想】(確率%はモンテカルロ。sire_fitは血統の芝/距離適性の参考値で、既定では予想に反映していません)",
                  show.to_string(index=False)]
+        if abundle is not None:
+            try:
+                lines += mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade_label(info, x))
+            except Exception as e:
+                log.warning("印の作成に失敗 %s: %s", rid, e)
         lines.append("\n【馬連(1-2着)の上位】" + " / ".join(f"{um[i]}-{um[j]}:{p * 100:.1f}%" for (i, j), p in sorted(umaren.items(), key=lambda kv: -kv[1])[:5]))
         lines.append("【三連複の上位】" + " / ".join(f"{um[i]}-{um[j]}-{um[l]}:{p * 100:.1f}%" for (i, j, l), p in sorted(s3.items(), key=lambda kv: -kv[1])[:5]))
         if cands.empty:
