@@ -320,7 +320,16 @@ def cmd_retrain(a):
     if config.TRAIN_TIME_MODELS or not winmodel.exists():
         import train_model                              # 従来のタイム回帰(3モデル+Optuna+アンサンブル)。既定では学習しない
         train_model.main(["--trials", str(a.trials)] if a.trials else [])
+    try:
+        cmd_gradedeval(a)                               # 重賞の成績を格・芝ダ・距離・競馬場ごとに(サイトの『モデル・検証』)
+    except Exception as e:
+        print("重賞の検証に失敗:", e)
     build_site.build()
+
+
+def cmd_gradedeval(a):
+    import graded_eval
+    graded_eval.main(["--all"] if getattr(a, "all", False) else [])
 
 
 def main(argv=None):
@@ -334,6 +343,8 @@ def main(argv=None):
     d.add_argument("--pedigree", action="store_true")
     r = sub.add_parser("retrain")
     r.add_argument("--trials", type=int)
+    ge = sub.add_parser("gradedeval")
+    ge.add_argument("--all", action="store_true")
     o = sub.add_parser("odds")
     o.add_argument("--no-predict", action="store_true")
     o.add_argument("--min-mtp", type=float, default=3)
@@ -358,7 +369,7 @@ def main(argv=None):
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "racelaps": cmd_racelaps, "laps": cmd_laps, "speedfit": cmd_speedfit, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "racelaps": cmd_racelaps, "laps": cmd_laps, "speedfit": cmd_speedfit, "gradedeval": cmd_gradedeval, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":

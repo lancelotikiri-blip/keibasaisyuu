@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily / walkforward / pedigree / agari / raceinfo / racelaps / laps / speedfit / watch-am / watch-pm / odds / backfill / retrain / site"
+        description: "daily / walkforward / pedigree / agari / raceinfo / racelaps / laps / speedfit / gradedeval / watch-am / watch-pm / odds / backfill / retrain / site"
         default: "daily"
       start:
         description: "backfillの開始日 (例 2026-01-01)"
@@ -54,6 +54,7 @@ jobs:
           elif [ "$TASK" = "site" ]; then python daily_job.py site
           elif [ "$TASK" = "laps" ]; then python daily_job.py laps
           elif [ "$TASK" = "speedfit" ]; then python daily_job.py speedfit
+          elif [ "$TASK" = "gradedeval" ]; then python daily_job.py gradedeval --all; python daily_job.py site
           elif [ "$TASK" = "pedigree" ]; then
             python daily_job.py pedigree --minutes 190 --since 2015-01-01 --interval 3
             python daily_job.py raceinfo --minutes 20 || echo "騎手・調教師の正式名と天候・馬場の取得は失敗しました"

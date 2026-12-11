@@ -240,7 +240,11 @@ def collect():
     except Exception:
         pmap = []
     mk_list, mk_rec, mk_bt = marks_data()
-    return {"marks": mk_list, "marks_rec": mk_rec, "marks_bt": mk_bt, "pmap": pmap, "diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
+    try:
+        gev = json.loads((config.LEDGER_DIR / "graded_eval.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "graded_eval.json").exists() else None
+    except Exception:
+        gev = None
+    return {"graded": gev, "marks": mk_list, "marks_rec": mk_rec, "marks_bt": mk_bt, "pmap": pmap, "diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
             "history": history, "upcoming": upcoming,
             "repo": os.environ.get("GITHUB_REPOSITORY") or config.REPO, "model": model, "data": data_info, "pending_bets": int(len(pend))}
 
@@ -338,6 +342,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 .phead+section .sh{display:none}.phead{padding:26px 0 4px}.phead h1{font-family:var(--head);font-size:30px;margin:0 0 4px}.phead p{margin:0;color:var(--muted);font-size:13.5px}
 .tb{height:5px;background:rgba(148,163,184,.25);border-radius:3px;margin-top:3px;min-width:60px}.tb i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#34d399);border-radius:3px}.badge.gg{font-weight:700}.badge.gg.G1{background:#b45309;color:#fff}.badge.gg.G2{background:#475569;color:#fff}.badge.gg.G3{background:#7c4a2d;color:#fff}
 .dtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.dtabs button{font:inherit;font-size:13px;color:var(--fg);background:#0a1324;border:1px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer}.dtabs button.on{border-color:var(--cy);color:var(--cy);background:rgba(34,211,238,.08)}
+.gvc{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.gvc .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:100%}.gvc .seg button{background:transparent;color:var(--muted);border:0;padding:6px 11px;white-space:nowrap;font:inherit;font-size:12.5px;cursor:pointer}.gvc .seg button.on{background:var(--panel2);color:var(--fg);font-weight:700}.gvleg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:4px 0 6px}.gvleg span{display:inline-flex;align-items:center;gap:5px}.gvbox{position:relative}.gvbox svg{width:100%;height:auto;display:block}.gvtip{position:absolute;pointer-events:none;background:#0b1324;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.4);display:none;z-index:5;white-space:nowrap}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-top:14px}.mc{border:1px solid var(--line);border-radius:14px;padding:8px;background:rgba(255,255,255,.02)}.mc svg{width:100%;height:auto;display:block}.mc .mt{font-weight:700;font-size:14px;margin:2px 4px}.mc .md{font-size:12px;color:var(--mute,#94a3b8);margin:0 4px 4px}.msel{background:var(--card,#0f172a);color:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;max-width:100%}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
 .hc{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.02)}.hc.top{border-color:rgba(34,211,238,.5)}
@@ -380,6 +385,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 
 <section id="hist"><div class="sh"><h2>買い目と回収の履歴</h2><p>これまでのすべて</p></div><div class="filters" id="filters"></div><div class="card"><div class="scroll" id="histtbl"></div></div><div class="filters" id="pager"></div></section>
 
+<section id="graded"><div class="sh"><h2>重賞での成績(格・芝ダ・距離・競馬場別)</h2><p>各年は、その前の年までで学習した印のモデルで予想。◎ = 勝率1位の馬</p></div><div id="gradedev"></div></section>
 <section id="walk"><div class="sh"><h2>ウォークフォワード検証</h2><p>過去の年だけで学習 → 次の年で評価、を繰り返して買い方を選ぶ</p></div><div id="walkbox"></div></section>
 <section id="odds"><div class="sh"><h2>オッズ変動の分析</h2><p>締切前→確定のズレを、的中馬券から学習</p></div><div id="oddsan"></div></section>
 <section id="model"><div class="sh"><h2>モデルの成績</h2><p>勝率モデルは、市場より正確かを『勝ち馬に付けた確率の対数損失』で比べる(小さいほど良い)</p></div><div id="gradebox"></div><div id="winbox"></div><div id="modelbox"></div></section>
@@ -543,6 +549,39 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   const ln=S.map(s=>{const v=s.v.slice(-K),o=K-v.length;const pts=v.map((x,i)=>`${sx(i+o)},${sy(x)}`).join(' ');const e=v.length-1;
    return `<polyline points="${pts}" fill="none" stroke="${cl(s.um)}" stroke-width="1.8" opacity=".85"/><circle cx="${sx(e+o)}" cy="${sy(v[e])}" r="7" fill="${cl(s.um)}"/><text x="${sx(e+o)}" y="${sy(v[e])+3.5}" font-size="9" font-weight="700" text-anchor="middle" fill="${[0,4].includes((s.um-1)%8)?'#0f172a':'#fff'}">${s.um}</text>`}).join('');
   return `<svg viewBox="0 0 ${W} ${H}">${g}${ln}<text x="${(Lm+W-Rm)/2}" y="${H-6}" font-size="11" fill="#cbd5e1" text-anchor="middle">ゴールまでの距離(m)・直近1走</text><text transform="translate(11 ${(Tm+H-Bm)/2}) rotate(-90)" font-size="11" fill="#cbd5e1" text-anchor="middle">200mのタイム(秒・下ほど速い)</text></svg>`};
+ const vmap=(hs,xm)=>{const S=hs.filter(h=>h.pos!=null&&h.csi!=null);if(S.length<3)return '<div class="empty">位置取りと能力指数がそろった馬が3頭未満なので、予想マップは出せません。</div>';
+  const W=900,H=440,Lm=52,Rm=150,Tm=18,Bm=46,pw=W-Lm-Rm,ph=H-Tm-Bm;
+  const ys=S.map(h=>h.csi);let y0=Math.floor(Math.min(...ys)/5)*5-5,y1=Math.ceil(Math.max(...ys)/5)*5+5;const x0=0,x1=xm;
+  const sx=v=>Lm+(v-x0)/(x1-x0)*pw,sy=v=>Tm+(y1-v)/(y1-y0)*ph;
+  // 密度(全頭の点からのガウスの和)
+  const NX=60,NY=30,bx=Math.max(1.2,(x1-x0)*.09),by=Math.max(3,(y1-y0)*.12),V=[];let mx=0;
+  for(let j=0;j<=NY;j++){V.push([]);for(let i=0;i<=NX;i++){const x=x0+i/NX*(x1-x0),y=y1-j/NY*(y1-y0);let v=0;S.forEach(h=>{v+=Math.exp(-.5*(((x-h.pos)/bx)**2+((y-h.csi)/by)**2))});V[j].push(v);mx=Math.max(mx,v)}}
+  const cw=pw/NX,ch=ph/NY;let g='';
+  for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){const v=(V[j][i]+V[j][i+1]+V[j+1][i]+V[j+1][i+1])/4/mx;if(v>.04)g+=`<rect x="${(Lm+i*cw).toFixed(1)}" y="${(Tm+j*ch).toFixed(1)}" width="${(cw+.6).toFixed(1)}" height="${(ch+.6).toFixed(1)}" fill="#f59e0b" fill-opacity="${(v*.5).toFixed(3)}"/>`}
+  // 等高線(マーチングスクエア)
+  const lv=[.2,.4,.6,.8];let ct='';
+  lv.forEach(L=>{const t=L*mx;for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){const a=V[j][i],b=V[j][i+1],c=V[j+1][i+1],d=V[j+1][i];
+   const X=i*cw+Lm,Y=j*ch+Tm,f=(p,q)=>(t-p)/(q-p);const e={t:[X+cw*f(a,b),Y],r:[X+cw,Y+ch*f(b,c)],b:[X+cw*f(d,c),Y+ch],l:[X,Y+ch*f(a,d)]};
+   const k=(a>t?8:0)|(b>t?4:0)|(c>t?2:0)|(d>t?1:0);const T={1:['l','b'],2:['b','r'],3:['l','r'],4:['t','r'],5:['l','t','b','r'],6:['t','b'],7:['l','t'],8:['l','t'],9:['t','b'],10:['t','r','l','b'],11:['t','r'],12:['l','r'],13:['b','r'],14:['l','b']}[k];
+   if(T)for(let s=0;s<T.length;s+=2){const p=e[T[s]],q=e[T[s+1]];ct+=`M${p[0].toFixed(1)} ${p[1].toFixed(1)}L${q[0].toFixed(1)} ${q[1].toFixed(1)}`}}});
+  g+=`<path d="${ct}" fill="none" stroke="#fde68a" stroke-opacity=".55" stroke-width="1"/>`;
+  for(let v=0;v<=x1;v+=2)g+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${Tm}" y2="${H-Bm}" stroke="rgba(148,163,184,.15)"/><text x="${sx(v)}" y="${H-Bm+15}" font-size="11" fill="#94a3b8" text-anchor="middle">${v}</text>`;
+  for(let v=y0;v<=y1;v+=5)g+=`<line y1="${sy(v)}" y2="${sy(v)}" x1="${Lm}" x2="${W-Rm}" stroke="rgba(148,163,184,.15)"/><text x="${Lm-6}" y="${sy(v)+4}" font-size="11" fill="#94a3b8" text-anchor="end">${v}</text>`;
+  // 3つのグループ(k-means。位置取りと能力を標準化して分ける)
+  const K=Math.min(3,S.length),sdv=a=>{const m=a.reduce((s,v)=>s+v,0)/a.length;return Math.sqrt(a.reduce((s,v)=>s+(v-m)**2,0)/a.length)||1};
+  const ux=sdv(S.map(h=>h.pos)),uy=sdv(S.map(h=>h.csi)),Pz=S.map(h=>[h.pos/ux,h.csi/uy]),dd=(p,q)=>(p[0]-q[0])**2+(p[1]-q[1])**2;
+  let C=[Pz[ys.indexOf(Math.max(...ys))].slice()];while(C.length<K){let bi=0,bd=-1;Pz.forEach((p,i)=>{const m=Math.min(...C.map(c=>dd(p,c)));if(m>bd){bd=m;bi=i}});C.push(Pz[bi].slice())}
+  let A=[];for(let it=0;it<50;it++){A=Pz.map(p=>{let b=0;C.forEach((c,k)=>{if(dd(p,c)<dd(p,C[b]))b=k});return b});C=C.map((c,k)=>{const m=Pz.filter((_,i)=>A[i]==k);return m.length?[m.reduce((s,p)=>s+p[0],0)/m.length,m.reduce((s,p)=>s+p[1],0)/m.length]:c})}
+  const GN=['A','B','C'],ord=C.map((c,k)=>k).sort((a,b)=>C[b][1]-C[a][1]),gname=k=>GN[ord.indexOf(k)];
+  const mxp=S.reduce((s,h)=>s+h.pos,0)/S.length,myc=S.reduce((s,h)=>s+h.csi,0)/S.length;
+  C.forEach((c,k)=>{const x=sx(c[0]*ux),y=sy(c[1]*uy);g+=`<g stroke="#f8fafc" stroke-width="3" stroke-linecap="round"><line x1="${x-7}" y1="${y-7}" x2="${x+7}" y2="${y+7}"/><line x1="${x-7}" y1="${y+7}" x2="${x+7}" y2="${y-7}"/></g><text x="${x+10}" y="${y-8}" font-size="12" font-weight="700" fill="#f8fafc">${gname(k)}</text>`});
+  // 馬(枠の色・馬番と馬名)
+  S.slice().sort((a,b)=>a.csi-b.csi).forEach(h=>{const x=sx(h.pos),y=sy(h.csi);g+=`<circle cx="${x}" cy="${y}" r="9" fill="${cl(h.um)}" stroke="#0d1628" stroke-width="2"/><text x="${x}" y="${y+4}" font-size="10" font-weight="700" text-anchor="middle" fill="${[0,4].includes((h.um-1)%8)?'#0f172a':'#fff'}">${h.um}</text><text x="${x+12}" y="${y+4}" font-size="11" fill="#e8eefc" paint-order="stroke" stroke="#0d1628" stroke-width="3">${esc(h.name||'')}</text>`});
+  const leg=`<g font-size="11" fill="#cbd5e1"><rect x="${W-Rm+16}" y="${Tm+4}" width="14" height="10" fill="#f59e0b" fill-opacity=".45"/><text x="${W-Rm+36}" y="${Tm+13}">馬が集まる所</text><path d="M${W-Rm+16} ${Tm+30}h14" stroke="#fde68a" stroke-opacity=".7"/><text x="${W-Rm+36}" y="${Tm+34}">密度の等高線</text><g stroke="#f8fafc" stroke-width="2.4"><line x1="${W-Rm+18}" y1="${Tm+46}" x2="${W-Rm+28}" y2="${Tm+56}"/><line x1="${W-Rm+18}" y1="${Tm+56}" x2="${W-Rm+28}" y2="${Tm+46}"/></g><text x="${W-Rm+36}" y="${Tm+55}">グループの中心</text></g>`;
+  const svg=`<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" style="min-width:660px" role="img" aria-label="予想マップ">${g}${leg}<text x="${Lm+pw/2}" y="${H-8}" font-size="12" fill="#cbd5e1" text-anchor="middle">予想位置取り(過去5走の平均順位・小さいほど前)</text><text transform="translate(14 ${Tm+ph/2}) rotate(-90)" font-size="12" fill="#cbd5e1" text-anchor="middle">能力指数 CSI(直近3走の中央値)</text></svg></div>`;
+  const grp=[0,1,2].slice(0,K).map(r=>{const k=ord[r],m=S.filter((_,i)=>A[i]==k);if(!m.length)return '';const ax=m.reduce((s,h)=>s+h.pos,0)/m.length,ay=m.reduce((s,h)=>s+h.csi,0)/m.length;
+   return `<li><b>グループ${GN[r]}</b>(${ax<mxp-.5?'前め':ax>mxp+.5?'後ろめ':'中団'}・能力${ay>myc+1?'上位':ay<myc-1?'下位':'平均'}): ${m.sort((a,b)=>a.um-b.um).map(h=>h.um+' '+esc(h.name||'')).join('、')}</li>`}).join('');
+  return svg+`<ul class="upd" style="margin:6px 0 0;padding-left:18px">${grp}</ul>`};
  const mean=a=>{a=a.filter(v=>v!=null);return a.length?a.reduce((s,v)=>s+v,0)/a.length:null};
  const days=[...new Set(L.map(r=>r.date))];
  const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
@@ -570,6 +609,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   const nd=(f)=>{const m=hs.filter(h=>f(h)==null);return !m.length?'':m.length==hs.length?'<div class="upd" style="margin-top:4px">データなし: 全頭(過去の出走データがありません)</div>':`<div class="upd" style="margin-top:4px">データなし: ${m.map(h=>h.um+' '+esc(h.name||'')).join('、')}</div>`};
   const card=(t,d,s,f)=>`<div class="mc"><div class="mt">${t}</div><div class="md">${d}</div>${s}${f?nd(f):''}</div>`;
   el('mapbox').innerHTML=head+'<div class="mgrid">'
+   +`<div class="mc" style="grid-column:1/-1"><div class="mt">予想マップ(位置取り × 能力指数・密度と3つのグループ)</div><div class="md">横は前に行く位置、縦は能力。オレンジが濃い所ほど馬が集まっている所で、線は密度の等高線。× は位置取りと能力で3つに分けたグループの中心(A が能力の高いグループ)。点の色は枠の色</div>${vmap(hs,xm)}${nd(h=>h.pos==null||h.csi==null?null:1)}</div>`
    +card('A: 位置取り × 上がり順位','右上に近いほど「後ろから速い脚」、左下は「前で粘る馬」。斜めの線は、位置取りと上がりの合計が7・11・15',cA,h=>h.pos==null||h.agari==null?null:1)
    +card('B: 位置取りとCSI','青い棒は前に行く力(高いほど前)、黄色は直近3走のCSIの幅、オレンジの線は中央値',bars(hs,n),h=>h.csi)
    +card('C: 位置取り±上がり順位','左は「前に行って上がりは遅い」(先行型)、右は「後ろから上がりが速い」(追込型)。上ほど両方が良い',cC,h=>h.pos==null||h.agari==null?null:1)
@@ -595,6 +635,54 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   el('pager').innerHTML=`<button class="pg" id="pp" ${page==0?'disabled':''}>前へ</button><span>${page+1} / ${n}</span><button class="pg" id="pn" ${page>=n-1?'disabled':''}>次へ</button>`;
   el('pp').onclick=()=>{page--;draw()};el('pn').onclick=()=>{page++;draw()};}
  ['fm','ft','fs','fk'].forEach(i=>el(i).onchange=()=>{page=0;draw()});el('fq').oninput=()=>{page=0;draw()};draw();})();
+// ---- 重賞の検証
+(function(){const G=D.graded;if(!G||!G.axes){el('gradedev').innerHTML='<div class="empty">まだ検証していません。毎週の retrain(または Actions の task に gradedeval)で作られます。</div>';return}
+ const MS=['market','stacking_ridge','lightgbm','mapmodel'],ALL=G.models,LB=G.labels;
+ const COL={market:'#cbd5e1',stacking_ridge:'#338ced',lightgbm:'#e76624',mapmodel:'#00a888'};
+ const MET={hit:{t:'◎の勝率',u:'%',d:'高いほど良い'},top3:{t:'◎の3着内率',u:'%',d:'高いほど良い'},tan:{t:'◎の単勝回収率',u:'%',d:'100%で元が取れる。点が少ないとぶれが大きい'},nll:{t:'対数損失',u:'',d:'勝ち馬に付けた確率の −log の平均。小さいほど良い'}};
+ let ax='grade',mt='hit';
+ const mark=(m,x,y,r)=>m=='market'?`<rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" transform="rotate(45 ${x} ${y})" fill="#0d1628" stroke="${COL[m]}" stroke-width="2"/>`:`<circle cx="${x}" cy="${y}" r="${r}" fill="${COL[m]}" stroke="#0d1628" stroke-width="2"/>`;
+ const legend=()=>MS.map(m=>`<span><svg width="14" height="14" viewBox="0 0 14 14">${mark(m,7,7,m=='market'?4:5)}</svg>${esc(LB[m])}</span>`).join('');
+ const fmt=(v)=>v==null?'データなし':(mt=='nll'?v.toFixed(3):v.toFixed(1)+'%');
+ function chart(rows){const cw=(document.getElementById('gradedev')||{}).clientWidth||720,W=Math.max(330,Math.min(720,cw-40)),nw=W<520,lw=nw?92:170,rw=nw?40:60,Tm=26,rh=30,H=Tm+rows.length*rh+30,x0=lw,x1=W-rw;
+  const vs=rows.flatMap(r=>MS.map(m=>r.m[m]&&r.m[m][mt]).filter(v=>v!=null));if(mt=='tan')vs.push(100);
+  let lo=Math.min(...vs),hi=Math.max(...vs);const pad=(hi-lo)*.08||1;lo-=pad;hi+=pad;if(mt!='nll')lo=Math.max(0,lo);
+  const st=mt=='nll'?.1:(hi-lo>120?50:hi-lo>40?10:5);lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;
+  const sx=v=>x0+(v-lo)/(hi-lo)*(x1-x0);let g='';
+  for(let v=lo;v<=hi+1e-9;v+=st)g+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${Tm-6}" y2="${H-24}" stroke="rgba(148,163,184,.14)"/><text x="${sx(v)}" y="${H-8}" font-size="11" fill="#8a9bbd" text-anchor="middle">${mt=='nll'?v.toFixed(1):Math.round(v)+'%'}</text>`;
+  if(mt=='tan')g+=`<line x1="${sx(100)}" x2="${sx(100)}" y1="${Tm-6}" y2="${H-24}" stroke="#8a9bbd" stroke-dasharray="4 3"/><text x="${sx(100)+4}" y="${Tm-10}" font-size="10.5" fill="#8a9bbd">100%(元が取れる)</text>`;
+  g+=`<text x="${x1}" y="${Tm-10}" font-size="10.5" fill="#8a9bbd" text-anchor="end">${mt=='nll'?'← 良い':'良い →'}</text>`;
+  rows.forEach((r,i)=>{const y=Tm+i*rh+rh/2,few=r.n<30;
+   g+=`<g data-i="${i}"><rect x="0" y="${y-rh/2}" width="${W}" height="${rh}" fill="${i%2?'rgba(255,255,255,.025)':'transparent'}"/>`
+    +`<text x="${lw-10}" y="${y+4}" font-size="12.5" fill="${few?'#8a9bbd':'#e8eefc'}" text-anchor="end">${esc(nw?String(r.seg).replace(/\(.*?\)/g,''):r.seg)}</text>`
+    +`<text x="${W-6}" y="${y+4}" font-size="11" fill="#8a9bbd" text-anchor="end">${r.n}R</text>`;
+   const ps=MS.map(m=>r.m[m]&&r.m[m][mt]!=null?{m,v:r.m[m][mt]}:null).filter(Boolean);
+   if(ps.length>1){const xs=ps.map(p=>sx(p.v));g+=`<line x1="${Math.min(...xs)}" x2="${Math.max(...xs)}" y1="${y}" y2="${y}" stroke="rgba(148,163,184,.3)" stroke-width="2"/>`}
+   ps.slice().reverse().forEach(p=>g+=`<g opacity="${few?.55:1}">${mark(p.m,sx(p.v),y,p.m=='market'?5:6)}</g>`);
+   g+='</g>'});
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(MET[mt].t)}の比較">${g}</svg>`}
+ function table(rows){return '<div class="scroll"><table><thead><tr><th>区分</th><th class="r">レース</th>'+ALL.map(m=>`<th class="r">${esc(LB[m])}</th>`).join('')+'</tr></thead><tbody>'
+  +rows.map(r=>`<tr><td>${esc(r.seg)}${r.n<30?' <span class="badge">少ない</span>':''}</td><td class="r">${r.n}</td>`+ALL.map(m=>`<td class="r">${fmt(r.m[m]?r.m[m][mt]:null)}</td>`).join('')+'</tr>').join('')+'</tbody></table></div>'}
+ function draw(){const rows=G.axes[ax]||[];
+  const axb=G.axes_order.map(a=>`<button data-ax="${a.key}" class="${a.key==ax?'on':''}">${esc(a.label)}</button>`).join('');
+  const mtb=Object.keys(MET).map(k=>`<button data-mt="${k}" class="${k==mt?'on':''}">${MET[k].t}</button>`).join('');
+  let h=`<div class="card"><p style="margin:0 0 10px">${G.years[0]}〜${G.years[G.years.length-1]}年の重賞 <b>${G.n_races}レース</b>。各年は、その前の年までのデータだけで学習した印のモデル(オッズを使わない)で予想し、市場(単勝オッズ。◎ = 1番人気)と比べています。単勝回収率は確定オッズから計算。更新 ${esc(G.updated)}</p>`
+   +`<div class="gvc"><span class="upd">区分</span><div class="seg" id="gvax">${axb}</div></div><div class="gvc"><span class="upd">指標</span><div class="seg" id="gvmt">${mtb}</div><span class="upd">${esc(MET[mt].d)}</span></div>`
+   +`<div class="gvleg">${legend()}<span style="opacity:.7">薄い行 = 30レース未満で、ぶれが大きい</span></div><div class="gvbox" id="gvbox">${chart(rows)}<div class="gvtip" id="gvtip"></div></div>`
+   +`<details style="margin-top:8px"><summary>表で見る(能力指数も含む)</summary>${table(rows)}</details></div>`;
+  const E=G.experiment;
+  if(E)h+=`<div class="card"><h3 style="margin:0 0 6px;font-size:14px">改良案の検証(${esc(E.years)}年の重賞 ${E.n_races}レース・${esc(E.date)})</h3><p class="upd" style="margin:0 0 8px">${esc(E.note)}</p><div class="scroll"><table><thead><tr><th>モデル</th><th class="r">対数損失</th><th class="r">今のものとの差</th><th class="r">◎の勝率</th><th class="r">◎の3着内</th></tr></thead><tbody>`
+   +E.rows.map(r=>`<tr><td>${esc(r.name)}</td><td class="r">${r.nll.toFixed(3)}</td><td class="r ${r.d_nll==null?'':(r.d_nll-r.ci>0?'neg':(r.d_nll+r.ci<0?'pos':''))}">${r.d_nll==null?'-':(r.d_nll>0?'+':'')+r.d_nll.toFixed(3)+' ±'+r.ci.toFixed(3)}</td><td class="r">${r.hit}%</td><td class="r">${r.top3}%</td></tr>`).join('')
+   +`</tbody></table></div><p style="margin:8px 0 0"><b>結論:</b> ${esc(E.verdict)}</p></div>`;
+  el('gradedev').innerHTML=h;
+  document.querySelectorAll('#gvax button').forEach(b=>b.onclick=()=>{ax=b.dataset.ax;draw()});
+  document.querySelectorAll('#gvmt button').forEach(b=>b.onclick=()=>{mt=b.dataset.mt;draw()});
+  const box=document.getElementById('gvbox'),tip=document.getElementById('gvtip');
+  box.querySelectorAll('g[data-i]').forEach(gr=>{gr.onmousemove=e=>{const r=rows[+gr.dataset.i],bb=box.getBoundingClientRect();
+    tip.innerHTML=`<b>${esc(r.seg)}</b> ${r.n}レース<br>`+ALL.map(m=>`${esc(LB[m])}: <b>${fmt(r.m[m]?r.m[m][mt]:null)}</b>`).join('<br>');
+    tip.style.display='block';let x=e.clientX-bb.left+14;if(x+tip.offsetWidth>bb.width)x=e.clientX-bb.left-tip.offsetWidth-14;tip.style.left=Math.max(0,x)+'px';tip.style.top=(e.clientY-bb.top+12)+'px'};
+   gr.onmouseleave=()=>{tip.style.display='none'}})}
+ draw();let rz=0;window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(draw,200)});})();
 // ---- ウォークフォワード
 (function(){const w=D.walk;if(!w){el('walkbox').innerHTML='<div class="empty">まだ検証していません。Actionsで task に walkforward を入れて実行すると(毎週の retrain でも自動)、検証結果と選ばれた設定がここに出ます。</div>';return}
  const ys=w.val_years,c=w.chosen,h=w.holdout;
@@ -630,8 +718,8 @@ PAGES = [
     ("marks.html", "印・買い目", "印と買い目", "オッズなしの3モデル(LightGBM・展開マップ・能力指数)と4種類のアンサンブルの勝率、スタッキングの勝率順の印(◎○▲△☆×)と、◎軸の買い目", ["marks"], {"repo", "updated", "data", "marks", "marks_rec", "marks_bt"}),
     ("map.html", "展開マップ", "展開マップ", "位置取り・上がり順位・能力指数(CSI)・個別ラップ(推定)を、馬ごとに図で見る(全レース)", ["pmap"], {"repo", "updated", "data", "pmap"}),
     ("results.html", "収益・履歴", "収益と履歴", "買ったレースの収益と、これまでの買い目すべて", ["perf", "hist"], {"repo", "updated", "data", "perf", "history"}),
-    ("model.html", "モデル・検証", "モデルと検証", "モデルの精度・ウォークフォワード検証・オッズ変動の分析", ["model", "walk", "odds"],
-     {"repo", "updated", "data", "gperf", "winm", "walk", "tuned", "odds_calib", "model"}),
+    ("model.html", "モデル・検証", "モデルと検証", "モデルの精度・重賞での成績(格・芝ダ・距離・競馬場別)・ウォークフォワード検証・オッズ変動の分析", ["model", "graded", "walk", "odds"],
+     {"repo", "updated", "data", "gperf", "winm", "walk", "tuned", "odds_calib", "model", "graded"}),
 ]
 
 
