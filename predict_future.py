@@ -494,24 +494,31 @@ BET_JA = {"tan": "単勝", "fuku": "複勝", "umaren": "馬連", "wide": "ワイ
 
 
 def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
-    """オッズなしの能力モデルの順位と人気から印・買い目を作り、ledger/marks.json に保存。予想の本文に足す行を返す"""
+    """オッズなしの各モデルの勝率から印・買い目を作り、ledger/marks.json に保存。予想の本文に足す行を返す"""
     xa = allr_ab[allr_ab["race_id"].astype(str) == rid].sort_values("um").reset_index(drop=True)
-    pa, p3a = abilitymodel.predict(abundle, xa)
-    aw = dict(zip(xa["um"].astype(int), pa))
-    a3 = dict(zip(xa["um"].astype(int), p3a))
+    pa, p3a, ea, ba = abilitymodel.predict_all(abundle, xa, blends=True)
+    ua = xa["um"].astype(int).values
     um = x["um"].astype(int).values
-    pw = np.array([aw.get(u, np.nan) for u in um])
+    pos = {u: i for i, u in enumerate(ua)}
+    if any(u not in pos for u in um):
+        return []
+    ix = np.array([pos[u] for u in um])
+    pw, p3 = np.asarray(pa)[ix], np.asarray(p3a)[ix]
+    each = {k: np.asarray(v)[ix] for k, v in ea.items()}
+    blends = {k: np.asarray(v)[ix] for k, v in ba.items()}
     if np.isnan(pw).any():
         return []
     odds = x["odds"].astype(float).values if "odds" in x else np.full(len(x), np.nan)
-    mk, mi = marks.assign(pw, odds)
+    mk, mi = marks.assign(each, pw, odds)
     bl = marks.bets(um, mk)
     horses = []
     for i, u in enumerate(um):
         horses.append({"um": int(u), "name": str(x["name"].iloc[i]), "jockey": str(x["jockey"].iloc[i]).lstrip("▲△☆◇★") if pd.notna(x["jockey"].iloc[i]) else "",
-                       "odds": None if not np.isfinite(odds[i]) else round(float(odds[i]), 1), "pop": mi["pop"][i], "rank": int(mi["model_rank"][i]),
-                       "pw": round(float(pw[i]) * 100, 1), "p3": round(float(a3.get(int(u), np.nan)) * 100, 1),
-                       "ratio": None if mi["ratio"][i] is None else round(mi["ratio"][i], 2), "mark": mk[i]})
+                       "odds": None if not np.isfinite(odds[i]) else round(float(odds[i]), 1), "pop": mi["pop"][i], "rank": int(mi["order_rank"][i]),
+                       "pw": round(float(pw[i]) * 100, 1), "p3": round(float(p3[i]) * 100, 1), "votes": int(mi["votes"][i]),
+                       "pm": {k: round(float(v[i]) * 100, 1) for k, v in each.items()},
+                       "pb": {k: round(float(v[i]) * 100, 1) for k, v in blends.items()},
+                       "pm_rank": {k: int(r[i]) for k, r in mi["model_ranks"].items()}, "mark": mk[i]})
     mp = ledger.path("marks.json")
     try:
         mj = json.loads(mp.read_text(encoding="utf-8")) if mp.exists() else {}
@@ -520,7 +527,8 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
     lim = (pd.Timestamp(date_s) - pd.Timedelta(days=14)).strftime("%Y-%m-%d")
     mj = {k: v for k, v in mj.items() if str(v.get("date")) >= lim}
     mj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": str(x["venue"].iloc[0]), "race_no": float(x["race_no"].iloc[0]),
-               "post_time": ptime, "course": f"{surf}{int(dist)}m", "grade": grade, "honmei_type": mi["honmei_type"],
+               "post_time": ptime, "course": f"{surf}{int(dist)}m", "grade": grade, "scheme": "votes", "models": list(each.keys()), "blends": list(blends.keys()), "blend_main": abundle.get("blend_main", "weighted_average"),
+               "blend_w": {k: round(float(v), 2) for k, v in abundle.get("blend_w", {"lightgbm": 1.0}).items()},
                "has_odds": bool(np.isfinite(odds).all()), "horses": horses, "bets": [{"type": b, "combo": c} for b, c in bl]}
     mp.write_text(json.dumps(mj, ensure_ascii=False), encoding="utf-8")
     nm = {int(u): str(x["name"].iloc[i]) for i, u in enumerate(um)}
@@ -529,17 +537,13 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
     for i in order:
         if not mk[i]:
             continue
-        pop = f"{mi['pop'][i]}番人気" if mi["pop"][i] else "人気未定"
-        txt.append(f"{mk[i]}{um[i]} {nm[int(um[i])]}(能力{mi['model_rank'][i]}位・{pop})")
-    out = ["\n【印】(オッズなしの能力モデルの順位 × 人気。◎は" + ("能力上位と人気上位が一致" if mi["honmei_type"] == "一致" else "能力1位(人気と一致せず)") + ")",
-           " ".join(txt)]
-    if not np.isfinite(odds).all():
-        out.append("※ オッズが未発表のため、人気を使う ☆(穴)・×(危険な人気馬) はまだ付けていません")
+        txt.append(f"{mk[i]}{um[i]} {nm[int(um[i])]}({mi['votes'][i]}/{mi['n_models']}票・勝率{pw[i] * 100:.1f}%)")
+    out = ["\n【印】(オッズなしの3モデルのスタッキング(Ridge)の勝率順。票 = 各モデルで勝率3位以内に入った数)", " ".join(txt)]
     if bl:
         g = {}
         for b, c in bl:
             g.setdefault(b, []).append(c)
-        out.append("【印からの買い目】" + " / ".join(f"{BET_JA[b]} {', '.join(cs)}" for b, cs in g.items()))
+        out.append("【印からの買い目】(◎軸)" + " / ".join(f"{BET_JA[b]} {', '.join(cs)}" for b, cs in g.items()))
     return out
 
 

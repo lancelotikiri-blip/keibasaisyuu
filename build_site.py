@@ -62,7 +62,7 @@ def marks_data():
     except Exception:
         mj = {}
     try:
-        bt = json.loads((config.LEDGER_DIR / "marks_backtest.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "marks_backtest.json").exists() else None
+        bt = json.loads((config.LEDGER_DIR / "marks_votes_backtest.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "marks_votes_backtest.json").exists() else None
     except Exception:
         bt = None
     if not mj:
@@ -374,7 +374,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 
 <section id="diag"><div class="sh"><h2>全頭診断(重賞)</h2><p>出走馬すべてを5つの軸で採点。そのレースの出走馬の中での相対評価です</p></div><div id="diagbox"></div></section>
 
-<section id="marks"><div class="sh"><h2>印と買い目</h2><p>オッズを使わない能力モデルの予想順位と、実際の人気を並べて印をつける</p></div><div id="markbox"></div></section>
+<section id="marks"><div class="sh"><h2>印と買い目</h2><p>オッズを使わない3つのモデルの勝率と、4種類のアンサンブル。各モデルの上位3頭に入った数で印をつける</p></div><div id="markbox"></div></section>
 <section id="pmap"><div class="sh"><h2>展開マップ</h2><p>各馬の『位置取り』『上がり順位』『能力指数(CSI)』を1頭ずつ点にして、レースの形を見る</p></div><div id="mapbox"></div></section>
 <section id="all"><div class="sh"><h2>全レースの予想</h2><p>勝率・3着内・オッズ(予想上位6頭)</p></div><div id="upcoming"></div></section>
 
@@ -482,25 +482,31 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  draw();})();
 // ---- 印と買い目
 (function(){const L=D.marks||[],R=D.marks_rec,B=D.marks_bt;
- const MC={'◎':'#fbbf24','○':'#22d3ee','▲':'#8b5cf6','☆':'#34d399','△':'#94a3b8','×':'#fb7185'};
- const MN={'◎':'本命','○':'対抗','▲':'単穴','☆':'穴','△':'連下','×':'危険な人気馬'};
+ const MC={'◎':'#fbbf24','○':'#22d3ee','▲':'#8b5cf6','△':'#94a3b8','☆':'#34d399','×':'#fb7185'};
+ const MN={'◎':'本命','○':'対抗','▲':'単穴','△':'4番手','☆':'5番手','×':'6番手'};
+ const MO=['◎','○','▲','△','☆','×'];
+ const AJ={lightgbm:'LightGBM',mapmodel:'展開マップ',ability:'能力指数',xgboost:'XGBoost',catboost:'CatBoost',simple_average:'単純平均',weighted_average:'重み付け平均',stacking_ridge:'スタッキング(Ridge)',blending:'ブレンディング'};
+ const AS={simple_average:'単純<br>平均',weighted_average:'重み付け<br>平均',stacking_ridge:'Ridge',blending:'ブレン<br>ディング',lightgbm:'Light<br>GBM',mapmodel:'展開<br>マップ',ability:'能力<br>指数',xgboost:'XG<br>Boost',catboost:'Cat<br>Boost'};
  const mb=m=>m?`<b style="color:${MC[m]};font-size:17px">${m}</b>`:'';
- let h=`<div class="card"><p style="margin:0 0 6px">印の決め方(オッズを使わない能力モデルの順位=「能力」と、単勝の人気を並べる)</p><div class="mrule">${[['◎','本命','能力2位以内で、3番人気以内(モデルと市場が一致して上位)。一致する馬がいないときは能力1位'],['○','対抗','残りのうち能力4位以内の最上位'],['▲','単穴','残りのうち能力5位以内の最上位'],['☆','穴','能力6位以内なのに6番人気以下で、能力モデルの勝率が市場の2倍以上(モデルだけが高く評価)'],['△','連下','残りの能力6位以内(最大2頭)'],['×','危険','3番人気以内なのに能力7位以下(人気ほど強くないと見る)']].map(([m,n,t])=>`<div>${mb(m)} <b>${n}</b> <span>${t}</span></div>`).join('')}</div>
- <p class="upd" style="margin:8px 0 0">買い目は印から機械的に作ります: 単勝 ◎ / 複勝 ☆ / ワイド ◎-☆ / 馬連 ◎-○▲☆ / 三連複 ◎軸で ○▲☆△ へ流し。オッズ発表前は人気が分からないので ☆と× はつきません。</p></div>`;
- if(B&&B.marks){const ys=B.years;
+ let h=`<div class="card"><p style="margin:0 0 6px">印の決め方(オッズ・人気は使いません)</p><div class="mrule"><div>オッズを使わない3つのモデルがそれぞれ勝率を予想し、3つを組み合わせた<b>メインのアンサンブル(スタッキング(Ridge))の勝率</b>が高い順に印を付けます。<b>票</b>は、各モデルで勝率3位以内に入った数(0〜3票)で、参考として表示します。</div><div>3つのモデル: <b>LightGBM</b>(オッズ・人気・血統以外の全部の特徴量で学習) / <b>展開マップ</b>(展開マップの位置取り・上がり順位・CSI・突出度・ペース適性だけで学習したLightGBM) / <b>能力指数</b>(サイトの能力指数(走破指数の直近3走平均60%+直近5走の最高40%をレース内で標準化)を、過去のレースに合わせて勝率に換算)。</div><div>アンサンブルは4種類: <b>単純平均</b>(3つの平均) / <b>重み付け平均</b>(過去の成績が最も良くなる重みで平均) / <b>スタッキング(Ridge)</b>(3つの予想からRidge回帰で1着を予想し直す) / <b>ブレンディング</b>(スタッキングと同じ式を、学習の途中の時点のモデルに使う)。上から ${MO.map(m=>mb(m)+' '+MN[m]).join(' / ')} を1頭ずつ付けます。</div></div>
+ <p class="upd" style="margin:8px 0 0">買い目は本命 ◎ を軸に機械的に作ります: 単勝 ◎ / 複勝 ◎ / ワイド ◎-○▲ / 馬連 ◎-○▲△ / 三連複 ◎軸で ○▲△☆ へ流し(6点)。印はオッズを使わないので、オッズが変わっても変わりません(出走取消などで頭数が変わると付け直します)。期待値で選ぶ馬券は別に「買い目」ページで買い続け、記録としてずっと残します。3つのモデルとアンサンブルは毎週の学習し直しで作り直します。</p></div>`;
+ if(B&&B.marks&&B.scheme=='votes'){const ys=B.years;
   h+=`<div class="card"><h3 style="margin:0 0 8px;font-size:14px">過去の検証(${ys[0]}〜${ys[ys.length-1]}年、各年はその前の年までで学習したモデル)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">同じ人気の平均</th><th class="r">単勝回収</th><th class="r">複勝回収</th></tr></thead><tbody>`+B.marks.map(r=>`<tr><td>${mb(r.mark)} ${MN[r.mark]}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.win}%</td><td class="r ${r.top3>r.exp3?'pos':'neg'}">${r.top3}%</td><td class="r">${r.exp3}%</td><td class="r">${r.tan}%</td><td class="r">${r.fuku}%</td></tr>`).join('')+`</tbody></table></div>`+
-  `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>買い目</th><th class="r">点数</th><th class="r">的中率</th><th class="r">回収率</th></tr></thead><tbody>`+B.bets.map(r=>`<tr><td>${esc(r.type)}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.hit}%</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi}%</td></tr>`).join('')+`</tbody></table></div><p class="upd" style="margin:8px 0 0">${esc(B.note||'')}</p></div>`;}
- if(R){h+=`<div class="card"><h3 style="margin:0 0 8px;font-size:14px">直近2週間の実績(${R.races}レース)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th></tr></thead><tbody>`+['◎','○','▲','☆','△','×'].filter(m=>R.marks[m]).map(m=>{const q=R.marks[m];return `<tr><td>${mb(m)} ${MN[m]}</td><td class="r">${q.n}</td><td class="r">${(q.win/q.n*100).toFixed(1)}%</td><td class="r">${(q.top3/q.n*100).toFixed(1)}%</td></tr>`}).join('')+`</tbody></table></div>`+
-  `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>買い目</th><th class="r">点数</th><th class="r">的中</th><th class="r">回収率(100円ずつ)</th></tr></thead><tbody>`+Object.entries(R.bets).map(([k,q])=>`<tr><td>${esc(k)}</td><td class="r">${q.n}</td><td class="r">${q.hit}</td><td class="r ${q.ret/q.n>=100?'pos':'neg'}">${(q.ret/q.n).toFixed(0)}%</td></tr>`).join('')+`</tbody></table></div></div>`;}
+  `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>買い目</th><th class="r">点数</th><th class="r">的中率</th><th class="r">回収率</th></tr></thead><tbody>`+B.bets.map(r=>`<tr><td>${esc(r.type)}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.hit}%</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi}%</td></tr>`).join('')+`</tbody></table></div>`+(B.models?`<div class="scroll" style="margin-top:10px"><table><thead><tr><th>モデル</th><th class="r">対数損失(小さいほど良い。3年平均)</th></tr></thead><tbody>`+B.models.map(r=>`<tr><td>${esc({market:'参考: 市場(単勝オッズ)'}[r.model]||AJ[r.model]||r.model)}</td><td class="r">${r.nll}</td></tr>`).join('')+`</tbody></table></div>`:'')+`<p class="upd" style="margin:8px 0 0">${esc(B.note||'')}</p></div>`;}
+ if(R){h+=`<div class="card"><h3 style="margin:0 0 8px;font-size:14px">直近2週間の実績(${R.races}レース)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th></tr></thead><tbody>`+MO.filter(m=>R.marks[m]).map(m=>{const q=R.marks[m];return `<tr><td>${mb(m)} ${MN[m]}</td><td class="r">${q.n}</td><td class="r">${(q.win/q.n*100).toFixed(1)}%</td><td class="r">${(q.top3/q.n*100).toFixed(1)}%</td></tr>`}).join('')+`</tbody></table></div>`+
+  `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>買い目</th><th class="r">点数</th><th class="r">的中</th><th class="r">回収率(100円ずつ)</th></tr></thead><tbody>`+Object.entries(R.bets).map(([k,q])=>`<tr><td>${esc(k)}</td><td class="r">${q.n}</td><td class="r">${q.hit}</td><td class="r ${q.ret/q.n>=100?'pos':'neg'}">${(q.ret/q.n).toFixed(0)}%</td></tr>`).join('')+`</tbody></table></div><p class="upd" style="margin:6px 0 0">印の決め方を変える前のレースも含みます。</p></div>`;}
  if(!L.length){el('markbox').innerHTML=h+'<div class="empty">出馬表が出て予想されると、ここに全レースの印が出ます(能力モデルの学習後)。</div>';return}
  h+=L.map(r=>{
-  const hs='<div class="scroll"><table><thead><tr><th>印</th><th>馬</th><th class="r">能力</th><th class="r">人気</th><th class="r">能力の勝率</th><th class="r">3着内</th><th class="r">単勝</th>'+(r.done?'<th class="r">着順</th>':'')+'</tr></thead><tbody>'+r.horses.map(x=>`<tr${x.mark?'':' style="opacity:.6"'}><td>${mb(x.mark)}</td><td>${x.um} ${esc(x.name)}<br><span class="upd">${esc(x.jockey)}</span></td><td class="r">${x.rank}位</td><td class="r">${x.pop==null?'-':x.pop+'番'}</td><td class="r">${x.pw}%</td><td class="r">${x.p3}%</td><td class="r">${x.odds==null?'-':x.odds}</td>${r.done?`<td class="r ${x.fin!=null&&x.fin<=3?'pos':''}">${x.fin==null?'-':x.fin+'着'}</td>`:''}</tr>`).join('')+'</tbody></table></div>';
+  const ms=r.models||[];const nv=ms.length;const bn=r.blends||[];
+  const pmc=(x,k)=>{const v=x.pm&&x.pm[k];if(v==null)return '<td class="r">-</td>';const rk=x.pm_rank&&x.pm_rank[k];return `<td class="r" style="${rk&&rk<=3?'color:var(--pos,#34d399);font-weight:700':''}">${v}%${rk?'<br><span class="upd">'+rk+'位</span>':''}</td>`};
+  const w=r.blend_w||{};
+  const hs='<div class="scroll"><table><thead><tr><th>印</th><th>馬</th>'+(nv?'<th class="r">票</th>':'')+(bn.length?bn.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}${k==r.blend_main?'<br><span class="upd">メイン</span>':''}</th>`).join(''):'<th class="r">勝率</th>')+ms.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}</th>`).join('')+'<th class="r">3着内</th><th class="r">人気</th><th class="r">単勝</th>'+(r.done?'<th class="r">着順</th>':'')+'</tr></thead><tbody>'+r.horses.map(x=>`<tr${x.mark?'':' style="opacity:.6"'}><td>${mb(x.mark)}</td><td style="white-space:nowrap">${x.um} ${esc(x.name)}<br><span class="upd">${esc(x.jockey)}</span></td>${nv?`<td class="r"><b>${x.votes==null?'-':x.votes}</b><span class="upd">/${nv}</span></td>`:''}${bn.length?bn.map(k=>`<td class="r">${k==r.blend_main?'<b>':''}${x.pb&&x.pb[k]!=null?x.pb[k]+'%':'-'}${k==r.blend_main?'</b>':''}</td>`).join(''):`<td class="r"><b>${x.pw}%</b></td>`}${ms.map(k=>pmc(x,k)).join('')}<td class="r">${x.p3}%</td><td class="r">${x.pop==null?'-':x.pop+'番'}</td><td class="r">${x.odds==null?'-':x.odds}</td>${r.done?`<td class="r ${x.fin!=null&&x.fin<=3?'pos':''}">${x.fin==null?'-':x.fin+'着'}</td>`:''}</tr>`).join('')+'</tbody></table></div>';
   const g={};r.bets.forEach(b=>{(g[b.type]=g[b.type]||[]).push(b)});
   const bs=Object.entries(g).map(([t,bb])=>`<div><b>${esc(t)}</b> ${bb.map(b=>r.done?`<span class="${b.ret>0?'pos':''}">${esc(b.combo)}${b.ret>0?'('+b.ret.toLocaleString()+'円)':''}</span>`:esc(b.combo)).join(', ')}</div>`).join('');
-  const top=r.horses.filter(x=>x.mark&&x.mark!='△'&&x.mark!='×').sort((a,c)=>'◎○▲☆'.indexOf(a.mark)-'◎○▲☆'.indexOf(c.mark)).map(x=>`${x.mark}${x.um}`).join(' ');
-  const tag=r.honmei_type=='一致'?'<span class="badge l">◎ 能力と人気が一致</span>':'<span class="badge">◎ 能力1位(人気と不一致)</span>';
+  const top=r.horses.filter(x=>x.mark&&MO.indexOf(x.mark)<3).sort((a,c)=>MO.indexOf(a.mark)-MO.indexOf(c.mark)).map(x=>`${x.mark}${x.um}`).join(' ');
+  const tag=r.scheme=='votes'?'':'<span class="badge">旧方式の印</span>';
   const gg=r.grade?`<span class="badge gg ${esc(String(r.grade).replace('GIII','G3').replace('GII','G2').replace('GI','G1'))}">${esc(r.grade)}</span>`:'';
-  return `<details class="card"${r.grade?' open':''}><summary style="font-size:14px"><b style="font-family:var(--head);font-size:18px">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} ${gg} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> <b style="margin-left:6px">${top}</b> ${tag}${r.has_odds?'':'<span class="badge">オッズ発表前</span>'}</summary>${hs}<div class="card" style="margin:10px 0 0;padding:10px 14px"><div class="upd" style="margin-bottom:4px">印からの買い目(100円ずつの目安)</div>${bs||'-'}</div></details>`}).join('');
+  return `<details class="card"${r.grade?' open':''}><summary style="font-size:14px"><b style="font-family:var(--head);font-size:18px">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} ${gg} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> <b style="margin-left:6px">${top}</b> ${tag}${r.has_odds?'':'<span class="badge">オッズ発表前</span>'}</summary>${hs}<p class="upd" style="margin:6px 0 0">左の4列はアンサンブル(太字がメイン)、右の3列は各モデルの勝率とレース内の順位。緑の太字 = そのモデルで勝率3位以内(1票)。横にスクロールできます。</p><div class="card" style="margin:10px 0 0;padding:10px 14px"><div class="upd" style="margin-bottom:4px">印からの買い目(◎軸・100円ずつの目安)</div>${bs||'-'}</div></details>`}).join('');
  el('markbox').innerHTML=h;})();
 // ---- 展開マップ
 (function(){const L=D.pmap||[];
@@ -620,7 +626,7 @@ PAGES = [
     ("index.html", "今日", "今日の買い目", "買うレース・馬券・金額・理由と、締切直前の動き", ["plan", "rush"], {"repo", "updated", "data", "plan_sum", "upcoming", "rush", "perf"}),
     ("races.html", "全レース", "全レースの予想", "信頼度(S〜D)・勝率・3着内。見送ったレースは『もし買うなら』も見られます", ["all"], {"repo", "updated", "data", "upcoming"}),
     ("diag.html", "全頭診断", "重賞の全頭診断", "G1・G2・G3の出走馬すべてを5つの軸で採点", ["diag"], {"repo", "updated", "data", "diag"}),
-    ("marks.html", "印・買い目", "印と買い目", "能力モデル(オッズなし)の予想順位と人気を並べた印(◎○▲☆△×)と、印から作る買い目", ["marks"], {"repo", "updated", "data", "marks", "marks_rec", "marks_bt"}),
+    ("marks.html", "印・買い目", "印と買い目", "オッズなしの3モデル(LightGBM・展開マップ・能力指数)と4種類のアンサンブルの勝率、スタッキングの勝率順の印(◎○▲△☆×)と、◎軸の買い目", ["marks"], {"repo", "updated", "data", "marks", "marks_rec", "marks_bt"}),
     ("map.html", "展開マップ", "展開マップ", "位置取り・上がり順位・能力指数(CSI)・個別ラップ(推定)を、馬ごとに図で見る(全レース)", ["pmap"], {"repo", "updated", "data", "pmap"}),
     ("results.html", "収益・履歴", "収益と履歴", "買ったレースの収益と、これまでの買い目すべて", ["perf", "hist"], {"repo", "updated", "data", "perf", "history"}),
     ("model.html", "モデル・検証", "モデルと検証", "モデルの精度・ウォークフォワード検証・オッズ変動の分析", ["model", "walk", "odds"],

@@ -1,24 +1,21 @@
 # -*- coding: utf-8 -*-
-"""オッズなしモデルの予想順位と、市場の人気を並べて、印(◎○▲☆△×)と買い目を決める
+"""オッズなしの3つのモデル(LightGBM・展開マップ・能力指数、abilitymodel.py)の予想勝率から、印(◎○▲△☆×)と買い目を決める
 
-印の決め方(1レースに◎○▲☆は最大1頭ずつ):
-  ◎ 本命   モデル2位以内 かつ 3番人気以内(モデルと市場が一致して上位)のうち、モデル勝率が最も高い馬
-           一致する馬がいなければモデル1位(「モデル単独」と表示)
-  ☆ 穴     モデル6位以内 かつ 6番人気以下 かつ モデル勝率が市場の2倍以上(モデルだけが高く評価)のうち最上位
-  ○ 対抗   残りのうちモデル4位以内の最上位
-  ▲ 単穴   残りのうちモデル5位以内の最上位
-  △ 連下   残りのモデル6位以内(最大2頭)
-  × 危険   3番人気以内なのにモデル7位以下(人気ほど強くないと見る馬)
+印の決め方:
+  メインのアンサンブル(スタッキング(Ridge))の勝率が高い順に、上から ◎ ○ ▲ △ ☆ × を1頭ずつ付ける。
+  各モデルで勝率3位以内に入った数(票)は表示用に数える(票の多い順にすると、2024〜2026年の検証で◎の勝率が30.2%→27.2%に下がったため使わない)。
+  オッズ・人気は使わないので、オッズが変わっても印は変わらない(出走取消などで頭数が変われば付け直す)
 
-買い目(印から機械的に作る):
-  単勝 ◎ / 複勝 ☆ / 馬連 ◎-○▲☆ / ワイド ◎-☆ / 三連複 ◎軸 - ○▲☆△ 流し
+買い目(本命 ◎ が軸):
+  単勝 ◎ / 複勝 ◎ / ワイド ◎-○▲ / 馬連 ◎-○▲△ / 三連複 ◎軸 - ○▲△☆ 流し(6点)
 """
 from itertools import combinations
 
 import numpy as np
 
-MARKS = ("◎", "○", "▲", "☆", "△", "×")
-MARK_NAME = {"◎": "本命", "○": "対抗", "▲": "単穴", "☆": "穴", "△": "連下", "×": "危険な人気馬"}
+MARKS = ("◎", "○", "▲", "△", "☆", "×")
+MARK_NAME = {"◎": "本命", "○": "対抗", "▲": "単穴", "△": "4番手", "☆": "5番手", "×": "6番手"}
+TOP = 3                     # 何位以内を1票とするか
 
 
 def _rank(v, desc=True):
@@ -29,68 +26,47 @@ def _rank(v, desc=True):
     return r
 
 
-def assign(pw, odds):
-    """pw: オッズなしモデルの勝率(配列)、odds: 単勝オッズ(配列、無ければNaN) → (印のlist, 情報dict)"""
+def assign(each, pw, odds=None):
+    """each: {モデル名: 勝率の配列}(票の表示用)、pw: メインのアンサンブルの勝率(印の順番)、odds: 単勝オッズ(表示用の人気だけに使う)→ (印のlist, 情報dict)"""
     pw = np.asarray(pw, dtype=float)
-    odds = np.asarray(odds, dtype=float)
     n = len(pw)
-    mr = _rank(pw)
-    has_odds = np.isfinite(odds).all() and (odds > 0).all()
-    if has_odds:
-        pop = _rank(odds, desc=False)
-        inv = 1.0 / odds
-        pmk = inv / inv.sum()
-    else:
-        pop = np.full(n, np.nan)
-        pmk = np.full(n, np.nan)
-    ratio = pw / pmk
+    ranks = {k: _rank(v) for k, v in each.items()}
+    votes = np.zeros(n, dtype=int)
+    for r in ranks.values():
+        votes += (r <= TOP).astype(int)
+    order = sorted(range(n), key=lambda i: -pw[i])
     mk = [""] * n
-    free = lambda i: mk[i] == ""
-    best = lambda idx: max(idx, key=lambda i: pw[i]) if idx else None
-
-    agree = [i for i in range(n) if mr[i] <= 2 and has_odds and pop[i] <= 3]
-    i = best(agree)
-    honmei_type = "一致" if i is not None else "モデル単独"
-    if i is None:
-        i = int(np.argmin(mr))
-    mk[i] = "◎"
-    if has_odds:
-        i = best([j for j in range(n) if free(j) and mr[j] <= 6 and pop[j] >= 6 and ratio[j] >= 2])
-        if i is not None:
-            mk[i] = "☆"
-    for m, lim in (("○", 4), ("▲", 5)):
-        i = best([j for j in range(n) if free(j) and mr[j] <= lim])
-        if i is not None:
-            mk[i] = m
-    for j in sorted([j for j in range(n) if free(j) and mr[j] <= 6], key=lambda j: -pw[j])[:2]:
-        mk[j] = "△"
-    if has_odds:
-        for j in range(n):
-            if free(j) and pop[j] <= 3 and mr[j] >= 7:
-                mk[j] = "×"
-    return mk, {"honmei_type": honmei_type, "model_rank": mr.tolist(), "pop": [None if np.isnan(p) else int(p) for p in pop],
-                "ratio": [None if not np.isfinite(r) else float(r) for r in ratio]}
+    for m, i in zip(MARKS, order):
+        mk[i] = m
+    odds = np.full(n, np.nan) if odds is None else np.asarray(odds, dtype=float)
+    has_odds = np.isfinite(odds).all() and (odds > 0).all()
+    pop = _rank(odds, desc=False) if has_odds else np.full(n, np.nan)
+    mr = np.empty(n, dtype=int)
+    mr[order] = np.arange(1, n + 1)
+    return mk, {"votes": votes.tolist(), "n_models": len(each), "order_rank": mr.tolist(), "blend_rank": _rank(pw).tolist(),
+                "model_ranks": {k: r.tolist() for k, r in ranks.items()},
+                "pop": [None if np.isnan(p) else int(p) for p in pop]}
 
 
 def bets(um, mk):
-    """um: 馬番の配列、mk: assign の印 → [(馬券種, 組番)]。組番は昇順の 'a-b' 形式"""
+    """um: 馬番の配列、mk: assign の印 → [(馬券種, 組番)]。組番は昇順の 'a-b' 形式。本命 ◎ が軸"""
     by = {}
     for u, m in zip(um, mk):
         if m:
             by.setdefault(m, []).append(int(u))
-    h = by.get("◎", [None])[0]
+    g = lambda m: by.get(m, [])
+    h = (g("◎") or [None])[0]
     key = lambda *xs: "-".join(str(x) for x in sorted(xs))
     out = []
     if h is None:
         return out
     out.append(("tan", str(h)))
-    if by.get("☆"):
-        out.append(("fuku", str(by["☆"][0])))
-        out.append(("wide", key(h, by["☆"][0])))
-    aite = by.get("○", []) + by.get("▲", []) + by.get("☆", [])
-    for a in aite:
+    out.append(("fuku", str(h)))
+    for a in g("○") + g("▲"):
+        out.append(("wide", key(h, a)))
+    for a in g("○") + g("▲") + g("△"):
         out.append(("umaren", key(h, a)))
-    himo = aite + by.get("△", [])
+    himo = g("○") + g("▲") + g("△") + g("☆")
     for a, b in combinations(himo, 2):
         out.append(("sanrenpuku", key(h, a, b)))
     return out
