@@ -264,7 +264,7 @@ def cmd_watch(a):
 def cmd_pedigree(a):
     """過去レースの出走馬の血統(父・母・母父)をnetkeibaから取得してCSVに貯める。時間で区切り、続きは次回"""
     import pedigree
-    pedigree.build_job(a.minutes, a.since)
+    pedigree.build_job(a.minutes, a.since, a.interval)
     build_site.build()
 
 
@@ -318,6 +318,7 @@ def main(argv=None):
     pg = sub.add_parser("pedigree")
     pg.add_argument("--minutes", type=float, default=150)
     pg.add_argument("--since", default="2025-01-01")
+    pg.add_argument("--interval", type=float, default=0, help="netkeiba へのアクセス間隔(秒)。0 なら config の値")
     ag = sub.add_parser("agari")
     ag.add_argument("--minutes", type=float, default=150)
     ag.add_argument("--since", default="2023-01-01")

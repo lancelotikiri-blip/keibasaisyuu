@@ -53,7 +53,7 @@ def load_pedigree():
     return ledger.read("horse_pedigree.csv", ["horse_key", "name", "horse_id", "sire", "dam", "damsire"])
 
 
-def build_job(minutes=150, since="2025-01-01"):
+def build_job(minutes=150, since="2025-01-01", interval=0, max_fails=10):
     """過去のレースの出走馬について、netkeibaから父・母・母父を取得して ledger/horse_pedigree.csv に貯める(続きから再開できる)。
     新しいレースから順にさかのぼる。時間(minutes)で打ち切り、残りは次回に回す"""
     import logging
@@ -63,7 +63,11 @@ def build_job(minutes=150, since="2025-01-01"):
     import data_loader
     import netkeiba
     log = logging.getLogger("keiba")
+    if interval:                       # netkeiba への負担を減らす (アクセス間隔を広げる)
+        import config
+        config.REQUEST_INTERVAL = interval
     t0 = time.time()
+    fails = 0                          # 続けて失敗した回数。アクセスを止められたら打ち切る
     base = data_loader.load_data()
     base = base[pd.to_datetime(base["date"]) >= pd.Timestamp(since)][["race_id", "um", "horse_key", "name", "date"]].dropna(subset=["horse_key"])
     ped = load_pedigree()
@@ -73,6 +77,9 @@ def build_job(minutes=150, since="2025-01-01"):
     for rid, g in order.groupby("race_id", sort=False):
         if time.time() - t0 > minutes * 60:
             break
+        if fails >= max_fails:
+            log.warning("netkeiba の取得が %d 回続けて失敗したので打ち切ります (アクセス制限の可能性)", fails)
+            break
         miss = g[~g["horse_key"].isin(have)]
         if miss.empty:
             continue
@@ -80,17 +87,23 @@ def build_job(minutes=150, since="2025-01-01"):
             _, horses, _ = netkeiba.fetch_result_full(str(rid), str(g["date"].iloc[0])[:10])
         except Exception as e:
             log.warning("  %s: 結果ページを取得できません: %s", rid, e)
+            fails += 1
             continue
+        fails = 0
         n_race += 1
         idmap = {int(h["um"]): h.get("horse_id") for h in horses if h.get("um") is not None}
         for r in miss.itertuples():
             hid = idmap.get(int(r.um))
             if not hid or time.time() - t0 > minutes * 60:
                 continue
+            if fails >= max_fails:
+                break
             try:
                 p = netkeiba.fetch_pedigree(hid)
+                fails = 0
             except Exception as e:
                 log.warning("  血統取得失敗 %s: %s", hid, e)
+                fails += 1
                 continue
             if p.get("sire"):
                 new_rows.append({"horse_key": r.horse_key, "name": unicodedata.normalize("NFKC", str(r.name)), "horse_id": hid, **p})
