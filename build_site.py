@@ -582,6 +582,28 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   const grp=[0,1,2].slice(0,K).map(r=>{const k=ord[r],m=S.filter((_,i)=>A[i]==k);if(!m.length)return '';const ax=m.reduce((s,h)=>s+h.pos,0)/m.length,ay=m.reduce((s,h)=>s+h.csi,0)/m.length;
    return `<li><b>グループ${GN[r]}</b>(${ax<mxp-.5?'前め':ax>mxp+.5?'後ろめ':'中団'}・能力${ay>myc+1?'上位':ay<myc-1?'下位':'平均'}): ${m.sort((a,b)=>a.um-b.um).map(h=>h.um+' '+esc(h.name||'')).join('、')}</li>`}).join('');
   return svg+`<ul class="upd" style="margin:6px 0 0;padding-left:18px">${grp}</ul>`};
+ const geo=(G,hs)=>{if(!G)return '<div class="empty">過去10年に同じ条件のレースが無いので、幾何学マップは出せません。</div>';
+  const W=900,H=480,Lm=56,Rm=210,Tm=50,Bm=50,pw=W-Lm-Rm,ph=H-Tm-Bm,x0=-.06,x1=1.06,y0=-.12,y1=1.12;
+  const sx=v=>Lm+(v-x0)/(x1-x0)*pw,sy=v=>Tm+(y1-v)/(y1-y0)*ph,id='g'+Math.random().toString(36).slice(2,8);
+  const ZC={1:'#e24d8b',2:'#338ced',3:'#0aac23'},ZN={1:'1着',2:'2着',3:'3着'};
+  const star=(x,y,r,c)=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p+=(i?'L':'M')+(x+rr*Math.cos(a)).toFixed(1)+' '+(y+rr*Math.sin(a)).toFixed(1)}return `<path d="${p}Z" fill="${c}" stroke="#0d1628" stroke-width="1.2"/>`};
+  const tri=(x,y,r,c)=>`<path d="M${x} ${y-r}L${x+r*.95} ${y+r*.7}L${x-r*.95} ${y+r*.7}Z" fill="${c}" stroke="#0d1628" stroke-width="1.2"/>`;
+  const sq=(x,y,r,c)=>`<rect x="${x-r*.75}" y="${y-r*.75}" width="${r*1.5}" height="${r*1.5}" fill="${c}" stroke="#0d1628" stroke-width="1.2"/>`;
+  const MK={1:star,2:tri,3:sq};
+  let g='';
+  for(let v=0;v<=1.0001;v+=.2)g+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${Tm}" y2="${H-Bm}" stroke="rgba(148,163,184,.15)"/><text x="${sx(v)}" y="${H-Bm+16}" font-size="11" fill="#94a3b8" text-anchor="middle">${v.toFixed(1)}</text><line y1="${sy(v)}" y2="${sy(v)}" x1="${Lm}" x2="${W-Rm}" stroke="rgba(148,163,184,.15)"/><text x="${Lm-6}" y="${sy(v)+4}" font-size="11" fill="#94a3b8" text-anchor="end">${v.toFixed(1)}</text>`;
+  let z='';[3,2,1].forEach(k=>{const q=G.zones[k];if(!q)return;const rx=q[2]/(x1-x0)*pw,ry=q[3]/(y1-y0)*ph;
+   z+=`<ellipse cx="${sx(q[0])}" cy="${sy(q[1])}" rx="${rx}" ry="${ry}" fill="${ZC[k]}" fill-opacity=".16" stroke="${ZC[k]}" stroke-opacity=".7" stroke-dasharray="5 4"/><text x="${sx(q[0])}" y="${sy(q[1])-ry+15}" font-size="12" font-weight="700" fill="${ZC[k]}" text-anchor="middle">${ZN[k]}ゾーン</text>`});
+  const bg=G.pts.filter(p=>!p[2]).map(p=>`<circle cx="${sx(p[0])}" cy="${sy(p[1])}" r="3" fill="#94a3b8" fill-opacity=".35"/>`).join('');
+  const top=[3,2,1].map(k=>G.pts.filter(p=>p[2]==k).map(p=>MK[k](sx(p[0]),sy(p[1]),8,ZC[k])).join('')).join('');
+  const td=G.today.map(t=>`<circle cx="${sx(t.x)}" cy="${sy(t.y)}" r="11" fill="none" stroke="#f8fafc" stroke-width="2.6"/><text x="${sx(t.x)+11}" y="${sy(t.y)-10}" font-size="12" font-weight="700" fill="#f8fafc" paint-order="stroke" stroke="#0d1628" stroke-width="3">${t.um}</text>`).join('');
+  const lg=`<g font-size="11" fill="#cbd5e1" transform="translate(${W-Rm+22} ${Tm+6})"><circle cx="8" cy="8" r="3" fill="#94a3b8" fill-opacity=".5"/><text x="22" y="12">グループ内の全馬(着外含む)</text>${star(8,27,7,ZC[1])}<text x="22" y="31">1着馬(過去実績)</text>${tri(8,45,7,ZC[2])}<text x="22" y="49">2着馬(過去実績)</text>${sq(8,63,7,ZC[3])}<text x="22" y="67">3着馬(過去実績)</text><circle cx="8" cy="82" r="7" fill="none" stroke="#f8fafc" stroke-width="2"/><text x="22" y="86">今日の出走馬</text></g>`;
+  const svg=`<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" style="min-width:660px" role="img" aria-label="幾何学マップ"><defs><clipPath id="${id}"><rect x="${Lm}" y="${Tm}" width="${pw}" height="${ph}"/></clipPath></defs><text x="${Lm+pw/2}" y="18" font-size="13.5" font-weight="700" fill="#e8eefc" text-anchor="middle">予想マップ類似グループ(${esc(G.label)})</text><text x="${Lm+pw/2}" y="36" font-size="12" fill="#cbd5e1" text-anchor="middle">白丸 = 今日の出走馬(数字は馬番)</text>${g}<g clip-path="url(#${id})">${z}${bg}${top}${td}</g>${lg}<text x="${Lm+pw/2}" y="${H-10}" font-size="12" fill="#cbd5e1" text-anchor="middle">隊列位置(0=先行寄り ← → 1=後方寄り)</text><text transform="translate(16 ${Tm+ph/2}) rotate(-90)" font-size="12" fill="#cbd5e1" text-anchor="middle">総合スピード評価(低い ← → 高い)</text></svg></div>`;
+  const nm=u=>{const h=hs.find(x=>x.um==u);return u+' '+esc(h&&h.name||'')};
+  const inz=[1,2,3].map(k=>{const m=G.today.filter(t=>t.zone==k);return `<li><b style="color:${ZC[k]}">${ZN[k]}ゾーンに入る馬</b>: ${m.length?m.map(t=>nm(t.um)).join('、'):'なし'}</li>`}).join('');
+  const pat=G.patterns.length?G.patterns.map(p=>`<li>${esc(p.p)}: ${p.n}回 / ${G.n_races}レース中</li>`).join(''):'<li>なし</li>';
+  const rl=`<details style="margin-top:6px"><summary>使ったレース(${G.n_races}レース${G.group_n?'・今日と同じグループ '+G.group_n+'レース':''})</summary><div class="scroll"><table><thead><tr><th>日付</th><th>レース</th><th>1着馬</th><th class="r">形の近さ</th><th>グループ</th></tr></thead><tbody>${G.races.map(r=>`<tr><td>${esc(r.date)}</td><td>${esc(r.name)}</td><td>${esc(r.winner)}</td><td class="r">${Math.round(r.sim*100)}%</td><td>${r.same_group?'今日と同じ':'-'}</td></tr>`).join('')}</tbody></table></div></details>`;
+  return svg+`<ul class="upd" style="margin:8px 0 0;padding-left:18px">${inz}</ul><div class="upd" style="margin-top:6px">頻出パターン(1着→2着→3着):</div><ul class="upd" style="margin:2px 0 0;padding-left:18px">${pat}</ul>`+(G.nodata&&G.nodata.length?`<div class="upd" style="margin-top:4px">データなし: ${G.nodata.map(nm).join('、')}</div>`:'')+rl};
  const mean=a=>{a=a.filter(v=>v!=null);return a.length?a.reduce((s,v)=>s+v,0)/a.length:null};
  const days=[...new Set(L.map(r=>r.date))];
  const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
@@ -610,6 +632,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   const card=(t,d,s,f)=>`<div class="mc"><div class="mt">${t}</div><div class="md">${d}</div>${s}${f?nd(f):''}</div>`;
   el('mapbox').innerHTML=head+'<div class="mgrid">'
    +`<div class="mc" style="grid-column:1/-1"><div class="mt">予想マップ(位置取り × 能力指数・密度と3つのグループ)</div><div class="md">横は前に行く位置、縦は能力。オレンジが濃い所ほど馬が集まっている所で、線は密度の等高線。× は位置取りと能力で3つに分けたグループの中心(A が能力の高いグループ)。点の色は枠の色</div>${vmap(hs,xm)}${nd(h=>h.pos==null||h.csi==null?null:1)}</div>`
+   +`<div class="mc" style="grid-column:1/-1"><div class="mt">幾何学マップ(過去10年の同じレースの好走ゾーン)</div><div class="md">過去10年の同じレース(重賞は同じレース名、それ以外は同じ競馬場・芝ダ・距離・クラスで出走馬の並びの形が近いもの)10レースの馬を、レースごとに 0〜1 にそろえて重ねた図。★▲■ は1〜3着の馬、色の楕円はその着順の馬が集まった所(平均 ± 標準偏差)。白丸が今日の出走馬で、楕円の中にいる馬は過去の好走位置に近い。形の近さはコサイン類似度、グループは DBSCAN で分けたもの。<b>検証の結果(2021〜2026年の約7,000レース): 楕円の中の馬はオッズ通りにしか勝っておらず、描き方を384通り学習で選んでも、オッズや印のモデルを超える予想の力はありませんでした。レースの形を見るための参考の図です</b></div>${geo(r.geo,hs)}</div>`
    +card('A: 位置取り × 上がり順位','右上に近いほど「後ろから速い脚」、左下は「前で粘る馬」。斜めの線は、位置取りと上がりの合計が7・11・15',cA,h=>h.pos==null||h.agari==null?null:1)
    +card('B: 位置取りとCSI','青い棒は前に行く力(高いほど前)、黄色は直近3走のCSIの幅、オレンジの線は中央値',bars(hs,n),h=>h.csi)
    +card('C: 位置取り±上がり順位','左は「前に行って上がりは遅い」(先行型)、右は「後ろから上がりが速い」(追込型)。上ほど両方が良い',cC,h=>h.pos==null||h.agari==null?null:1)

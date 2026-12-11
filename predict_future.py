@@ -705,6 +705,14 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         try:                                                  # 展開マップ(全レース): 位置取り・上がり順位・能力指数
             mp = mapchart.race_map(allr, rid, agari_rank_, laps_)
             if mp:
+                if allr_ab is not None:
+                    try:                              # 幾何学マップ: 過去10年の同じレース10レースの好走ゾーンに今日の出走馬を重ねる
+                        import geomap
+                        geo = geomap.race_geo(allr_ab, rid)
+                        if geo:
+                            mp["geo"] = geo
+                    except Exception as e:
+                        log.warning("幾何学マップの作成に失敗 %s: %s", rid, e)
                 mpp = ledger.path("map.json")
                 mj = json.loads(mpp.read_text(encoding="utf-8")) if mpp.exists() else {}
                 lim_ = (pd.Timestamp(date_s) - pd.Timedelta(days=10)).strftime("%Y-%m-%d")

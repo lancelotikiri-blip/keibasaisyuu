@@ -32,16 +32,33 @@ for _g, _t in (("G3", G3), ("G2", G2), ("G1", G1)):          # 後ろが優先
         _MAP[norm(_n)] = _g
 
 
-def lookup(name):
-    """レース名 → 'G1'/'G2'/'G3'(重賞でなければ '')。『第○回』『2025』などの付け足しは無視する"""
+# よく使われる略称 → 一覧の名前
+ALIASES = {"阪神JF": "阪神ジュベナイルフィリーズ", "朝日杯FS": "朝日杯フューチュリティS", "AJCC": "アメリカジョッキークラブC",
+           "京王杯SC": "京王杯スプリングC", "京成杯AH": "京成杯オータムH", "ダービー卿CT": "ダービー卿チャレンジT",
+           "サウジアラビアRC": "サウジアラビアロイヤルC", "東京スポーツ杯2歳S": "東スポ杯2歳S", "NZT": "ニュージーランドT",
+           "マイルCS": "マイルチャンピオンシップ", "チャンピオンズC": "チャンピオンズカップ", "JC": "ジャパンカップ"}
+_ALIAS = {norm(k): norm(v) for k, v in ALIASES.items()}
+
+
+def canonical(name):
+    """レース名 → 一覧の名前(正規化したもの。重賞でなければ '')。冠名・『第○回』・年・(GI) などを外して同じレースを同じ名前にする"""
     n = norm(name)
     n = re.sub(r"^第\d+回", "", n)
     n = re.sub(r"^(19|20)\d{2}", "", n)
-    n = re.sub(r"[(（]?(春|秋)[)）]?$", lambda m: m.group(0), n)
+    n = _ALIAS.get(n, n)
     if n in _MAP:
-        return _MAP[n]
-    # 『(JpnI)』などが付いた場合や、名前の前後に飾りが付いた場合は、長い名前から順に部分一致で探す
+        return n
+    # 名前の前に冠名が付いた場合(endswith)と、後ろに (JpnI) などが付いた場合(startswith)は、長い名前から順に探す
     for k in sorted(_MAP, key=len, reverse=True):
-        if len(k) >= 4 and (n.startswith(k) or n.endswith(k)):
-            return _MAP[k]
+        if len(k) >= 4 and (n.endswith(k) or (n.startswith(k) and re.fullmatch(r"[(（].*", n[len(k):] or "("))):
+            return k
+    for a_, k in _ALIAS.items():
+        if n.endswith(a_):
+            return k
     return ""
+
+
+def lookup(name):
+    """レース名 → 'G1'/'G2'/'G3'(重賞でなければ '')。『第○回』『2025』などの付け足しは無視する"""
+    k = canonical(name)
+    return _MAP.get(k, "")
