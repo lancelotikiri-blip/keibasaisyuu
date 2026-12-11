@@ -6,11 +6,11 @@ on:
     - cron: "7 0 * * *"      # 毎日 9:07 JST: 開催日の午前〜14:25 の監視(オッズ記録・30分おきの再予想・発走20分前からの1分おき監視)
     - cron: "12 5 * * *"     # 毎日 14:12 JST: 午後〜16:55 の監視(上の監視が終わるまで待ってから始まる)
     - cron: "0 19 * * *"     # 毎日 04:00 JST: 過去レースの出走馬の血統(父・母・母父)を取得して貯める
-    - cron: "0 22 * * 0"    # 毎週月曜 07:00 JST(血統の取得が終わった後): 取り込んだデータを含めてモデルを学習し直す
+    - cron: "0 22 * * 0"    # 毎週月曜 07:00 JST(血統の取得が終わった後): 走破指数の基準を推定し直し、取り込んだデータを含めてモデルを学習し直す
   workflow_dispatch:
     inputs:
       task:
-        description: "daily / walkforward / pedigree / agari / raceinfo / racelaps / laps / watch-am / watch-pm / odds / backfill / retrain / site"
+        description: "daily / walkforward / pedigree / agari / raceinfo / racelaps / laps / speedfit / watch-am / watch-pm / odds / backfill / retrain / site"
         default: "daily"
       start:
         description: "backfillの開始日 (例 2026-01-01)"
@@ -53,6 +53,7 @@ jobs:
           elif [ "$TASK" = "walkforward" ]; then python daily_job.py walkforward
           elif [ "$TASK" = "site" ]; then python daily_job.py site
           elif [ "$TASK" = "laps" ]; then python daily_job.py laps
+          elif [ "$TASK" = "speedfit" ]; then python daily_job.py speedfit
           elif [ "$TASK" = "pedigree" ]; then
             python daily_job.py pedigree --minutes 190 --since 2015-01-01 --interval 3
             python daily_job.py raceinfo --minutes 20 || echo "騎手・調教師の正式名と天候・馬場の取得は失敗しました"

@@ -154,8 +154,12 @@ def _speed_index(d, r):
     r["day_variant"] = (cs / cn).clip(-3, 3)
     r["base_time"] = base
     d = d.merge(r[["race_id", "day_variant", "base_time"]], on="race_id", how="left")
-    sf = -(d["time_sec"] - d["base_time"] - d["day_variant"].fillna(0.0)) * 1600.0 / d["distance"]
-    d["_sf"] = sf.clip(-6, 3)
+    if config.SPEED_FIGURE == "v2":
+        import speedfig                          # クラス込みの基準タイム・出走馬から推定した馬場差・斤量(speedfig.py)
+        d["_sf"] = speedfig.compute(d)
+    else:                                        # 旧方式: 同条件の勝ちタイムの平均との差を、その日の先のレースの傾向で補正
+        sf = -(d["time_sec"] - d["base_time"] - d["day_variant"].fillna(0.0)) * 1600.0 / d["distance"]
+        d["_sf"] = sf.clip(-6, 3)
     d = d.sort_values(["date", "venue", "race_no", "um"]).reset_index(drop=True)
     h = d.groupby("horse_key", sort=False)
     d["h_sf_last"] = h["_sf"].shift(1)

@@ -299,7 +299,17 @@ def cmd_walkforward(a):
     build_site.build()
 
 
+def cmd_speedfit(a):
+    """走破指数(speedfig.py)の基準タイム・クラスの効果・斤量の効果を全データで推定し直して ledger/speed_params.json に保存"""
+    import speedfig
+    speedfig.refit_and_save()
+
+
 def cmd_retrain(a):
+    try:
+        cmd_speedfit(a)                                 # 毎週: 走破指数の基準を推定し直してから学習する
+    except Exception as e:
+        print("走破指数の基準の推定し直しに失敗(前回の基準のまま):", e)
     import winmodel
     winmodel.main([])                                   # 勝率・3着内率を直接予測する市場補正型モデル(予想はこれを使う)
     try:
@@ -341,13 +351,14 @@ def main(argv=None):
     rl.add_argument("--minutes", type=float, default=120)
     rl.add_argument("--since", default="2026-01-01")
     sub.add_parser("laps")
+    sub.add_parser("speedfit")
     sub.add_parser("walkforward")
     w = sub.add_parser("watch")
     w.add_argument("--until", default="16:50", help="監視を終える時刻(日本時間 HH:MM)")
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "racelaps": cmd_racelaps, "laps": cmd_laps, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "racelaps": cmd_racelaps, "laps": cmd_laps, "speedfit": cmd_speedfit, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":

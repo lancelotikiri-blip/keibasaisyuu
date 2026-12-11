@@ -66,6 +66,43 @@ def load_data(path=None):
             extra = harmonize_new_rows(extra, df)
             df = pd.concat([df, extra], ignore_index=True)
             log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
+    return fix_class_rank(df)
+
+
+_CLASS_TEXT = [("新馬", 0), ("未勝利", 1), ("1勝クラス", 2), ("500万", 2), ("2勝クラス", 3), ("1000万", 3), ("3勝クラス", 4), ("1600万", 4)]
+
+
+def fix_class_rank(df):
+    """class_rank(0 新馬 / 1 未勝利 / 2 1勝 / 3 2勝 / 4 3勝 / 5 OP / 6〜8 重賞)の取り違えを直す。
+    ・netkeiba から作った行: 条件の文字列(class_text)に新馬〜3勝クラスがあれば、それを使う
+      (特別戦にグレード GI が誤って付き、class_rank=8 になっていたもの。2026年の約600レース)
+    ・ml_dataset の行: 名前に『未勝利』が無いのに 1 になっていて、1着賞金が 1,700万円以上のレースは
+      3勝クラス(〜2,100万円未満)かオープンに直す(2024〜2025年に多い。3勝は 1,840万円、OP は 2,200万円〜)"""
+    if "class_rank" not in df.columns:
+        return df
+    import unicodedata
+    cr = pd.to_numeric(df["class_rank"], errors="coerce")
+    before = cr.copy()
+    if "class_text" in df.columns:
+        ct = df["class_text"].astype(object).fillna("").map(lambda s: unicodedata.normalize("NFKC", str(s)))
+        for pat, v in _CLASS_TEXT:
+            cr = cr.mask(ct.str.contains(pat, regex=False), v)
+        # オープンの特別戦に GI が誤って付いたもの: 重賞の一覧(graded_races.py)に無ければオープン(5)
+        if "race_name" in df.columns:
+            import graded_races
+            op = ct.str.contains("オープン", regex=False) & cr.isin([6, 7, 8])
+            if op.any():
+                g = df.loc[op, "race_name"].map(graded_races.lookup).map({"G1": 8, "G2": 7, "G3": 6}).fillna(5)
+                cr.loc[op] = g
+    if "race_name" in df.columns and "prize_1" in df.columns:
+        rn = df["race_name"].astype(object).fillna("").map(lambda s: unicodedata.normalize("NFKC", str(s)))
+        pz = pd.to_numeric(df["prize_1"], errors="coerce")
+        bad = (cr == 1) & ~rn.str.contains("未勝利", regex=False) & (pz >= 1.7e7)
+        cr = cr.mask(bad & (pz < 2.1e7), 4).mask(bad & (pz >= 2.1e7), 5)
+    ch = (cr != before) & cr.notna()
+    if ch.any():
+        log.info("  クラス(class_rank)の取り違えを修正: %s 行 (%s レース)", f"{int(ch.sum()):,}", df.loc[ch, "race_id"].nunique())
+    df["class_rank"] = cr
     return df
 
 
