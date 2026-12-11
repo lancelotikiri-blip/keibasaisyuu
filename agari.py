@@ -110,7 +110,13 @@ def _fetch(rid, date):
     last = None
     for k in range(RETRIES):
         try:
-            return netkeiba.fetch_result_full(rid, date)[1]
+            info, horses, _ = netkeiba.fetch_result_full(rid, date)
+            try:                                            # 同じページのレースラップ・通過順も保存(個別ラップの推定用)
+                import racelaps
+                racelaps.record_info(rid, info)
+            except Exception as e:
+                log.warning("  %s: レースラップの保存に失敗 %s", rid, e)
+            return horses
         except Exception as e:
             last = e
             log.warning("  %s: 取得失敗(%d/%d) %s", rid, k + 1, RETRIES, e)

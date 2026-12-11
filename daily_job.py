@@ -280,6 +280,18 @@ def cmd_raceinfo(a):
     raceinfo.build_job(a.minutes, a.since)
 
 
+def cmd_racelaps(a):
+    """確定済みレースのハロンラップとコーナー通過順(差の記号つき)を取得して ledger/race_laps.csv に貯める(個別ラップの推定用)。続きは次回"""
+    import racelaps
+    racelaps.build_job(a.minutes, a.since)
+
+
+def cmd_laps(a):
+    """全レースの個別ラップ(推定)とテン指数・上がり指数を作り直して ledger/horse_laps.csv.gz に保存(展開マップ用、約4分)"""
+    import lap_est
+    lap_est.build_all()
+
+
 def cmd_walkforward(a):
     """ウォークフォワード検証で、期待値の基準・オッズの上限・市場とのブレンドを選び直す(時間がかかる)"""
     import walkforward
@@ -325,13 +337,17 @@ def main(argv=None):
     ri = sub.add_parser("raceinfo")
     ri.add_argument("--minutes", type=float, default=120)
     ri.add_argument("--since", default="2026-01-01")
+    rl = sub.add_parser("racelaps")
+    rl.add_argument("--minutes", type=float, default=120)
+    rl.add_argument("--since", default="2026-01-01")
+    sub.add_parser("laps")
     sub.add_parser("walkforward")
     w = sub.add_parser("watch")
     w.add_argument("--until", default="16:50", help="監視を終える時刻(日本時間 HH:MM)")
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "racelaps": cmd_racelaps, "laps": cmd_laps, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":

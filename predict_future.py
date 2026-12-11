@@ -580,6 +580,12 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         agari_rank_ = agari.rank_table()
     except Exception:
         agari_rank_ = None
+    try:                                                      # 個別ラップ(推定)とテン指数・上がり指数(展開マップ用)
+        import lap_est
+        laps_ = lap_est.load_all().set_index(["race_id", "um"]).sort_index()
+    except Exception as e:
+        log.warning("個別ラップの読み込みに失敗(展開マップのラップ指数は出ません): %s", e)
+        laps_ = None
     prof = ledger.bankroll()[1]
     bank = bankroll if bankroll else config.INITIAL_BANKROLL + prof     # 未精算の購入額は引かない(全レース同じ資金で計算)
     results = []
@@ -692,7 +698,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         fl.write_text(json.dumps(fj, ensure_ascii=False), encoding="utf-8")
 
         try:                                                  # 展開マップ(全レース): 位置取り・上がり順位・能力指数
-            mp = mapchart.race_map(allr, rid, agari_rank_)
+            mp = mapchart.race_map(allr, rid, agari_rank_, laps_)
             if mp:
                 mpp = ledger.path("map.json")
                 mj = json.loads(mpp.read_text(encoding="utf-8")) if mpp.exists() else {}

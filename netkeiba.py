@@ -297,6 +297,40 @@ def _map_result_head(col, i, h):
             return
 
 
+def parse_laps_corners(soup):
+    """結果ページ → (レースのハロンラップのリスト, {コーナー番号: 通過順の文字列(差の記号つき)})。
+    勝ち馬の個別ラップ(無料で表示される1行)は parse_winner_laps で別に取る"""
+    laps = []
+    ht = soup.select_one("table.Race_HaronTime")
+    if ht and ht.select("tr"):
+        for x in ht.select("tr")[-1].get_text(" ", strip=True).split():
+            try:
+                laps.append(float(x))
+            except ValueError:
+                pass
+    cg = {}
+    ct = soup.select_one("table.Corner_Num")
+    for tr in (ct.select("tr") if ct else []):
+        th, td = tr.find("th"), tr.find("td")
+        m = re.search(r"(\d)", th.get_text() if th else "")
+        if m and td and td.get_text(strip=True):
+            cg[int(m.group(1))] = re.sub(r"\s+", "", unicodedata.normalize("NFKC", td.get_text(" ", strip=True)))
+    return laps, cg
+
+
+def parse_winner_laps(soup):
+    """結果ページの「個別ラップ」表のうち、無料で表示される勝ち馬の1行 → (馬番, [200mごとのタイム])。無ければ (None, [])。
+    個別ラップの推定(lap_est.py)の答え合わせとコーナー位置の調整に使う"""
+    t = soup.select_one("table.RapSummary_Table")
+    for tr in (t.select("tr") if t else []):
+        td = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
+        if len(td) > 9 and td[1] == "1" and td[2].isdigit():
+            v = [float(x) for x in td[8:][0::2] if re.match(r"^\d+\.\d$", x)]
+            if v:
+                return int(td[2]), v
+    return None, []
+
+
 def fetch_result_full(race, date=None):
     """結果ページ → (レース情報, 馬ごとの全情報(着順・タイム含む), 払戻list)。過去レースの取り込み用"""
     rid = race_id_from(race)
@@ -304,6 +338,11 @@ def fetch_result_full(race, date=None):
     info = _parse_info(soup, rid)
     if date:
         info["date"] = str(date)[:10]
+    try:
+        info["laps"], info["corner_text"] = parse_laps_corners(soup)
+        info["win_um"], info["win_laps"] = parse_winner_laps(soup)
+    except Exception:
+        info["laps"], info["corner_text"] = [], {}
     tbl = soup.select_one("table.RaceTable01") or soup.select_one("table#All_Result_Table")
     heads = [th.get_text(strip=True) for th in tbl.select("thead th")] if tbl else []
     col = {}
