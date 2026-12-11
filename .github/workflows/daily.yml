@@ -4,13 +4,14 @@ on:
   schedule:
     - cron: "0 11 * * *"    # 毎日 20:00 JST: 精算 → 明日以降の予想 → ホームページ更新
     - cron: "7 0 * * *"      # 毎日 9:07 JST: 開催日の午前〜14:25 の監視(オッズ記録・30分おきの再予想・発走20分前からの1分おき監視)
+    - cron: "0 23 * * *"     # 毎日 8:00 JST: 開催日の朝に当日の馬場・天気を取り直して全レースを予想し直す
     - cron: "12 5 * * *"     # 毎日 14:12 JST: 午後〜16:55 の監視(上の監視が終わるまで待ってから始まる)
     - cron: "0 19 * * *"     # 毎日 04:00 JST: 過去レースの出走馬の血統(父・母・母父)を取得して貯める
     - cron: "0 22 * * 0"    # 毎週月曜 07:00 JST(血統の取得が終わった後): 走破指数の基準を推定し直し、取り込んだデータを含めてモデルを学習し直す
   workflow_dispatch:
     inputs:
       task:
-        description: "daily / walkforward / pedigree / agari / raceinfo / racelaps / laps / speedfit / gradedeval / watch-am / watch-pm / odds / backfill / retrain / site"
+        description: "daily / walkforward / pedigree / agari / raceinfo / racelaps / laps / speedfit / gradedeval / pacefit / morning / watch-am / watch-pm / odds / backfill / retrain / site"
         default: "daily"
       start:
         description: "backfillの開始日 (例 2026-01-01)"
@@ -20,7 +21,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: ${{ (github.event.schedule == '7 0 * * *' || github.event.schedule == '12 5 * * *' || startsWith(github.event.inputs.task, 'watch')) && 'keiba-watch' || 'keiba' }}
+  group: ${{ (github.event.schedule == '7 0 * * *' || github.event.schedule == '12 5 * * *' || github.event.schedule == '0 23 * * *' || startsWith(github.event.inputs.task, 'watch') || github.event.inputs.task == 'morning') && 'keiba-watch' || 'keiba' }}
   cancel-in-progress: false
 
 jobs:
@@ -28,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      TASK: ${{ github.event.inputs.task || (github.event.schedule == '0 22 * * 0' && 'retrain' || (github.event.schedule == '0 19 * * *' && 'pedigree' || (github.event.schedule == '7 0 * * *' && 'watch-am' || (github.event.schedule == '12 5 * * *' && 'watch-pm' || 'daily')))) }}
+      TASK: ${{ github.event.inputs.task || (github.event.schedule == '0 22 * * 0' && 'retrain' || (github.event.schedule == '0 19 * * *' && 'pedigree' || (github.event.schedule == '7 0 * * *' && 'watch-am' || (github.event.schedule == '12 5 * * *' && 'watch-pm' || (github.event.schedule == '0 23 * * *' && 'morning' || 'daily'))))) }}
       START: ${{ github.event.inputs.start || '2026-01-01' }}
     steps:
       - uses: actions/checkout@v4
@@ -46,6 +47,7 @@ jobs:
           restore-keys: models-
       - name: 実行
         run: |
+          rm -f models/.new_cache
           if [ "$TASK" = "backfill" ]; then python daily_job.py backfill --start "$START"
           elif [ "$TASK" = "retrain" ]; then
             python daily_job.py retrain
@@ -55,6 +57,7 @@ jobs:
           elif [ "$TASK" = "laps" ]; then python daily_job.py laps
           elif [ "$TASK" = "speedfit" ]; then python daily_job.py speedfit
           elif [ "$TASK" = "gradedeval" ]; then python daily_job.py gradedeval --all; python daily_job.py site
+          elif [ "$TASK" = "pacefit" ]; then python daily_job.py pacefit
           elif [ "$TASK" = "pedigree" ]; then
             python daily_job.py pedigree --minutes 190 --since 2015-01-01 --interval 3
             python daily_job.py raceinfo --minutes 20 || echo "騎手・調教師の正式名と天候・馬場の取得は失敗しました"
@@ -68,6 +71,9 @@ jobs:
             if [ ! -f models/winmodel/model.joblib ] && [ ! -f models/comparison.csv ]; then echo "学習済みモデルがありません"; exit 0; fi
             git config user.name "keiba-bot"; git config user.email "keiba-bot@users.noreply.github.com"
             if [ "$TASK" = "watch-am" ]; then python daily_job.py watch --until 14:25; else python daily_job.py watch --until 16:55; fi
+          elif [ "$TASK" = "morning" ]; then
+            if [ ! -f models/winmodel/model.joblib ] && [ ! -f models/comparison.csv ]; then echo "学習済みモデルがありません"; exit 0; fi
+            python daily_job.py morning
           elif [ "$TASK" = "odds" ]; then
             if [ ! -f models/winmodel/model.joblib ] && [ ! -f models/comparison.csv ]; then echo "学習済みモデルがありません"; exit 0; fi
             python daily_job.py odds
@@ -76,7 +82,7 @@ jobs:
             python daily_job.py daily
           fi
       - name: 学習済みモデルを保存
-        if: env.TASK == 'retrain'
+        if: env.TASK == 'retrain' || hashFiles('models/.new_cache') != ''
         uses: actions/cache/save@v4
         with:
           path: models

@@ -69,7 +69,18 @@ def _parse_info(soup, rid):
     m = re.search(r"天候\s*:\s*(\S+)", d1)
     if m:
         info["weather"] = m.group(1)
-    m = re.search(r"馬場\s*:\s*(良|稍重?|重|不良?)", d1) or re.search(r"/\s*(良|稍重?|重|不良?)\s*(?:/|$)", d1)   # 今のページは『/ 重 /』『/ 稍』
+    rd = soup.select_one(".RaceData01")
+    if "weather" not in info and rd is not None:         # 今の出馬表: 天気はアイコンの title(『予報』の後なら予報)
+        ic = rd.select_one("[class*=Icon_Weather]")
+        if ic is not None and (ic.get("title") or ic.get("aria-label")):
+            info["weather"] = (ic.get("title") or ic.get("aria-label")).strip()
+            info["weather_forecast"] = "予報" in rd.get_text(" ", strip=True)
+    m = re.search(r"馬場\s*:\s*(良|稍重?|重|不良?)", d1) or re.search(r"/\s*(良|稍重?|重|不良?)\s*(?:/|$)", d1)   # 『/ 重 /』『/ 稍』
+    if not m and rd is not None:                          # 今の出馬表: 『<span class="Item03"> 稍</span>』(馬場で Item03/Item04 などに変わる)
+        for it in rd.select("span[class*=Item]"):
+            m = re.match(r"\s*(良|稍重?|重|不良?)\s*$", it.get_text(" ", strip=True))
+            if m:
+                break
     if m:
         info["going"] = {"稍": "稍重", "不": "不良"}.get(m.group(1), m.group(1))
     html_title = str(soup.select_one(".RaceList_Item02") or soup.select_one(".RaceName") or "")
@@ -124,6 +135,8 @@ def fetch_shutuba(race):
         tds = tr.find_all("td")
         a = tr.select_one('a[href*="/horse/"]')
         if not a or len(tds) < 4:
+            continue
+        if "Cancel" in (tr.get("class") or []):            # 出走取消・除外の馬は出走しないので入れない
             continue
         u = _cls(tr, "Umaban")
         um = _num(u.get_text()) if u else (_num(tds[1].get_text()) if len(tds) > 1 else None)

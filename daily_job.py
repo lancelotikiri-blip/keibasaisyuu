@@ -105,6 +105,12 @@ def cmd_backfill(a):
 
 def cmd_daily(a):
     today = today_jst()
+    try:                                             # 馬場を加味した展開予想のモデルがまだ無ければ作る(初回だけ。以後は毎週の retrain)
+        import pace_going
+        if not pace_going.exists():
+            cmd_pacefit(a)
+    except Exception as e:
+        log.warning("展開予想(馬場あり)の学習に失敗: %s", e)
     # ① 精算: 開催日が今日以前で、まだ精算していないレース
     pe = ledger.read("pending_entries.csv", low_memory=False)
     if len(pe):
@@ -213,6 +219,12 @@ def cmd_watch(a):
     if not ids:
         log.info("%s は開催がありません。終了します。", today)
         return
+    try:                                             # 馬場を加味した展開予想のモデルが無ければ最初に作る(30分おきの再予想で使う)
+        import pace_going
+        if not pace_going.exists():
+            cmd_pacefit(a)
+    except Exception as e:
+        log.warning("展開予想(馬場あり)の学習に失敗: %s", e)
     model = odds_track.calib_model()
     planner, last_plan, last_push = None, None, time.time()
     state = rush.load_state()
@@ -321,10 +333,34 @@ def cmd_retrain(a):
         import train_model                              # 従来のタイム回帰(3モデル+Optuna+アンサンブル)。既定では学習しない
         train_model.main(["--trials", str(a.trials)] if a.trials else [])
     try:
+        cmd_pacefit(a)                                  # 馬場を加味した展開予想(展開マップ・展開の文章)
+    except Exception as e:
+        print("展開予想(馬場あり)の学習に失敗:", e)
+    try:
         cmd_gradedeval(a)                               # 重賞の成績を格・芝ダ・距離・競馬場ごとに(サイトの『モデル・検証』)
     except Exception as e:
         print("重賞の検証に失敗:", e)
     build_site.build()
+
+
+def cmd_morning(a):
+    """開催日の朝(8:00): 当日発表の馬場・天気を出馬表から取り直して、今日の全レースを予想し直す。
+    その後の監視(9:07〜)でも30分おきに取り直すので、雨で馬場が変わっても追いかける"""
+    try:
+        import pace_going
+        if not pace_going.exists():
+            cmd_pacefit(a)
+    except Exception as e:
+        log.warning("展開予想(馬場あり)の学習に失敗: %s", e)
+    a.min_mtp = getattr(a, "min_mtp", 3)
+    a.no_predict = False
+    cmd_odds(a)
+
+
+def cmd_pacefit(a):
+    import pace_going
+    pace_going.main([])
+    (config.BASE_DIR / "models" / ".new_cache").touch()      # Actions: このあと models をキャッシュに保存する印
 
 
 def cmd_gradedeval(a):
@@ -343,6 +379,8 @@ def main(argv=None):
     d.add_argument("--pedigree", action="store_true")
     r = sub.add_parser("retrain")
     r.add_argument("--trials", type=int)
+    sub.add_parser("pacefit")
+    sub.add_parser("morning")
     ge = sub.add_parser("gradedeval")
     ge.add_argument("--all", action="store_true")
     o = sub.add_parser("odds")
@@ -369,7 +407,7 @@ def main(argv=None):
     sub.add_parser("site")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
-    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "racelaps": cmd_racelaps, "laps": cmd_laps, "speedfit": cmd_speedfit, "gradedeval": cmd_gradedeval, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
+    {"backfill": cmd_backfill, "daily": cmd_daily, "odds": cmd_odds, "watch": cmd_watch, "pedigree": cmd_pedigree, "agari": cmd_agari, "raceinfo": cmd_raceinfo, "racelaps": cmd_racelaps, "laps": cmd_laps, "speedfit": cmd_speedfit, "gradedeval": cmd_gradedeval, "pacefit": cmd_pacefit, "morning": cmd_morning, "walkforward": cmd_walkforward, "retrain": cmd_retrain, "site": lambda a: build_site.build()}[a.cmd](a)
 
 
 if __name__ == "__main__":

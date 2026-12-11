@@ -65,9 +65,12 @@ def _second(s):
     return v[1] if len(v) > 1 else 0.0
 
 
-def race_table(d):
-    """レース単位の表:条件・出走馬の構成・目的変数。"""
-    h = horse_rows(d)
+def race_table(d, h=None, rids=None):
+    """レース単位の表:条件・出走馬の構成・目的変数。h: horse_rows(d) を作り済みなら渡す。rids: このレースだけ作る"""
+    if h is None:
+        h = horse_rows(d)
+    if rids is not None:
+        h = h[h.race_id.astype(str).isin(set(map(str, rids)))]
     lm = h.lead.mean()
     h["lead_f"] = h.h_lead.fillna(lm)
     h["front_f"] = h.h_front.fillna(0.5)
@@ -101,17 +104,18 @@ def race_table(d):
 
     comp = g.apply(agg)
     first = g.first()
+    lapc = [f"lap_{i}" for i in range(1, 19) if f"lap_{i}" in first]
     r = first[["date", "venue", "surface", "distance", "course_ring", "course_dir", "going", "class_rank", "field_size",
-               "age_min", "wt_type_handicap", "fillies_only", "n_laps", "pace_diff", "first_3f", "last_3f_laps"]
-              + [f"lap_{i}" for i in range(1, 19)]].copy()
+               "age_min", "wt_type_handicap", "fillies_only", "n_laps", "pace_diff", "first_3f", "last_3f_laps"] + lapc].copy()
     r = r.join(comp)
     r["last_3f"] = r.last_3f_laps
-    laps = r[[f"lap_{i}" for i in range(1, 19)]].values
-    nl = r.n_laps.fillna(0).astype(int).values
     mid = np.full(len(r), np.nan)
-    for i in range(len(r)):
-        if nl[i] >= 8:
-            mid[i] = np.nanmean(laps[i, 3:nl[i] - 3])
+    if len(lapc) == 18:
+        laps = r[lapc].values
+        nl = r.n_laps.fillna(0).astype(int).values
+        for i in range(len(r)):
+            if nl[i] >= 8:
+                mid[i] = np.nanmean(laps[i, 3:nl[i] - 3])
     r["mid"] = mid
     r["date"] = pd.to_datetime(r.date)
     r["month"] = r.date.dt.month

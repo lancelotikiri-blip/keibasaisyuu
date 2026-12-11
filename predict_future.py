@@ -60,7 +60,7 @@ def build_rows(info, horses, over):
     n = len(horses)
     d = pd.DataFrame(horses)
     for k, v in info.items():
-        if k not in d.columns:
+        if k not in d.columns and k not in ("going_note", "weather_forecast"):   # 表示用(学習の列にはしない)
             d[k] = v
     d["race_id"] = rid
     d["date"] = pd.to_datetime(info.get("date") or pd.Timestamp.today().normalize())
@@ -469,7 +469,7 @@ def make_ifbuy(p, why):
            "mult": 1.0, "odds_text": odds_text(p["x"], p["odds"], p["cands"]),
            "trend": odds_track.trend_text(fi[0], t["odds"], t["ofin"], fi[1]) if fi else "", "day_n": 0, "day_total": 0, "race_total": config.MIN_BET, "n_points": 1,
            "flow": strategy.flow_text(p["x"], p["prof"], p["ab"], p["surf"], p["dist"], p["going"],
-                                      sorted({int(u) for q in pl["pts"][:1] for u in str(q["combo"]).split("-")}), pl["mode"])}
+                                      sorted({int(u) for q in pl["pts"][:1] for u in str(q["combo"]).split("-")}), pl["mode"], pg=p.get("pace_g"))}
     full = bet_reason({**t, "stake": config.MIN_BET}, p["xi"], 0, ctx)
     keep = [ln for ln in full.split("\n") if ln.startswith(("【候補の馬券】", "【オッズの分析】", "【展開の予想】"))]
     h = pl["honmei"]
@@ -591,6 +591,15 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
     except Exception as e:
         log.warning("個別ラップの読み込みに失敗(展開マップのラップ指数は出ません): %s", e)
         laps_ = None
+    pace_g = {}
+    try:                                                      # 馬場を加味した展開予想(ペース・前が残るか)
+        import pace_going
+        if pace_going.exists():
+            pace_g = pace_going.predict(pace_going.load(), allr, [str(it["info"]["race_id"]) for it in items])
+        else:
+            log.info("馬場を加味した展開予想のモデルがまだありません(retrain か pacefit で作られます)")
+    except Exception as e:
+        log.warning("馬場を加味した展開予想に失敗: %s", e)
     prof = ledger.bankroll()[1]
     bank = bankroll if bankroll else config.INITIAL_BANKROLL + prof     # 未精算の購入額は引かない(全レース同じ資金で計算)
     results = []
@@ -718,8 +727,8 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                 lim_ = (pd.Timestamp(date_s) - pd.Timedelta(days=10)).strftime("%Y-%m-%d")
                 mj = {k: v for k, v in mj.items() if str(v.get("date")) >= lim_}
                 mj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": x["venue"].iloc[0], "race_no": float(x["race_no"].iloc[0]),
-                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "grade": grade_label(info, x),
-                           "bias": prof["bias"], **mp}
+                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "going_note": info.get("going_note", ""), "weather": info.get("weather", ""), "weather_forecast": bool(info.get("weather_forecast")), "grade": grade_label(info, x),
+                           "bias": prof["bias"], **mp, "pace_g": pace_g.get(rid)}
                 mpp.write_text(json.dumps(mj, ensure_ascii=False), encoding="utf-8")
         except Exception as e:
             log.warning("展開マップの作成に失敗 %s: %s", rid, e)
@@ -735,12 +744,12 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                 pass
         if grade_label(info, x):
             try:
-                dg = diagnosis.diagnose(x, hist, {"surface": surf, "distance": dist, "venue": x["venue"].iloc[0], "going": info.get("going", ""),
+                dg = diagnosis.diagnose(x, hist, {"surface": surf, "distance": dist, "venue": x["venue"].iloc[0], "going": info.get("going", ""), "going_note": info.get("going_note", ""), "weather": info.get("weather", ""), "weather_forecast": bool(info.get("weather_forecast")),
                                                   "class_rank": x["class_rank"].iloc[0] if "class_rank" in x else 0, "bias": prof["bias"]})
                 dp = ledger.path("diagnosis.json")
                 dj = json.loads(dp.read_text(encoding="utf-8")) if dp.exists() else {}
                 dj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": x["venue"].iloc[0], "race_no": float(x["race_no"].iloc[0]),
-                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "grade": grade_label(info, x),
+                           "post_time": ptime, "course": f"{surf}{int(dist)}m", "going": info.get("going", ""), "going_note": info.get("going_note", ""), "weather": info.get("weather", ""), "weather_forecast": bool(info.get("weather_forecast")), "grade": grade_label(info, x),
                            "bias": prof["bias"], "front": [int(u) for u in prof.get("front", [])],
                            "horses": [{**d, "odds": float(x.loc[x["um"] == d["um"], "odds"].iloc[0]) if (x["um"] == d["um"]).any() and pd.notna(x.loc[x["um"] == d["um"], "odds"].iloc[0]) else None,
                                        "jockey": str(x.loc[x["um"] == d["um"], "jockey"].iloc[0]) if (x["um"] == d["um"]).any() else ""} for d in dg]}
@@ -837,7 +846,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         raw["date"] = raw["date"].dt.strftime("%Y-%m-%d")
         ledger.write(pd.concat([pe, raw], ignore_index=True), "pending_entries.csv")
         pres.append({"rid": rid, "date": date_s, "race_name": info.get("race_name", ""), "x": x, "xi": x.set_index(x["um"].astype(int)),
-                     "cands": cands, "odds": odds, "sty": sty, "prof": prof, "finfo": finfo, "surf": surf, "dist": dist, "going": info.get("going", ""),
+                     "cands": cands, "odds": odds, "sty": sty, "prof": prof, "finfo": finfo, "surf": surf, "dist": dist, "going": info.get("going", ""), "pace_g": pace_g.get(rid), "going_note": info.get("going_note", ""), "weather": info.get("weather", ""), "weather_forecast": bool(info.get("weather_forecast")),
                      "graded": graded, "class_rank": float(cr) if pd.notna(cr) else 0.0, "normal": None, "forced": None,
                      "plan": plan, "plan0": plan0, "score": score, "grade": grade, "parts": parts, "ab": ab,
                      "text": text, "cand": None, "stake": 0})
@@ -867,7 +876,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                        "trend": odds_track.trend_text(fi[0], p["cand"]["odds"], p["cand"]["ofin"], fi[1]) if fi else "",
                        "day_n": len(sel) + n_lock, "day_total": int(sum(q["stake"] for q in sel) + stake_lock),
                        "flow": strategy.flow_text(p["x"], p["prof"], p["ab"], p["surf"], p["dist"], p["going"],
-                                                  sorted({int(u) for q in p["pts"] for u in str(q["combo"]).split("-")}), p["plan"]["mode"])}
+                                                  sorted({int(u) for q in p["pts"] for u in str(q["combo"]).split("-")}), p["plan"]["mode"], pg=p.get("pace_g"))}
                 ctx["race_total"], ctx["n_points"] = p["stake"], len(p["tickets"])
                 for k, (pt, stk) in enumerate(p["tickets"]):
                     r0 = {k2: v for k2, v in pt.items() if k2 not in ("f", "alts")}
@@ -939,6 +948,29 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
     return results
 
 
+_PREV_GOING = {}
+
+
+def guess_going(rid, surface):
+    """馬場がまだ発表されていないレース: 同じ開催の前日の、同じ芝ダの一番遅いレースの馬場(出馬表に出ている)を使う"""
+    rid = str(rid)
+    day = int(rid[8:10])
+    if day <= 1 or surface not in ("芝", "ダート"):
+        return None
+    key = (rid[:8], day - 1, surface)
+    if key not in _PREV_GOING:
+        _PREV_GOING[key] = None
+        for rn in range(12, 0, -1):
+            try:
+                inf, _ = netkeiba.fetch_shutuba(f"{rid[:8]}{day - 1:02d}{rn:02d}")
+            except Exception:
+                continue
+            if inf.get("surface") == surface and inf.get("going"):
+                _PREV_GOING[key] = inf["going"]
+                break
+    return _PREV_GOING[key]
+
+
 def fetch_inputs(rid, over, no_fetch=False, entries_csv=None, odds_csv=None):
     info, horses, odds = {"race_id": rid}, [], {}
     if not no_fetch:
@@ -947,6 +979,17 @@ def fetch_inputs(rid, over, no_fetch=False, entries_csv=None, odds_csv=None):
             odds = netkeiba.fetch_odds(rid)
         except Exception as e:
             log.warning("netkeibaから取得できませんでした: %s → CSV/--setの手入力を使います", e)
+        if info.get("going"):
+            now_ = odds_track.now_jst()
+            if str(info.get("date", ""))[:10] == now_.strftime("%Y-%m-%d"):
+                info["going_note"] = f"当日の発表・{now_:%H:%M}時点"
+        if not info.get("going") and not (over or {}).get("going"):
+            try:
+                g_ = guess_going(rid, info.get("surface"))
+                if g_:
+                    info["going"], info["going_note"] = g_, "前日の馬場(当日の発表前の推定)"
+            except Exception as e:
+                log.warning("前日の馬場を取得できません: %s", e)
     if entries_csv:
         horses = pd.read_csv(entries_csv).to_dict("records")
     if not horses:

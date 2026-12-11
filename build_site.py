@@ -78,6 +78,11 @@ def marks_data():
     except Exception:
         pass
     paid = {r for r, _, _ in pay}
+    try:                                     # 印・買い目を 100円ずつ買ったことにした記録(ledger/mark_bets.csv)
+        import marklog
+        marklog.update(mj, fin, pay)
+    except Exception as e:
+        print("印の収支の記録に失敗:", e)
     out, rec = [], {"races": 0, "bets": {}, "marks": {}}
     for rid, v in mj.items():
         v = {**v, "race_id": rid}
@@ -244,7 +249,13 @@ def collect():
         gev = json.loads((config.LEDGER_DIR / "graded_eval.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "graded_eval.json").exists() else None
     except Exception:
         gev = None
-    return {"graded": gev, "marks": mk_list, "marks_rec": mk_rec, "marks_bt": mk_bt, "pmap": pmap, "diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
+    try:
+        import marklog
+        mlog = marklog.summary()
+    except Exception as e:
+        print("印の収支の集計に失敗:", e)
+        mlog = None
+    return {"graded": gev, "marks": mk_list, "marks_rec": mk_rec, "mark_log": mlog, "marks_bt": mk_bt, "pmap": pmap, "diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
             "history": history, "upcoming": upcoming,
             "repo": os.environ.get("GITHUB_REPOSITORY") or config.REPO, "model": model, "data": data_info, "pending_bets": int(len(pend))}
 
@@ -342,7 +353,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 .phead+section .sh{display:none}.phead{padding:26px 0 4px}.phead h1{font-family:var(--head);font-size:30px;margin:0 0 4px}.phead p{margin:0;color:var(--muted);font-size:13.5px}
 .tb{height:5px;background:rgba(148,163,184,.25);border-radius:3px;margin-top:3px;min-width:60px}.tb i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#34d399);border-radius:3px}.badge.gg{font-weight:700}.badge.gg.G1{background:#b45309;color:#fff}.badge.gg.G2{background:#475569;color:#fff}.badge.gg.G3{background:#7c4a2d;color:#fff}
 .dtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.dtabs button{font:inherit;font-size:13px;color:var(--fg);background:#0a1324;border:1px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer}.dtabs button.on{border-color:var(--cy);color:var(--cy);background:rgba(34,211,238,.08)}
-.gvc{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.gvc .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:100%}.gvc .seg button{background:transparent;color:var(--muted);border:0;padding:6px 11px;white-space:nowrap;font:inherit;font-size:12.5px;cursor:pointer}.gvc .seg button.on{background:var(--panel2);color:var(--fg);font-weight:700}.gvleg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:4px 0 6px}.gvleg span{display:inline-flex;align-items:center;gap:5px}.gvbox{position:relative}.gvbox svg{width:100%;height:auto;display:block}.gvtip{position:absolute;pointer-events:none;background:#0b1324;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.4);display:none;z-index:5;white-space:nowrap}
+.gvc{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.gvc .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:100%}.gvc .seg button{background:transparent;color:var(--muted);border:0;padding:6px 11px;white-space:nowrap;font:inherit;font-size:12.5px;cursor:pointer}.gvc .seg button.on{background:var(--panel2);color:var(--fg);font-weight:700}.gvleg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:4px 0 6px}.gvleg span{display:inline-flex;align-items:center;gap:5px}.gvleg i{display:inline-block;width:14px;height:3px;border-radius:2px}.mlk{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.mlk>div{background:var(--panel2);border-radius:10px;padding:8px 10px}.gvbox{position:relative}.gvbox svg{width:100%;height:auto;display:block}.gvtip{position:absolute;pointer-events:none;background:#0b1324;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.4);display:none;z-index:5;white-space:nowrap}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-top:14px}.mc{border:1px solid var(--line);border-radius:14px;padding:8px;background:rgba(255,255,255,.02)}.mc svg{width:100%;height:auto;display:block}.mc .mt{font-weight:700;font-size:14px;margin:2px 4px}.mc .md{font-size:12px;color:var(--mute,#94a3b8);margin:0 4px 4px}.msel{background:var(--card,#0f172a);color:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;max-width:100%}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
 .hc{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.02)}.hc.top{border-color:rgba(34,211,238,.5)}
@@ -496,6 +507,31 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const mb=m=>m?`<b style="color:${MC[m]};font-size:17px">${m}</b>`:'';
  let h=`<div class="card"><p style="margin:0 0 6px">印の決め方(オッズ・人気は使いません)</p><div class="mrule"><div>オッズを使わない3つのモデルがそれぞれ勝率を予想し、3つを組み合わせた<b>メインのアンサンブル(スタッキング(Ridge))の勝率</b>が高い順に印を付けます。<b>票</b>は、各モデルで勝率3位以内に入った数(0〜3票)で、参考として表示します。</div><div>3つのモデル: <b>LightGBM</b>(オッズ・人気・血統以外の全部の特徴量で学習) / <b>展開マップ</b>(展開マップの位置取り・上がり順位・CSI・突出度・ペース適性だけで学習したLightGBM) / <b>能力指数</b>(サイトの能力指数(走破指数の直近3走平均60%+直近5走の最高40%をレース内で標準化)を、過去のレースに合わせて勝率に換算)。</div><div>アンサンブルは4種類: <b>単純平均</b>(3つの平均) / <b>重み付け平均</b>(過去の成績が最も良くなる重みで平均) / <b>スタッキング(Ridge)</b>(3つの予想からRidge回帰で1着を予想し直す) / <b>ブレンディング</b>(スタッキングと同じ式を、学習の途中の時点のモデルに使う)。上から ${MO.map(m=>mb(m)+' '+MN[m]).join(' / ')} を1頭ずつ付けます。</div></div>
  <p class="upd" style="margin:8px 0 0">買い目は本命 ◎ を軸に機械的に作ります: 単勝 ◎ / 複勝 ◎ / ワイド ◎-○▲ / 馬連 ◎-○▲△ / 三連複 ◎軸で ○▲△☆ へ流し(6点)。印はオッズを使わないので、オッズが変わっても変わりません(出走取消などで頭数が変わると付け直します)。期待値で選ぶ馬券は別に「買い目」ページで買い続け、記録としてずっと残します。3つのモデルとアンサンブルは毎週の学習し直しで作り直します。</p></div>`;
+ {const K=D.mark_log;const yen=v=>(v<0?'-':'')+Math.abs(Math.round(v)).toLocaleString()+'円';const roi=q=>q.roi==null?'-':`<span class="${q.roi>=100?'pos':'neg'}">${q.roi}%</span>`;
+  let k=`<div class="card" id="mlog"><h3 style="margin:0 0 4px;font-size:14px">印と買い目の収支の記録(実際には買っていません・100円ずつ買ったことにした場合)</h3><p class="upd" style="margin:0 0 8px">印: 印の付いた馬の単勝・複勝を100円ずつ。買い目: ◎軸の買い目を1点100円ずつ。発走前の最後の印で記録し、確定したら払戻を付けます(出走取消は返還)。期待値で選んで実際に買う馬券(買い目ページ)とは別の記録です。</p>`;
+  if(!K||!K.all){k+=`<div class="empty">まだ確定したレースがありません。${K&&K.pending_races?`結果待ち ${K.pending_races}レース(投資 ${yen(K.pending_stake)} の予定)。`:''}</div></div>`}
+  else{const tl=[['合計',K.all],['印(単勝・複勝)',K.total['印']],['買い目(◎軸)',K.total['買い目']]].filter(x=>x[1]);
+   k+=`<div class="mlk">`+tl.map(([n,q])=>`<div><div class="upd">${n}</div><b style="font-size:20px">${roi(q)}</b><div class="upd">投資 ${yen(q.stake)} / 回収 ${yen(q.payout)}<br>収支 <span class="${q.profit>=0?'pos':'neg'}">${q.profit>=0?'+':''}${yen(q.profit)}</span> ・ ${q.races}レース</div></div>`).join('')+`</div>`+
+   `<p class="upd" style="margin:4px 0 8px">${esc(K.first)}〜${esc(K.last)} ・ 確定 ${K.n_races}レース${K.pending_races?` ・ 結果待ち ${K.pending_races}レース`:''}</p><div id="mlchart"></div>`;
+   const tb=(hd,rows)=>`<div class="scroll" style="margin-top:8px"><table><thead><tr>${hd.map((x,i)=>`<th${i?' class="r"':''}>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+   k+=tb(['印','点数','的中','的中率','投資','回収','回収率'],K.marks.map(q=>`<tr><td>${mb(q.mark)} ${esc(q.type)}</td><td class="r">${q.n}</td><td class="r">${q.hit}</td><td class="r">${(q.hit/q.n*100).toFixed(1)}%</td><td class="r">${yen(q.stake)}</td><td class="r">${yen(q.payout)}</td><td class="r">${roi(q)}</td></tr>`));
+   k+=tb(['買い目(◎軸)','点数','的中','的中率','投資','回収','回収率'],K.bets.map(q=>`<tr><td>${esc(q.type)}</td><td class="r">${q.n}</td><td class="r">${q.hit}</td><td class="r">${(q.hit/q.n*100).toFixed(1)}%</td><td class="r">${yen(q.stake)}</td><td class="r">${yen(q.payout)}</td><td class="r">${roi(q)}</td></tr>`));
+   k+=`<details style="margin-top:8px"><summary class="upd">月別</summary>`+tb(['月','種類','レース','投資','回収','収支','回収率'],K.months.map(q=>`<tr><td>${esc(q.month)}</td><td>${esc(q.kind)}</td><td class="r">${q.races}</td><td class="r">${yen(q.stake)}</td><td class="r">${yen(q.payout)}</td><td class="r ${q.profit>=0?'pos':'neg'}">${yen(q.profit)}</td><td class="r">${roi(q)}</td></tr>`))+`</details>`;
+   if(K.recent&&K.recent.length)k+=`<details style="margin-top:6px"><summary class="upd">最近の的中(${K.recent.length})</summary>`+tb(['日付','レース','種類','券種','組','払戻'],K.recent.map(q=>`<tr><td>${esc(q.date)}</td><td>${esc(q.race)}</td><td>${esc(q.kind)}${q.kind=='印'?' '+mb(q.mark):''}</td><td>${esc(q.type)}</td><td>${esc(q.combo)}</td><td class="r">${yen(q.payout)}</td></tr>`))+`</details>`;
+   k+=`</div>`}
+  h+=k;
+  setTimeout(()=>{const box=document.getElementById('mlchart');if(!box||!K||!K.cum||!K.cum.length)return;
+   const SR=[['印','#338ced'],['買い目','#e76624']];const ds=[...new Set(K.cum.map(c=>c.date))].sort();if(ds.length<2){box.innerHTML='';return}
+   const W=Math.max(320,Math.min(box.clientWidth||600,720)),H=200,L=62,R=14,T=12,Bm=26;
+   const se=SR.map(([n,c])=>({n,c,p:K.cum.filter(q=>q.kind==n).map(q=>({d:q.date,v:q.payout-q.stake}))})).filter(s=>s.p.length);
+   const vs=se.flatMap(s=>s.p.map(p=>p.v)).concat([0]);let lo=Math.min(...vs),hi=Math.max(...vs);if(hi==lo){hi+=100;lo-=100}const pd=(hi-lo)*.08;lo-=pd;hi+=pd;
+   const X=d=>L+(W-L-R)*ds.indexOf(d)/(ds.length-1),Y=v=>T+(H-T-Bm)*(hi-v)/(hi-lo);
+   let g=`<svg width="${W}" height="${H}" style="display:block;max-width:100%" role="img" aria-label="累計収支の推移">`;
+   [lo+pd,(lo+hi)/2,hi-pd].forEach(v=>{g+=`<text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--muted)">${Math.round(v).toLocaleString()}</text>`});
+   g+=`<line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--muted)" stroke-dasharray="3 3" stroke-width="1"/>`;
+   g+=`<text x="${L}" y="${H-8}" font-size="11" fill="var(--muted)">${ds[0]}</text><text x="${W-R}" y="${H-8}" text-anchor="end" font-size="11" fill="var(--muted)">${ds[ds.length-1]}</text>`;
+   se.forEach(s=>{g+=`<path d="${s.p.map((p,i)=>(i?'L':'M')+X(p.d).toFixed(1)+' '+Y(p.v).toFixed(1)).join('')}" fill="none" stroke="${s.c}" stroke-width="2"/>`;const e=s.p[s.p.length-1];g+=`<circle cx="${X(e.d)}" cy="${Y(e.v)}" r="4" fill="${s.c}" stroke="var(--bg,#0b1220)" stroke-width="2"><title>${s.n} ${e.d}: ${e.v.toLocaleString()}円</title></circle>`});
+   g+=`</svg><div class="gvleg">`+se.map(s=>`<span><i style="background:${s.c}"></i>${s.n}の累計収支</span>`).join('')+`</div>`;box.innerHTML=g},0);}
  if(B&&B.marks&&B.scheme=='votes'){const ys=B.years;
   h+=`<div class="card"><h3 style="margin:0 0 8px;font-size:14px">過去の検証(${ys[0]}〜${ys[ys.length-1]}年、各年はその前の年までで学習したモデル)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">同じ人気の平均</th><th class="r">単勝回収</th><th class="r">複勝回収</th></tr></thead><tbody>`+B.marks.map(r=>`<tr><td>${mb(r.mark)} ${MN[r.mark]}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.win}%</td><td class="r ${r.top3>r.exp3?'pos':'neg'}">${r.top3}%</td><td class="r">${r.exp3}%</td><td class="r">${r.tan}%</td><td class="r">${r.fuku}%</td></tr>`).join('')+`</tbody></table></div>`+
   `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>買い目</th><th class="r">点数</th><th class="r">的中率</th><th class="r">回収率</th></tr></thead><tbody>`+B.bets.map(r=>`<tr><td>${esc(r.type)}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.hit}%</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi}%</td></tr>`).join('')+`</tbody></table></div>`+(B.models?`<div class="scroll" style="margin-top:10px"><table><thead><tr><th>モデル</th><th class="r">対数損失(小さいほど良い。3年平均)</th></tr></thead><tbody>`+B.models.map(r=>`<tr><td>${esc({market:'参考: 市場(単勝オッズ)'}[r.model]||AJ[r.model]||r.model)}</td><td class="r">${r.nll}</td></tr>`).join('')+`</tbody></table></div>`:'')+`<p class="upd" style="margin:8px 0 0">${esc(B.note||'')}</p></div>`;}
@@ -608,11 +644,26 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const days=[...new Set(L.map(r=>r.date))];
  const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
  let cur=Math.max(0,L.findIndex(r=>String(r.date)>=today));
+ const pgCard=r=>{const g=r.pace_g;if(!g)return '';const p=g.pace_diff,t=g.top3_pos;
+  const sg=v=>v==null?'-':(v>0?'+':v<0?'−':'±')+Math.abs(v).toFixed(1)+'秒';
+  const parts=[['コースのふだん',p.course,'#94a3b8'],['馬場('+(g.going||'不明')+')',p.going_eff,'#338ced'],['クラス・頭数・時期など',p.other,'#00a888'],['出走馬の構成',p.comp_eff,'#e76624']];
+  const mx=Math.max(1,...parts.slice(1).map(x=>Math.abs(x[1]||0)),Math.abs((p.pred||0)-(p.course||0)));
+  const bar=(v,c)=>{if(v==null)return '<span class="upd">-</span>';const w=Math.abs(v)/mx*50;return `<div style="position:relative;height:10px;background:var(--panel2);border-radius:5px"><div style="position:absolute;top:0;height:10px;border-radius:5px;background:${c};${v<0?`right:50%;width:${w}%`:`left:50%;width:${w}%`}"></div><div style="position:absolute;left:50%;top:-2px;width:1px;height:14px;background:var(--muted)"></div></div>`};
+  const rows=parts.map(([n,v,c],i)=>`<tr><td style="white-space:nowrap">${n}</td><td style="width:48%">${i?bar(v,c):'<span class="upd">基準</span>'}</td><td class="r">${sg(v)}</td></tr>`).join('')+`<tr><td><b>予想</b>(ふだんとの差 ${sg(p.course!=null?p.pred-p.course:null)})</td><td>${bar(p.course!=null?p.pred-p.course:null,'#e24d8b')}</td><td class="r"><b>${sg(p.pred)}</b></td></tr>`;
+  const gh=(g.going_hist||[]).map(q=>`<tr${q.going==g.going?' style="font-weight:700"':''}><td>${esc(q.going)}</td><td class="r">${q.n}</td><td class="r">${q.top3.toFixed(2)}</td><td class="r">${sg(q.pace)}</td></tr>`).join('');
+  const ld=(g.leaders||[]).map(c=>`${c.um}番(逃げ率${Math.round(c.lead*100)}%${c.front!=null?'・最初のコーナー上位'+Math.round(c.front*100)+'%':''}・騎手の逃げ率${Math.round(c.jk*100)}%)`).join(' / ');
+  return `<div class="card"><h3 style="margin:0 0 6px;font-size:15px">展開予想(コース・馬場・出走馬の構成から): <b style="color:#e24d8b">${esc(g.label||'-')}</b> ・ 上位の馬の位置: <b>${esc(g.pos_label||'-')}</b></h3>
+   <p style="margin:0 0 8px;line-height:1.7">${esc(g.text||'')}</p>
+   <div class="scroll"><table><thead><tr><th>前半3F − 後半3F(マイナス = 前半が速い)</th><th></th><th class="r">秒</th></tr></thead><tbody>${rows}</tbody></table></div>
+   <p class="upd" style="margin:4px 0 8px">予想の前半3F ${g.first_3f.pred.toFixed(1)}秒・後半3F ${g.last_3f.pred.toFixed(1)}秒${g.last_3f.going_eff!=null&&Math.abs(g.last_3f.going_eff)>=.1?`(後半3Fは馬場で${sg(g.last_3f.going_eff)})`:''}。上位の馬の4角の位置 ${t.pred.toFixed(2)}(このコースの平均 ${t.course!=null?t.course.toFixed(2):'-'}。0 = 先頭・1 = 最後方)。</p>
+   ${ld?`<p class="upd" style="margin:0 0 8px">前に行きそうな馬: ${ld}</p>`:''}
+   ${gh?`<details><summary class="upd">この競馬場・${esc(r.course.slice(0,r.course.startsWith('ダ')?3:1))}の馬場ごとの実績(過去5年)</summary><div class="scroll"><table><thead><tr><th>馬場</th><th class="r">レース</th><th class="r">上位の馬の4角の位置</th><th class="r">前半−後半</th></tr></thead><tbody>${gh}</tbody></table></div></details>`:''}
+   <p class="upd" style="margin:6px 0 0">先行したい馬の数だけで決めず、コースのふだんのペースに、馬場(同じ出走馬で馬場だけ良に変えたときとの差)と出走馬の構成(逃げたい馬の数と強さ・騎手・枠・まくる馬・距離短縮)の影響を足したもの。2021〜2025年の検証で、前半−後半の誤差は コース平均だけ 1.30秒 → このモデル 1.17秒、重・不良の後半3Fは 馬場なし 1.03秒 → 0.86秒。上位の馬の位置の予想は当たりにくく(誤差の改善は小さい)、目安です。</p></div>`};
  const draw=()=>{const r=L[cur],n=r.n,hs=r.horses,xm=Math.max(18,n);
   const sel='<select class="msel" id="msel">'+days.map(d=>`<optgroup label="${d}">`+L.map((x,i)=>x.date==d?`<option value="${i}" ${i==cur?'selected':''}>${esc(x.venue)}${x.race_no?Math.round(x.race_no)+'R':''} ${esc(x.race_name)}${x.grade?' ['+x.grade+']':''}</option>`:'').join('')+'</optgroup>').join('')+'</select>';
   const nreal=r.n_real,anyProxy=nreal<hs.filter(h=>h.n>0).length;
-  const head=`<div class="card"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">${sel}<span class="upd">${esc(r.date)} ${esc(r.post_time||'')}発走 ・ ${esc(r.course)} ・ ${r.bias=='front'?'前残りの想定':r.bias=='back'?'差し有利の想定':'平均的なペースの想定'}${r.pace?` ・ <b>ラップから見た想定ペース: ${esc(r.pace.label)}</b>(テン指数60以上 ${r.pace.n_fast}頭、上位3頭の平均 ${r.pace.top3})`:''}</span></div>
-   <p class="upd" style="margin:8px 0 0">円の中の数字は馬番、円の大きさは能力指数(CSI)。${anyProxy?`<b style="color:#f59e0b">黄色の破線の円は『上がり順位』が代用の値</b>(馬ごとの上がり3Fが取れていない馬。本物は ${nreal}頭 / ${hs.length}頭)。`:'上がり順位は、すべて馬ごとの上がり3Fから作った本物の値です。'}過去5走の平均で、データが無い馬は点が出ず、各図の下に「データなし」と出ます。</p></div>`;
+  const head=`<div class="card"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">${sel}<span class="upd">${esc(r.date)} ${esc(r.post_time||'')}発走 ・ ${esc(r.course)} ・ 馬場 <b>${esc(r.going||'未発表')}</b>${r.going_note?'('+esc(r.going_note)+')':''} ・ 天気 ${esc(r.weather||'不明')}${r.weather_forecast?'(予報)':''}${r.pace?` ・ テン指数から見た先行力: ${esc(r.pace.label)}(テン指数60以上 ${r.pace.n_fast}頭、上位3頭の平均 ${r.pace.top3})`:''}</span></div>
+   <p class="upd" style="margin:8px 0 0">円の中の数字は馬番、円の大きさは能力指数(CSI)。${anyProxy?`<b style="color:#f59e0b">黄色の破線の円は『上がり順位』が代用の値</b>(馬ごとの上がり3Fが取れていない馬。本物は ${nreal}頭 / ${hs.length}頭)。`:'上がり順位は、すべて馬ごとの上がり3Fから作った本物の値です。'}過去5走の平均で、データが無い馬は点が出ず、各図の下に「データなし」と出ます。</p></div>`+pgCard(r);
   const P=(f)=>hs.map(h=>({um:h.um,real:h.real,r:h.csi,...f(h)}));
   const ZV=[{v:3,t:'先行'},{v:7,t:'差し'},{v:11,t:'追込'}],TX=[{x:.2,t:'逃げ'}];
   const mA=P(h=>({x:h.pos,y:h.agari})),mD=P(h=>({x:h.pos4,y:h.agari_adj}));
@@ -738,7 +789,7 @@ PAGES = [
     ("index.html", "今日", "今日の買い目", "買うレース・馬券・金額・理由と、締切直前の動き", ["plan", "rush"], {"repo", "updated", "data", "plan_sum", "upcoming", "rush", "perf"}),
     ("races.html", "全レース", "全レースの予想", "信頼度(S〜D)・勝率・3着内。見送ったレースは『もし買うなら』も見られます", ["all"], {"repo", "updated", "data", "upcoming"}),
     ("diag.html", "全頭診断", "重賞の全頭診断", "G1・G2・G3の出走馬すべてを5つの軸で採点", ["diag"], {"repo", "updated", "data", "diag"}),
-    ("marks.html", "印・買い目", "印と買い目", "オッズなしの3モデル(LightGBM・展開マップ・能力指数)と4種類のアンサンブルの勝率、スタッキングの勝率順の印(◎○▲△☆×)と、◎軸の買い目", ["marks"], {"repo", "updated", "data", "marks", "marks_rec", "marks_bt"}),
+    ("marks.html", "印・買い目", "印と買い目", "オッズなしの3モデル(LightGBM・展開マップ・能力指数)と4種類のアンサンブルの勝率、スタッキングの勝率順の印(◎○▲△☆×)と、◎軸の買い目", ["marks"], {"repo", "updated", "data", "marks", "marks_rec", "marks_bt", "mark_log"}),
     ("map.html", "展開マップ", "展開マップ", "位置取り・上がり順位・能力指数(CSI)・個別ラップ(推定)を、馬ごとに図で見る(全レース)", ["pmap"], {"repo", "updated", "data", "pmap"}),
     ("results.html", "収益・履歴", "収益と履歴", "買ったレースの収益と、これまでの買い目すべて", ["perf", "hist"], {"repo", "updated", "data", "perf", "history"}),
     ("model.html", "モデル・検証", "モデルと検証", "モデルの精度・重賞での成績(格・芝ダ・距離・競馬場別)・ウォークフォワード検証・オッズ変動の分析", ["model", "graded", "walk", "odds"],

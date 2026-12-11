@@ -71,16 +71,24 @@ def flow_profile(x, sty1, sty4=None, proxy=None):
             "proxy": sorted(int(r.um) for r in x.itertuples() if r.horse_key in proxy and int(r.um) in known)}
 
 
-def flow_text(x, prof, ab, surf, dist, going, picks, mode):
-    """展開予想の文章。前に行く馬の数 → ペース → 買い目の馬が向くか(最初と最終コーナーの位置、能力指数)"""
+def flow_text(x, prof, ab, surf, dist, going, picks, mode, pg=None):
+    """展開予想の文章。pg(pace_going の予想)があれば、コース・馬場・出走馬の構成からのペースと、前が残るかで書く。
+    無ければ前に行く馬の数から。→ 買い目の馬が向くか(最初と最終コーナーの位置、能力指数)"""
     nm = dict(zip(x["um"].astype(int), x["name"]))
-    if prof["bias"] is None:
+    if prof["bias"] is None and not pg:
         return "脚質のデータが足りず、展開は予想できません(初出走の馬が多い、または位置取りの記録がない)。"
     ff = "、".join(f"{u}番{nm[u]}" for u in prof["front"][:5]) if prof["front"] else "なし"
-    pace = {"front": f"前に行きたい馬は{len(prof['front'])}頭と少なく、楽なペース(スロー寄り)。前の馬が残りやすい",
-            "mid": "前に行きたい馬は2頭で、平均的なペース。位置取りの差は出にくい",
-            "back": f"前に行きたい馬が{len(prof['front'])}頭と多く、前が競り合うハイペース寄り。差し・追い込みが届きやすい"}[prof["bias"]]
-    t = f"{surf}{int(dist)}m(馬場{going or '不明'})。最初のコーナーで前めにいた馬: {ff}。{pace}。"
+    if pg and pg.get("text"):
+        t = pg["text"] + f" 最初のコーナーで前めにいた馬: {ff}。"
+        pl = pg.get("pos_label") or "平均"
+        prof = {**prof, "fits": {u: (1 if ("前" in pl and v < 0.5) or ("差し" in pl and v >= 0.5) else
+                                     -1 if ("前" in pl and v >= 0.75) or ("差し" in pl and v < 0.25) else 0)
+                                 for u, v in prof.get("pct", {}).items()}}
+    else:
+        pace = {"front": f"前に行きたい馬は{len(prof['front'])}頭と少なく、楽なペース(スロー寄り)。前の馬が残りやすい",
+                "mid": "前に行きたい馬は2頭で、平均的なペース。位置取りの差は出にくい",
+                "back": f"前に行きたい馬が{len(prof['front'])}頭と多く、前が競り合うハイペース寄り。差し・追い込みが届きやすい"}[prof["bias"]]
+        t = f"{surf}{int(dist)}m(馬場{going or '不明'})。最初のコーナーで前めにいた馬: {ff}。{pace}。"
     if prof.get("proxy"):
         t += f" ※{len(prof['proxy'])}頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。"
     if prof["difficult"]:
