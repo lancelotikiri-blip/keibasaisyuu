@@ -498,9 +498,9 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  if(!L.length){el('markbox').innerHTML=h+'<div class="empty">出馬表が出て予想されると、ここに全レースの印が出ます(能力モデルの学習後)。</div>';return}
  h+=L.map(r=>{
   const ms=r.models||[];const nv=ms.length;const bn=r.blends||[];
-  const pmc=(x,k)=>{const v=x.pm&&x.pm[k];if(v==null)return '<td class="r">-</td>';const rk=x.pm_rank&&x.pm_rank[k];return `<td class="r" style="${rk&&rk<=3?'color:var(--pos,#34d399);font-weight:700':''}">${v}%${rk?'<br><span class="upd">'+rk+'位</span>':''}</td>`};
+  const pmc=(x,k)=>{const v=x.pm&&x.pm[k];if(v==null||(k=='ability'&&x.has_hist===false))return `<td class="r upd">データなし${v!=null?'<br>('+v+'%)':''}</td>`;const rk=x.pm_rank&&x.pm_rank[k];return `<td class="r" style="${rk&&rk<=3?'color:var(--pos,#34d399);font-weight:700':''}">${v}%${rk?'<br><span class="upd">'+rk+'位</span>':''}</td>`};
   const w=r.blend_w||{};
-  const hs='<div class="scroll"><table><thead><tr><th>印</th><th>馬</th>'+(nv?'<th class="r">票</th>':'')+(bn.length?bn.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}${k==r.blend_main?'<br><span class="upd">メイン</span>':''}</th>`).join(''):'<th class="r">勝率</th>')+ms.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}</th>`).join('')+'<th class="r">3着内</th><th class="r">人気</th><th class="r">単勝</th>'+(r.done?'<th class="r">着順</th>':'')+'</tr></thead><tbody>'+r.horses.map(x=>`<tr${x.mark?'':' style="opacity:.6"'}><td>${mb(x.mark)}</td><td style="white-space:nowrap">${x.um} ${esc(x.name)}<br><span class="upd">${esc(x.jockey)}</span></td>${nv?`<td class="r"><b>${x.votes==null?'-':x.votes}</b><span class="upd">/${nv}</span></td>`:''}${bn.length?bn.map(k=>`<td class="r">${k==r.blend_main?'<b>':''}${x.pb&&x.pb[k]!=null?x.pb[k]+'%':'-'}${k==r.blend_main?'</b>':''}</td>`).join(''):`<td class="r"><b>${x.pw}%</b></td>`}${ms.map(k=>pmc(x,k)).join('')}<td class="r">${x.p3}%</td><td class="r">${x.pop==null?'-':x.pop+'番'}</td><td class="r">${x.odds==null?'-':x.odds}</td>${r.done?`<td class="r ${x.fin!=null&&x.fin<=3?'pos':''}">${x.fin==null?'-':x.fin+'着'}</td>`:''}</tr>`).join('')+'</tbody></table></div>';
+  const hs='<div class="scroll"><table><thead><tr><th>印</th><th>馬</th>'+(nv?'<th class="r">票</th>':'')+(bn.length?bn.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}${k==r.blend_main?'<br><span class="upd">メイン</span>':''}</th>`).join(''):'<th class="r">勝率</th>')+ms.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}</th>`).join('')+'<th class="r">3着内</th><th class="r">人気</th><th class="r">単勝</th>'+(r.done?'<th class="r">着順</th>':'')+'</tr></thead><tbody>'+r.horses.map(x=>`<tr${x.mark?'':' style="opacity:.6"'}><td>${mb(x.mark)}</td><td style="white-space:nowrap">${x.um} ${esc(x.name)}${x.has_hist===false?' <span class="badge">過去の出走データなし</span>':''}<br><span class="upd">${esc(x.jockey)}</span></td>${nv?`<td class="r"><b>${x.votes==null?'-':x.votes}</b><span class="upd">/${nv}</span></td>`:''}${bn.length?bn.map(k=>`<td class="r">${k==r.blend_main?'<b>':''}${x.pb&&x.pb[k]!=null?x.pb[k]+'%':'-'}${k==r.blend_main?'</b>':''}</td>`).join(''):`<td class="r"><b>${x.pw}%</b></td>`}${ms.map(k=>pmc(x,k)).join('')}<td class="r">${x.p3}%</td><td class="r">${x.pop==null?'-':x.pop+'番'}</td><td class="r">${x.odds==null?'-':x.odds}</td>${r.done?`<td class="r ${x.fin!=null&&x.fin<=3?'pos':''}">${x.fin==null?'-':x.fin+'着'}</td>`:''}</tr>`).join('')+'</tbody></table></div>';
   const g={};r.bets.forEach(b=>{(g[b.type]=g[b.type]||[]).push(b)});
   const bs=Object.entries(g).map(([t,bb])=>`<div><b>${esc(t)}</b> ${bb.map(b=>r.done?`<span class="${b.ret>0?'pos':''}">${esc(b.combo)}${b.ret>0?'('+b.ret.toLocaleString()+'円)':''}</span>`:esc(b.combo)).join(', ')}</div>`).join('');
   const top=r.horses.filter(x=>x.mark&&MO.indexOf(x.mark)<3).sort((a,c)=>MO.indexOf(a.mark)-MO.indexOf(c.mark)).map(x=>`${x.mark}${x.um}`).join(' ');
@@ -551,7 +551,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   const sel='<select class="msel" id="msel">'+days.map(d=>`<optgroup label="${d}">`+L.map((x,i)=>x.date==d?`<option value="${i}" ${i==cur?'selected':''}>${esc(x.venue)}${x.race_no?Math.round(x.race_no)+'R':''} ${esc(x.race_name)}${x.grade?' ['+x.grade+']':''}</option>`:'').join('')+'</optgroup>').join('')+'</select>';
   const nreal=r.n_real,anyProxy=nreal<hs.filter(h=>h.n>0).length;
   const head=`<div class="card"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">${sel}<span class="upd">${esc(r.date)} ${esc(r.post_time||'')}発走 ・ ${esc(r.course)} ・ ${r.bias=='front'?'前残りの想定':r.bias=='back'?'差し有利の想定':'平均的なペースの想定'}${r.pace?` ・ <b>ラップから見た想定ペース: ${esc(r.pace.label)}</b>(テン指数60以上 ${r.pace.n_fast}頭、上位3頭の平均 ${r.pace.top3})`:''}</span></div>
-   <p class="upd" style="margin:8px 0 0">円の中の数字は馬番、円の大きさは能力指数(CSI)。${anyProxy?`<b style="color:#f59e0b">黄色の破線の円は『上がり順位』が代用の値</b>(馬ごとの上がり3Fが取れていない馬。本物は ${nreal}頭 / ${hs.length}頭)。`:'上がり順位は、すべて馬ごとの上がり3Fから作った本物の値です。'}過去5走の平均で、データが少ない馬は点が出ません。</p></div>`;
+   <p class="upd" style="margin:8px 0 0">円の中の数字は馬番、円の大きさは能力指数(CSI)。${anyProxy?`<b style="color:#f59e0b">黄色の破線の円は『上がり順位』が代用の値</b>(馬ごとの上がり3Fが取れていない馬。本物は ${nreal}頭 / ${hs.length}頭)。`:'上がり順位は、すべて馬ごとの上がり3Fから作った本物の値です。'}過去5走の平均で、データが無い馬は点が出ず、各図の下に「データなし」と出ます。</p></div>`;
   const P=(f)=>hs.map(h=>({um:h.um,real:h.real,r:h.csi,...f(h)}));
   const ZV=[{v:3,t:'先行'},{v:7,t:'差し'},{v:11,t:'追込'}],TX=[{x:.2,t:'逃げ'}];
   const mA=P(h=>({x:h.pos,y:h.agari})),mD=P(h=>({x:h.pos4,y:h.agari_adj}));
@@ -567,16 +567,17 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   const cF=bub(mF,{...ex,hl:[mean(hs.map(h=>h.agari))||xm/2],xl:'CSI中央値の突出度(25=平均)',yl:'上がり順位の平均'});
   const mG=P(h=>({x:h.ten,y:h.agi}));
   const cG=bub(mG,{x0:20,x1:85,y0:20,y1:85,xs:10,ys:10,vd:[50],hl:[50],tx:[{x:21,t:'後ろから'},{x:84,t:'前で速い',a:'end'}],xl:'テン指数(前半600mの速さ・過去5走)',yl:'上がり指数(終い600mの速さ・過去5走)'});
-  const card=(t,d,s)=>`<div class="mc"><div class="mt">${t}</div><div class="md">${d}</div>${s}</div>`;
+  const nd=(f)=>{const m=hs.filter(h=>f(h)==null);return !m.length?'':m.length==hs.length?'<div class="upd" style="margin-top:4px">データなし: 全頭(過去の出走データがありません)</div>':`<div class="upd" style="margin-top:4px">データなし: ${m.map(h=>h.um+' '+esc(h.name||'')).join('、')}</div>`};
+  const card=(t,d,s,f)=>`<div class="mc"><div class="mt">${t}</div><div class="md">${d}</div>${s}${f?nd(f):''}</div>`;
   el('mapbox').innerHTML=head+'<div class="mgrid">'
-   +card('A: 位置取り × 上がり順位','右上に近いほど「後ろから速い脚」、左下は「前で粘る馬」。斜めの線は、位置取りと上がりの合計が7・11・15',cA)
-   +card('B: 位置取りとCSI','青い棒は前に行く力(高いほど前)、黄色は直近3走のCSIの幅、オレンジの線は中央値',bars(hs,n))
-   +card('C: 位置取り±上がり順位','左は「前に行って上がりは遅い」(先行型)、右は「後ろから上がりが速い」(追込型)。上ほど両方が良い',cC)
-   +card('D: 4角位置 × 上がり順位(CSI補正)','最終コーナーの位置と、能力で補正した上がり順位。CSIが高い馬ほど上がり順位を良い方に補正',cD)
-   +card('E: CSIと位置取りの平均','右上は「前にいて能力も高い」馬。円の大きさは過去3走のCSIの最小(安定感)',cE)
-   +card('F: CSIと上がり順の平均','右上は「上がりが速くて能力も高い」馬。円の大きさは過去3走のCSIの最小',cF)
-   +card('G: テン指数 × 上がり指数(個別ラップ)','右は前半が速い馬、上は終いが速い馬。右上は「前に行けて終いも速い」。同じコース・同じクラスの平均が50',cG)
-   +card('H: 直近1走の個別ラップ(推定)','各馬の直近1走の200mごとのタイムを、ゴールからの距離でそろえて重ねた図。下ほど速い',lines(hs))
+   +card('A: 位置取り × 上がり順位','右上に近いほど「後ろから速い脚」、左下は「前で粘る馬」。斜めの線は、位置取りと上がりの合計が7・11・15',cA,h=>h.pos==null||h.agari==null?null:1)
+   +card('B: 位置取りとCSI','青い棒は前に行く力(高いほど前)、黄色は直近3走のCSIの幅、オレンジの線は中央値',bars(hs,n),h=>h.csi)
+   +card('C: 位置取り±上がり順位','左は「前に行って上がりは遅い」(先行型)、右は「後ろから上がりが速い」(追込型)。上ほど両方が良い',cC,h=>h.pos==null||h.agari==null?null:1)
+   +card('D: 4角位置 × 上がり順位(CSI補正)','最終コーナーの位置と、能力で補正した上がり順位。CSIが高い馬ほど上がり順位を良い方に補正',cD,h=>h.pos4==null||h.agari_adj==null?null:1)
+   +card('E: CSIと位置取りの平均','右上は「前にいて能力も高い」馬。円の大きさは過去3走のCSIの最小(安定感)',cE,h=>h.prom==null||h.pos==null?null:1)
+   +card('F: CSIと上がり順の平均','右上は「上がりが速くて能力も高い」馬。円の大きさは過去3走のCSIの最小',cF,h=>h.prom==null||h.agari==null?null:1)
+   +card('G: テン指数 × 上がり指数(個別ラップ)','右は前半が速い馬、上は終いが速い馬。右上は「前に行けて終いも速い」。同じコース・同じクラスの平均が50',cG,h=>h.ten==null||h.agi==null?null:1)
+   +card('H: 直近1走の個別ラップ(推定)','各馬の直近1走の200mごとのタイムを、ゴールからの距離でそろえて重ねた図。下ほど速い',lines(hs),h=>h.last_laps&&h.last_laps.length>2?1:null)
    +'</div>'
    +`<details class="card" style="margin-top:14px"><summary>数字の作り方</summary><ul class="upd"><li><b>位置取り</b>: 過去5走の最初のコーナー・最終コーナーの位置を平均し、今回の頭数に直した順位(1が先頭)</li><li><b>上がり順位</b>: 過去5走の「その馬の上がり3Fがレースで何番目か」の平均。馬ごとの上がり3Fが取れていない走は、「終いで順位を上げた量」から作った代用の順位</li><li><b>CSI</b>: 走破指数(標準タイムとの差を、その日の馬場の速さで補正)を、50＋8×(1600mあたりの速い秒数) の目盛りにしたもの。Caniさんの指数そのものではなく、このシステムの走破指数です</li><li><b>突出度</b>: 直近3走のCSI中央値が、そのレースの出走馬の中でどれだけ高いか(25が平均、1標準偏差で±8)</li><li><b>D図のCSI補正</b>: 上がり順位から、CSIの偏差×1.2を引いた値(私の定義)</li><li><b>個別ラップ(推定)</b>: レースのハロンラップ(先頭の通過タイム)に、各馬の「先頭からの遅れ」を足して作る。遅れが分かる地点は、スタート(0)、最初のコーナー(通過順の差の記号「,」1〜2馬身・「-」2〜5馬身・「=」5馬身以上・( )並走 を馬身にして、1馬身＝約3.0m÷その地点の速さ で秒にする。記号が無いレースは通過順位から)、ゴール前600m(走破タイム−上がり3F)、ゴール(着差)。地点のあいだは経過時間に比例してつなぐ。勝ち馬の公開ラップ40レースと比べた誤差は、200mあたり平均約0.15秒、テン3Fで約0.18秒</li><li><b>テン指数・上がり指数</b>: 個別ラップのテン3F(推定)と上がり3F(実測)を、同じコース・同じクラスの全馬の平均と比べた指数(50が平均、1標準偏差で±10、速いほど高い)。過去5走の平均</li><li><b>想定ペース</b>: 出走馬のうちテン指数60以上の馬が3頭以上、または上位3頭の平均が63以上なら「ハイ寄り」、60以上が0頭で上位3頭の平均が56未満なら「スロー寄り」(私の定義。精度は未検証)</li></ul></details>`;
   document.getElementById('msel').onchange=e=>{cur=+e.target.value;draw()}};

@@ -98,6 +98,7 @@ def race_map(allr, rid, agari_rank=None, laps=None):
     M["agari"] = 1 + M["ag_pct_use"] * (n_now - 1)
     mu, sd = M["csi_med"].mean(), M["csi_med"].std(ddof=0)
     M["prom"] = 25 + 8 * ((M["csi_med"] - mu) / sd) if sd and sd > 1e-9 else 25.0
+    M["prom"] = M["prom"].where(M["csi_med"].notna()) if isinstance(M["prom"], pd.Series) else pd.Series(25.0, index=M.index).where(M["csi_med"].notna())
     # D図: CSIで補正した上がり順位(能力が高い馬ほど、上がりの順位を良い方へ補正。平均の馬は補正なし)
     z = (M["csi_med"] - mu) / sd if sd and sd > 1e-9 else pd.Series(0.0, index=M.index)
     M["agari_adj"] = (M["agari"] - 1.2 * z.fillna(0)).clip(1, n_now)

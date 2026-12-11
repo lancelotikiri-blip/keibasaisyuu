@@ -518,7 +518,8 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
                        "pw": round(float(pw[i]) * 100, 1), "p3": round(float(p3[i]) * 100, 1), "votes": int(mi["votes"][i]),
                        "pm": {k: round(float(v[i]) * 100, 1) for k, v in each.items()},
                        "pb": {k: round(float(v[i]) * 100, 1) for k, v in blends.items()},
-                       "pm_rank": {k: int(r[i]) for k, r in mi["model_ranks"].items()}, "mark": mk[i]})
+                       "pm_rank": {k: int(r[i]) for k, r in mi["model_ranks"].items()}, "mark": mk[i],
+                       "has_hist": bool(pd.notna(x["h_sf3"].iloc[i])) if "h_sf3" in x else None})
     mp = ledger.path("marks.json")
     try:
         mj = json.loads(mp.read_text(encoding="utf-8")) if mp.exists() else {}
