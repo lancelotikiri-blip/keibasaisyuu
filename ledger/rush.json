@@ -9922,7 +9922,9 @@
   }
  },
  "202609050312": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050312",
    "date": "2026-12-12",
@@ -9930,13 +9932,113 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:01",
-   "updated": "15:45:05",
-   "mtp": 15.9,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "15:48:05",
+   "mtp": 12.9,
+   "horses": [
+    {
+     "um": 9,
+     "name": "イトカワサクラ",
+     "tan_ref": 5.5,
+     "tan_now": 5.5,
+     "tan_drop": 0.0,
+     "share_ref": 14.259,
+     "share_now": 14.259,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "コニーアイランド",
+     "tan_ref": 2.3,
+     "tan_now": 2.3,
+     "tan_drop": 0.0,
+     "share_ref": 34.097,
+     "share_now": 34.097,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "エバーグルーヴ",
+     "tan_ref": 12.7,
+     "tan_now": 12.7,
+     "tan_drop": 0.0,
+     "share_ref": 6.175,
+     "share_now": 6.175,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ファストフォワード",
+     "tan_ref": 2.8,
+     "tan_now": 2.8,
+     "tan_drop": 0.0,
+     "share_ref": 28.008,
+     "share_now": 28.008,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ジェルブロア",
+     "tan_ref": 17.1,
+     "tan_now": 17.1,
+     "tan_drop": 0.0,
+     "share_ref": 4.586,
+     "share_now": 4.586,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 80.1,
+     "now": 80.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 6.7,
+     "now": 6.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 1.9,
+     "now": 1.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 47.3,
+     "now": 47.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 1.8,
+     "now": 1.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
