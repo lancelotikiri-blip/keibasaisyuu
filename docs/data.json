@@ -72953,8 +72953,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:15",
-   "updated": "12:03:44",
-   "mtp": 11.3,
+   "updated": "12:06:44",
+   "mtp": 8.3,
    "horses": [
     {
      "um": 4,
@@ -73059,6 +73059,118 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040305",
+   "date": "2026-12-12",
+   "venue": "中京",
+   "race_no": 5.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:25",
+   "updated": "12:06:50",
+   "mtp": 18.2,
+   "horses": [
+    {
+     "um": 3,
+     "name": "ジャスティンモナコ",
+     "tan_ref": 1.8,
+     "tan_now": 1.8,
+     "tan_drop": 0.0,
+     "share_ref": 44.189,
+     "share_now": 44.189,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 1,
+     "name": "ワタシシシュンキ",
+     "tan_ref": 35.2,
+     "tan_now": 35.2,
+     "tan_drop": 0.0,
+     "share_ref": 2.26,
+     "share_now": 2.26,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "ガブロ",
+     "tan_ref": 23.0,
+     "tan_now": 23.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.458,
+     "share_now": 3.458,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "プーティン",
+     "tan_ref": 22.7,
+     "tan_now": 22.7,
+     "tan_drop": 0.0,
+     "share_ref": 3.504,
+     "share_now": 3.504,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "デックドアリア",
+     "tan_ref": 25.0,
+     "tan_now": 25.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.182,
+     "share_now": 3.182,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 4.4,
+     "now": 4.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 9.4,
+     "now": 9.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 31.6,
+     "now": 31.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 14.1,
+     "now": 14.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 16.1,
+     "now": 16.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -73153,7 +73265,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 12:03 JST",
+ "updated": "2026-12-12 12:06 JST",
  "perf": {
   "buy": {
    "kpi": {
