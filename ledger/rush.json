@@ -10047,6 +10047,7 @@
  },
  "202606050312": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -10056,8 +10057,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:15",
-   "updated": "16:06:05",
-   "mtp": 8.9,
+   "updated": "16:09:05",
+   "mtp": 5.9,
    "horses": [
     {
      "um": 10,
@@ -10158,12 +10159,13 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202607040312": {
   "cps": [],
@@ -10174,10 +10176,107 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:25",
-   "updated": "16:06:12",
-   "mtp": 18.8,
-   "horses": [],
-   "combos": [],
+   "updated": "16:09:12",
+   "mtp": 15.8,
+   "horses": [
+    {
+     "um": 15,
+     "name": "レイズテンペスト",
+     "tan_ref": 7.9,
+     "tan_now": 7.9,
+     "tan_drop": 0.0,
+     "share_ref": 10.053,
+     "share_now": 10.053,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 11,
+     "name": "ユーウェイン",
+     "tan_ref": 141.0,
+     "tan_now": 141.0,
+     "tan_drop": 0.0,
+     "share_ref": 0.563,
+     "share_now": 0.563,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "キングクレオール",
+     "tan_ref": 39.9,
+     "tan_now": 39.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.99,
+     "share_now": 1.99,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ワカミヤイリオス",
+     "tan_ref": 88.3,
+     "tan_now": 88.3,
+     "tan_drop": 0.0,
+     "share_ref": 0.899,
+     "share_now": 0.899,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "メイショウサトノヒ",
+     "tan_ref": 27.1,
+     "tan_now": 27.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.93,
+     "share_now": 2.93,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 86.4,
+     "now": 86.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 6.6,
+     "now": 6.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-16",
+     "ref": 28.1,
+     "now": 28.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 91.8,
+     "now": 91.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 47.8,
+     "now": 47.8,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
