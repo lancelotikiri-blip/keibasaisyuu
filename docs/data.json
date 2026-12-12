@@ -74113,113 +74113,114 @@
    "race_no": 8.0,
    "race_name": "つわぶき賞",
    "post_time": "13:55",
-   "updated": "13:48:44",
-   "mtp": 6.3,
+   "updated": "13:51:44",
+   "mtp": 3.3,
    "horses": [
     {
-     "um": 1,
-     "name": "ソニックアイル",
-     "tan_ref": 1.8,
-     "tan_now": 1.8,
-     "tan_drop": 0.0,
-     "share_ref": 43.264,
-     "share_now": 43.264,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ルージュセレーノ",
-     "tan_ref": 2.3,
-     "tan_now": 2.3,
-     "tan_drop": 0.0,
-     "share_ref": 33.859,
-     "share_now": 33.859,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 5,
+     "name": "ピクシーブラスト",
+     "tan_ref": 13.5,
+     "tan_now": 6.5,
+     "tan_drop": 0.519,
+     "share_ref": 5.769,
+     "share_now": 12.222,
+     "fuku_drop": 0.531,
+     "combo_drop": 0.506,
+     "score": 0.931
     },
     {
      "um": 7,
      "name": "シャドウアリア",
      "tan_ref": 14.1,
-     "tan_now": 14.1,
-     "tan_drop": 0.0,
+     "tan_now": 7.5,
+     "tan_drop": 0.468,
      "share_ref": 5.523,
-     "share_now": 5.523,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 10.592,
+     "fuku_drop": 0.267,
+     "combo_drop": 0.463,
+     "score": 0.78
     },
     {
-     "um": 5,
-     "name": "ピクシーブラスト",
-     "tan_ref": 13.5,
-     "tan_now": 13.5,
-     "tan_drop": 0.0,
-     "share_ref": 5.769,
-     "share_now": 5.769,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "ルージュセレーノ",
+     "tan_ref": 2.3,
+     "tan_now": 1.3,
+     "tan_drop": 0.435,
+     "share_ref": 33.859,
+     "share_now": 61.108,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.48,
+     "score": 0.721
     },
     {
      "um": 4,
      "name": "ビンチャリ",
      "tan_ref": 21.8,
-     "tan_now": 21.8,
-     "tan_drop": 0.0,
+     "tan_now": 15.0,
+     "tan_drop": 0.312,
      "share_ref": 3.572,
-     "share_now": 3.572,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.296,
+     "fuku_drop": 0.434,
+     "combo_drop": 0.428,
+     "score": 0.656
+    },
+    {
+     "um": 2,
+     "name": "セイウンリリーナ",
+     "tan_ref": 25.0,
+     "tan_now": 17.3,
+     "tan_drop": 0.308,
+     "share_ref": 3.115,
+     "share_now": 4.592,
+     "fuku_drop": 0.354,
+     "combo_drop": 0.44,
+     "score": 0.634
     }
    ],
    "combos": [
     {
      "bt": "sanrenpuku",
-     "combo": "1-3-6",
-     "ref": 8.5,
-     "now": 8.5,
-     "drop": 0.0
+     "combo": "3-5-7",
+     "ref": 26.5,
+     "now": 5.5,
+     "drop": 0.792
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-3-5",
-     "ref": 4.5,
-     "now": 4.5,
-     "drop": 0.0
+     "combo": "3-4-5",
+     "ref": 41.0,
+     "now": 9.3,
+     "drop": 0.773
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-2-7",
-     "ref": 43.3,
-     "now": 43.3,
-     "drop": 0.0
+     "combo": "3-4-7",
+     "ref": 48.4,
+     "now": 11.4,
+     "drop": 0.764
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-2-6",
-     "ref": 43.5,
-     "now": 43.5,
-     "drop": 0.0
+     "combo": "3-5-6",
+     "ref": 34.3,
+     "now": 8.3,
+     "drop": 0.758
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-2-5",
-     "ref": 28.1,
-     "now": 28.1,
-     "drop": 0.0
+     "combo": "5-6-7",
+     "ref": 85.9,
+     "now": 21.0,
+     "drop": 0.756
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 5番ピクシーブラストに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル30%・市場評価32%→52%、合成39%)。"
   },
   {
    "race_id": "202609050309",
@@ -74228,13 +74229,112 @@
    "race_no": 9.0,
    "race_name": "エリカ賞",
    "post_time": "14:05",
-   "updated": "13:48:51",
-   "mtp": 16.1,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "13:51:50",
+   "mtp": 13.2,
+   "horses": [
+    {
+     "um": 8,
+     "name": "フランソワーズ",
+     "tan_ref": 3.1,
+     "tan_now": 3.1,
+     "tan_drop": 0.0,
+     "share_ref": 25.529,
+     "share_now": 25.529,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ヒアカムズザサン",
+     "tan_ref": 45.1,
+     "tan_now": 45.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.755,
+     "share_now": 1.755,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ロマノヴェリテ",
+     "tan_ref": 47.1,
+     "tan_now": 47.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.68,
+     "share_now": 1.68,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ナオミガサイキョウ",
+     "tan_ref": 30.6,
+     "tan_now": 30.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.586,
+     "share_now": 2.586,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "アーケントレイル",
+     "tan_ref": 20.2,
+     "tan_now": 20.2,
+     "tan_drop": 0.0,
+     "share_ref": 3.918,
+     "share_now": 3.918,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 19.5,
+     "now": 19.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 5.1,
+     "now": 5.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 6.6,
+     "now": 6.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 26.7,
+     "now": 26.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 6.5,
+     "now": 6.5,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -74329,7 +74429,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 13:48 JST",
+ "updated": "2026-12-12 13:51 JST",
  "perf": {
   "buy": {
    "kpi": {
