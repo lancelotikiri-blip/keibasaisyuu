@@ -8798,8 +8798,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:15",
-   "updated": "13:03:44",
-   "mtp": 11.3,
+   "updated": "13:06:44",
+   "mtp": 8.3,
    "horses": [
     {
      "um": 15,
@@ -8906,5 +8906,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040307": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040307",
+   "date": "2026-12-12",
+   "venue": "中京",
+   "race_no": 7.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:25",
+   "updated": "13:06:51",
+   "mtp": 18.1,
+   "horses": [
+    {
+     "um": 11,
+     "name": "ホウオウザロイヤル",
+     "tan_ref": 2.7,
+     "tan_now": 2.7,
+     "tan_drop": 0.0,
+     "share_ref": 29.347,
+     "share_now": 29.347,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 1,
+     "name": "ビーム",
+     "tan_ref": 49.8,
+     "tan_now": 49.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.591,
+     "share_now": 1.591,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "グリームスター",
+     "tan_ref": 70.8,
+     "tan_now": 70.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.119,
+     "share_now": 1.119,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "シャンデヴィーニュ",
+     "tan_ref": 39.7,
+     "tan_now": 39.7,
+     "tan_drop": 0.0,
+     "share_ref": 1.996,
+     "share_now": 1.996,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 15,
+     "name": "コマチチャン",
+     "tan_ref": 73.7,
+     "tan_now": 73.7,
+     "tan_drop": 0.0,
+     "share_ref": 1.075,
+     "share_now": 1.075,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-16",
+     "ref": 81.6,
+     "now": 81.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-14",
+     "ref": 23.7,
+     "now": 23.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-13",
+     "ref": 29.7,
+     "now": 29.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 15.6,
+     "now": 15.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 7.7,
+     "now": 7.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
