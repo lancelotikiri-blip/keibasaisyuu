@@ -72257,105 +72257,105 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:55",
-   "updated": "10:47:44",
-   "mtp": 7.3,
+   "updated": "10:50:44",
+   "mtp": 4.3,
    "horses": [
+    {
+     "um": 12,
+     "name": "シネファイル",
+     "tan_ref": 5.9,
+     "tan_now": 3.9,
+     "tan_drop": 0.339,
+     "share_ref": 13.383,
+     "share_now": 20.264,
+     "fuku_drop": 0.235,
+     "combo_drop": 0.012,
+     "score": 0.416
+    },
     {
      "um": 7,
      "name": "スワーヴバシレウス",
      "tan_ref": 2.8,
-     "tan_now": 2.8,
-     "tan_drop": 0.0,
+     "tan_now": 2.0,
+     "tan_drop": 0.286,
      "share_ref": 28.2,
-     "share_now": 28.2,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 1,
-     "name": "ノーブルパラス",
-     "tan_ref": 94.9,
-     "tan_now": 94.9,
-     "tan_drop": 0.0,
-     "share_ref": 0.832,
-     "share_now": 0.832,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 9,
-     "name": "レンミッキ",
-     "tan_ref": 44.3,
-     "tan_now": 44.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.782,
-     "share_now": 1.782,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ナイルブルー",
-     "tan_ref": 23.4,
-     "tan_now": 23.4,
-     "tan_drop": 0.0,
-     "share_ref": 3.374,
-     "share_now": 3.374,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 39.515,
+     "fuku_drop": 0.083,
+     "combo_drop": -0.008,
+     "score": 0.311
     },
     {
      "um": 8,
      "name": "クールボビー",
      "tan_ref": 37.8,
-     "tan_now": 37.8,
-     "tan_drop": 0.0,
+     "tan_now": 56.6,
+     "tan_drop": -0.497,
      "share_ref": 2.089,
-     "share_now": 2.089,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 1.396,
+     "fuku_drop": 0.171,
+     "combo_drop": -0.13,
+     "score": 0.051
+    },
+    {
+     "um": 2,
+     "name": "ブルードロップ",
+     "tan_ref": 8.1,
+     "tan_now": 8.3,
+     "tan_drop": -0.025,
+     "share_ref": 9.748,
+     "share_now": 9.522,
+     "fuku_drop": 0.105,
+     "combo_drop": 0.015,
+     "score": 0.039
+    },
+    {
+     "um": 3,
+     "name": "ムーンキャスト",
+     "tan_ref": 3.7,
+     "tan_now": 5.6,
+     "tan_drop": -0.514,
+     "share_ref": 21.341,
+     "share_now": 14.113,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.126,
+     "score": 0.038
     }
    ],
    "combos": [
     {
+     "bt": "umaren",
+     "combo": "2-12",
+     "ref": 17.3,
+     "now": 12.0,
+     "drop": 0.306
+    },
+    {
      "bt": "wide",
-     "combo": "7-8",
+     "combo": "2-12",
+     "ref": 5.9,
+     "now": 4.2,
+     "drop": 0.288
+    },
+    {
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 8.3,
+     "now": 6.4,
+     "drop": 0.229
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
      "ref": 17.4,
-     "now": 17.4,
-     "drop": 0.0
+     "now": 13.6,
+     "drop": 0.218
     },
     {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 69.2,
-     "now": 69.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 25.9,
-     "now": 25.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 6.3,
-     "now": 6.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 71.4,
-     "now": 71.4,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "2-6-12",
+     "ref": 65.2,
+     "now": 53.1,
+     "drop": 0.186
     }
    ],
    "cps": [
@@ -72372,8 +72372,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:05",
-   "updated": "10:47:50",
-   "mtp": 17.2,
+   "updated": "10:50:50",
+   "mtp": 14.2,
    "horses": [
     {
      "um": 9,
@@ -72473,9 +72473,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -72570,7 +72572,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 10:47 JST",
+ "updated": "2026-12-12 10:50 JST",
  "perf": {
   "buy": {
    "kpi": {
