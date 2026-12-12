@@ -8417,6 +8417,7 @@
  },
  "202606050306": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -8427,118 +8428,121 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:45",
-   "updated": "12:39:44",
-   "mtp": 5.3,
+   "updated": "12:42:44",
+   "mtp": 2.3,
    "horses": [
     {
      "um": 7,
      "name": "アエロパルケ",
      "tan_ref": 5.0,
-     "tan_now": 5.0,
-     "tan_drop": 0.0,
+     "tan_now": 4.0,
+     "tan_drop": 0.2,
      "share_ref": 15.852,
-     "share_now": 15.852,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 19.713,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.055,
+     "score": 0.303
     },
     {
      "um": 4,
      "name": "ケイツーグルデン",
      "tan_ref": 2.7,
-     "tan_now": 2.7,
-     "tan_drop": 0.0,
+     "tan_now": 2.2,
+     "tan_drop": 0.185,
      "share_ref": 29.355,
-     "share_now": 29.355,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ベブレンハイム",
-     "tan_ref": 4.1,
-     "tan_now": 4.1,
-     "tan_drop": 0.0,
-     "share_ref": 19.331,
-     "share_now": 19.331,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 35.841,
+     "fuku_drop": 0.077,
+     "combo_drop": 0.017,
+     "score": 0.217
     },
     {
      "um": 1,
      "name": "ヴィクトリーリフト",
      "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
+     "tan_now": 6.0,
+     "tan_drop": 0.016,
      "share_ref": 12.993,
-     "share_now": 12.993,
+     "share_now": 13.142,
+     "fuku_drop": 0.105,
+     "combo_drop": -0.037,
+     "score": 0.048
+    },
+    {
+     "um": 2,
+     "name": "ベブレンハイム",
+     "tan_ref": 4.1,
+     "tan_now": 4.5,
+     "tan_drop": -0.098,
+     "share_ref": 19.331,
+     "share_now": 17.522,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.118,
      "score": 0.0
     },
     {
      "um": 3,
      "name": "メロンミルフィーユ",
      "tan_ref": 11.8,
-     "tan_now": 11.8,
-     "tan_drop": 0.0,
+     "tan_now": 15.9,
+     "tan_drop": -0.347,
      "share_ref": 6.717,
-     "share_now": 6.717,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 4.959,
+     "fuku_drop": -0.043,
+     "combo_drop": -0.111,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-9",
-     "ref": 52.3,
-     "now": 52.3,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "4-7",
+     "ref": 7.9,
+     "now": 5.5,
+     "drop": 0.304
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 12.9,
-     "now": 12.9,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 2.9,
+     "now": 2.1,
+     "drop": 0.276
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-4-7",
+     "ref": 6.4,
+     "now": 5.0,
+     "drop": 0.219
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-5-7",
+     "ref": 90.4,
+     "now": 71.0,
+     "drop": 0.215
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 24.7,
-     "now": 24.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 43.8,
-     "now": 43.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 7.3,
-     "now": 7.3,
-     "drop": 0.0
+     "combo": "1-4",
+     "ref": 4.1,
+     "now": 3.3,
+     "drop": 0.195
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 7番アエロパルケに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル49%・市場評価42%→57%、合成52%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 7番アエロパルケに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル49%・市場評価42%→57%、合成52%)。"
  },
  "202607040306": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202607040306",
    "date": "2026-12-12",
@@ -8546,8 +8550,8 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:55",
-   "updated": "12:39:50",
-   "mtp": 15.2,
+   "updated": "12:42:51",
+   "mtp": 12.1,
    "horses": [
     {
      "um": 8,
@@ -8647,9 +8651,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
