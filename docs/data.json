@@ -72373,8 +72373,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:05",
-   "updated": "11:02:44",
-   "mtp": 2.3,
+   "updated": "11:03:44",
+   "mtp": 1.3,
    "horses": [
     {
      "um": 9,
@@ -72489,8 +72489,8 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:15",
-   "updated": "11:02:50",
-   "mtp": 12.2,
+   "updated": "11:05:51",
+   "mtp": 9.1,
    "horses": [
     {
      "um": 5,
@@ -72595,6 +72595,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050304",
+   "date": "2026-12-12",
+   "venue": "中山",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:25",
+   "updated": "11:05:44",
+   "mtp": 19.3,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -72689,7 +72704,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 11:02 JST",
+ "updated": "2026-12-12 11:05 JST",
  "perf": {
   "buy": {
    "kpi": {
