@@ -9419,105 +9419,105 @@
    "race_no": 9.0,
    "race_name": "エリカ賞",
    "post_time": "14:05",
-   "updated": "13:57:51",
-   "mtp": 7.1,
+   "updated": "14:00:51",
+   "mtp": 4.1,
    "horses": [
+    {
+     "um": 5,
+     "name": "メイショウジェード",
+     "tan_ref": 8.0,
+     "tan_now": 6.0,
+     "tan_drop": 0.25,
+     "share_ref": 9.893,
+     "share_now": 13.198,
+     "fuku_drop": 0.286,
+     "combo_drop": 0.061,
+     "score": 0.366
+    },
+    {
+     "um": 11,
+     "name": "ガリアルダ",
+     "tan_ref": 5.0,
+     "tan_now": 4.8,
+     "tan_drop": 0.04,
+     "share_ref": 15.828,
+     "share_now": 16.498,
+     "fuku_drop": -0.2,
+     "combo_drop": 0.038,
+     "score": 0.059
+    },
     {
      "um": 8,
      "name": "フランソワーズ",
      "tan_ref": 3.1,
-     "tan_now": 3.1,
-     "tan_drop": 0.0,
+     "tan_now": 3.2,
+     "tan_drop": -0.032,
      "share_ref": 25.529,
-     "share_now": 25.529,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 24.747,
+     "fuku_drop": 0.071,
+     "combo_drop": -0.007,
+     "score": 0.021
     },
     {
-     "um": 3,
-     "name": "ヒアカムズザサン",
-     "tan_ref": 45.1,
-     "tan_now": 45.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.755,
-     "share_now": 1.755,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "マンナット",
+     "tan_ref": 5.8,
+     "tan_now": 6.1,
+     "tan_drop": -0.052,
+     "share_ref": 13.645,
+     "share_now": 12.982,
+     "fuku_drop": 0.053,
+     "combo_drop": 0.011,
+     "score": 0.021
     },
     {
-     "um": 4,
-     "name": "ロマノヴェリテ",
-     "tan_ref": 47.1,
-     "tan_now": 47.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.68,
-     "share_now": 1.68,
+     "um": 1,
+     "name": "トロカアニマダ",
+     "tan_ref": 5.8,
+     "tan_now": 5.7,
+     "tan_drop": 0.017,
+     "share_ref": 13.645,
+     "share_now": 13.893,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "ナオミガサイキョウ",
-     "tan_ref": 30.6,
-     "tan_now": 30.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.586,
-     "share_now": 2.586,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 10,
-     "name": "アーケントレイル",
-     "tan_ref": 20.2,
-     "tan_now": 20.2,
-     "tan_drop": 0.0,
-     "share_ref": 3.918,
-     "share_now": 3.918,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.076,
+     "score": 0.017
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 19.5,
-     "now": 19.5,
-     "drop": 0.0
+     "combo": "5-11",
+     "ref": 5.8,
+     "now": 4.0,
+     "drop": 0.31
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 5.1,
-     "now": 5.1,
-     "drop": 0.0
+     "combo": "5-8",
+     "ref": 4.3,
+     "now": 3.0,
+     "drop": 0.302
+    },
+    {
+     "bt": "umaren",
+     "combo": "5-11",
+     "ref": 18.4,
+     "now": 13.3,
+     "drop": 0.277
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 6.6,
-     "now": 6.6,
-     "drop": 0.0
+     "combo": "8-11",
+     "ref": 4.7,
+     "now": 3.6,
+     "drop": 0.234
     },
     {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 26.7,
-     "now": 26.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 6.5,
-     "now": 6.5,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "1-5-11",
+     "ref": 34.5,
+     "now": 27.9,
+     "drop": 0.191
     }
    ],
    "cps": [
@@ -9530,7 +9530,9 @@
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202606050309": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050309",
    "date": "2026-12-12",
@@ -9538,13 +9540,113 @@
    "race_no": 9.0,
    "race_name": "黒松賞",
    "post_time": "14:15",
-   "updated": "13:57:44",
-   "mtp": 17.3,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "14:00:44",
+   "mtp": 14.3,
+   "horses": [
+    {
+     "um": 8,
+     "name": "ミエノヴィヴィッド",
+     "tan_ref": 1.9,
+     "tan_now": 1.9,
+     "tan_drop": 0.0,
+     "share_ref": 41.314,
+     "share_now": 41.314,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 1,
+     "name": "シドニーハーバー",
+     "tan_ref": 3.9,
+     "tan_now": 3.9,
+     "tan_drop": 0.0,
+     "share_ref": 20.127,
+     "share_now": 20.127,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "タクティシアン",
+     "tan_ref": 5.6,
+     "tan_now": 5.6,
+     "tan_drop": 0.0,
+     "share_ref": 14.017,
+     "share_now": 14.017,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "ロジパンドラ",
+     "tan_ref": 18.8,
+     "tan_now": 18.8,
+     "tan_drop": 0.0,
+     "share_ref": 4.175,
+     "share_now": 4.175,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ラヴィサンエール",
+     "tan_ref": 20.3,
+     "tan_now": 20.3,
+     "tan_drop": 0.0,
+     "share_ref": 3.867,
+     "share_now": 3.867,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 55.2,
+     "now": 55.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 10.5,
+     "now": 10.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 20.4,
+     "now": 20.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 18.0,
+     "now": 18.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 3.7,
+     "now": 3.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
