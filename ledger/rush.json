@@ -7797,6 +7797,7 @@
  },
  "202607040304": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -7807,114 +7808,115 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:35",
-   "updated": "11:29:44",
-   "mtp": 5.3,
+   "updated": "11:32:44",
+   "mtp": 2.3,
    "horses": [
     {
      "um": 16,
      "name": "スターリーグロウ",
      "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
+     "tan_now": 3.3,
+     "tan_drop": 0.459,
      "share_ref": 12.973,
-     "share_now": 12.973,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 24.056,
+     "fuku_drop": 0.333,
+     "combo_drop": 0.099,
+     "score": 0.609
     },
     {
-     "um": 4,
-     "name": "ロイヤルガンモ",
-     "tan_ref": 54.2,
-     "tan_now": 54.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.46,
-     "share_now": 1.46,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "ペプチドヘドウィグ",
+     "tan_ref": 4.0,
+     "tan_now": 3.2,
+     "tan_drop": 0.2,
+     "share_ref": 19.784,
+     "share_now": 24.808,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.067,
+     "score": 0.243
     },
     {
-     "um": 2,
-     "name": "ゲッパクフウセイ",
-     "tan_ref": 131.1,
-     "tan_now": 131.1,
-     "tan_drop": 0.0,
-     "share_ref": 0.604,
-     "share_now": 0.604,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "シリアスドラマ",
+     "tan_ref": 6.4,
+     "tan_now": 6.8,
+     "tan_drop": -0.062,
+     "share_ref": 12.365,
+     "share_now": 11.674,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.066,
+     "score": 0.093
     },
     {
-     "um": 10,
-     "name": "スーサンウィナー",
-     "tan_ref": 197.1,
-     "tan_now": 197.1,
-     "tan_drop": 0.0,
-     "share_ref": 0.402,
-     "share_now": 0.402,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "オーケーファイター",
+     "tan_ref": 26.0,
+     "tan_now": 30.0,
+     "tan_drop": -0.154,
+     "share_ref": 3.044,
+     "share_now": 2.646,
+     "fuku_drop": -0.206,
+     "combo_drop": 0.107,
+     "score": 0.054
     },
     {
-     "um": 14,
-     "name": "プッシュザボタン",
-     "tan_ref": 149.3,
-     "tan_now": 149.3,
-     "tan_drop": 0.0,
-     "share_ref": 0.53,
-     "share_now": 0.53,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "テラレガル",
+     "tan_ref": 2.7,
+     "tan_now": 3.6,
+     "tan_drop": -0.333,
+     "share_ref": 29.31,
+     "share_now": 22.051,
+     "fuku_drop": 0.077,
+     "combo_drop": -0.037,
+     "score": 0.023
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 18.6,
-     "now": 18.6,
-     "drop": 0.0
+     "combo": "12-16",
+     "ref": 15.4,
+     "now": 9.6,
+     "drop": 0.377
     },
     {
-     "bt": "wide",
-     "combo": "6-15",
-     "ref": 25.4,
-     "now": 25.4,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "7-12-16",
+     "ref": 31.6,
+     "now": 21.7,
+     "drop": 0.313
+    },
+    {
+     "bt": "umaren",
+     "combo": "12-16",
+     "ref": 57.2,
+     "now": 40.2,
+     "drop": 0.297
     },
     {
      "bt": "wide",
      "combo": "6-16",
      "ref": 5.5,
-     "now": 5.5,
-     "drop": 0.0
+     "now": 3.9,
+     "drop": 0.291
     },
     {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 33.2,
-     "now": 33.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 8.6,
-     "now": 8.6,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "6-16",
+     "ref": 19.1,
+     "now": 13.6,
+     "drop": 0.288
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 16番スターリーグロウに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル40%・市場評価36%→55%、合成46%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 16番スターリーグロウに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル40%・市場評価36%→55%、合成46%)。"
  }
 }
