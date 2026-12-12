@@ -72373,8 +72373,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:05",
-   "updated": "10:53:51",
-   "mtp": 11.1,
+   "updated": "10:56:44",
+   "mtp": 8.3,
    "horses": [
     {
      "um": 9,
@@ -72479,6 +72479,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050304",
+   "date": "2026-12-12",
+   "venue": "阪神",
+   "race_no": 4.0,
+   "race_name": "3歳以上障害未勝利",
+   "post_time": "11:15",
+   "updated": "10:56:50",
+   "mtp": 18.2,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -72573,7 +72588,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 10:53 JST",
+ "updated": "2026-12-12 10:56 JST",
  "perf": {
   "buy": {
    "kpi": {
