@@ -8303,105 +8303,105 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:35",
-   "updated": "12:27:50",
-   "mtp": 7.2,
+   "updated": "12:30:50",
+   "mtp": 4.2,
    "horses": [
     {
-     "um": 3,
-     "name": "ジーティーイーリス",
-     "tan_ref": 1.6,
-     "tan_now": 1.6,
-     "tan_drop": 0.0,
-     "share_ref": 48.862,
-     "share_now": 48.862,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 2,
+     "name": "ブルースプリング",
+     "tan_ref": 7.5,
+     "tan_now": 5.4,
+     "tan_drop": 0.28,
+     "share_ref": 10.424,
+     "share_now": 14.47,
+     "fuku_drop": 0.32,
+     "combo_drop": 0.014,
+     "score": 0.383
     },
     {
      "um": 1,
      "name": "ローザセレステ",
      "tan_ref": 8.7,
-     "tan_now": 8.7,
-     "tan_drop": 0.0,
+     "tan_now": 5.8,
+     "tan_drop": 0.333,
      "share_ref": 8.986,
-     "share_now": 8.986,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 13.472,
+     "fuku_drop": 0.118,
+     "combo_drop": -0.005,
+     "score": 0.369
     },
     {
-     "um": 4,
-     "name": "タガノシンフォニー",
-     "tan_ref": 25.6,
-     "tan_now": 25.6,
-     "tan_drop": 0.0,
-     "share_ref": 3.054,
-     "share_now": 3.054,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "レジシア",
+     "tan_ref": 9.9,
+     "tan_now": 7.5,
+     "tan_drop": 0.242,
+     "share_ref": 7.897,
+     "share_now": 10.418,
+     "fuku_drop": 0.211,
+     "combo_drop": 0.052,
+     "score": 0.332
     },
     {
      "um": 9,
      "name": "メイショウエポワス",
      "tan_ref": 17.1,
-     "tan_now": 17.1,
-     "tan_drop": 0.0,
+     "tan_now": 13.6,
+     "tan_drop": 0.205,
      "share_ref": 4.572,
-     "share_now": 4.572,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.745,
+     "fuku_drop": -0.038,
+     "combo_drop": -0.069,
+     "score": 0.205
     },
     {
-     "um": 2,
-     "name": "ブルースプリング",
-     "tan_ref": 7.5,
-     "tan_now": 7.5,
-     "tan_drop": 0.0,
-     "share_ref": 10.424,
-     "share_now": 10.424,
+     "um": 3,
+     "name": "ジーティーイーリス",
+     "tan_ref": 1.6,
+     "tan_now": 1.9,
+     "tan_drop": -0.187,
+     "share_ref": 48.862,
+     "share_now": 41.125,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.068,
      "score": 0.0
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 43.0,
-     "now": 43.0,
-     "drop": 0.0
+     "combo": "2-3",
+     "ref": 3.9,
+     "now": 2.5,
+     "drop": 0.359
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 14.6,
-     "now": 14.6,
-     "drop": 0.0
+     "combo": "3-8",
+     "ref": 3.1,
+     "now": 2.0,
+     "drop": 0.355
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-8",
+     "ref": 49.6,
+     "now": 35.4,
+     "drop": 0.286
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-8",
+     "ref": 22.1,
+     "now": 16.8,
+     "drop": 0.24
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 19.1,
-     "now": 19.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 36.3,
-     "now": 36.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 25.1,
-     "now": 25.1,
-     "drop": 0.0
+     "combo": "2-8",
+     "ref": 6.9,
+     "now": 5.3,
+     "drop": 0.232
     }
    ],
    "cps": [
@@ -8414,7 +8414,9 @@
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202606050306": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050306",
    "date": "2026-12-12",
@@ -8422,13 +8424,113 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:45",
-   "updated": "12:27:44",
-   "mtp": 17.3,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:30:44",
+   "mtp": 14.3,
+   "horses": [
+    {
+     "um": 7,
+     "name": "アエロパルケ",
+     "tan_ref": 5.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.0,
+     "share_ref": 15.852,
+     "share_now": 15.852,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ケイツーグルデン",
+     "tan_ref": 2.7,
+     "tan_now": 2.7,
+     "tan_drop": 0.0,
+     "share_ref": 29.355,
+     "share_now": 29.355,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ベブレンハイム",
+     "tan_ref": 4.1,
+     "tan_now": 4.1,
+     "tan_drop": 0.0,
+     "share_ref": 19.331,
+     "share_now": 19.331,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 1,
+     "name": "ヴィクトリーリフト",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 12.993,
+     "share_now": 12.993,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "メロンミルフィーユ",
+     "tan_ref": 11.8,
+     "tan_now": 11.8,
+     "tan_drop": 0.0,
+     "share_ref": 6.717,
+     "share_now": 6.717,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 52.3,
+     "now": 52.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 12.9,
+     "now": 12.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 24.7,
+     "now": 24.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 43.8,
+     "now": 43.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 7.3,
+     "now": 7.3,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
