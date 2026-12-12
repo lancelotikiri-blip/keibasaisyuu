@@ -7177,6 +7177,7 @@
  },
  "202606050303": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -7186,8 +7187,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:55",
-   "updated": "10:44:44",
-   "mtp": 10.3,
+   "updated": "10:47:44",
+   "mtp": 7.3,
    "horses": [
     {
      "um": 7,
@@ -7288,12 +7289,13 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202609050303": {
   "cps": [
@@ -7417,6 +7419,121 @@
    ],
    "proposal": null,
    "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  }
+ },
+ "202607040303": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040303",
+   "date": "2026-12-12",
+   "venue": "中京",
+   "race_no": 3.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "11:05",
+   "updated": "10:47:50",
+   "mtp": 17.2,
+   "horses": [
+    {
+     "um": 9,
+     "name": "ガウラディスコ",
+     "tan_ref": 5.7,
+     "tan_now": 5.7,
+     "tan_drop": 0.0,
+     "share_ref": 13.905,
+     "share_now": 13.905,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 11,
+     "name": "アルマーレシチー",
+     "tan_ref": 41.2,
+     "tan_now": 41.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.924,
+     "share_now": 1.924,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "レイサンソク",
+     "tan_ref": 22.2,
+     "tan_now": 22.2,
+     "tan_drop": 0.0,
+     "share_ref": 3.57,
+     "share_now": 3.57,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "ゴールデンブラッド",
+     "tan_ref": 17.3,
+     "tan_now": 17.3,
+     "tan_drop": 0.0,
+     "share_ref": 4.581,
+     "share_now": 4.581,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ラミエルノムスコ",
+     "tan_ref": 11.0,
+     "tan_now": 11.0,
+     "tan_drop": 0.0,
+     "share_ref": 7.205,
+     "share_now": 7.205,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 35.6,
+     "now": 35.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 11.6,
+     "now": 11.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 44.0,
+     "now": 44.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 5.9,
+     "now": 5.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 26.2,
+     "now": 26.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  }
 }
