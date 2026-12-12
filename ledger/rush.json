@@ -7921,6 +7921,7 @@
  },
  "202609050305": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -7931,115 +7932,116 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:05",
-   "updated": "12:00:51",
-   "mtp": 4.1,
+   "updated": "12:03:50",
+   "mtp": 1.2,
    "horses": [
+    {
+     "um": 12,
+     "name": "エリカリヴァプール",
+     "tan_ref": 7.8,
+     "tan_now": 3.5,
+     "tan_drop": 0.551,
+     "share_ref": 10.178,
+     "share_now": 22.544,
+     "fuku_drop": 0.556,
+     "combo_drop": 0.138,
+     "score": 0.787
+    },
     {
      "um": 4,
      "name": "ドラゴングレイス",
      "tan_ref": 3.7,
-     "tan_now": 3.7,
-     "tan_drop": 0.0,
+     "tan_now": 2.6,
+     "tan_drop": 0.297,
      "share_ref": 21.455,
-     "share_now": 21.455,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 30.348,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.018,
+     "score": 0.381
     },
     {
-     "um": 10,
-     "name": "ミルトムーン",
-     "tan_ref": 76.8,
-     "tan_now": 76.8,
-     "tan_drop": 0.0,
-     "share_ref": 1.034,
-     "share_now": 1.034,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "テンルミネスレディ",
+     "tan_ref": 13.6,
+     "tan_now": 18.0,
+     "tan_drop": -0.324,
+     "share_ref": 5.837,
+     "share_now": 4.384,
+     "fuku_drop": 0.206,
+     "combo_drop": -0.063,
+     "score": 0.062
     },
     {
-     "um": 14,
-     "name": "スペシャルボックス",
-     "tan_ref": 5.0,
-     "tan_now": 5.0,
-     "tan_drop": 0.0,
-     "share_ref": 15.877,
-     "share_now": 15.877,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "ビップアーシャ",
+     "tan_ref": 17.5,
+     "tan_now": 18.0,
+     "tan_drop": -0.029,
+     "share_ref": 4.536,
+     "share_now": 4.384,
+     "fuku_drop": 0.206,
+     "combo_drop": -0.04,
+     "score": 0.062
     },
     {
-     "um": 6,
-     "name": "マーガレットレガロ",
-     "tan_ref": 51.1,
-     "tan_now": 51.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.554,
-     "share_now": 1.554,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ホウオウブリッジ",
-     "tan_ref": 50.1,
-     "tan_now": 50.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.585,
-     "share_now": 1.585,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 1,
+     "name": "フランデレン",
+     "tan_ref": 13.8,
+     "tan_now": 21.1,
+     "tan_drop": -0.529,
+     "share_ref": 5.753,
+     "share_now": 3.74,
+     "fuku_drop": -0.161,
+     "combo_drop": 0.069,
+     "score": 0.034
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "8-11",
-     "ref": 63.6,
-     "now": 63.6,
-     "drop": 0.0
+     "combo": "6-12",
+     "ref": 53.1,
+     "now": 26.5,
+     "drop": 0.501
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-12",
+     "ref": 64.1,
+     "now": 35.0,
+     "drop": 0.454
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-12",
+     "ref": 75.1,
+     "now": 43.0,
+     "drop": 0.427
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 17.3,
-     "now": 17.3,
-     "drop": 0.0
+     "combo": "12-14",
+     "ref": 4.9,
+     "now": 2.9,
+     "drop": 0.408
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 23.2,
-     "now": 23.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-12",
-     "ref": 11.5,
-     "now": 11.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-13",
-     "ref": 59.8,
-     "now": 59.8,
-     "drop": 0.0
+     "combo": "9-12",
+     "ref": 9.6,
+     "now": 5.8,
+     "drop": 0.396
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番エリカリヴァプールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル32%・市場評価25%→53%、合成41%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 12番エリカリヴァプールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル32%・市場評価25%→53%、合成41%)。"
  },
  "202606050305": {
   "cps": [
@@ -8052,8 +8054,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:15",
-   "updated": "12:00:44",
-   "mtp": 14.3,
+   "updated": "12:03:44",
+   "mtp": 11.3,
    "horses": [
     {
      "um": 4,
