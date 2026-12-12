@@ -9811,10 +9811,107 @@
    "race_no": 11.0,
    "race_name": "中日新聞杯",
    "post_time": "15:45",
-   "updated": "15:42:06",
-   "mtp": 2.9,
-   "horses": [],
-   "combos": [],
+   "updated": "15:44:05",
+   "mtp": 0.9,
+   "horses": [
+    {
+     "um": 17,
+     "name": "サヴォアフェール",
+     "tan_ref": 6.5,
+     "tan_now": 5.8,
+     "tan_drop": 0.108,
+     "share_ref": 12.179,
+     "share_now": 13.669,
+     "fuku_drop": 0.095,
+     "combo_drop": 0.018,
+     "score": 0.145
+    },
+    {
+     "um": 5,
+     "name": "アスクセクシーモア",
+     "tan_ref": 9.0,
+     "tan_now": 8.5,
+     "tan_drop": 0.056,
+     "share_ref": 8.796,
+     "share_now": 9.327,
+     "fuku_drop": 0.04,
+     "combo_drop": 0.015,
+     "score": 0.075
+    },
+    {
+     "um": 12,
+     "name": "ライヒスアドラー",
+     "tan_ref": 4.3,
+     "tan_now": 4.1,
+     "tan_drop": 0.047,
+     "share_ref": 18.41,
+     "share_now": 19.337,
+     "fuku_drop": 0.059,
+     "combo_drop": -0.003,
+     "score": 0.064
+    },
+    {
+     "um": 6,
+     "name": "ジーティーアダマン",
+     "tan_ref": 7.8,
+     "tan_now": 7.5,
+     "tan_drop": 0.038,
+     "share_ref": 10.149,
+     "share_now": 10.571,
+     "fuku_drop": 0.045,
+     "combo_drop": -0.007,
+     "score": 0.052
+    },
+    {
+     "um": 3,
+     "name": "グランディア",
+     "tan_ref": 17.4,
+     "tan_now": 17.6,
+     "tan_drop": -0.011,
+     "share_ref": 4.55,
+     "share_now": 4.505,
+     "fuku_drop": 0.128,
+     "combo_drop": 0.004,
+     "score": 0.041
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-17",
+     "ref": 6.3,
+     "now": 5.1,
+     "drop": 0.19
+    },
+    {
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 7.1,
+     "now": 6.3,
+     "drop": 0.113
+    },
+    {
+     "bt": "wide",
+     "combo": "5-6",
+     "ref": 8.8,
+     "now": 7.9,
+     "drop": 0.102
+    },
+    {
+     "bt": "wide",
+     "combo": "3-17",
+     "ref": 19.9,
+     "now": 17.9,
+     "drop": 0.101
+    },
+    {
+     "bt": "wide",
+     "combo": "5-17",
+     "ref": 10.8,
+     "now": 9.8,
+     "drop": 0.093
+    }
+   ],
    "cps": [
     4,
     8,
@@ -9833,8 +9930,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:01",
-   "updated": "15:42:12",
-   "mtp": 18.8,
+   "updated": "15:45:05",
+   "mtp": 15.9,
    "horses": [],
    "combos": [],
    "cps": [],
