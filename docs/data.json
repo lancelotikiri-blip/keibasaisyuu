@@ -72373,113 +72373,114 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:05",
-   "updated": "10:59:44",
-   "mtp": 5.3,
+   "updated": "11:02:44",
+   "mtp": 2.3,
    "horses": [
     {
      "um": 9,
      "name": "ガウラディスコ",
      "tan_ref": 5.7,
-     "tan_now": 5.7,
-     "tan_drop": 0.0,
+     "tan_now": 3.0,
+     "tan_drop": 0.474,
      "share_ref": 13.905,
-     "share_now": 13.905,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 11,
-     "name": "アルマーレシチー",
-     "tan_ref": 41.2,
-     "tan_now": 41.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.924,
-     "share_now": 1.924,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "レイサンソク",
-     "tan_ref": 22.2,
-     "tan_now": 22.2,
-     "tan_drop": 0.0,
-     "share_ref": 3.57,
-     "share_now": 3.57,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 26.279,
+     "fuku_drop": 0.316,
+     "combo_drop": 0.047,
+     "score": 0.592
     },
     {
      "um": 10,
      "name": "ゴールデンブラッド",
      "tan_ref": 17.3,
-     "tan_now": 17.3,
-     "tan_drop": 0.0,
+     "tan_now": 14.9,
+     "tan_drop": 0.139,
      "share_ref": 4.581,
-     "share_now": 4.581,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.291,
+     "fuku_drop": 0.275,
+     "combo_drop": 0.113,
+     "score": 0.278
     },
     {
      "um": 6,
      "name": "ラミエルノムスコ",
      "tan_ref": 11.0,
-     "tan_now": 11.0,
-     "tan_drop": 0.0,
+     "tan_now": 9.9,
+     "tan_drop": 0.1,
      "share_ref": 7.205,
-     "share_now": 7.205,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 7.963,
+     "fuku_drop": 0.136,
+     "combo_drop": 0.099,
+     "score": 0.19
+    },
+    {
+     "um": 3,
+     "name": "メイショウソウテン",
+     "tan_ref": 6.2,
+     "tan_now": 8.1,
+     "tan_drop": -0.306,
+     "share_ref": 12.784,
+     "share_now": 9.733,
+     "fuku_drop": 0.231,
+     "combo_drop": -0.011,
+     "score": 0.069
+    },
+    {
+     "um": 7,
+     "name": "ポンピエ",
+     "tan_ref": 8.7,
+     "tan_now": 11.2,
+     "tan_drop": -0.287,
+     "share_ref": 9.11,
+     "share_now": 7.039,
+     "fuku_drop": 0.04,
+     "combo_drop": 0.003,
+     "score": 0.013
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 35.6,
-     "now": 35.6,
-     "drop": 0.0
+     "combo": "1-6",
+     "ref": 15.7,
+     "now": 10.2,
+     "drop": 0.35
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 11.6,
-     "now": 11.6,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 44.0,
-     "now": 44.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 5.9,
-     "now": 5.9,
-     "drop": 0.0
+     "combo": "7-10",
+     "ref": 35.9,
+     "now": 23.5,
+     "drop": 0.345
     },
     {
      "bt": "wide",
      "combo": "6-10",
      "ref": 26.2,
-     "now": 26.2,
-     "drop": 0.0
+     "now": 17.9,
+     "drop": 0.317
+    },
+    {
+     "bt": "wide",
+     "combo": "9-10",
+     "ref": 9.7,
+     "now": 6.7,
+     "drop": 0.309
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-9-10",
+     "ref": 91.2,
+     "now": 63.2,
+     "drop": 0.307
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番ガウラディスコに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル41%・市場評価37%→51%、合成45%)。"
   },
   {
    "race_id": "202609050304",
@@ -72488,8 +72489,8 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:15",
-   "updated": "10:59:50",
-   "mtp": 15.2,
+   "updated": "11:02:50",
+   "mtp": 12.2,
    "horses": [
     {
      "um": 5,
@@ -72589,9 +72590,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -72686,7 +72689,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 10:59 JST",
+ "updated": "2026-12-12 11:02 JST",
  "perf": {
   "buy": {
    "kpi": {
