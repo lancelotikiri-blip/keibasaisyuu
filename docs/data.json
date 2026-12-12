@@ -72489,113 +72489,114 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:15",
-   "updated": "11:08:50",
-   "mtp": 6.2,
+   "updated": "11:11:51",
+   "mtp": 3.1,
    "horses": [
     {
-     "um": 5,
-     "name": "バトラーズワーフ",
-     "tan_ref": 2.7,
-     "tan_now": 2.7,
-     "tan_drop": 0.0,
-     "share_ref": 29.12,
-     "share_now": 29.12,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 4,
+     "name": "ゴールドストーム",
+     "tan_ref": 7.4,
+     "tan_now": 5.6,
+     "tan_drop": 0.243,
+     "share_ref": 10.625,
+     "share_now": 14.087,
+     "fuku_drop": 0.158,
+     "combo_drop": 0.103,
+     "score": 0.342
     },
     {
      "um": 8,
      "name": "スズカダブル",
      "tan_ref": 3.3,
-     "tan_now": 3.3,
-     "tan_drop": 0.0,
+     "tan_now": 2.9,
+     "tan_drop": 0.121,
      "share_ref": 23.826,
-     "share_now": 23.826,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 27.203,
+     "fuku_drop": 0.214,
+     "combo_drop": -0.023,
+     "score": 0.185
     },
     {
-     "um": 9,
-     "name": "リードアクトレス",
-     "tan_ref": 12.7,
-     "tan_now": 12.7,
-     "tan_drop": 0.0,
-     "share_ref": 6.191,
-     "share_now": 6.191,
+     "um": 5,
+     "name": "バトラーズワーフ",
+     "tan_ref": 2.7,
+     "tan_now": 2.5,
+     "tan_drop": 0.074,
+     "share_ref": 29.12,
+     "share_now": 31.555,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.001,
+     "score": 0.074
     },
     {
      "um": 7,
      "name": "アナザーエース",
      "tan_ref": 8.3,
-     "tan_now": 8.3,
-     "tan_drop": 0.0,
+     "tan_now": 9.9,
+     "tan_drop": -0.193,
      "share_ref": 9.473,
-     "share_now": 9.473,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 7.968,
+     "fuku_drop": 0.174,
+     "combo_drop": -0.055,
+     "score": 0.052
     },
     {
-     "um": 4,
-     "name": "ゴールドストーム",
-     "tan_ref": 7.4,
-     "tan_now": 7.4,
-     "tan_drop": 0.0,
-     "share_ref": 10.625,
-     "share_now": 10.625,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "リードアクトレス",
+     "tan_ref": 12.7,
+     "tan_now": 13.8,
+     "tan_drop": -0.087,
+     "share_ref": 6.191,
+     "share_now": 5.717,
+     "fuku_drop": 0.136,
+     "combo_drop": -0.052,
+     "score": 0.041
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-8",
-     "ref": 2.4,
-     "now": 2.4,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "4-7",
+     "ref": 43.6,
+     "now": 26.9,
+     "drop": 0.383
+    },
+    {
+     "bt": "umaren",
+     "combo": "2-4",
+     "ref": 89.6,
+     "now": 57.6,
+     "drop": 0.357
     },
     {
      "bt": "wide",
-     "combo": "5-9",
-     "ref": 4.1,
-     "now": 4.1,
-     "drop": 0.0
+     "combo": "4-5",
+     "ref": 4.0,
+     "now": 2.7,
+     "drop": 0.325
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-4",
+     "ref": 62.5,
+     "now": 46.2,
+     "drop": 0.261
     },
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 27.7,
-     "now": 27.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 26.0,
-     "now": 26.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 18.5,
-     "now": 18.5,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 9.8,
+     "now": 7.4,
+     "drop": 0.245
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(このレースは買う予定がないため、買い目は追加しない(変化だけを記録))。"
   },
   {
    "race_id": "202606050304",
@@ -72604,13 +72605,112 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:25",
-   "updated": "11:08:44",
-   "mtp": 16.3,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:11:44",
+   "mtp": 13.3,
+   "horses": [
+    {
+     "um": 2,
+     "name": "レイコック",
+     "tan_ref": 3.8,
+     "tan_now": 3.8,
+     "tan_drop": 0.0,
+     "share_ref": 20.901,
+     "share_now": 20.901,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "キャッチアップ",
+     "tan_ref": 181.1,
+     "tan_now": 181.1,
+     "tan_drop": 0.0,
+     "share_ref": 0.439,
+     "share_now": 0.439,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 11,
+     "name": "ナムラジョン",
+     "tan_ref": 163.5,
+     "tan_now": 163.5,
+     "tan_drop": 0.0,
+     "share_ref": 0.486,
+     "share_now": 0.486,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "セイウンオオゾラ",
+     "tan_ref": 56.1,
+     "tan_now": 56.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.416,
+     "share_now": 1.416,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 15,
+     "name": "セイルトゥグローリ",
+     "tan_ref": 21.5,
+     "tan_now": 21.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.694,
+     "share_now": 3.694,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 63.9,
+     "now": 63.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-18",
+     "ref": 53.4,
+     "now": 53.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-17",
+     "ref": 91.6,
+     "now": 91.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 81.6,
+     "now": 81.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 17.2,
+     "now": 17.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -72705,7 +72805,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 11:08 JST",
+ "updated": "2026-12-12 11:11 JST",
  "perf": {
   "buy": {
    "kpi": {
