@@ -72953,113 +72953,114 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:15",
-   "updated": "12:09:44",
-   "mtp": 5.3,
+   "updated": "12:12:44",
+   "mtp": 2.3,
    "horses": [
+    {
+     "um": 12,
+     "name": "イシュバランケ",
+     "tan_ref": 7.7,
+     "tan_now": 5.4,
+     "tan_drop": 0.299,
+     "share_ref": 10.314,
+     "share_now": 14.682,
+     "fuku_drop": 0.227,
+     "combo_drop": 0.146,
+     "score": 0.44
+    },
+    {
+     "um": 13,
+     "name": "サラトガピクルス",
+     "tan_ref": 9.1,
+     "tan_now": 7.9,
+     "tan_drop": 0.132,
+     "share_ref": 8.727,
+     "share_now": 10.036,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.048,
+     "score": 0.231
+    },
     {
      "um": 4,
      "name": "ルージュアルシーヴ",
      "tan_ref": 3.5,
-     "tan_now": 3.5,
-     "tan_drop": 0.0,
+     "tan_now": 3.3,
+     "tan_drop": 0.057,
      "share_ref": 22.691,
-     "share_now": 22.691,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 24.025,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.008,
+     "score": 0.095
     },
     {
-     "um": 7,
-     "name": "ツクバグルーヴィー",
-     "tan_ref": 62.2,
-     "tan_now": 62.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.277,
-     "share_now": 1.277,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 2,
+     "name": "アルデニクス",
+     "tan_ref": 4.9,
+     "tan_now": 4.6,
+     "tan_drop": 0.061,
+     "share_ref": 16.208,
+     "share_now": 17.236,
+     "fuku_drop": 0.059,
+     "combo_drop": -0.046,
+     "score": 0.079
     },
     {
-     "um": 3,
-     "name": "ミスティークローズ",
-     "tan_ref": 31.0,
-     "tan_now": 31.0,
-     "tan_drop": 0.0,
-     "share_ref": 2.562,
-     "share_now": 2.562,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 10,
-     "name": "ペアスタードライブ",
-     "tan_ref": 71.1,
-     "tan_now": 71.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.117,
-     "share_now": 1.117,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "オリジナルギフト",
-     "tan_ref": 54.2,
-     "tan_now": 54.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.465,
-     "share_now": 1.465,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "ベラジオレガリア",
+     "tan_ref": 5.9,
+     "tan_now": 6.1,
+     "tan_drop": -0.034,
+     "share_ref": 13.461,
+     "share_now": 12.997,
+     "fuku_drop": 0.24,
+     "combo_drop": 0.004,
+     "score": 0.074
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 39.9,
-     "now": 39.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 56.6,
-     "now": 56.6,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 66.7,
-     "now": 66.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
+     "combo": "6-12",
      "ref": 9.6,
-     "now": 9.6,
-     "drop": 0.0
+     "now": 6.3,
+     "drop": 0.344
+    },
+    {
+     "bt": "umaren",
+     "combo": "12-13",
+     "ref": 26.6,
+     "now": 18.5,
+     "drop": 0.305
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-12",
+     "ref": 26.4,
+     "now": 18.5,
+     "drop": 0.299
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 25.3,
-     "now": 25.3,
-     "drop": 0.0
+     "combo": "12-13",
+     "ref": 8.8,
+     "now": 6.2,
+     "drop": 0.295
+    },
+    {
+     "bt": "wide",
+     "combo": "12-15",
+     "ref": 45.7,
+     "now": 32.6,
+     "drop": 0.287
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番イシュバランケに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル32%・市場評価31%→41%、合成35%)。"
   },
   {
    "race_id": "202607040305",
@@ -73068,8 +73069,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:25",
-   "updated": "12:09:51",
-   "mtp": 15.1,
+   "updated": "12:12:51",
+   "mtp": 12.1,
    "horses": [
     {
      "um": 3,
@@ -73169,9 +73170,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -73266,7 +73269,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 12:09 JST",
+ "updated": "2026-12-12 12:12 JST",
  "perf": {
   "buy": {
    "kpi": {
