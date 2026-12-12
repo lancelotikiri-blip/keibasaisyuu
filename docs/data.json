@@ -72373,8 +72373,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "11:05",
-   "updated": "10:56:44",
-   "mtp": 8.3,
+   "updated": "10:59:44",
+   "mtp": 5.3,
    "horses": [
     {
      "um": 9,
@@ -72475,10 +72475,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202609050304",
@@ -72487,10 +72488,107 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:15",
-   "updated": "10:56:50",
-   "mtp": 18.2,
-   "horses": [],
-   "combos": [],
+   "updated": "10:59:50",
+   "mtp": 15.2,
+   "horses": [
+    {
+     "um": 5,
+     "name": "バトラーズワーフ",
+     "tan_ref": 2.7,
+     "tan_now": 2.7,
+     "tan_drop": 0.0,
+     "share_ref": 29.12,
+     "share_now": 29.12,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "スズカダブル",
+     "tan_ref": 3.3,
+     "tan_now": 3.3,
+     "tan_drop": 0.0,
+     "share_ref": 23.826,
+     "share_now": 23.826,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "リードアクトレス",
+     "tan_ref": 12.7,
+     "tan_now": 12.7,
+     "tan_drop": 0.0,
+     "share_ref": 6.191,
+     "share_now": 6.191,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "アナザーエース",
+     "tan_ref": 8.3,
+     "tan_now": 8.3,
+     "tan_drop": 0.0,
+     "share_ref": 9.473,
+     "share_now": 9.473,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ゴールドストーム",
+     "tan_ref": 7.4,
+     "tan_now": 7.4,
+     "tan_drop": 0.0,
+     "share_ref": 10.625,
+     "share_now": 10.625,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 2.4,
+     "now": 2.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 4.1,
+     "now": 4.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 27.7,
+     "now": 27.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 26.0,
+     "now": 26.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 18.5,
+     "now": 18.5,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -72588,7 +72686,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 10:56 JST",
+ "updated": "2026-12-12 10:59 JST",
  "perf": {
   "buy": {
    "kpi": {
