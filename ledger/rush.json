@@ -10171,6 +10171,7 @@
  },
  "202607040312": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -10181,114 +10182,115 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:25",
-   "updated": "16:18:05",
-   "mtp": 6.9,
+   "updated": "16:21:06",
+   "mtp": 3.9,
    "horses": [
+    {
+     "um": 12,
+     "name": "ラヴネヴァーダイズ",
+     "tan_ref": 7.8,
+     "tan_now": 5.1,
+     "tan_drop": 0.346,
+     "share_ref": 10.181,
+     "share_now": 15.522,
+     "fuku_drop": 0.208,
+     "combo_drop": 0.128,
+     "score": 0.473
+    },
+    {
+     "um": 3,
+     "name": "セッシュウ",
+     "tan_ref": 5.1,
+     "tan_now": 3.6,
+     "tan_drop": 0.294,
+     "share_ref": 15.572,
+     "share_now": 21.989,
+     "fuku_drop": 0.364,
+     "combo_drop": 0.067,
+     "score": 0.437
+    },
+    {
+     "um": 4,
+     "name": "ライトハウス",
+     "tan_ref": 29.5,
+     "tan_now": 24.6,
+     "tan_drop": 0.166,
+     "share_ref": 2.692,
+     "share_now": 3.218,
+     "fuku_drop": 0.355,
+     "combo_drop": 0.019,
+     "score": 0.282
+    },
+    {
+     "um": 5,
+     "name": "エブリデイ",
+     "tan_ref": 4.8,
+     "tan_now": 4.5,
+     "tan_drop": 0.062,
+     "share_ref": 16.545,
+     "share_now": 17.591,
+     "fuku_drop": 0.176,
+     "combo_drop": -0.011,
+     "score": 0.115
+    },
     {
      "um": 15,
      "name": "レイズテンペスト",
      "tan_ref": 7.9,
-     "tan_now": 7.9,
-     "tan_drop": 0.0,
+     "tan_now": 7.6,
+     "tan_drop": 0.038,
      "share_ref": 10.053,
-     "share_now": 10.053,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 11,
-     "name": "ユーウェイン",
-     "tan_ref": 141.0,
-     "tan_now": 141.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.563,
-     "share_now": 0.563,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "キングクレオール",
-     "tan_ref": 39.9,
-     "tan_now": 39.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.99,
-     "share_now": 1.99,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ワカミヤイリオス",
-     "tan_ref": 88.3,
-     "tan_now": 88.3,
-     "tan_drop": 0.0,
-     "share_ref": 0.899,
-     "share_now": 0.899,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "メイショウサトノヒ",
-     "tan_ref": 27.1,
-     "tan_now": 27.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.93,
-     "share_now": 2.93,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 10.416,
+     "fuku_drop": 0.185,
+     "combo_drop": -0.066,
+     "score": 0.094
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 86.4,
-     "now": 86.4,
-     "drop": 0.0
+     "combo": "10-12",
+     "ref": 31.5,
+     "now": 19.2,
+     "drop": 0.39
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 6.6,
-     "now": 6.6,
-     "drop": 0.0
+     "combo": "3-12",
+     "ref": 6.9,
+     "now": 4.5,
+     "drop": 0.348
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-12",
+     "ref": 17.3,
+     "now": 11.3,
+     "drop": 0.347
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 28.1,
-     "now": 28.1,
-     "drop": 0.0
+     "combo": "12-14",
+     "ref": 11.1,
+     "now": 7.4,
+     "drop": 0.333
     },
     {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 91.8,
-     "now": 91.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 47.8,
-     "now": 47.8,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "10-12",
+     "ref": 95.5,
+     "now": 64.8,
+     "drop": 0.321
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番ラヴネヴァーダイズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル31%・市場評価30%→34%、合成32%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 12番ラヴネヴァーダイズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル31%・市場評価30%→34%、合成32%)。"
  }
 }
