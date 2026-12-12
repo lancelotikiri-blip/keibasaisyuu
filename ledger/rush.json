@@ -9923,6 +9923,7 @@
  },
  "202609050312": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -9933,114 +9934,133 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:01",
-   "updated": "15:54:06",
-   "mtp": 6.9,
+   "updated": "15:57:12",
+   "mtp": 3.8,
    "horses": [
     {
      "um": 9,
      "name": "イトカワサクラ",
      "tan_ref": 5.5,
-     "tan_now": 5.5,
-     "tan_drop": 0.0,
+     "tan_now": 3.9,
+     "tan_drop": 0.291,
      "share_ref": 14.259,
-     "share_now": 14.259,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "コニーアイランド",
-     "tan_ref": 2.3,
-     "tan_now": 2.3,
-     "tan_drop": 0.0,
-     "share_ref": 34.097,
-     "share_now": 34.097,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 20.263,
+     "fuku_drop": 0.154,
+     "combo_drop": -0.066,
+     "score": 0.337
     },
     {
      "um": 3,
      "name": "エバーグルーヴ",
      "tan_ref": 12.7,
-     "tan_now": 12.7,
-     "tan_drop": 0.0,
+     "tan_now": 11.0,
+     "tan_drop": 0.134,
      "share_ref": 6.175,
-     "share_now": 6.175,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ファストフォワード",
-     "tan_ref": 2.8,
-     "tan_now": 2.8,
-     "tan_drop": 0.0,
-     "share_ref": 28.008,
-     "share_now": 28.008,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 7.184,
+     "fuku_drop": 0.136,
+     "combo_drop": -0.037,
+     "score": 0.175
     },
     {
      "um": 5,
      "name": "ジェルブロア",
      "tan_ref": 17.1,
-     "tan_now": 17.1,
-     "tan_drop": 0.0,
+     "tan_now": 15.1,
+     "tan_drop": 0.117,
      "share_ref": 4.586,
-     "share_now": 4.586,
+     "share_now": 5.234,
+     "fuku_drop": 0.087,
+     "combo_drop": -0.047,
+     "score": 0.143
+    },
+    {
+     "um": 6,
+     "name": "ファストフォワード",
+     "tan_ref": 2.8,
+     "tan_now": 2.4,
+     "tan_drop": 0.143,
+     "share_ref": 28.008,
+     "share_now": 32.927,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.075,
+     "score": 0.143
+    },
+    {
+     "um": 7,
+     "name": "コニーアイランド",
+     "tan_ref": 2.3,
+     "tan_now": 3.0,
+     "tan_drop": -0.304,
+     "share_ref": 34.097,
+     "share_now": 26.342,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.04,
      "score": 0.0
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-8",
-     "ref": 80.1,
-     "now": 80.1,
-     "drop": 0.0
+     "combo": "5-6",
+     "ref": 6.7,
+     "now": 5.0,
+     "drop": 0.254
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-7",
+     "ref": 4.4,
+     "now": 3.4,
+     "drop": 0.227
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 2.5,
+     "now": 2.0,
+     "drop": 0.2
     },
     {
      "bt": "wide",
      "combo": "5-9",
      "ref": 6.7,
-     "now": 6.7,
-     "drop": 0.0
+     "now": 5.4,
+     "drop": 0.194
     },
     {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 1.9,
-     "now": 1.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 47.3,
-     "now": 47.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 1.8,
-     "now": 1.8,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "6-7-9",
+     "ref": 4.3,
+     "now": 3.5,
+     "drop": 0.186
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番イトカワサクラに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル50%・市場評価50%→60%、合成54%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 9番イトカワサクラに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル50%・市場評価50%→60%、合成54%)。"
+ },
+ "202606050312": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050312",
+   "date": "2026-12-12",
+   "venue": "中山",
+   "race_no": 12.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "16:15",
+   "updated": "15:57:05",
+   "mtp": 17.9,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
