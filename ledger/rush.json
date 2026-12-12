@@ -8169,6 +8169,7 @@
  },
  "202607040305": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -8179,9 +8180,45 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:25",
-   "updated": "12:18:44",
-   "mtp": 6.3,
+   "updated": "12:21:44",
+   "mtp": 3.3,
    "horses": [
+    {
+     "um": 11,
+     "name": "ダノンブルーバード",
+     "tan_ref": 8.5,
+     "tan_now": 5.4,
+     "tan_drop": 0.365,
+     "share_ref": 9.358,
+     "share_now": 14.588,
+     "fuku_drop": 0.4,
+     "combo_drop": 0.08,
+     "score": 0.525
+    },
+    {
+     "um": 2,
+     "name": "ベルノアール",
+     "tan_ref": 11.1,
+     "tan_now": 10.7,
+     "tan_drop": 0.036,
+     "share_ref": 7.166,
+     "share_now": 7.362,
+     "fuku_drop": 0.227,
+     "combo_drop": -0.027,
+     "score": 0.104
+    },
+    {
+     "um": 6,
+     "name": "ダノンイグナイト",
+     "tan_ref": 4.6,
+     "tan_now": 4.4,
+     "tan_drop": 0.043,
+     "share_ref": 17.291,
+     "share_now": 17.903,
+     "fuku_drop": 0.188,
+     "combo_drop": -0.04,
+     "score": 0.1
+    },
     {
      "um": 3,
      "name": "ジャスティンモナコ",
@@ -8189,55 +8226,141 @@
      "tan_now": 1.8,
      "tan_drop": 0.0,
      "share_ref": 44.189,
-     "share_now": 44.189,
+     "share_now": 43.764,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.047,
      "score": 0.0
     },
     {
      "um": 1,
      "name": "ワタシシシュンキ",
      "tan_ref": 35.2,
-     "tan_now": 35.2,
-     "tan_drop": 0.0,
+     "tan_now": 57.9,
+     "tan_drop": -0.645,
      "share_ref": 2.26,
-     "share_now": 2.26,
+     "share_now": 1.361,
+     "fuku_drop": -0.64,
+     "combo_drop": -0.372,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-10-11",
+     "ref": 89.6,
+     "now": 61.1,
+     "drop": 0.318
+    },
+    {
+     "bt": "wide",
+     "combo": "3-6",
+     "ref": 2.5,
+     "now": 1.8,
+     "drop": 0.28
+    },
+    {
+     "bt": "umaren",
+     "combo": "10-11",
+     "ref": 60.2,
+     "now": 45.4,
+     "drop": 0.246
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "5-6-11",
+     "ref": 72.3,
+     "now": 55.3,
+     "drop": 0.235
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 4.4,
+     "now": 3.5,
+     "drop": 0.205
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 11番ダノンブルーバードに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル36%・市場評価33%→55%、合成43%)。"
+  },
+  "note": "4分前の確認: 11番ダノンブルーバードに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル36%・市場評価33%→55%、合成43%)。"
+ },
+ "202609050306": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202609050306",
+   "date": "2026-12-12",
+   "venue": "阪神",
+   "race_no": 6.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:35",
+   "updated": "12:21:50",
+   "mtp": 13.2,
+   "horses": [
+    {
+     "um": 3,
+     "name": "ジーティーイーリス",
+     "tan_ref": 1.6,
+     "tan_now": 1.6,
+     "tan_drop": 0.0,
+     "share_ref": 48.862,
+     "share_now": 48.862,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 9,
-     "name": "ガブロ",
-     "tan_ref": 23.0,
-     "tan_now": 23.0,
+     "um": 1,
+     "name": "ローザセレステ",
+     "tan_ref": 8.7,
+     "tan_now": 8.7,
      "tan_drop": 0.0,
-     "share_ref": 3.458,
-     "share_now": 3.458,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "プーティン",
-     "tan_ref": 22.7,
-     "tan_now": 22.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.504,
-     "share_now": 3.504,
+     "share_ref": 8.986,
+     "share_now": 8.986,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "デックドアリア",
-     "tan_ref": 25.0,
-     "tan_now": 25.0,
+     "name": "タガノシンフォニー",
+     "tan_ref": 25.6,
+     "tan_now": 25.6,
      "tan_drop": 0.0,
-     "share_ref": 3.182,
-     "share_now": 3.182,
+     "share_ref": 3.054,
+     "share_now": 3.054,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "メイショウエポワス",
+     "tan_ref": 17.1,
+     "tan_now": 17.1,
+     "tan_drop": 0.0,
+     "share_ref": 4.572,
+     "share_now": 4.572,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ブルースプリング",
+     "tan_ref": 7.5,
+     "tan_now": 7.5,
+     "tan_drop": 0.0,
+     "share_ref": 10.424,
+     "share_now": 10.424,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -8246,65 +8369,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 4.4,
-     "now": 4.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "6-7",
-     "ref": 9.4,
-     "now": 9.4,
+     "ref": 43.0,
+     "now": 43.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-8",
-     "ref": 31.6,
-     "now": 31.6,
+     "ref": 14.6,
+     "now": 14.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-9",
-     "ref": 14.1,
-     "now": 14.1,
+     "ref": 19.1,
+     "now": 19.1,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-10",
-     "ref": 16.1,
-     "now": 16.1,
+     "ref": 36.3,
+     "now": 36.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 25.1,
+     "now": 25.1,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202609050306": {
-  "cps": [],
-  "last": {
-   "race_id": "202609050306",
-   "date": "2026-12-12",
-   "venue": "阪神",
-   "race_no": 6.0,
-   "race_name": "2歳新馬",
-   "post_time": "12:35",
-   "updated": "12:18:50",
-   "mtp": 16.2,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
