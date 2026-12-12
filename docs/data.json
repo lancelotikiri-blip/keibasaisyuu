@@ -72141,10 +72141,107 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:45",
-   "updated": "10:41:50",
-   "mtp": 3.2,
-   "horses": [],
-   "combos": [],
+   "updated": "10:43:50",
+   "mtp": 1.2,
+   "horses": [
+    {
+     "um": 10,
+     "name": "サンライズビッグ",
+     "tan_ref": 8.8,
+     "tan_now": 6.8,
+     "tan_drop": 0.227,
+     "share_ref": 8.862,
+     "share_now": 11.561,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.016,
+     "score": 0.287
+    },
+    {
+     "um": 9,
+     "name": "スタニスラス",
+     "tan_ref": 2.1,
+     "tan_now": 1.7,
+     "tan_drop": 0.19,
+     "share_ref": 37.137,
+     "share_now": 46.246,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.008,
+     "score": 0.19
+    },
+    {
+     "um": 8,
+     "name": "アルピグレン",
+     "tan_ref": 23.8,
+     "tan_now": 33.1,
+     "tan_drop": -0.391,
+     "share_ref": 3.277,
+     "share_now": 2.375,
+     "fuku_drop": 0.179,
+     "combo_drop": 0.175,
+     "score": 0.141
+    },
+    {
+     "um": 3,
+     "name": "ジルドール",
+     "tan_ref": 15.0,
+     "tan_now": 17.3,
+     "tan_drop": -0.153,
+     "share_ref": 5.199,
+     "share_now": 4.544,
+     "fuku_drop": 0.05,
+     "combo_drop": 0.033,
+     "score": 0.031
+    },
+    {
+     "um": 11,
+     "name": "マコトブリッツ",
+     "tan_ref": 2.4,
+     "tan_now": 2.9,
+     "tan_drop": -0.208,
+     "share_ref": 32.495,
+     "share_now": 27.109,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.064,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "umaren",
+     "combo": "8-9",
+     "ref": 40.5,
+     "now": 25.6,
+     "drop": 0.368
+    },
+    {
+     "bt": "umaren",
+     "combo": "8-11",
+     "ref": 64.9,
+     "now": 45.3,
+     "drop": 0.302
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-8-9",
+     "ref": 98.3,
+     "now": 69.0,
+     "drop": 0.298
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 9.1,
+     "now": 6.6,
+     "drop": 0.275
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "8-9-10",
+     "ref": 53.4,
+     "now": 39.5,
+     "drop": 0.26
+    }
+   ],
    "cps": [
     4,
     8,
@@ -72160,10 +72257,107 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:55",
-   "updated": "10:41:44",
-   "mtp": 13.3,
-   "horses": [],
-   "combos": [],
+   "updated": "10:44:44",
+   "mtp": 10.3,
+   "horses": [
+    {
+     "um": 7,
+     "name": "スワーヴバシレウス",
+     "tan_ref": 2.8,
+     "tan_now": 2.8,
+     "tan_drop": 0.0,
+     "share_ref": 28.2,
+     "share_now": 28.2,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 1,
+     "name": "ノーブルパラス",
+     "tan_ref": 94.9,
+     "tan_now": 94.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.832,
+     "share_now": 0.832,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "レンミッキ",
+     "tan_ref": 44.3,
+     "tan_now": 44.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.782,
+     "share_now": 1.782,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ナイルブルー",
+     "tan_ref": 23.4,
+     "tan_now": 23.4,
+     "tan_drop": 0.0,
+     "share_ref": 3.374,
+     "share_now": 3.374,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "クールボビー",
+     "tan_ref": 37.8,
+     "tan_now": 37.8,
+     "tan_drop": 0.0,
+     "share_ref": 2.089,
+     "share_now": 2.089,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 17.4,
+     "now": 17.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 69.2,
+     "now": 69.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 25.9,
+     "now": 25.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 6.3,
+     "now": 6.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 71.4,
+     "now": 71.4,
+     "drop": 0.0
+    }
+   ],
    "cps": [
     15
    ],
@@ -72263,7 +72457,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 10:41 JST",
+ "updated": "2026-12-12 10:44 JST",
  "perf": {
   "buy": {
    "kpi": {
