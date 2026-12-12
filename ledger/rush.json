@@ -9542,8 +9542,8 @@
    "race_no": 9.0,
    "race_name": "黒松賞",
    "post_time": "14:15",
-   "updated": "14:03:44",
-   "mtp": 11.3,
+   "updated": "14:06:44",
+   "mtp": 8.3,
    "horses": [
     {
      "um": 8,
@@ -9650,5 +9650,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040309": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040309",
+   "date": "2026-12-12",
+   "venue": "中京",
+   "race_no": 9.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "14:25",
+   "updated": "14:06:51",
+   "mtp": 18.1,
+   "horses": [
+    {
+     "um": 8,
+     "name": "",
+     "tan_ref": 999.9,
+     "tan_now": 999.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.079,
+     "share_now": 0.079,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "パワポケグッド",
+     "tan_ref": 80.4,
+     "tan_now": 80.4,
+     "tan_drop": 0.0,
+     "share_ref": 0.98,
+     "share_now": 0.98,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "チェイスザウィンド",
+     "tan_ref": 69.8,
+     "tan_now": 69.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.129,
+     "share_now": 1.129,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 11,
+     "name": "トーアケルキラ",
+     "tan_ref": 33.1,
+     "tan_now": 33.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.381,
+     "share_now": 2.381,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "ステイアンビシャス",
+     "tan_ref": 6.5,
+     "tan_now": 6.5,
+     "tan_drop": 0.0,
+     "share_ref": 12.123,
+     "share_now": 12.123,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 11.7,
+     "now": 11.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 32.0,
+     "now": 32.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 98.1,
+     "now": 98.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 95.7,
+     "now": 95.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 4.9,
+     "now": 4.9,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
