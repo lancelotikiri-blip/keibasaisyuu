@@ -73997,8 +73997,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:45",
-   "updated": "13:33:44",
-   "mtp": 11.3,
+   "updated": "13:36:44",
+   "mtp": 8.3,
    "horses": [
     {
      "um": 11,
@@ -74103,6 +74103,118 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040308",
+   "date": "2026-12-12",
+   "venue": "中京",
+   "race_no": 8.0,
+   "race_name": "つわぶき賞",
+   "post_time": "13:55",
+   "updated": "13:36:51",
+   "mtp": 18.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ソニックアイル",
+     "tan_ref": 1.8,
+     "tan_now": 1.8,
+     "tan_drop": 0.0,
+     "share_ref": 43.264,
+     "share_now": 43.264,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ルージュセレーノ",
+     "tan_ref": 2.3,
+     "tan_now": 2.3,
+     "tan_drop": 0.0,
+     "share_ref": 33.859,
+     "share_now": 33.859,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "シャドウアリア",
+     "tan_ref": 14.1,
+     "tan_now": 14.1,
+     "tan_drop": 0.0,
+     "share_ref": 5.523,
+     "share_now": 5.523,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ピクシーブラスト",
+     "tan_ref": 13.5,
+     "tan_now": 13.5,
+     "tan_drop": 0.0,
+     "share_ref": 5.769,
+     "share_now": 5.769,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ビンチャリ",
+     "tan_ref": 21.8,
+     "tan_now": 21.8,
+     "tan_drop": 0.0,
+     "share_ref": 3.572,
+     "share_now": 3.572,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-6",
+     "ref": 8.5,
+     "now": 8.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-5",
+     "ref": 4.5,
+     "now": 4.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-7",
+     "ref": 43.3,
+     "now": 43.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-6",
+     "ref": 43.5,
+     "now": 43.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-5",
+     "ref": 28.1,
+     "now": 28.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -74197,7 +74309,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-12 13:33 JST",
+ "updated": "2026-12-12 13:36 JST",
  "perf": {
   "buy": {
    "kpi": {
