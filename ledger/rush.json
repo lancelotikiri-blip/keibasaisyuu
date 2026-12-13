@@ -11077,8 +11077,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:16:24",
-   "mtp": 3.6,
+   "updated": "12:19:24",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 2,
@@ -11199,8 +11199,8 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:30",
-   "updated": "12:16:17",
-   "mtp": 13.7,
+   "updated": "12:19:17",
+   "mtp": 10.7,
    "horses": [
     {
      "um": 1,
@@ -11210,18 +11210,6 @@
      "tan_drop": 0.0,
      "share_ref": 1.366,
      "share_now": 1.366,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ブリングライト",
-     "tan_ref": 18.1,
-     "tan_now": 18.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.391,
-     "share_now": 4.391,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -11258,6 +11246,18 @@
      "tan_drop": 0.0,
      "share_ref": 22.078,
      "share_now": 22.078,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "アメリカンビヨンド",
+     "tan_ref": 3.4,
+     "tan_now": 3.4,
+     "tan_drop": 0.0,
+     "share_ref": 23.377,
+     "share_now": 23.377,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
