@@ -12069,8 +12069,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:37:17",
-   "mtp": 2.7,
+   "updated": "13:39:17",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 5,
@@ -12191,8 +12191,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:50",
-   "updated": "13:37:24",
-   "mtp": 12.6,
+   "updated": "13:40:24",
+   "mtp": 9.6,
    "horses": [
     {
      "um": 1,
@@ -12219,13 +12219,13 @@
      "score": 0.0
     },
     {
-     "um": 3,
-     "name": "オプティモ",
-     "tan_ref": 11.6,
-     "tan_now": 11.6,
+     "um": 4,
+     "name": "オコタンペ",
+     "tan_ref": 27.2,
+     "tan_now": 27.2,
      "tan_drop": 0.0,
-     "share_ref": 6.847,
-     "share_now": 6.847,
+     "share_ref": 2.92,
+     "share_now": 2.92,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -12299,5 +12299,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040409": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040409",
+   "date": "2026-12-13",
+   "venue": "中京",
+   "race_no": 9.0,
+   "race_name": "西尾特別",
+   "post_time": "14:00",
+   "updated": "13:40:18",
+   "mtp": 19.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "オリーボーレン",
+     "tan_ref": 8.5,
+     "tan_now": 8.5,
+     "tan_drop": 0.0,
+     "share_ref": 9.383,
+     "share_now": 9.383,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "サッポロイクコ",
+     "tan_ref": 10.2,
+     "tan_now": 10.2,
+     "tan_drop": 0.0,
+     "share_ref": 7.819,
+     "share_now": 7.819,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "エイシンウィスパー",
+     "tan_ref": 8.2,
+     "tan_now": 8.2,
+     "tan_drop": 0.0,
+     "share_ref": 9.726,
+     "share_now": 9.726,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ウィンターガーデン",
+     "tan_ref": 7.5,
+     "tan_now": 7.5,
+     "tan_drop": 0.0,
+     "share_ref": 10.634,
+     "share_now": 10.634,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ゼータレティクル",
+     "tan_ref": 101.8,
+     "tan_now": 101.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.783,
+     "share_now": 0.783,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 20.5,
+     "now": 20.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 24.0,
+     "now": 24.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-16",
+     "ref": 48.5,
+     "now": 48.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 26.1,
+     "now": 26.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 45.2,
+     "now": 45.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
