@@ -142167,20 +142167,32 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:13:24",
-   "mtp": 6.6,
+   "updated": "12:16:24",
+   "mtp": 3.6,
    "horses": [
     {
-     "um": 1,
-     "name": "ユウジョウノアカシ",
-     "tan_ref": 20.0,
-     "tan_now": 20.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.929,
-     "share_now": 3.929,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 2,
+     "name": "グンフィエズル",
+     "tan_ref": 7.8,
+     "tan_now": 5.7,
+     "tan_drop": 0.269,
+     "share_ref": 10.075,
+     "share_now": 13.961,
+     "fuku_drop": 0.423,
+     "combo_drop": 0.009,
+     "score": 0.401
+    },
+    {
+     "um": 10,
+     "name": "ライオンダンシャク",
+     "tan_ref": 7.1,
+     "tan_now": 5.4,
+     "tan_drop": 0.239,
+     "share_ref": 11.069,
+     "share_now": 14.736,
+     "fuku_drop": 0.35,
+     "combo_drop": 0.006,
+     "score": 0.348
     },
     {
      "um": 3,
@@ -142189,91 +142201,80 @@
      "tan_now": 1.8,
      "tan_drop": 0.0,
      "share_ref": 43.66,
-     "share_now": 43.66,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 44.209,
+     "fuku_drop": 0.154,
+     "combo_drop": -0.041,
+     "score": 0.046
+    },
+    {
+     "um": 1,
+     "name": "ユウジョウノアカシ",
+     "tan_ref": 20.0,
+     "tan_now": 28.6,
+     "tan_drop": -0.43,
+     "share_ref": 3.929,
+     "share_now": 2.782,
+     "fuku_drop": -0.321,
+     "combo_drop": -0.308,
      "score": 0.0
     },
     {
      "um": 4,
      "name": "ジョーシュタルク",
      "tan_ref": 26.8,
-     "tan_now": 26.8,
-     "tan_drop": 0.0,
+     "tan_now": 33.1,
+     "tan_drop": -0.235,
      "share_ref": 2.932,
-     "share_now": 2.932,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "レッドパセオ",
-     "tan_ref": 9.0,
-     "tan_now": 9.0,
-     "tan_drop": 0.0,
-     "share_ref": 8.732,
-     "share_now": 8.732,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "フラムルージュ",
-     "tan_ref": 16.2,
-     "tan_now": 16.2,
-     "tan_drop": 0.0,
-     "share_ref": 4.851,
-     "share_now": 4.851,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 2.404,
+     "fuku_drop": -0.158,
+     "combo_drop": -0.183,
      "score": 0.0
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 19.9,
-     "now": 19.9,
-     "drop": 0.0
+     "combo": "2-6",
+     "ref": 13.2,
+     "now": 7.8,
+     "drop": 0.409
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 16.7,
-     "now": 16.7,
-     "drop": 0.0
+     "combo": "2-3",
+     "ref": 3.9,
+     "now": 2.4,
+     "drop": 0.385
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-3-4",
+     "ref": 78.1,
+     "now": 55.7,
+     "drop": 0.287
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-4-5",
+     "ref": 94.3,
+     "now": 67.6,
+     "drop": 0.283
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 43.5,
-     "now": 43.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 36.5,
-     "now": 36.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 15.9,
-     "now": 15.9,
-     "drop": 0.0
+     "combo": "3-10",
+     "ref": 3.3,
+     "now": 2.4,
+     "drop": 0.273
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 2番グンフィエズルに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル37%・市場評価27%→43%、合成39%)。"
   },
   {
    "race_id": "202607040406",
@@ -142282,13 +142283,112 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:30",
-   "updated": "12:13:17",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:16:17",
+   "mtp": 13.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "バンダムソレール",
+     "tan_ref": 58.2,
+     "tan_now": 58.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.366,
+     "share_now": 1.366,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ブリングライト",
+     "tan_ref": 18.1,
+     "tan_now": 18.1,
+     "tan_drop": 0.0,
+     "share_ref": 4.391,
+     "share_now": 4.391,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ウェイヨー",
+     "tan_ref": 27.9,
+     "tan_now": 27.9,
+     "tan_drop": 0.0,
+     "share_ref": 2.849,
+     "share_now": 2.849,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ダイイズキャスト",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 13.03,
+     "share_now": 13.03,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ビスケットアソート",
+     "tan_ref": 3.6,
+     "tan_now": 3.6,
+     "tan_drop": 0.0,
+     "share_ref": 22.078,
+     "share_now": 22.078,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 5.0,
+     "now": 5.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 7.8,
+     "now": 7.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 5.2,
+     "now": 5.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 11.6,
+     "now": 11.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 11.3,
+     "now": 11.3,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -142383,7 +142483,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 12:13 JST",
+ "updated": "2026-12-13 12:16 JST",
  "perf": {
   "buy": {
    "kpi": {
