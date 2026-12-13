@@ -12182,6 +12182,7 @@
  },
  "202609050408": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -12192,118 +12193,121 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:50",
-   "updated": "13:43:24",
-   "mtp": 6.6,
+   "updated": "13:46:24",
+   "mtp": 3.6,
    "horses": [
     {
-     "um": 1,
-     "name": "ショウナンラリー",
-     "tan_ref": 67.3,
-     "tan_now": 67.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.18,
-     "share_now": 1.18,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "ミライテーラー",
+     "tan_ref": 10.4,
+     "tan_now": 7.2,
+     "tan_drop": 0.308,
+     "share_ref": 7.637,
+     "share_now": 10.971,
+     "fuku_drop": 0.097,
+     "combo_drop": 0.089,
+     "score": 0.381
+    },
+    {
+     "um": 3,
+     "name": "オプティモ",
+     "tan_ref": 11.6,
+     "tan_now": 8.8,
+     "tan_drop": 0.241,
+     "share_ref": 6.847,
+     "share_now": 8.976,
+     "fuku_drop": 0.312,
+     "combo_drop": 0.072,
+     "score": 0.371
     },
     {
      "um": 2,
      "name": "ゴールドアーチ",
      "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
+     "tan_now": 4.8,
+     "tan_drop": 0.213,
      "share_ref": 13.021,
-     "share_now": 13.021,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 16.457,
+     "fuku_drop": 0.348,
+     "combo_drop": 0.064,
+     "score": 0.35
     },
     {
-     "um": 4,
-     "name": "オコタンペ",
-     "tan_ref": 27.2,
-     "tan_now": 27.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.92,
-     "share_now": 2.92,
+     "um": 15,
+     "name": "ダノンステート",
+     "tan_ref": 5.2,
+     "tan_now": 4.1,
+     "tan_drop": 0.212,
+     "share_ref": 15.275,
+     "share_now": 19.267,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.05,
+     "score": 0.236
     },
     {
-     "um": 5,
-     "name": "ゼファーテソーロ",
-     "tan_ref": 10.7,
-     "tan_now": 10.7,
-     "tan_drop": 0.0,
-     "share_ref": 7.423,
-     "share_now": 7.423,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ナムラモモ",
-     "tan_ref": 26.4,
-     "tan_now": 26.4,
-     "tan_drop": 0.0,
-     "share_ref": 3.009,
-     "share_now": 3.009,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "ゼロヴィジビリティ",
+     "tan_ref": 3.7,
+     "tan_now": 3.8,
+     "tan_drop": -0.027,
+     "share_ref": 21.467,
+     "share_now": 20.788,
+     "fuku_drop": 0.062,
+     "combo_drop": -0.011,
+     "score": 0.019
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-16",
-     "ref": 92.4,
-     "now": 92.4,
-     "drop": 0.0
+     "combo": "3-14",
+     "ref": 22.1,
+     "now": 14.5,
+     "drop": 0.344
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 49.8,
-     "now": 49.8,
-     "drop": 0.0
+     "combo": "3-15",
+     "ref": 10.1,
+     "now": 6.7,
+     "drop": 0.337
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-3-14",
+     "ref": 92.5,
+     "now": 61.6,
+     "drop": 0.334
+    },
+    {
+     "bt": "umaren",
+     "combo": "14-15",
+     "ref": 42.9,
+     "now": 28.7,
+     "drop": 0.331
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 45.4,
-     "now": 45.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-13",
-     "ref": 36.7,
-     "now": 36.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-14",
-     "ref": 73.0,
-     "now": 73.0,
-     "drop": 0.0
+     "combo": "5-15",
+     "ref": 10.5,
+     "now": 7.3,
+     "drop": 0.305
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 14番ミライテーラーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性24%が基準25%未満(3着以内の可能性 モデル24%・市場評価22%→24%、合成24%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 14番ミライテーラーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性24%が基準25%未満(3着以内の可能性 モデル24%・市場評価22%→24%、合成24%)。"
  },
  "202607040409": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202607040409",
    "date": "2026-12-13",
@@ -12311,8 +12315,8 @@
    "race_no": 9.0,
    "race_name": "西尾特別",
    "post_time": "14:00",
-   "updated": "13:43:17",
-   "mtp": 16.7,
+   "updated": "13:46:17",
+   "mtp": 13.7,
    "horses": [
     {
      "um": 1,
@@ -12412,9 +12416,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
