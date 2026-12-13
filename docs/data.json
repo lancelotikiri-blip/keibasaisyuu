@@ -143327,113 +143327,114 @@
    "race_no": 9.0,
    "race_name": "西尾特別",
    "post_time": "14:00",
-   "updated": "13:55:24",
-   "mtp": 4.6,
+   "updated": "13:58:24",
+   "mtp": 1.6,
    "horses": [
     {
-     "um": 1,
-     "name": "オリーボーレン",
-     "tan_ref": 8.5,
-     "tan_now": 8.5,
-     "tan_drop": 0.0,
-     "share_ref": 9.383,
-     "share_now": 9.383,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 5,
+     "name": "ウィンターガーデン",
+     "tan_ref": 7.5,
+     "tan_now": 3.7,
+     "tan_drop": 0.507,
+     "share_ref": 10.634,
+     "share_now": 21.44,
+     "fuku_drop": 0.308,
+     "combo_drop": 0.138,
+     "score": 0.668
     },
     {
-     "um": 3,
-     "name": "サッポロイクコ",
-     "tan_ref": 10.2,
-     "tan_now": 10.2,
-     "tan_drop": 0.0,
-     "share_ref": 7.819,
-     "share_now": 7.819,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "バースデイフライト",
+     "tan_ref": 8.2,
+     "tan_now": 5.4,
+     "tan_drop": 0.341,
+     "share_ref": 9.726,
+     "share_now": 14.69,
+     "fuku_drop": 0.438,
+     "combo_drop": 0.033,
+     "score": 0.489
+    },
+    {
+     "um": 2,
+     "name": "ダイチノナポリ",
+     "tan_ref": 3.9,
+     "tan_now": 3.6,
+     "tan_drop": 0.077,
+     "share_ref": 20.449,
+     "share_now": 22.036,
+     "fuku_drop": 0.133,
+     "combo_drop": -0.041,
+     "score": 0.117
     },
     {
      "um": 4,
      "name": "エイシンウィスパー",
      "tan_ref": 8.2,
-     "tan_now": 8.2,
-     "tan_drop": 0.0,
+     "tan_now": 8.6,
+     "tan_drop": -0.049,
      "share_ref": 9.726,
-     "share_now": 9.726,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 9.224,
+     "fuku_drop": 0.161,
+     "combo_drop": -0.009,
+     "score": 0.048
     },
     {
-     "um": 5,
-     "name": "ウィンターガーデン",
-     "tan_ref": 7.5,
-     "tan_now": 7.5,
-     "tan_drop": 0.0,
-     "share_ref": 10.634,
-     "share_now": 10.634,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ゼータレティクル",
-     "tan_ref": 101.8,
-     "tan_now": 101.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.783,
-     "share_now": 0.783,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "リトルスカーレット",
+     "tan_ref": 36.2,
+     "tan_now": 71.1,
+     "tan_drop": -0.964,
+     "share_ref": 2.203,
+     "share_now": 1.116,
+     "fuku_drop": -0.556,
+     "combo_drop": 0.052,
+     "score": 0.026
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 20.5,
-     "now": 20.5,
-     "drop": 0.0
+     "combo": "3-5",
+     "ref": 13.7,
+     "now": 5.0,
+     "drop": 0.635
     },
     {
      "bt": "wide",
-     "combo": "5-13",
-     "ref": 24.0,
-     "now": 24.0,
-     "drop": 0.0
+     "combo": "5-9",
+     "ref": 12.2,
+     "now": 7.7,
+     "drop": 0.369
+    },
+    {
+     "bt": "umaren",
+     "combo": "5-9",
+     "ref": 27.8,
+     "now": 19.3,
+     "drop": 0.306
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 48.5,
-     "now": 48.5,
-     "drop": 0.0
+     "combo": "4-9",
+     "ref": 11.8,
+     "now": 8.3,
+     "drop": 0.297
     },
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 26.1,
-     "now": 26.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 45.2,
-     "now": 45.2,
-     "drop": 0.0
+     "combo": "2-5",
+     "ref": 6.1,
+     "now": 4.3,
+     "drop": 0.295
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 5番ウィンターガーデンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル31%・市場評価27%→37%、合成34%)。"
   },
   {
    "race_id": "202606050409",
@@ -143442,8 +143443,8 @@
    "race_no": 9.0,
    "race_name": "霞ケ浦特別",
    "post_time": "14:10",
-   "updated": "13:55:17",
-   "mtp": 14.7,
+   "updated": "13:58:17",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
@@ -143642,7 +143643,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 13:55 JST",
+ "updated": "2026-12-13 13:58 JST",
  "perf": {
   "buy": {
    "kpi": {
