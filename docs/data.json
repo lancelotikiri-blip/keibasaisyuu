@@ -142747,113 +142747,114 @@
    "race_no": 7.0,
    "race_name": "2歳1勝クラス",
    "post_time": "13:10",
-   "updated": "13:04:17",
-   "mtp": 5.7,
+   "updated": "13:07:17",
+   "mtp": 2.7,
    "horses": [
     {
-     "um": 1,
-     "name": "ホウオウシュウ",
-     "tan_ref": 7.7,
-     "tan_now": 7.7,
-     "tan_drop": 0.0,
-     "share_ref": 10.341,
-     "share_now": 10.341,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ヘイヴァイタヒチ",
-     "tan_ref": 8.5,
-     "tan_now": 8.5,
-     "tan_drop": 0.0,
-     "share_ref": 9.368,
-     "share_now": 9.368,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ファブリック",
-     "tan_ref": 19.6,
-     "tan_now": 19.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.062,
-     "share_now": 4.062,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ガヤーズサムライ",
-     "tan_ref": 21.6,
-     "tan_now": 21.6,
-     "tan_drop": 0.0,
-     "share_ref": 3.686,
-     "share_now": 3.686,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "モルスリール",
+     "tan_ref": 7.2,
+     "tan_now": 4.2,
+     "tan_drop": 0.417,
+     "share_ref": 11.059,
+     "share_now": 18.886,
+     "fuku_drop": 0.346,
+     "combo_drop": 0.117,
+     "score": 0.579
     },
     {
      "um": 5,
      "name": "ホウオウマジカル",
      "tan_ref": 5.9,
-     "tan_now": 5.9,
-     "tan_drop": 0.0,
+     "tan_now": 3.9,
+     "tan_drop": 0.339,
      "share_ref": 13.496,
-     "share_now": 13.496,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 20.339,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.006,
+     "score": 0.417
+    },
+    {
+     "um": 1,
+     "name": "ホウオウシュウ",
+     "tan_ref": 7.7,
+     "tan_now": 7.5,
+     "tan_drop": 0.026,
+     "share_ref": 10.341,
+     "share_now": 10.576,
+     "fuku_drop": 0.367,
+     "combo_drop": 0.034,
+     "score": 0.153
+    },
+    {
+     "um": 9,
+     "name": "デミアン",
+     "tan_ref": 6.3,
+     "tan_now": 7.0,
+     "tan_drop": -0.111,
+     "share_ref": 12.639,
+     "share_now": 11.332,
+     "fuku_drop": -0.038,
+     "combo_drop": 0.038,
+     "score": 0.019
+    },
+    {
+     "um": 2,
+     "name": "ヘイヴァイタヒチ",
+     "tan_ref": 8.5,
+     "tan_now": 13.0,
+     "tan_drop": -0.529,
+     "share_ref": 9.368,
+     "share_now": 6.102,
+     "fuku_drop": -0.259,
+     "combo_drop": -0.091,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-8",
-     "ref": 44.8,
-     "now": 44.8,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "5-6-9",
+     "ref": 60.0,
+     "now": 40.5,
+     "drop": 0.325
+    },
+    {
+     "bt": "umaren",
+     "combo": "5-6",
+     "ref": 17.2,
+     "now": 11.8,
+     "drop": 0.314
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-9-10",
+     "ref": 56.7,
+     "now": 40.8,
+     "drop": 0.28
     },
     {
      "bt": "wide",
-     "combo": "5-9",
-     "ref": 10.6,
-     "now": 10.6,
-     "drop": 0.0
+     "combo": "5-6",
+     "ref": 6.8,
+     "now": 4.9,
+     "drop": 0.279
     },
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 4.2,
-     "now": 4.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-11",
-     "ref": 33.2,
-     "now": 33.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-12",
-     "ref": 20.2,
-     "now": 20.2,
-     "drop": 0.0
+     "combo": "1-6",
+     "ref": 7.6,
+     "now": 5.5,
+     "drop": 0.276
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 6番モルスリールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル32%・市場評価26%→41%、合成36%)。"
   },
   {
    "race_id": "202609050407",
@@ -142862,8 +142863,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:20",
-   "updated": "13:04:24",
-   "mtp": 15.6,
+   "updated": "13:07:24",
+   "mtp": 12.6,
    "horses": [
     {
      "um": 1,
@@ -142902,13 +142903,13 @@
      "score": 0.0
     },
     {
-     "um": 5,
-     "name": "コスモグローリー",
-     "tan_ref": 15.8,
-     "tan_now": 15.8,
+     "um": 4,
+     "name": "アームアンフルール",
+     "tan_ref": 160.1,
+     "tan_now": 160.1,
      "tan_drop": 0.0,
-     "share_ref": 5.012,
-     "share_now": 5.012,
+     "share_ref": 0.495,
+     "share_now": 0.495,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -142963,9 +142964,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -143060,7 +143063,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 13:04 JST",
+ "updated": "2026-12-13 13:07 JST",
  "perf": {
   "buy": {
    "kpi": {
