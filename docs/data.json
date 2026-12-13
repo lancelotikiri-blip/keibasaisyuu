@@ -141471,15 +141471,113 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:50:24",
-   "mtp": 9.6,
-   "horses": [],
-   "combos": [],
+   "updated": "10:53:25",
+   "mtp": 6.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ウィリーウィリー",
+     "tan_ref": 41.3,
+     "tan_now": 41.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.856,
+     "share_now": 1.856,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "キタノディレク",
+     "tan_ref": 163.8,
+     "tan_now": 163.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.468,
+     "share_now": 0.468,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ノヴァカーラ",
+     "tan_ref": 28.6,
+     "tan_now": 28.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.68,
+     "share_now": 2.68,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ダディーズレガリア",
+     "tan_ref": 16.6,
+     "tan_now": 16.6,
+     "tan_drop": 0.0,
+     "share_ref": 4.618,
+     "share_now": 4.618,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ユイノキャッツアイ",
+     "tan_ref": 7.9,
+     "tan_now": 7.9,
+     "tan_drop": 0.0,
+     "share_ref": 9.703,
+     "share_now": 9.703,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 32.2,
+     "now": 32.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 13.3,
+     "now": 13.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 11.0,
+     "now": 11.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 18.4,
+     "now": 18.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 53.0,
+     "now": 53.0,
+     "drop": 0.0
+    }
+   ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202607040404",
@@ -141488,10 +141586,107 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "10:50:17",
-   "mtp": 19.7,
-   "horses": [],
-   "combos": [],
+   "updated": "10:53:18",
+   "mtp": 16.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ワンコール",
+     "tan_ref": 72.5,
+     "tan_now": 72.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.099,
+     "share_now": 1.099,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 17,
+     "name": "スナークルーベンス",
+     "tan_ref": 25.6,
+     "tan_now": 25.6,
+     "tan_drop": 0.0,
+     "share_ref": 3.113,
+     "share_now": 3.113,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "コスモコジオスコ",
+     "tan_ref": 41.4,
+     "tan_now": 41.4,
+     "tan_drop": 0.0,
+     "share_ref": 1.925,
+     "share_now": 1.925,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "マイネルカエルラ",
+     "tan_ref": 102.0,
+     "tan_now": 102.0,
+     "tan_drop": 0.0,
+     "share_ref": 0.781,
+     "share_now": 0.781,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ヴィンチェローズ",
+     "tan_ref": 57.1,
+     "tan_now": 57.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.395,
+     "share_now": 1.395,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 81.6,
+     "now": 81.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 28.0,
+     "now": 28.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-12",
+     "ref": 37.2,
+     "now": 37.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 88.4,
+     "now": 88.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-17",
+     "ref": 90.7,
+     "now": 90.7,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -141589,7 +141784,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 10:50 JST",
+ "updated": "2026-12-13 10:53 JST",
  "perf": {
   "buy": {
    "kpi": {
