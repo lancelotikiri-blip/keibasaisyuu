@@ -12430,6 +12430,7 @@
  },
  "202606050409": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -12440,118 +12441,121 @@
    "race_no": 9.0,
    "race_name": "霞ケ浦特別",
    "post_time": "14:10",
-   "updated": "14:04:17",
-   "mtp": 5.7,
+   "updated": "14:07:17",
+   "mtp": 2.7,
    "horses": [
     {
-     "um": 1,
-     "name": "スタニングヴュー",
-     "tan_ref": 22.6,
-     "tan_now": 22.6,
-     "tan_drop": 0.0,
-     "share_ref": 3.516,
-     "share_now": 3.516,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "フリーヤ",
+     "tan_ref": 5.7,
+     "tan_now": 3.9,
+     "tan_drop": 0.316,
+     "share_ref": 13.94,
+     "share_now": 20.381,
+     "fuku_drop": 0.286,
+     "combo_drop": -0.061,
+     "score": 0.402
     },
     {
-     "um": 2,
-     "name": "マイネルフォルツァ",
-     "tan_ref": 21.5,
-     "tan_now": 21.5,
-     "tan_drop": 0.0,
-     "share_ref": 3.696,
-     "share_now": 3.696,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "バセリーナ",
-     "tan_ref": 56.6,
-     "tan_now": 56.6,
-     "tan_drop": 0.0,
-     "share_ref": 1.404,
-     "share_now": 1.404,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "スワローシチー",
-     "tan_ref": 17.2,
-     "tan_now": 17.2,
-     "tan_drop": 0.0,
-     "share_ref": 4.62,
-     "share_now": 4.62,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "ドッグウッド",
+     "tan_ref": 6.5,
+     "tan_now": 4.9,
+     "tan_drop": 0.246,
+     "share_ref": 12.224,
+     "share_now": 16.222,
+     "fuku_drop": 0.238,
+     "combo_drop": 0.023,
+     "score": 0.329
     },
     {
      "um": 5,
      "name": "ウィンターベル",
      "tan_ref": 9.6,
-     "tan_now": 9.6,
-     "tan_drop": 0.0,
+     "tan_now": 8.1,
+     "tan_drop": 0.156,
      "share_ref": 8.277,
-     "share_now": 8.277,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 9.813,
+     "fuku_drop": 0.282,
+     "combo_drop": 0.103,
+     "score": 0.292
+    },
+    {
+     "um": 11,
+     "name": "ウェイクフィールド",
+     "tan_ref": 5.4,
+     "tan_now": 4.7,
+     "tan_drop": 0.13,
+     "share_ref": 14.714,
+     "share_now": 16.912,
+     "fuku_drop": 0.32,
+     "combo_drop": 0.072,
+     "score": 0.262
+    },
+    {
+     "um": 10,
+     "name": "ヤマニンガラッシア",
+     "tan_ref": 10.9,
+     "tan_now": 14.0,
+     "tan_drop": -0.284,
+     "share_ref": 7.29,
+     "share_now": 5.678,
+     "fuku_drop": 0.273,
+     "combo_drop": 0.033,
+     "score": 0.098
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-6",
-     "ref": 21.2,
-     "now": 21.2,
-     "drop": 0.0
+     "combo": "10-11",
+     "ref": 13.7,
+     "now": 9.4,
+     "drop": 0.314
     },
     {
      "bt": "wide",
-     "combo": "5-7",
-     "ref": 23.5,
-     "now": 23.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-8",
-     "ref": 45.9,
-     "now": 45.9,
-     "drop": 0.0
+     "combo": "11-14",
+     "ref": 7.7,
+     "now": 5.4,
+     "drop": 0.299
     },
     {
      "bt": "wide",
      "combo": "5-9",
      "ref": 25.4,
-     "now": 25.4,
-     "drop": 0.0
+     "now": 18.0,
+     "drop": 0.291
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 9.9,
+     "now": 7.4,
+     "drop": 0.253
     },
     {
      "bt": "wide",
      "combo": "5-10",
      "ref": 19.2,
-     "now": 19.2,
-     "drop": 0.0
+     "now": 14.5,
+     "drop": 0.245
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 13番フリーヤに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル39%・市場評価34%→45%、合成41%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 13番フリーヤに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル39%・市場評価34%→45%、合成41%)。"
  },
  "202609050409": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050409",
    "date": "2026-12-13",
@@ -12559,8 +12563,8 @@
    "race_no": 9.0,
    "race_name": "オリオンS",
    "post_time": "14:20",
-   "updated": "14:04:24",
-   "mtp": 15.6,
+   "updated": "14:07:24",
+   "mtp": 12.6,
    "horses": [
     {
      "um": 1,
@@ -12660,9 +12664,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
