@@ -142051,113 +142051,114 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "12:04:17",
-   "mtp": 5.7,
+   "updated": "12:07:17",
+   "mtp": 2.7,
    "horses": [
-    {
-     "um": 1,
-     "name": "レジュイサンス",
-     "tan_ref": 20.0,
-     "tan_now": 20.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.918,
-     "share_now": 3.918,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ユイノアトヅケ",
-     "tan_ref": 61.0,
-     "tan_now": 61.0,
-     "tan_drop": 0.0,
-     "share_ref": 1.285,
-     "share_now": 1.285,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "シャンパンマドラー",
-     "tan_ref": 69.3,
-     "tan_now": 69.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.131,
-     "share_now": 1.131,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 4,
      "name": "ストームセイル",
      "tan_ref": 11.9,
-     "tan_now": 11.9,
-     "tan_drop": 0.0,
+     "tan_now": 6.7,
+     "tan_drop": 0.437,
      "share_ref": 6.585,
-     "share_now": 6.585,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 11.499,
+     "fuku_drop": 0.348,
+     "combo_drop": 0.067,
+     "score": 0.575
     },
     {
      "um": 5,
      "name": "フルグランフェット",
      "tan_ref": 25.6,
-     "tan_now": 25.6,
-     "tan_drop": 0.0,
+     "tan_now": 18.3,
+     "tan_drop": 0.285,
      "share_ref": 3.061,
-     "share_now": 3.061,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.21,
+     "fuku_drop": 0.3,
+     "combo_drop": 0.114,
+     "score": 0.432
+    },
+    {
+     "um": 7,
+     "name": "ミラベルプラム",
+     "tan_ref": 11.0,
+     "tan_now": 7.9,
+     "tan_drop": 0.282,
+     "share_ref": 7.123,
+     "share_now": 9.752,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.14,
+     "score": 0.402
+    },
+    {
+     "um": 16,
+     "name": "コールドケース",
+     "tan_ref": 19.0,
+     "tan_now": 16.7,
+     "tan_drop": 0.121,
+     "share_ref": 4.124,
+     "share_now": 4.613,
+     "fuku_drop": 0.148,
+     "combo_drop": -0.001,
+     "score": 0.165
+    },
+    {
+     "um": 9,
+     "name": "ジョイナーイメル",
+     "tan_ref": 43.9,
+     "tan_now": 52.8,
+     "tan_drop": -0.203,
+     "share_ref": 1.785,
+     "share_now": 1.459,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.01,
+     "score": 0.055
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 62.1,
-     "now": 62.1,
-     "drop": 0.0
+     "combo": "5-7",
+     "ref": 14.9,
+     "now": 7.4,
+     "drop": 0.503
+    },
+    {
+     "bt": "umaren",
+     "combo": "5-7",
+     "ref": 72.5,
+     "now": 42.1,
+     "drop": 0.419
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-7",
+     "ref": 30.9,
+     "now": 19.3,
+     "drop": 0.375
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 99.6,
-     "now": 99.6,
-     "drop": 0.0
+     "combo": "4-5",
+     "ref": 12.0,
+     "now": 7.8,
+     "drop": 0.35
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 76.0,
-     "now": 76.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 22.9,
-     "now": 22.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-16",
-     "ref": 84.0,
-     "now": 84.0,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 7.1,
+     "now": 4.7,
+     "drop": 0.338
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 4番ストームセイルに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル33%・市場評価28%→44%、合成37%)。"
   },
   {
    "race_id": "202609050405",
@@ -142166,8 +142167,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:04:24",
-   "mtp": 15.6,
+   "updated": "12:07:24",
+   "mtp": 12.6,
    "horses": [
     {
      "um": 1,
@@ -142267,9 +142268,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -142364,7 +142367,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 12:04 JST",
+ "updated": "2026-12-13 12:07 JST",
  "perf": {
   "buy": {
    "kpi": {
