@@ -141587,113 +141587,114 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "11:05:24",
-   "mtp": 4.6,
+   "updated": "11:08:24",
+   "mtp": 1.6,
    "horses": [
     {
-     "um": 1,
-     "name": "ワンコール",
-     "tan_ref": 72.5,
-     "tan_now": 72.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.099,
-     "share_now": 1.099,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "リカジョンファンク",
+     "tan_ref": 16.3,
+     "tan_now": 8.9,
+     "tan_drop": 0.454,
+     "share_ref": 4.888,
+     "share_now": 8.934,
+     "fuku_drop": 0.364,
+     "combo_drop": 0.09,
+     "score": 0.608
     },
     {
-     "um": 17,
-     "name": "スナークルーベンス",
-     "tan_ref": 25.6,
-     "tan_now": 25.6,
-     "tan_drop": 0.0,
-     "share_ref": 3.113,
-     "share_now": 3.113,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "トーアロイガル",
+     "tan_ref": 27.2,
+     "tan_now": 20.3,
+     "tan_drop": 0.254,
+     "share_ref": 2.929,
+     "share_now": 3.917,
+     "fuku_drop": 0.378,
+     "combo_drop": 0.148,
+     "score": 0.441
     },
     {
-     "um": 2,
-     "name": "コスモコジオスコ",
-     "tan_ref": 41.4,
-     "tan_now": 41.4,
-     "tan_drop": 0.0,
-     "share_ref": 1.925,
-     "share_now": 1.925,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "ミラクルミナクル",
+     "tan_ref": 5.9,
+     "tan_now": 5.3,
+     "tan_drop": 0.102,
+     "share_ref": 13.505,
+     "share_now": 15.002,
+     "fuku_drop": 0.188,
+     "combo_drop": -0.007,
+     "score": 0.158
     },
     {
-     "um": 4,
-     "name": "マイネルカエルラ",
-     "tan_ref": 102.0,
-     "tan_now": 102.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.781,
-     "share_now": 0.781,
+     "um": 10,
+     "name": "シホノノービレ",
+     "tan_ref": 1.6,
+     "tan_now": 1.5,
+     "tan_drop": 0.062,
+     "share_ref": 49.8,
+     "share_now": 53.009,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.019,
+     "score": 0.062
     },
     {
-     "um": 5,
-     "name": "ヴィンチェローズ",
-     "tan_ref": 57.1,
-     "tan_now": 57.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.395,
-     "share_now": 1.395,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "ダルマッコ",
+     "tan_ref": 7.6,
+     "tan_now": 8.2,
+     "tan_drop": -0.079,
+     "share_ref": 10.484,
+     "share_now": 9.697,
+     "fuku_drop": 0.15,
+     "combo_drop": 0.014,
+     "score": 0.052
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 81.6,
-     "now": 81.6,
-     "drop": 0.0
+     "combo": "13-17",
+     "ref": 48.1,
+     "now": 30.1,
+     "drop": 0.374
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 28.0,
-     "now": 28.0,
-     "drop": 0.0
+     "combo": "3-17",
+     "ref": 90.9,
+     "now": 58.8,
+     "drop": 0.353
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-13",
+     "ref": 63.5,
+     "now": 41.7,
+     "drop": 0.343
     },
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 37.2,
-     "now": 37.2,
-     "drop": 0.0
+     "combo": "3-8",
+     "ref": 16.5,
+     "now": 11.1,
+     "drop": 0.327
     },
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 88.4,
-     "now": 88.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-17",
-     "ref": 90.7,
-     "now": 90.7,
-     "drop": 0.0
+     "combo": "3-13",
+     "ref": 10.1,
+     "now": 7.2,
+     "drop": 0.287
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 13番リカジョンファンクに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル21%・市場評価29%→47%、合成31%)。"
   },
   {
    "race_id": "202606050404",
@@ -141702,8 +141703,8 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:20",
-   "updated": "11:05:17",
-   "mtp": 14.7,
+   "updated": "11:08:17",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
@@ -141902,7 +141903,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 11:05 JST",
+ "updated": "2026-12-13 11:08 JST",
  "perf": {
   "buy": {
    "kpi": {
