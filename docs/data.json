@@ -143808,113 +143808,114 @@
    "race_no": 12.0,
    "race_name": "甲東特別",
    "post_time": "16:25",
-   "updated": "16:18:46",
-   "mtp": 6.2,
+   "updated": "16:21:46",
+   "mtp": 3.2,
    "horses": [
     {
-     "um": 1,
-     "name": "メイショウミリオレ",
-     "tan_ref": 15.2,
-     "tan_now": 15.2,
-     "tan_drop": 0.0,
-     "share_ref": 5.201,
-     "share_now": 5.201,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "アイガーリー",
+     "tan_ref": 3.8,
+     "tan_now": 3.0,
+     "tan_drop": 0.211,
+     "share_ref": 20.803,
+     "share_now": 26.385,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.033,
+     "score": 0.287
     },
     {
-     "um": 10,
-     "name": "タナブイハチターボ",
-     "tan_ref": 18.5,
-     "tan_now": 18.5,
-     "tan_drop": 0.0,
-     "share_ref": 4.273,
-     "share_now": 4.273,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 9,
-     "name": "オックスアイ",
-     "tan_ref": 14.2,
-     "tan_now": 14.2,
-     "tan_drop": 0.0,
-     "share_ref": 5.567,
-     "share_now": 5.567,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "アンヘリータス",
-     "tan_ref": 38.4,
-     "tan_now": 38.4,
-     "tan_drop": 0.0,
-     "share_ref": 2.059,
-     "share_now": 2.059,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "ダークマルス",
+     "tan_ref": 3.2,
+     "tan_now": 2.6,
+     "tan_drop": 0.188,
+     "share_ref": 24.703,
+     "share_now": 30.444,
+     "fuku_drop": 0.077,
+     "combo_drop": -0.06,
+     "score": 0.211
     },
     {
      "um": 7,
      "name": "レッドフェルメール",
      "tan_ref": 7.3,
-     "tan_now": 7.3,
-     "tan_drop": 0.0,
+     "tan_now": 6.5,
+     "tan_drop": 0.11,
      "share_ref": 10.829,
-     "share_now": 10.829,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 12.178,
+     "fuku_drop": 0.261,
+     "combo_drop": -0.003,
+     "score": 0.188
+    },
+    {
+     "um": 9,
+     "name": "オックスアイ",
+     "tan_ref": 14.2,
+     "tan_now": 19.9,
+     "tan_drop": -0.401,
+     "share_ref": 5.567,
+     "share_now": 3.978,
+     "fuku_drop": 0.097,
+     "combo_drop": -0.126,
+     "score": 0.029
+    },
+    {
+     "um": 4,
+     "name": "クイックバイオ",
+     "tan_ref": 16.3,
+     "tan_now": 25.3,
+     "tan_drop": -0.552,
+     "share_ref": 4.85,
+     "share_now": 3.129,
+     "fuku_drop": 0.086,
+     "combo_drop": -0.222,
+     "score": 0.026
     }
    ],
    "combos": [
     {
+     "bt": "wide",
+     "combo": "2-6",
+     "ref": 6.2,
+     "now": 4.2,
+     "drop": 0.323
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 4.8,
+     "now": 3.3,
+     "drop": 0.312
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-7",
+     "ref": 15.9,
+     "now": 11.4,
+     "drop": 0.283
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-6",
+     "ref": 4.5,
+     "now": 3.4,
+     "drop": 0.244
+    },
+    {
      "bt": "sanrenpuku",
-     "combo": "1-3-5",
-     "ref": 78.0,
-     "now": 78.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "9-10",
-     "ref": 25.3,
-     "now": 25.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-9",
-     "ref": 45.5,
-     "now": 45.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 24.5,
-     "now": 24.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 16.2,
-     "now": 16.2,
-     "drop": 0.0
+     "combo": "3-6-7",
+     "ref": 8.9,
+     "now": 6.8,
+     "drop": 0.236
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 6番アイガーリーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル54%・市場評価46%→55%、合成54%)。"
   }
  ],
  "odds_calib": {
@@ -144009,7 +144010,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 16:18 JST",
+ "updated": "2026-12-13 16:21 JST",
  "perf": {
   "buy": {
    "kpi": {
