@@ -143443,8 +143443,8 @@
    "race_no": 9.0,
    "race_name": "霞ケ浦特別",
    "post_time": "14:10",
-   "updated": "14:01:17",
-   "mtp": 8.7,
+   "updated": "14:04:17",
+   "mtp": 5.7,
    "horses": [
     {
      "um": 1,
@@ -143545,10 +143545,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202609050409",
@@ -143557,10 +143558,107 @@
    "race_no": 9.0,
    "race_name": "オリオンS",
    "post_time": "14:20",
-   "updated": "14:01:25",
-   "mtp": 18.6,
-   "horses": [],
-   "combos": [],
+   "updated": "14:04:24",
+   "mtp": 15.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "チェルヴァーラ",
+     "tan_ref": 1.6,
+     "tan_now": 1.6,
+     "tan_drop": 0.0,
+     "share_ref": 49.118,
+     "share_now": 49.118,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "サダムオプシス",
+     "tan_ref": 16.8,
+     "tan_now": 16.8,
+     "tan_drop": 0.0,
+     "share_ref": 4.678,
+     "share_now": 4.678,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "ボンドロア",
+     "tan_ref": 31.6,
+     "tan_now": 31.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.487,
+     "share_now": 2.487,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ピンクジン",
+     "tan_ref": 49.1,
+     "tan_now": 49.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.601,
+     "share_now": 1.601,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ブラックオリンピア",
+     "tan_ref": 2.6,
+     "tan_now": 2.6,
+     "tan_drop": 0.0,
+     "share_ref": 30.226,
+     "share_now": 30.226,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-6",
+     "ref": 7.4,
+     "now": 7.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-4",
+     "ref": 24.7,
+     "now": 24.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-3",
+     "ref": 39.9,
+     "now": 39.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 39.1,
+     "now": 39.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 69.8,
+     "now": 69.8,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -143658,7 +143756,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 14:01 JST",
+ "updated": "2026-12-13 14:04 JST",
  "perf": {
   "buy": {
    "kpi": {
