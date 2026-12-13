@@ -10817,7 +10817,9 @@
   "note": "4分前の確認: 8番ブブカに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル21%・市場評価25%→52%、合成33%)。"
  },
  "202607040405": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202607040405",
    "date": "2026-12-13",
@@ -10825,13 +10827,113 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:00",
-   "updated": "11:43:17",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:46:17",
+   "mtp": 13.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ラッキーグロリー",
+     "tan_ref": 12.8,
+     "tan_now": 12.8,
+     "tan_drop": 0.0,
+     "share_ref": 6.098,
+     "share_now": 6.098,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "ジーティーキンセイ",
+     "tan_ref": 15.8,
+     "tan_now": 15.8,
+     "tan_drop": 0.0,
+     "share_ref": 4.94,
+     "share_now": 4.94,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "マノアヴァレー",
+     "tan_ref": 8.7,
+     "tan_now": 8.7,
+     "tan_drop": 0.0,
+     "share_ref": 8.972,
+     "share_now": 8.972,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ファイネストラン",
+     "tan_ref": 4.1,
+     "tan_now": 4.1,
+     "tan_drop": 0.0,
+     "share_ref": 19.037,
+     "share_now": 19.037,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ソウルレガシー",
+     "tan_ref": 25.5,
+     "tan_now": 25.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.061,
+     "share_now": 3.061,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-3-4",
+     "ref": 91.3,
+     "now": 91.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-7-8",
+     "ref": 86.1,
+     "now": 86.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-6-8",
+     "ref": 67.6,
+     "now": 67.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-5-7",
+     "ref": 56.1,
+     "now": 56.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-5-6",
+     "ref": 53.3,
+     "now": 53.3,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
