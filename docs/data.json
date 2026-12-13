@@ -142631,8 +142631,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:00",
-   "updated": "12:49:17",
-   "mtp": 10.7,
+   "updated": "12:52:24",
+   "mtp": 7.6,
    "horses": [
     {
      "um": 1,
@@ -142733,10 +142733,123 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050407",
+   "date": "2026-12-13",
+   "venue": "中山",
+   "race_no": 7.0,
+   "race_name": "2歳1勝クラス",
+   "post_time": "13:10",
+   "updated": "12:52:17",
+   "mtp": 17.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ホウオウシュウ",
+     "tan_ref": 7.7,
+     "tan_now": 7.7,
+     "tan_drop": 0.0,
+     "share_ref": 10.341,
+     "share_now": 10.341,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ヘイヴァイタヒチ",
+     "tan_ref": 8.5,
+     "tan_now": 8.5,
+     "tan_drop": 0.0,
+     "share_ref": 9.368,
+     "share_now": 9.368,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ファブリック",
+     "tan_ref": 19.6,
+     "tan_now": 19.6,
+     "tan_drop": 0.0,
+     "share_ref": 4.062,
+     "share_now": 4.062,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ガヤーズサムライ",
+     "tan_ref": 21.6,
+     "tan_now": 21.6,
+     "tan_drop": 0.0,
+     "share_ref": 3.686,
+     "share_now": 3.686,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ホウオウマジカル",
+     "tan_ref": 5.9,
+     "tan_now": 5.9,
+     "tan_drop": 0.0,
+     "share_ref": 13.496,
+     "share_now": 13.496,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 44.8,
+     "now": 44.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 10.6,
+     "now": 10.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 4.2,
+     "now": 4.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 33.2,
+     "now": 33.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 20.2,
+     "now": 20.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -142831,7 +142944,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 12:49 JST",
+ "updated": "2026-12-13 12:52 JST",
  "perf": {
   "buy": {
    "kpi": {
