@@ -142979,113 +142979,114 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:30",
-   "updated": "13:25:24",
-   "mtp": 4.6,
+   "updated": "13:28:24",
+   "mtp": 1.6,
    "horses": [
     {
-     "um": 1,
-     "name": "シャリキモン",
-     "tan_ref": 58.2,
-     "tan_now": 58.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.359,
-     "share_now": 1.359,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "オーサムユニバンス",
+     "tan_ref": 8.6,
+     "tan_now": 6.5,
+     "tan_drop": 0.244,
+     "share_ref": 9.199,
+     "share_now": 12.158,
+     "fuku_drop": 0.238,
+     "combo_drop": 0.066,
+     "score": 0.348
     },
     {
-     "um": 3,
-     "name": "ベストブラザーズ",
-     "tan_ref": 27.4,
-     "tan_now": 27.4,
-     "tan_drop": 0.0,
-     "share_ref": 2.887,
-     "share_now": 2.887,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "ロザーンジュ",
+     "tan_ref": 3.1,
+     "tan_now": 2.4,
+     "tan_drop": 0.226,
+     "share_ref": 25.52,
+     "share_now": 32.929,
+     "fuku_drop": 0.176,
+     "combo_drop": -0.061,
+     "score": 0.279
+    },
+    {
+     "um": 10,
+     "name": "アスクブームキセキ",
+     "tan_ref": 5.7,
+     "tan_now": 5.5,
+     "tan_drop": 0.035,
+     "share_ref": 13.879,
+     "share_now": 14.369,
+     "fuku_drop": 0.31,
+     "combo_drop": 0.092,
+     "score": 0.174
+    },
+    {
+     "um": 7,
+     "name": "レットミーテイク",
+     "tan_ref": 56.0,
+     "tan_now": 66.6,
+     "tan_drop": -0.189,
+     "share_ref": 1.413,
+     "share_now": 1.187,
+     "fuku_drop": 0.056,
+     "combo_drop": 0.16,
+     "score": 0.097
     },
     {
      "um": 4,
      "name": "マイネルリーヒム",
      "tan_ref": 22.2,
-     "tan_now": 22.2,
-     "tan_drop": 0.0,
+     "tan_now": 21.5,
+     "tan_drop": 0.032,
      "share_ref": 3.564,
-     "share_now": 3.564,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "レイアン",
-     "tan_ref": 53.5,
-     "tan_now": 53.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.479,
-     "share_now": 1.479,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "カリドーラ",
-     "tan_ref": 11.8,
-     "tan_now": 11.8,
-     "tan_drop": 0.0,
-     "share_ref": 6.704,
-     "share_now": 6.704,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 3.676,
+     "fuku_drop": 0.13,
+     "combo_drop": 0.003,
+     "score": 0.072
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-16",
-     "ref": 32.3,
-     "now": 32.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-18",
-     "ref": 72.8,
-     "now": 72.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 42.9,
-     "now": 42.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 34.5,
-     "now": 34.5,
-     "drop": 0.0
+     "combo": "4-12",
+     "ref": 25.4,
+     "now": 12.3,
+     "drop": 0.516
     },
     {
      "bt": "wide",
      "combo": "7-12",
      "ref": 92.7,
-     "now": 92.7,
-     "drop": 0.0
+     "now": 48.9,
+     "drop": 0.472
+    },
+    {
+     "bt": "wide",
+     "combo": "4-8",
+     "ref": 14.1,
+     "now": 8.8,
+     "drop": 0.376
+    },
+    {
+     "bt": "wide",
+     "combo": "10-12",
+     "ref": 12.3,
+     "now": 7.9,
+     "drop": 0.358
+    },
+    {
+     "bt": "umaren",
+     "combo": "2-10",
+     "ref": 33.0,
+     "now": 23.0,
+     "drop": 0.303
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 14番オーサムユニバンスに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル28%・市場評価33%→41%、合成34%)。"
   },
   {
    "race_id": "202606050408",
@@ -143094,8 +143095,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:25:17",
-   "mtp": 14.7,
+   "updated": "13:28:17",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
@@ -143105,6 +143106,18 @@
      "tan_drop": 0.0,
      "share_ref": 2.277,
      "share_now": 2.277,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ヴァレンティーニ",
+     "tan_ref": 17.4,
+     "tan_now": 17.4,
+     "tan_drop": 0.0,
+     "share_ref": 4.528,
+     "share_now": 4.528,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -143141,18 +143154,6 @@
      "tan_drop": 0.0,
      "share_ref": 13.821,
      "share_now": 13.821,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "カイトヴィント",
-     "tan_ref": 95.0,
-     "tan_now": 95.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.829,
-     "share_now": 0.829,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -143294,7 +143295,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 13:25 JST",
+ "updated": "2026-12-13 13:28 JST",
  "perf": {
   "buy": {
    "kpi": {
