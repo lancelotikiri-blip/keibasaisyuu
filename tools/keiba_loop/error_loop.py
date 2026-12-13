@@ -105,6 +105,7 @@ def main():
     ap.add_argument("--lam", type=float, default=1.0, help="C の外れの重み (1 + lam)")
     ap.add_argument("--params-json", default="", help="hp_tune.py の結果 (例: hp/cmaes.json)。1段目の設定に使う")
     ap.add_argument("--skip-c", action="store_true", help="C (外れの重み付け) を省く")
+    ap.add_argument("--novel", action="store_true", help="novel_features (騎手の選択・展開を差し引いた走り・負かした相手のその後) を1段目に足す")
     a = ap.parse_args()
     if a.params_json:
         import json
@@ -119,10 +120,15 @@ def main():
     t0 = time.time()
     cfg = C.load_config(a.config)
     df = load(a, cfg)
+    if a.novel:
+        from novel_features import NOVEL_FEATURES, add_novel
+        df = add_novel(df, a.agari)
     df["year"] = df.date.dt.year
     print(f"[info] 読み込み {len(df):,} 行 ({time.time()-t0:.0f}s)", flush=True)
     base = [f for f in cfg["features"] if f not in ODDS_COLS and f in df.columns]
     feats = base + RATING_FEATURES + [c for c in PERF_FEATURES + VENUE_FEATURES if c in df]
+    if a.novel:
+        feats += NOVEL_FEATURES
     X = C.prepare_X(df, feats)
     yw = (df.finish_rank == 1).astype(int).values
     y3 = (df.finish_rank <= 3).astype(int).values
