@@ -141819,113 +141819,114 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:23:17",
-   "mtp": 6.7,
+   "updated": "11:26:17",
+   "mtp": 3.7,
    "horses": [
+    {
+     "um": 8,
+     "name": "ブブカ",
+     "tan_ref": 19.4,
+     "tan_now": 19.7,
+     "tan_drop": -0.015,
+     "share_ref": 4.074,
+     "share_now": 3.968,
+     "fuku_drop": 0.5,
+     "combo_drop": -0.057,
+     "score": 0.15
+    },
+    {
+     "um": 2,
+     "name": "ノイエルング",
+     "tan_ref": 1.6,
+     "tan_now": 1.4,
+     "tan_drop": 0.125,
+     "share_ref": 49.4,
+     "share_now": 55.837,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.107,
+     "score": 0.125
+    },
+    {
+     "um": 7,
+     "name": "マサノブルスカイ",
+     "tan_ref": 46.5,
+     "tan_now": 44.8,
+     "tan_drop": 0.037,
+     "share_ref": 1.7,
+     "share_now": 1.745,
+     "fuku_drop": 0.029,
+     "combo_drop": -0.127,
+     "score": 0.045
+    },
     {
      "um": 1,
      "name": "ウンメイ",
      "tan_ref": 21.6,
-     "tan_now": 21.6,
-     "tan_drop": 0.0,
+     "tan_now": 22.2,
+     "tan_drop": -0.028,
      "share_ref": 3.659,
-     "share_now": 3.659,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 3.521,
+     "fuku_drop": 0.042,
+     "combo_drop": -0.088,
+     "score": 0.013
     },
     {
      "um": 11,
      "name": "ダノンデスティニー",
      "tan_ref": 3.6,
-     "tan_now": 3.6,
-     "tan_drop": 0.0,
+     "tan_now": 4.1,
+     "tan_drop": -0.139,
      "share_ref": 21.956,
-     "share_now": 21.956,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 10,
-     "name": "ノトコンゴウ",
-     "tan_ref": 34.8,
-     "tan_now": 34.8,
-     "tan_drop": 0.0,
-     "share_ref": 2.271,
-     "share_now": 2.271,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 9,
-     "name": "ツェアシュテーラー",
-     "tan_ref": 104.2,
-     "tan_now": 104.2,
-     "tan_drop": 0.0,
-     "share_ref": 0.759,
-     "share_now": 0.759,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "ブブカ",
-     "tan_ref": 19.4,
-     "tan_now": 19.4,
-     "tan_drop": 0.0,
-     "share_ref": 4.074,
-     "share_now": 4.074,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 19.066,
+     "fuku_drop": -0.091,
+     "combo_drop": -0.015,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-2-6",
-     "ref": 12.5,
-     "now": 12.5,
-     "drop": 0.0
-    },
-    {
      "bt": "wide",
-     "combo": "9-11",
-     "ref": 46.7,
-     "now": 46.7,
-     "drop": 0.0
+     "combo": "6-11",
+     "ref": 3.3,
+     "now": 2.2,
+     "drop": 0.333
     },
     {
      "bt": "wide",
      "combo": "8-11",
      "ref": 6.5,
-     "now": 6.5,
-     "drop": 0.0
+     "now": 4.9,
+     "drop": 0.246
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-6-11",
+     "ref": 3.7,
+     "now": 2.8,
+     "drop": 0.243
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 9.3,
-     "now": 9.3,
-     "drop": 0.0
+     "combo": "2-6",
+     "ref": 2.3,
+     "now": 1.8,
+     "drop": 0.217
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 90.2,
-     "now": 90.2,
-     "drop": 0.0
+     "combo": "4-6",
+     "ref": 69.8,
+     "now": 54.8,
+     "drop": 0.215
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 8番ブブカに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル21%・市場評価25%→52%、合成33%)。"
   }
  ],
  "odds_calib": {
@@ -142020,7 +142021,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 11:23 JST",
+ "updated": "2026-12-13 11:26 JST",
  "perf": {
   "buy": {
    "kpi": {
