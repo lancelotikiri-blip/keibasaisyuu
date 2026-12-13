@@ -142979,8 +142979,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:30",
-   "updated": "13:22:24",
-   "mtp": 7.6,
+   "updated": "13:25:24",
+   "mtp": 4.6,
    "horses": [
     {
      "um": 1,
@@ -143094,13 +143094,112 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:22:17",
-   "mtp": 17.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "13:25:17",
+   "mtp": 14.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "シャフメラン",
+     "tan_ref": 34.6,
+     "tan_now": 34.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.277,
+     "share_now": 2.277,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ゴールドビリーヴ",
+     "tan_ref": 81.9,
+     "tan_now": 81.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.962,
+     "share_now": 0.962,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "トライゴーニック",
+     "tan_ref": 4.8,
+     "tan_now": 4.8,
+     "tan_drop": 0.0,
+     "share_ref": 16.413,
+     "share_now": 16.413,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "スノーディーヴァ",
+     "tan_ref": 5.7,
+     "tan_now": 5.7,
+     "tan_drop": 0.0,
+     "share_ref": 13.821,
+     "share_now": 13.821,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "カイトヴィント",
+     "tan_ref": 95.0,
+     "tan_now": 95.0,
+     "tan_drop": 0.0,
+     "share_ref": 0.829,
+     "share_now": 0.829,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 38.2,
+     "now": 38.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 78.8,
+     "now": 78.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 71.7,
+     "now": 71.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 6.3,
+     "now": 6.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 8.6,
+     "now": 8.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -143195,7 +143294,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 13:22 JST",
+ "updated": "2026-12-13 13:25 JST",
  "perf": {
   "buy": {
    "kpi": {
