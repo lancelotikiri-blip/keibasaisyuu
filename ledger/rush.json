@@ -10818,6 +10818,7 @@
  },
  "202607040405": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -10828,115 +10829,116 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:00",
-   "updated": "11:55:24",
-   "mtp": 4.6,
+   "updated": "11:58:24",
+   "mtp": 1.6,
    "horses": [
-    {
-     "um": 1,
-     "name": "ラッキーグロリー",
-     "tan_ref": 12.8,
-     "tan_now": 12.8,
-     "tan_drop": 0.0,
-     "share_ref": 6.098,
-     "share_now": 6.098,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "ジーティーキンセイ",
-     "tan_ref": 15.8,
-     "tan_now": 15.8,
-     "tan_drop": 0.0,
-     "share_ref": 4.94,
-     "share_now": 4.94,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 7,
      "name": "マノアヴァレー",
      "tan_ref": 8.7,
-     "tan_now": 8.7,
-     "tan_drop": 0.0,
+     "tan_now": 5.5,
+     "tan_drop": 0.368,
      "share_ref": 8.972,
-     "share_now": 8.972,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 14.34,
+     "fuku_drop": 0.067,
+     "combo_drop": -0.075,
+     "score": 0.388
     },
     {
      "um": 6,
      "name": "ファイネストラン",
      "tan_ref": 4.1,
-     "tan_now": 4.1,
-     "tan_drop": 0.0,
+     "tan_now": 3.3,
+     "tan_drop": 0.195,
      "share_ref": 19.037,
-     "share_now": 19.037,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 23.9,
+     "fuku_drop": 0.077,
+     "combo_drop": 0.014,
+     "score": 0.225
     },
     {
-     "um": 4,
-     "name": "ソウルレガシー",
-     "tan_ref": 25.5,
-     "tan_now": 25.5,
-     "tan_drop": 0.0,
-     "share_ref": 3.061,
-     "share_now": 3.061,
+     "um": 5,
+     "name": "コナーユキ",
+     "tan_ref": 8.4,
+     "tan_now": 7.4,
+     "tan_drop": 0.119,
+     "share_ref": 9.292,
+     "share_now": 10.658,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.145,
+     "score": 0.119
+    },
+    {
+     "um": 8,
+     "name": "ジーティーキンセイ",
+     "tan_ref": 15.8,
+     "tan_now": 19.4,
+     "tan_drop": -0.228,
+     "share_ref": 4.94,
+     "share_now": 4.065,
+     "fuku_drop": 0.24,
+     "combo_drop": -0.089,
+     "score": 0.072
+    },
+    {
+     "um": 2,
+     "name": "ダブルマチュアード",
+     "tan_ref": 1.8,
+     "tan_now": 2.3,
+     "tan_drop": -0.278,
+     "share_ref": 43.362,
+     "share_now": 34.291,
+     "fuku_drop": 0.083,
+     "combo_drop": -0.011,
+     "score": 0.025
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "2-3-4",
-     "ref": 91.3,
-     "now": 91.3,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 6.4,
+     "now": 4.1,
+     "drop": 0.359
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-7-8",
-     "ref": 86.1,
-     "now": 86.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-6-8",
-     "ref": 67.6,
-     "now": 67.6,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-5-7",
-     "ref": 56.1,
-     "now": 56.1,
-     "drop": 0.0
+     "combo": "1-2-6",
+     "ref": 12.1,
+     "now": 8.7,
+     "drop": 0.281
     },
     {
      "bt": "sanrenpuku",
      "combo": "1-5-6",
      "ref": 53.3,
-     "now": 53.3,
-     "drop": 0.0
+     "now": 39.4,
+     "drop": 0.261
+    },
+    {
+     "bt": "wide",
+     "combo": "2-7",
+     "ref": 3.5,
+     "now": 2.6,
+     "drop": 0.257
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-4-6",
+     "ref": 47.8,
+     "now": 35.7,
+     "drop": 0.253
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 7番マノアヴァレーに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル34%・市場評価45%→47%、合成39%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 7番マノアヴァレーに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル34%・市場評価45%→47%、合成39%)。"
  },
  "202606050405": {
   "cps": [
@@ -10949,8 +10951,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:55:17",
-   "mtp": 14.7,
+   "updated": "11:58:17",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
