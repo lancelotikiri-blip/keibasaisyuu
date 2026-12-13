@@ -142747,8 +142747,8 @@
    "race_no": 7.0,
    "race_name": "2歳1勝クラス",
    "post_time": "13:10",
-   "updated": "13:07:17",
-   "mtp": 2.7,
+   "updated": "13:09:17",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 6,
@@ -142863,8 +142863,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:20",
-   "updated": "13:07:24",
-   "mtp": 12.6,
+   "updated": "13:10:25",
+   "mtp": 9.6,
    "horses": [
     {
      "um": 1,
@@ -142903,13 +142903,13 @@
      "score": 0.0
     },
     {
-     "um": 4,
-     "name": "アームアンフルール",
-     "tan_ref": 160.1,
-     "tan_now": 160.1,
+     "um": 5,
+     "name": "コスモグローリー",
+     "tan_ref": 15.8,
+     "tan_now": 15.8,
      "tan_drop": 0.0,
-     "share_ref": 0.495,
-     "share_now": 0.495,
+     "share_ref": 5.012,
+     "share_now": 5.012,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -142969,6 +142969,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040408",
+   "date": "2026-12-13",
+   "venue": "中京",
+   "race_no": 8.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:30",
+   "updated": "13:10:17",
+   "mtp": 19.7,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -143063,7 +143078,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 13:07 JST",
+ "updated": "2026-12-13 13:10 JST",
  "perf": {
   "buy": {
    "kpi": {
