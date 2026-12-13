@@ -12825,9 +12825,10 @@
  },
  "202609050412": {
   "cps": [
+   8,
    15
   ],
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。",
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。",
   "last": {
    "race_id": "202609050412",
    "date": "2026-12-13",
@@ -12835,15 +12836,113 @@
    "race_no": 12.0,
    "race_name": "甲東特別",
    "post_time": "16:25",
-   "updated": "16:15:46",
-   "mtp": 9.2,
-   "horses": [],
-   "combos": [],
+   "updated": "16:18:46",
+   "mtp": 6.2,
+   "horses": [
+    {
+     "um": 1,
+     "name": "メイショウミリオレ",
+     "tan_ref": 15.2,
+     "tan_now": 15.2,
+     "tan_drop": 0.0,
+     "share_ref": 5.201,
+     "share_now": 5.201,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "タナブイハチターボ",
+     "tan_ref": 18.5,
+     "tan_now": 18.5,
+     "tan_drop": 0.0,
+     "share_ref": 4.273,
+     "share_now": 4.273,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "オックスアイ",
+     "tan_ref": 14.2,
+     "tan_now": 14.2,
+     "tan_drop": 0.0,
+     "share_ref": 5.567,
+     "share_now": 5.567,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "アンヘリータス",
+     "tan_ref": 38.4,
+     "tan_now": 38.4,
+     "tan_drop": 0.0,
+     "share_ref": 2.059,
+     "share_now": 2.059,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "レッドフェルメール",
+     "tan_ref": 7.3,
+     "tan_now": 7.3,
+     "tan_drop": 0.0,
+     "share_ref": 10.829,
+     "share_now": 10.829,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-5",
+     "ref": 78.0,
+     "now": 78.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "9-10",
+     "ref": 25.3,
+     "now": 25.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 45.5,
+     "now": 45.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 24.5,
+     "now": 24.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 16.2,
+     "now": 16.2,
+     "drop": 0.0
+    }
+   ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  }
 }
