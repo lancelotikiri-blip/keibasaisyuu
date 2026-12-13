@@ -143095,8 +143095,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:31:18",
-   "mtp": 8.7,
+   "updated": "13:34:17",
+   "mtp": 5.7,
    "horses": [
     {
      "um": 1,
@@ -143197,10 +143197,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202609050408",
@@ -143209,10 +143210,107 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:50",
-   "updated": "13:31:24",
-   "mtp": 18.6,
-   "horses": [],
-   "combos": [],
+   "updated": "13:34:24",
+   "mtp": 15.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ショウナンラリー",
+     "tan_ref": 67.3,
+     "tan_now": 67.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.18,
+     "share_now": 1.18,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ゴールドアーチ",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 13.021,
+     "share_now": 13.021,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "オプティモ",
+     "tan_ref": 11.6,
+     "tan_now": 11.6,
+     "tan_drop": 0.0,
+     "share_ref": 6.847,
+     "share_now": 6.847,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ゼファーテソーロ",
+     "tan_ref": 10.7,
+     "tan_now": 10.7,
+     "tan_drop": 0.0,
+     "share_ref": 7.423,
+     "share_now": 7.423,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ナムラモモ",
+     "tan_ref": 26.4,
+     "tan_now": 26.4,
+     "tan_drop": 0.0,
+     "share_ref": 3.009,
+     "share_now": 3.009,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-16",
+     "ref": 92.4,
+     "now": 92.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 49.8,
+     "now": 49.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 45.4,
+     "now": 45.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 36.7,
+     "now": 36.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-14",
+     "ref": 73.0,
+     "now": 73.0,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -143310,7 +143408,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 13:31 JST",
+ "updated": "2026-12-13 13:34 JST",
  "perf": {
   "buy": {
    "kpi": {
