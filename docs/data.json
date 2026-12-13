@@ -142283,113 +142283,114 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:30",
-   "updated": "12:25:24",
-   "mtp": 4.6,
+   "updated": "12:28:24",
+   "mtp": 1.6,
    "horses": [
-    {
-     "um": 1,
-     "name": "バンダムソレール",
-     "tan_ref": 58.2,
-     "tan_now": 58.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.366,
-     "share_now": 1.366,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ブリングライト",
-     "tan_ref": 18.1,
-     "tan_now": 18.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.391,
-     "share_now": 4.391,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 3,
      "name": "ウェイヨー",
      "tan_ref": 27.9,
-     "tan_now": 27.9,
-     "tan_drop": 0.0,
+     "tan_now": 14.5,
+     "tan_drop": 0.48,
      "share_ref": 2.849,
-     "share_now": 2.849,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.46,
+     "fuku_drop": 0.412,
+     "combo_drop": 0.126,
+     "score": 0.667
     },
     {
-     "um": 4,
-     "name": "ダイイズキャスト",
-     "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
-     "share_ref": 13.03,
-     "share_now": 13.03,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "パヴィーア",
+     "tan_ref": 12.6,
+     "tan_now": 8.1,
+     "tan_drop": 0.357,
+     "share_ref": 6.308,
+     "share_now": 9.774,
+     "fuku_drop": 0.32,
+     "combo_drop": 0.069,
+     "score": 0.488
     },
     {
-     "um": 5,
-     "name": "ビスケットアソート",
-     "tan_ref": 3.6,
-     "tan_now": 3.6,
-     "tan_drop": 0.0,
-     "share_ref": 22.078,
-     "share_now": 22.078,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "メイプルギャング",
+     "tan_ref": 17.2,
+     "tan_now": 10.8,
+     "tan_drop": 0.372,
+     "share_ref": 4.621,
+     "share_now": 7.331,
+     "fuku_drop": 0.146,
+     "combo_drop": 0.022,
+     "score": 0.427
+    },
+    {
+     "um": 12,
+     "name": "サンライズジュピタ",
+     "tan_ref": 9.1,
+     "tan_now": 7.5,
+     "tan_drop": 0.176,
+     "share_ref": 8.734,
+     "share_now": 10.556,
+     "fuku_drop": -0.2,
+     "combo_drop": -0.05,
+     "score": 0.176
+    },
+    {
+     "um": 6,
+     "name": "アメリカンビヨンド",
+     "tan_ref": 3.4,
+     "tan_now": 3.1,
+     "tan_drop": 0.088,
+     "share_ref": 23.377,
+     "share_now": 25.539,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.019,
+     "score": 0.158
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 5.0,
-     "now": 5.0,
-     "drop": 0.0
+     "combo": "3-12",
+     "ref": 44.3,
+     "now": 25.0,
+     "drop": 0.436
     },
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 7.8,
-     "now": 7.8,
-     "drop": 0.0
+     "combo": "4-10",
+     "ref": 16.4,
+     "now": 10.0,
+     "drop": 0.39
     },
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 5.2,
-     "now": 5.2,
-     "drop": 0.0
+     "combo": "3-10",
+     "ref": 33.5,
+     "now": 20.5,
+     "drop": 0.388
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 11.6,
-     "now": 11.6,
-     "drop": 0.0
+     "combo": "6-10",
+     "ref": 4.5,
+     "now": 3.1,
+     "drop": 0.311
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 11.3,
-     "now": 11.3,
-     "drop": 0.0
+     "combo": "4-12",
+     "ref": 11.8,
+     "now": 8.5,
+     "drop": 0.28
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番ウェイヨーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性15%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル10%・市場評価14%→22%、合成15%)。"
   },
   {
    "race_id": "202606050406",
@@ -142398,8 +142399,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:25:17",
-   "mtp": 14.7,
+   "updated": "12:28:17",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
@@ -142598,7 +142599,7 @@
   "min_n": 30,
   "last": "2026-12-13"
  },
- "updated": "2026-12-13 12:25 JST",
+ "updated": "2026-12-13 12:28 JST",
  "perf": {
   "buy": {
    "kpi": {
