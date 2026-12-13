@@ -10322,10 +10322,11 @@
  },
  "202609050403": {
   "cps": [
+   4,
    8,
    15
   ],
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。",
+  "note": "4分前の確認: 3番サンダージョーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル25%・市場評価27%→41%、合成31%)。",
   "last": {
    "race_id": "202609050403",
    "date": "2026-12-13",
@@ -10333,117 +10334,120 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:53:25",
-   "mtp": 6.6,
+   "updated": "10:56:24",
+   "mtp": 3.6,
    "horses": [
     {
-     "um": 1,
-     "name": "ウィリーウィリー",
-     "tan_ref": 41.3,
-     "tan_now": 41.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.856,
-     "share_now": 1.856,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "キタノディレク",
-     "tan_ref": 163.8,
-     "tan_now": 163.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.468,
-     "share_now": 0.468,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ノヴァカーラ",
-     "tan_ref": 28.6,
-     "tan_now": 28.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.68,
-     "share_now": 2.68,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ダディーズレガリア",
-     "tan_ref": 16.6,
-     "tan_now": 16.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.618,
-     "share_now": 4.618,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "サンダージョー",
+     "tan_ref": 17.2,
+     "tan_now": 11.8,
+     "tan_drop": 0.314,
+     "share_ref": 4.457,
+     "share_now": 6.529,
+     "fuku_drop": 0.348,
+     "combo_drop": 0.069,
+     "score": 0.453
     },
     {
      "um": 6,
      "name": "ユイノキャッツアイ",
      "tan_ref": 7.9,
-     "tan_now": 7.9,
-     "tan_drop": 0.0,
+     "tan_now": 5.6,
+     "tan_drop": 0.291,
      "share_ref": 9.703,
-     "share_now": 9.703,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 13.757,
+     "fuku_drop": 0.214,
+     "combo_drop": -0.054,
+     "score": 0.355
+    },
+    {
+     "um": 5,
+     "name": "ダディーズレガリア",
+     "tan_ref": 16.6,
+     "tan_now": 14.6,
+     "tan_drop": 0.12,
+     "share_ref": 4.618,
+     "share_now": 5.277,
+     "fuku_drop": 0.286,
+     "combo_drop": 0.012,
+     "score": 0.212
+    },
+    {
+     "um": 13,
+     "name": "ウブラヴ",
+     "tan_ref": 33.5,
+     "tan_now": 39.2,
+     "tan_drop": -0.17,
+     "share_ref": 2.288,
+     "share_now": 1.965,
+     "fuku_drop": 0.321,
+     "combo_drop": 0.006,
+     "score": 0.099
+    },
+    {
+     "um": 1,
+     "name": "ウィリーウィリー",
+     "tan_ref": 41.3,
+     "tan_now": 72.2,
+     "tan_drop": -0.748,
+     "share_ref": 1.856,
+     "share_now": 1.067,
+     "fuku_drop": -0.522,
+     "combo_drop": -0.141,
      "score": 0.0
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 32.2,
-     "now": 32.2,
-     "drop": 0.0
+     "combo": "3-5",
+     "ref": 16.8,
+     "now": 9.7,
+     "drop": 0.423
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-5",
+     "ref": 78.1,
+     "now": 52.4,
+     "drop": 0.329
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 13.3,
-     "now": 13.3,
-     "drop": 0.0
+     "combo": "3-6",
+     "ref": 6.0,
+     "now": 4.2,
+     "drop": 0.3
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 11.0,
-     "now": 11.0,
-     "drop": 0.0
+     "combo": "3-13",
+     "ref": 34.5,
+     "now": 24.2,
+     "drop": 0.299
     },
     {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 18.4,
-     "now": 18.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-14",
-     "ref": 53.0,
-     "now": 53.0,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "3-7-13",
+     "ref": 72.3,
+     "now": 55.3,
+     "drop": 0.235
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番サンダージョーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル25%・市場評価27%→41%、合成31%)。"
   }
  },
  "202607040404": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202607040404",
    "date": "2026-12-13",
@@ -10451,8 +10455,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "10:53:18",
-   "mtp": 16.7,
+   "updated": "10:56:17",
+   "mtp": 13.7,
    "horses": [
     {
      "um": 1,
@@ -10552,9 +10556,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
