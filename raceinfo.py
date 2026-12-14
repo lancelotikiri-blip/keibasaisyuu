@@ -145,6 +145,9 @@ def target_races(since="2026-01-01"):
     return r.sort_values(["date", "race_id"], ascending=False).reset_index(drop=True)
 
 
+MAX_FAILS = 5                          # 続けてこれだけ失敗したら打ち切る
+
+
 def build_job(minutes=120, since="2026-01-01"):
     t0 = time.time()
     races = target_races(since)
@@ -153,16 +156,22 @@ def build_job(minutes=120, since="2026-01-01"):
     todo = races[~races["race_id"].isin(have)]
     log.info("レース情報(db): 対象 %d レース / 取得済み %d / 残り %d", len(races), len(races) - len(todo), len(todo))
     rows, done, n_horse, empty, failed = [], 0, 0, [], []
+    streak = []                        # 続けて失敗したレース
     last = time.time()
     for i, r in enumerate(todo.itertuples(), 1):
         if time.time() - t0 > minutes * 60:
             log.info("時間切れ(%.0f分)。残りは次回", minutes)
             break
+        if len(streak) >= MAX_FAILS:
+            log.warning("db.netkeiba.com の取得が %d レース続けて失敗したので打ち切ります (アクセス制限の可能性)", MAX_FAILS)
+            break
         try:
             got = _fetch(r.race_id)
         except Exception:
             failed.append(r.race_id)
+            streak.append(r.race_id)
             continue
+        streak.clear()
         if not got:
             empty.append(r.race_id)
             continue
