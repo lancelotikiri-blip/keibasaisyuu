@@ -268,104 +268,180 @@ PAGE = r'''<title>競馬AI DATA LAB | 予想・買い目・収益</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#060a14;--bg2:#0a1120;--panel:#0d1628;--panel2:#111d35;--line:#1b2a47;--fg:#e8eefc;--muted:#8a9bbd;--cy:#22d3ee;--cy2:#38bdf8;--vi:#8b5cf6;--pos:#34d399;--neg:#fb7185;--gold:#fbbf24;
---head:"Rajdhani","Noto Sans JP",system-ui,sans-serif;--body:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;color-scheme:dark}
+:root{--bg:#060a14;--bg2:#0a1120;--panel:#0d1628;--panel2:#111d35;--sunk:#0a1324;--line:#1b2a47;--line2:#24365a;--fg:#e8eefc;--fg2:#c3cde6;--muted:#8a9bbd;--cy:#22d3ee;--cy2:#38bdf8;--vi:#8b5cf6;--vi2:#a78bfa;--pos:#34d399;--neg:#fb7185;--gold:#fbbf24;--pink:#f472b6;--orange:#fb923c;
+--head:"Rajdhani","Noto Sans JP",system-ui,sans-serif;--body:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+--fs-xs:11.5px;--fs-s:12.5px;--fs-m:14.5px;--r-l:16px;--r-m:12px;--r-s:8px;color-scheme:dark}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(1200px 500px at 85% -10%,rgba(139,92,246,.18),transparent 60%),radial-gradient(900px 500px at -10% 0%,rgba(34,211,238,.14),transparent 55%),var(--bg);color:var(--fg);font-family:var(--body);font-size:14.5px;line-height:1.7;padding-bottom:64px}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:var(--fs-m);line-height:1.7;padding-bottom:64px;-webkit-text-size-adjust:100%}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(1200px 500px at 85% -10%,rgba(139,92,246,.16),transparent 60%),radial-gradient(900px 500px at -10% 0%,rgba(34,211,238,.12),transparent 55%)}
 a{color:var(--cy)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+b,strong{font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
 /* nav */
-.nav{position:sticky;top:0;z-index:20;background:rgba(6,10,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding-block:10px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:20px;letter-spacing:.06em;color:var(--fg);text-decoration:none}
-.logo i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--cy),var(--vi));color:#04101c;font-style:normal;font-weight:700;font-size:15px;box-shadow:0 0 18px rgba(34,211,238,.45)}
-.nav nav{display:flex;gap:4px 14px;flex-wrap:wrap;margin-left:auto}
-.nav nav a{color:var(--muted);text-decoration:none;font-size:12.5px;padding:2px 2px;border-bottom:2px solid transparent}
-.nav nav a:hover{color:var(--cy);border-color:var(--cy)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(6,10,20,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:8px 18px;padding-block:9px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:19px;letter-spacing:.06em;color:var(--fg);text-decoration:none;white-space:nowrap;flex:none}
+.logo i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--cy),var(--vi));color:#04101c;font-style:normal;font-weight:700;font-size:15px;box-shadow:0 0 18px rgba(34,211,238,.4)}
+.nav nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav nav::-webkit-scrollbar{display:none}
+.nav nav a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;padding:5px 11px;border-radius:999px;white-space:nowrap;transition:color .15s,background .15s}
+.nav nav a:hover{color:var(--fg);background:rgba(255,255,255,.05)}
+.nav nav a.on{color:#04101c;background:linear-gradient(135deg,var(--cy),var(--cy2));font-weight:700}
 /* hero */
-.hero{padding:34px 0 10px}
+.hero{padding:30px 0 4px}
 .eyebrow{font-family:var(--head);letter-spacing:.28em;color:var(--cy);font-size:12px;font-weight:600}
-h1{font-family:var(--head);font-weight:700;font-size:clamp(34px,7vw,60px);line-height:1.08;margin:6px 0 10px;letter-spacing:.02em}
-h1 span{background:linear-gradient(90deg,var(--cy),var(--vi));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--muted);max-width:60ch;margin:0 0 18px}
-.upd{color:var(--muted);font-size:12px}
-.btn{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--cy),var(--cy2));color:#04101c;text-decoration:none;border-radius:999px;padding:7px 16px;font-weight:700;font-size:13px;box-shadow:0 0 22px rgba(34,211,238,.28)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0 6px}
-.stat{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:14px 16px;position:relative;overflow:hidden}
+h1{font-family:var(--head);font-weight:700;font-size:clamp(30px,5.6vw,50px);line-height:1.1;margin:6px 0 10px;letter-spacing:.02em}
+h1 span{background:linear-gradient(90deg,var(--cy),var(--vi2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--fg2);max-width:62ch;margin:0 0 16px;font-size:14px}
+.upd{color:var(--muted);font-size:var(--fs-s);line-height:1.7}
+p.upd{line-height:1.8}
+.btn{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--cy),var(--cy2));color:#04101c;text-decoration:none;border-radius:999px;padding:7px 16px;font-weight:700;font-size:13px;box-shadow:0 0 22px rgba(34,211,238,.25)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0 6px}
+.stat{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r-m);padding:13px 16px;position:relative;overflow:hidden;min-width:0}
 .stat:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--cy),transparent)}
-.stat small{display:block;color:var(--muted);font-size:11.5px;letter-spacing:.06em}
+.stat small{display:block;color:var(--muted);font-size:var(--fs-xs);letter-spacing:.06em}
 .stat b{font-family:var(--head);font-size:30px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
-.stat em{font-style:normal;color:var(--muted);font-size:12px;margin-left:4px}
+.stat em{font-style:normal;color:var(--muted);font-size:12px;margin-left:4px;font-family:var(--body);font-weight:400}
 .meter{height:6px;border-radius:99px;background:#16233d;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),var(--vi))}
-/* sections */
-section{padding-top:44px;scroll-margin-top:60px}
-.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;flex-wrap:wrap}
-.sh h2{font-family:var(--head);font-size:26px;font-weight:700;margin:0;letter-spacing:.04em}
-.sh h2:before{content:"";display:inline-block;width:5px;height:22px;border-radius:3px;margin-right:10px;vertical-align:-3px;background:linear-gradient(180deg,var(--cy),var(--vi))}
-.sh p{margin:0;color:var(--muted);font-size:12.5px}
-.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+/* page head & sections */
+.phead{padding:28px 0 18px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.phead h1{font-size:clamp(26px,4.4vw,34px);margin:0 0 4px}
+.phead h1:before{content:"";display:inline-block;width:6px;height:.8em;border-radius:3px;margin-right:12px;vertical-align:-.04em;background:linear-gradient(180deg,var(--cy),var(--vi))}
+.phead p{margin:0;color:var(--fg2);font-size:13.5px;max-width:80ch}
+body.one .phead+section .sh{display:none}
+body.one .phead+section{padding-top:22px}
+section{padding-top:40px;scroll-margin-top:70px}
+.sh{display:flex;align-items:baseline;gap:4px 12px;margin-bottom:14px;flex-wrap:wrap}
+.sh h2{font-family:var(--head);font-size:23px;font-weight:700;margin:0;letter-spacing:.04em}
+.sh h2:before{content:"";display:inline-block;width:4px;height:19px;border-radius:3px;margin-right:10px;vertical-align:-2px;background:linear-gradient(180deg,var(--cy),var(--vi))}
+.sh p{margin:0;color:var(--muted);font-size:var(--fs-s)}
+.sth{font-family:var(--head);font-size:19px;font-weight:700;letter-spacing:.04em;margin:30px 0 12px;display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
+.sth small{font-family:var(--body);font-size:var(--fs-s);font-weight:400;color:var(--muted);letter-spacing:0}
+.sth:first-child{margin-top:4px}
+.dgh{font-family:var(--head);font-size:16px;font-weight:700;color:var(--cy);letter-spacing:.06em;margin:18px 0 8px;display:flex;align-items:center;gap:10px}.dgh:after{content:"";flex:1;height:1px;background:var(--line)}.dgh small{font-family:var(--body);font-size:12px;color:var(--muted);font-weight:400;letter-spacing:0}
+/* cards */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);padding:16px 18px;margin-bottom:14px;min-width:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 8px 24px -16px rgba(0,0,0,.7)}
+.card h3,h3.ct{font-size:15px;font-weight:700;margin:0 0 8px;line-height:1.5;letter-spacing:.02em}
+.card h3+p.upd{margin-top:-4px}
+.card .card,.card .stat{background:rgba(255,255,255,.025);border-color:var(--line);border-radius:var(--r-m)}
+.card .stats{margin:4px 0 6px}
+.card>p:first-child{margin-top:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.grid2>.card{margin-bottom:0}
 .pos{color:var(--pos)}.neg{color:var(--neg)}
-.empty{color:var(--muted);padding:14px;border:1px dashed var(--line);border-radius:12px}
-.badge{display:inline-block;font-size:11px;font-weight:700;padding:1px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);vertical-align:2px;margin-left:4px}
+.empty{color:var(--muted);padding:16px 18px;border:1px dashed var(--line2);border-radius:var(--r-m);background:rgba(255,255,255,.015);font-size:13.5px}
+.badge{display:inline-block;font-size:11px;font-weight:700;line-height:1.6;padding:0 9px;border-radius:99px;border:1px solid var(--line2);color:var(--muted);vertical-align:2px;margin-left:4px;white-space:nowrap}
 .badge.g{color:#1a1203;background:var(--gold);border-color:var(--gold)}.badge.l{color:#04101c;background:var(--cy);border-color:var(--cy)}.badge.v{color:#fff;background:var(--vi);border-color:var(--vi)}
-.badge.gS{color:#1a1203;background:var(--gold);border-color:var(--gold)}.badge.gA{color:#04101c;background:var(--cy);border-color:var(--cy)}.badge.gB{color:var(--text)}.badge.gC,.badge.gD{opacity:.7}
-.gleg{font-size:12px;color:var(--muted);margin:0 0 10px}
+.badge.gS{color:#1a1203;background:var(--gold);border-color:var(--gold)}.badge.gA{color:#04101c;background:var(--cy);border-color:var(--cy)}.badge.gB{color:var(--fg)}.badge.gC,.badge.gD{opacity:.7}
+.badge.gg{font-weight:700;border:0}.badge.gg.G1{background:#b45309;color:#fff}.badge.gg.G2{background:#475569;color:#fff}.badge.gg.G3{background:#7c4a2d;color:#fff}
+.gleg{font-size:var(--fs-s);color:var(--muted);margin:0 0 10px}
+.rt{font-family:var(--head);font-size:22px;font-weight:700;line-height:1.3}
+.rtt{font-family:var(--head);font-size:19px;font-weight:700;color:var(--fg);letter-spacing:.02em}
 /* plan card */
 .plan{position:relative}
 .plan .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
-.plan .rt{font-family:var(--head);font-size:24px;font-weight:700;line-height:1.2}
+.plan .rt{font-size:24px;line-height:1.25}
 .plan .rn{font-weight:700}
 .plan .rm{color:var(--muted);font-size:12px}
 .plan .tot{text-align:right}.plan .tot small{display:block;color:var(--muted);font-size:11px}.plan .tot b{font-family:var(--head);font-size:28px;color:var(--cy)}
-.tks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0 6px}
-.tk{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.02)}
+.tks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:14px 0 6px}
+.tk{border:1px solid var(--line);border-radius:var(--r-m);padding:10px 12px;background:rgba(255,255,255,.02)}
 .tk.main{border-color:rgba(34,211,238,.55);background:linear-gradient(180deg,rgba(34,211,238,.10),rgba(34,211,238,.02));box-shadow:0 0 20px rgba(34,211,238,.10)}
 .tk .tt{font-size:11px;color:var(--cy);font-weight:700;letter-spacing:.08em}
 .tk .tc{font-family:var(--head);font-size:26px;font-weight:700;line-height:1.1;margin-right:6px}
 .tk .ty{font-family:var(--head);font-size:20px;font-weight:600;float:right}
 .tk .tm{color:var(--muted);font-size:11.5px;margin-top:2px;clear:both}
 .pbar{height:5px;border-radius:9px;background:#16233d;margin-top:6px;overflow:hidden}.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--vi),var(--cy))}
-details{margin-top:8px}summary{cursor:pointer;color:var(--cy);font-size:12.5px;font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}summary:before{content:"▸ "}details[open]>summary:before{content:"▾ "}
-.why{font-size:13px;color:#c3cde6;line-height:1.85;max-width:84ch;padding:10px 0 0}
+/* details */
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--cy);font-size:var(--fs-s);font-weight:700;list-style:none;-webkit-tap-highlight-color:transparent}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"▸";display:inline-block;width:1.1em;color:var(--cy)}details[open]>summary:before{content:"▾"}
+summary.upd{color:var(--cy)}
+details.card{padding:0 18px 16px;margin-top:0;margin-bottom:8px}
+details.card:not([open]){padding-bottom:0}
+details.card>summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 -18px;padding:13px 18px;color:var(--fg);font-weight:500;font-size:13.5px;border-radius:var(--r-l)}
+details.card>summary:before{flex:none;width:auto}
+details.card>summary:hover{background:rgba(255,255,255,.025)}
+details.card[open]>summary{border-bottom:1px solid var(--line);border-radius:var(--r-l) var(--r-l) 0 0;margin-bottom:10px}
+details.card .rtt{margin-right:2px}
+.why{font-size:13px;color:var(--fg2);line-height:1.85;max-width:84ch;padding:10px 0 0}
 .why p{margin:0 0 9px}.why b.rh{display:inline-block;color:var(--cy);font-size:12px;letter-spacing:.06em;margin-right:6px;padding:0 8px;border:1px solid rgba(34,211,238,.4);border-radius:6px}
 /* tables */
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:13px;min-width:480px;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--muted);font-size:11.5px;font-weight:500;letter-spacing:.04em}
-td.r,th.r{text-align:right}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;word-break:keep-all}
+td .why,td.w,td ul,td .note{word-break:normal}
+#histtbl td:first-child,table.stk td:nth-child(2){white-space:nowrap}
+th{color:var(--muted);font-size:var(--fs-xs);font-weight:500;letter-spacing:.04em;vertical-align:bottom;line-height:1.45;border-bottom-color:var(--line2)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:rgba(34,211,238,.035)}
+td.r,th.r{text-align:right;white-space:nowrap}
 td.w{min-width:240px}
+@media (max-width:900px){
+table.stk th:nth-child(1),table.stk td:nth-child(1){position:sticky;left:0;z-index:1;min-width:42px;width:42px;max-width:42px;background:var(--panel)}
+table.stk th:nth-child(2),table.stk td:nth-child(2){position:sticky;left:42px;z-index:1;background:var(--panel);box-shadow:6px 0 8px -6px rgba(0,0,0,.6)}
+table.stk tbody tr:hover td:nth-child(-n+2){background:#0f1b31}
+}
 .hb{display:flex;align-items:center;gap:8px;justify-content:flex-end}.hb i{display:block;height:5px;border-radius:9px;background:linear-gradient(90deg,var(--vi),var(--cy))}
 /* perf */
-.pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-.pf .card h3{margin:0 0 2px;font-size:14px}.pf .card p{margin:0 0 10px;color:var(--muted);font-size:12px}
-.pf .big{font-family:var(--head);font-size:40px;font-weight:700;line-height:1.1}
-.pf .row{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px}.pf .row small{display:block;color:var(--muted);font-size:11px}.pf .row b{font-family:var(--head);font-size:19px}
+.pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.pf .card{margin-bottom:0}
+.pf .card h3{margin:0 0 2px}.pf .card p{margin:0 0 10px;color:var(--muted);font-size:12px}
+.pf .big{font-family:var(--head);font-size:42px;font-weight:700;line-height:1.1}
+.pf .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px 16px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}.pf .row small{display:block;color:var(--muted);font-size:11px}.pf .row b{font-family:var(--head);font-size:19px;white-space:nowrap}
 .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 6px}.legend i{display:inline-block;width:18px;height:3px;border-radius:3px;vertical-align:middle;margin-right:6px}
 svg text{fill:var(--muted);font-size:11px;font-family:var(--body)}
-.filters{display:flex;flex-wrap:wrap;gap:8px 12px;margin-bottom:12px;align-items:center;color:var(--muted);font-size:12.5px}
-select,input,button.pg{font:inherit;font-size:13px;background:#0a1324;color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:5px 9px}
+.filters{display:flex;flex-wrap:wrap;gap:8px 12px;margin-bottom:12px;align-items:center;color:var(--muted);font-size:var(--fs-s)}
+.filters label{display:inline-flex;align-items:center;gap:6px}
+select,input,button.pg{font:inherit;font-size:13px;background:var(--sunk);color:var(--fg);border:1px solid var(--line2);border-radius:var(--r-s);padding:5px 9px;max-width:100%}
+select:focus,input:focus,button:focus-visible{outline:2px solid rgba(34,211,238,.5);outline-offset:1px}
 button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
-.mrule div{padding:5px 0;border-bottom:1px solid var(--line)}.mrule span{color:var(--muted);font-size:13px}
-.note{font-size:12px;color:var(--muted);border-left:3px solid var(--vi);padding:6px 12px;margin:14px 0;background:rgba(139,92,246,.08);border-radius:0 8px 8px 0}
+.mrule div{padding:7px 0;border-bottom:1px solid var(--line)}.mrule div:last-child{border-bottom:0}.mrule span{color:var(--muted);font-size:13px}
+.note{font-size:var(--fs-s);color:var(--fg2);border-left:3px solid var(--vi);padding:8px 12px;margin:14px 0;background:rgba(139,92,246,.08);border-radius:0 var(--r-s) var(--r-s) 0;line-height:1.75}
 .rush .hl{display:inline-block;padding:0 6px;border-radius:5px;background:rgba(52,211,153,.14);color:var(--pos);font-weight:700}
-.prop{margin-top:10px;border:1px solid rgba(251,191,36,.5);background:rgba(251,191,36,.07);border-radius:12px;padding:10px 14px;font-size:13px}
-.nav nav a.on{color:var(--cy);border-color:var(--cy)}
-.phead+section .sh{display:none}.phead{padding:26px 0 4px}.phead h1{font-family:var(--head);font-size:30px;margin:0 0 4px}.phead p{margin:0;color:var(--muted);font-size:13.5px}
-.tb{height:5px;background:rgba(148,163,184,.25);border-radius:3px;margin-top:3px;min-width:60px}.tb i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#34d399);border-radius:3px}.badge.gg{font-weight:700}.badge.gg.G1{background:#b45309;color:#fff}.badge.gg.G2{background:#475569;color:#fff}.badge.gg.G3{background:#7c4a2d;color:#fff}
-.dtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.dtabs button{font:inherit;font-size:13px;color:var(--fg);background:#0a1324;border:1px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer}.dtabs button.on{border-color:var(--cy);color:var(--cy);background:rgba(34,211,238,.08)}
-.gvc{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.gvc .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:100%}.gvc .seg button{background:transparent;color:var(--muted);border:0;padding:6px 11px;white-space:nowrap;font:inherit;font-size:12.5px;cursor:pointer}.gvc .seg button.on{background:var(--panel2);color:var(--fg);font-weight:700}.gvleg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:4px 0 6px}.gvleg span{display:inline-flex;align-items:center;gap:5px}.gvleg i{display:inline-block;width:14px;height:3px;border-radius:2px}.mlk{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.mlk>div{background:var(--panel2);border-radius:10px;padding:8px 10px}.gvbox{position:relative}.gvbox svg{width:100%;height:auto;display:block}.gvtip{position:absolute;pointer-events:none;background:#0b1324;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.4);display:none;z-index:5;white-space:nowrap}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-top:14px}.mc{border:1px solid var(--line);border-radius:14px;padding:8px;background:rgba(255,255,255,.02)}.mc svg{width:100%;height:auto;display:block}.mc .mt{font-weight:700;font-size:14px;margin:2px 4px}.mc .md{font-size:12px;color:var(--mute,#94a3b8);margin:0 4px 4px}.msel{background:var(--card,#0f172a);color:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;max-width:100%}
-.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
-.hc{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.02)}.hc.top{border-color:rgba(34,211,238,.5)}
-.hc .hh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.hc .hn{font-weight:700;font-size:14px}.hc .ht{font-family:var(--head);font-size:30px;font-weight:700;color:var(--cy);line-height:1}.hc .ht small{font-size:11px;color:var(--muted);font-weight:400}
+.prop{margin-top:10px;border:1px solid rgba(251,191,36,.5);background:rgba(251,191,36,.07);border-radius:var(--r-m);padding:10px 14px;font-size:13px}
+.tb{height:5px;background:rgba(148,163,184,.22);border-radius:3px;margin-top:3px;min-width:60px;overflow:hidden}.tb i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),var(--pos));border-radius:3px}
+.dtabs{display:flex;gap:8px;margin:0 0 14px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.dtabs button{flex:none;font:inherit;font-size:13px;color:var(--fg2);background:var(--sunk);border:1px solid var(--line2);border-radius:999px;padding:6px 14px;cursor:pointer;white-space:nowrap}.dtabs button:hover{color:var(--fg)}.dtabs button.on{border-color:var(--cy);color:var(--cy);background:rgba(34,211,238,.1);font-weight:700}
+.gvc{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.gvc .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line2);border-radius:10px;overflow:hidden;max-width:100%;background:var(--sunk)}.gvc .seg button{background:transparent;color:var(--muted);border:0;padding:6px 11px;white-space:nowrap;font:inherit;font-size:12.5px;cursor:pointer}.gvc .seg button.on{background:rgba(34,211,238,.12);color:var(--cy);font-weight:700}
+.gvleg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:4px 0 6px}.gvleg span{display:inline-flex;align-items:center;gap:5px}.gvleg i{display:inline-block;width:14px;height:3px;border-radius:2px}
+.mlk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}.mlk>div{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--r-m);padding:10px 12px}.mlk b{font-family:var(--head);letter-spacing:.02em}
+.gvbox{position:relative}.gvbox svg{width:100%;height:auto;display:block}.gvtip{position:absolute;pointer-events:none;background:#0b1324;border:1px solid var(--line2);border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.4);display:none;z-index:5;white-space:nowrap}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:14px;margin-top:14px}.mc{border:1px solid var(--line);border-radius:var(--r-l);padding:12px;background:var(--panel);min-width:0}.mc svg{width:100%;height:auto;display:block}.mc .mt{font-weight:700;font-size:15px;margin:2px 4px 2px}.mc .md{font-size:12.5px;color:var(--muted);margin:0 4px 8px;line-height:1.7}
+.msel{background:var(--sunk);color:inherit;border:1px solid var(--line2);border-radius:10px;padding:8px 10px;font-size:14px;max-width:100%;font-weight:700}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;margin-top:14px}
+.hc{border:1px solid var(--line);border-radius:var(--r-l);padding:12px 14px;background:var(--panel)}.hc.top{border-color:rgba(34,211,238,.5);box-shadow:0 0 18px rgba(34,211,238,.08)}
+.hc .hh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.hc .hn{font-weight:700;font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hc .ht{flex:none;font-family:var(--head);font-size:30px;font-weight:700;color:var(--cy);line-height:1}.hc .ht small{font-size:11px;color:var(--muted);font-weight:400}
 .hc svg{display:block;margin:2px auto}
-.hc ul{margin:6px 0 0;padding-left:16px;font-size:12px;color:#c3cde6;line-height:1.7}
-.axlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px 18px;font-size:12px;color:var(--muted);margin:8px 0 0}.axlist b{color:var(--fg)}
+.hc ul{margin:6px 0 0;padding-left:16px;font-size:12px;color:var(--fg2);line-height:1.7}
+.axlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:6px 18px;font-size:12px;color:var(--muted);margin:10px 0 0}.axlist b{color:var(--fg)}
 .foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
-@media (max-width:560px){.stat b{font-size:25px}.plan .rt{font-size:21px}}
+@media (max-width:720px){
+ .nav .wrap{flex-wrap:wrap;gap:4px 10px;padding-block:8px 6px}
+ .nav nav{margin-left:0;width:100%;margin-inline:-4px}
+ .nav nav a{padding:4px 10px;font-size:12.5px}
+ .logo{font-size:17px}.logo i{width:26px;height:26px;font-size:13px}
+}
+@media (max-width:560px){
+ body{font-size:14px}
+ .wrap{padding:0 max(12px,env(safe-area-inset-left,0px))}
+ .hero{padding-top:20px}
+ .stats{grid-template-columns:1fr 1fr;gap:8px}
+ .stat{padding:11px 12px}.stat b{font-size:24px}.stat em{display:block;margin:0}
+ .plan .rt{font-size:21px}
+ .card{padding:14px 13px;border-radius:14px}
+ details.card{padding:0 13px 14px}
+ details.card>summary{margin:0 -13px;padding:12px 13px}
+ .sh h2{font-size:21px}
+ section{padding-top:32px}
+ table{font-size:12.5px}
+ th,td{padding:7px 8px}
+ table.stk th:nth-child(1),table.stk td:nth-child(1){min-width:40px;width:40px;max-width:40px}
+ table.stk th:nth-child(2),table.stk td:nth-child(2){left:40px}
+ .pf .big{font-size:36px}
+ .mc{padding:10px 8px}
+}
 </style>
 <header class="nav"><div class="wrap"><a class="logo" href="#top"><i>AI</i>KEIBA AI DATA LAB</a>
 <nav><a href="#plan">購入プラン</a><a href="#rush">直前の動き</a><a href="#perf">収益</a><a href="#all">全レースの予想</a><a href="#hist">履歴</a><a href="#walk">検証</a><a href="#odds">オッズ分析</a><a href="#model">モデル</a></nav></div></header>
@@ -387,8 +463,8 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 <div class="card" style="margin-top:14px"><div class="legend"><span><i style="background:var(--cy)"></i>買ったレースだけ</span><span><i style="background:var(--vi)"></i>すべての予想</span></div><div id="curve"></div></div>
 <div class="note">買ったレースだけ=購入プランの買い目の収益。すべての予想=予想した全レースの買い目で計算した収益(買うレースは購入と同じ、見送りのレースは期待値が最も高い1点を100円)。実績が少ないうちの回収率は、ぶれが大きい参考値です。</div>
 <div class="filters"><label>詳細の表示 <select id="trk"><option value="buy">買ったレースだけ</option><option value="all">すべての予想</option></select></label></div>
-<div class="grid2"><div class="card"><h3 style="margin:0 0 8px;font-size:14px">券種別</h3><div class="scroll" id="bytype"></div></div><div class="card"><h3 style="margin:0 0 8px;font-size:14px">月別</h3><div class="scroll" id="bymonth"></div></div></div>
-<div class="card"><h3 style="margin:0 0 8px;font-size:14px">日別</h3><div class="scroll" id="byday"></div></div>
+<div class="grid2"><div class="card"><h3>券種別</h3><div class="scroll" id="bytype"></div></div><div class="card"><h3>月別</h3><div class="scroll" id="bymonth"></div></div></div>
+<div class="card"><h3>日別</h3><div class="scroll" id="byday"></div></div>
 </section>
 
 <section id="diag"><div class="sh"><h2>全頭診断(重賞)</h2><p>出走馬すべてを5つの軸で採点。そのレースの出走馬の中での相対評価です</p></div><div id="diagbox"></div></section>
@@ -410,6 +486,7 @@ button.pg{cursor:pointer}button.pg:disabled{opacity:.4}
 const D=JSON.parse(document.getElementById('data').textContent);
 const DUM={style:{},classList:{add(){},remove(){}},addEventListener(){},set innerHTML(v){},set textContent(v){},set href(v){}};
 const el=id=>document.getElementById(id)||DUM;
+{const a=document.querySelector('.nav nav a.on');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-40}
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const yen=v=>v==null?'-':'¥'+Math.round(v).toLocaleString('ja-JP');
 const sgn=v=>v==null?'-':(v>0?'+':v<0?'-':'')+'¥'+Math.abs(Math.round(v)).toLocaleString('ja-JP');
@@ -446,7 +523,7 @@ el('upd').textContent='最終更新 '+D.updated+(D.data?'  /  学習に取り込
   const hs=o.horses.length?'<div class="scroll"><table><thead><tr><th>馬</th><th class="r">単勝(直近15分)</th><th class="r">変化</th><th class="r">人気の割合</th><th class="r">複勝</th><th class="r">組合せ</th></tr></thead><tbody>'+o.horses.slice(0,4).map(h=>`<tr><td>${h.um} ${esc(h.name)}</td><td class="r">${h.tan_ref}→${h.tan_now}倍</td><td class="r ${h.tan_drop>0.05?'pos':''}">${(-h.tan_drop*100).toFixed(0)}%</td><td class="r">${h.share_ref.toFixed(1)}→${h.share_now.toFixed(1)}%</td><td class="r">${(-h.fuku_drop*100).toFixed(0)}%</td><td class="r">${(-h.combo_drop*100).toFixed(0)}%</td></tr>`).join('')+'</tbody></table></div>':'<div class="empty">オッズの記録がまだ少なく、急落の判定はこれからです。</div>';
   const cb=o.combos.length?`<div class="upd" style="margin-top:6px">下がった組合せ: ${o.combos.slice(0,4).map(c=>esc(c.bt+' '+c.combo)+'('+c.ref+'→'+c.now+'倍)').join('、')}</div>`:'';
   const pp=o.proposal?`<div class="prop"><b>提案 ${esc(o.proposal.at)}(発走${o.proposal.mtp}分前)</b> ${esc(o.proposal.driver)}を軸に <b>${esc(o.proposal.type)} ${esc(o.proposal.combo)} ほか${yen(o.proposal.stake)}</b>(オッズ${o.proposal.odds}→最終予想${o.proposal.ofin}倍、期待値${o.proposal.ev})</div>`:'';
-  return `<div class="card"><div class="rt" style="font-family:var(--head);font-size:21px;font-weight:700">${esc(o.venue)}${o.race_no?Math.round(o.race_no)+'R':''} ${esc(o.race_name)} <span class="badge l">${esc(o.post_time)}発走</span></div><div class="upd">${esc(o.updated)}時点 / 発走まで約${o.mtp==null?'-':Math.max(0,Math.round(o.mtp))}分 / 確認済み: ${o.cps.length?o.cps.join('・')+'分前':'まだ'}</div>${hs}${cb}${pp}${o.note?`<div class="upd" style="margin-top:6px">${esc(o.note)}</div>`:''}</div>`}).join(''):'<div class="empty">今日の開催で、発走20分前に入ったレースがここに出ます。急に下がった馬券と、その原因の馬、提案する買い目を表示します。</div>';})();
+  return `<div class="card"><div class="rt">${esc(o.venue)}${o.race_no?Math.round(o.race_no)+'R':''} ${esc(o.race_name)} <span class="badge l">${esc(o.post_time)}発走</span></div><div class="upd">${esc(o.updated)}時点 / 発走まで約${o.mtp==null?'-':Math.max(0,Math.round(o.mtp))}分 / 確認済み: ${o.cps.length?o.cps.join('・')+'分前':'まだ'}</div>${hs}${cb}${pp}${o.note?`<div class="upd" style="margin-top:6px">${esc(o.note)}</div>`:''}</div>`}).join(''):'<div class="empty">今日の開催で、発走20分前に入ったレースがここに出ます。急に下がった馬券と、その原因の馬、提案する買い目を表示します。</div>';})();
 // ---- 収益
 const P2=D.perf;
 (function(){const one=(name,sub,p)=>{const k=p.kpi;return `<div class="card"><h3>${name}</h3><p>${sub}</p><div class="big ${k.roi==null?'':(k.roi>=100?'pos':'neg')}">${k.roi==null?'-':k.roi+'%'}</div><div class="upd">回収率</div><div class="row"><div><small>損益</small><b class="${cls(k.profit)}">${sgn(k.profit)}</b></div><div><small>投資</small><b>${yen(k.invest)}</b></div><div><small>回収</small><b>${yen(k.ret)}</b></div><div><small>的中率</small><b>${k.hit==null?'-':k.hit+'%'}</b></div><div><small>レース/点</small><b>${k.races} / ${k.bets}</b></div></div></div>`};
@@ -471,19 +548,19 @@ el('trk').onchange=showPerf;showPerf();
 // ---- 全レースの予想
 el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const mx=Math.max(...r.horses.map(h=>h.p_win||0),1);
- const hs='<div class="scroll"><table><thead><tr><th>予想</th><th>馬</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">単勝</th></tr></thead><tbody>'+r.horses.map(h=>`<tr><td>${h.rank}</td><td>${h.um} ${esc(h.name)}<br><span class="upd">${esc(h.jockey)}</span></td><td class="r"><div class="hb">${h.p_win}%<i style="width:${Math.max(4,h.p_win/mx*60)}px"></i></div></td><td class="r">${h.p_top3}%</td><td class="r">${h.odds==null?'-':h.odds}</td></tr>`).join('')+'</tbody></table></div>';
+ const hs='<div class="scroll"><table class="stk"><thead><tr><th>予想</th><th>馬</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">単勝</th></tr></thead><tbody>'+r.horses.map(h=>`<tr><td>${h.rank}</td><td>${h.um} ${esc(h.name)}<br><span class="upd">${esc(h.jockey)}</span></td><td class="r"><div class="hb">${h.p_win}%<i style="width:${Math.max(4,h.p_win/mx*60)}px"></i></div></td><td class="r">${h.p_top3}%</td><td class="r">${h.odds==null?'-':h.odds}</td></tr>`).join('')+'</tbody></table></div>';
  const gb=r.grade?`<span class="badge g${r.grade}">信頼度 ${r.grade} ・ ${Math.round(r.score)}点</span>`:'';
  const buy=gb+(r.bets.length?`<span class="badge l">購入 ${r.bets.map(b=>esc(b.type+' '+b.combo)).join(' / ')}</span>`:'<span class="badge">見送り</span>');
  const bb=!r.bets.length&&r.base&&r.base.length?`<div class="upd" style="margin-top:6px">見送り(記録用の1点): ${esc(r.base[0].type)} ${esc(r.base[0].combo)} ${yen(r.base[0].stake)}(オッズ${r.base[0].odds})</div>`:'';
  const ib=!r.bets.length&&r.ifbuy?`<div class="note" style="margin:8px 0 0">もし買うなら: 本命 <b>${r.ifbuy.horse}番${esc(r.ifbuy.name)}</b> ・ ${esc(r.ifbuy.type)} ${esc(r.ifbuy.combo)}(${r.ifbuy.odds}倍・確率${r.ifbuy.prob}%・期待値${r.ifbuy.ev}) ─ ${esc(r.ifbuy.why)}<details><summary>もし買うなら、の理由を見る</summary><div class="why">${fmtWhy(r.ifbuy.reason)}</div></details></div>`:(!r.bets.length&&r.gnote?`<div class="note" style="margin:8px 0 0">見送りの理由: ${esc(r.gnote)}</div>`:'');
- return `<details class="card"><summary style="font-size:14px"><b style="font-family:var(--head);font-size:18px">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> ${buy}</summary>${hs}${bb}${ib}</details>`}).join(''):'<div class="empty">予想済みで結果待ちのレースはありません。開催の前日20:00に自動で予想が出ます。</div>';
+ return `<details class="card"><summary><b class="rtt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> ${buy}</summary>${hs}${bb}${ib}</details>`}).join(''):'<div class="empty">予想済みで結果待ちのレースはありません。開催の前日20:00に自動で予想が出ます。</div>';
 // ---- 全頭診断
 (function(){const L=D.diag||[];
  if(!L.length){el('diagbox').innerHTML='<div class="empty">診断する重賞(G1・G2・G3)の出走表が出ると、ここに全頭の診断が出ます。</div>';return}
  const AX=['前走内容','瞬発力','持続力','コース適性','パワー'];
  const radar=(sc,size)=>{const c=size/2,R=size/2-30,pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/5;return [c+R*v/5*Math.cos(a),c+R*v/5*Math.sin(a)]};
   let g='';for(let k=1;k<=5;k++)g+=`<polygon points="${AX.map((_,i)=>pt(i,k).join(',')).join(' ')}" fill="none" stroke="#24324f" stroke-width="1"/>`;
-  AX.forEach((a,i)=>{const [x,y]=pt(i,5),[lx,ly]=pt(i,6.3);g+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#24324f"/><text x="${lx}" y="${ly+4}" text-anchor="${Math.abs(lx-c)<4?'middle':lx>c?'start':'end'}" style="font-size:10px">${a}</text>`});
+  AX.forEach((a,i)=>{const [x,y]=pt(i,5),[lx,ly]=pt(i,6.3);g+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#24324f"/><text x="${lx}" y="${ly+4}" text-anchor="${Math.abs(lx-c)<4?'middle':lx>c?'start':'end'}" style="font-size:11px">${a}</text>`});
   const poly=AX.map((a,i)=>pt(i,sc[a]).join(',')).join(' ');
   return `<svg viewBox="-24 0 ${size+48} ${size}" width="100%" style="max-width:${size+48}px">${g}<polygon points="${poly}" fill="rgba(34,211,238,.25)" stroke="#22d3ee" stroke-width="2"/>${AX.map((a,i)=>{const [x,y]=pt(i,sc[a]);return `<circle cx="${x}" cy="${y}" r="2.6" fill="#22d3ee"/>`}).join('')}</svg>`};
  const gl=r=>({GI:'G1',GII:'G2',GIII:'G3',G1:'G1',G2:'G2',G3:'G3'}[r.grade]||((String(r.race_name).match(/[\(（]G([123])[\)）]/)||[])[1]?'G'+String(r.race_name).match(/[\(（]G([123])[\)）]/)[1]:''));
@@ -491,11 +568,11 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const draw=()=>{const r=L[cur];
   const tabs='<div class="dtabs">'+L.map((x,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${gl(x)?'['+gl(x)+'] ':''}${String(x.date).slice(5)} ${esc(x.venue)}${x.race_no?Math.round(x.race_no)+'R':''} ${esc(x.race_name)}</button>`).join('')+'</div>';
   const pace={front:'前に行きたい馬が少なく、前残りの想定',back:'前に行きたい馬が多く、差し有利の想定',mid:'平均的なペースの想定'}[r.bias]||'展開は未判定';
-  const head=`<div class="card"><div class="rt" style="font-family:var(--head);font-size:22px;font-weight:700">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''} ${esc(r.race_name)} <span class="badge gg ${gl(r)}">${gl(r)||'重賞'}</span></div><div class="upd">${esc(r.date)} ${esc(r.post_time||'')}発走 ・ ${esc(r.course)} ・ 馬場${esc(r.going||'不明')} ・ ${pace}</div>
+  const head=`<div class="card"><div class="rt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''} ${esc(r.race_name)} <span class="badge gg ${gl(r)}">${gl(r)||'重賞'}</span></div><div class="upd">${esc(r.date)} ${esc(r.post_time||'')}発走 ・ ${esc(r.course)} ・ 馬場${esc(r.going||'不明')} ・ ${pace}</div>
   <div class="axlist"><span><b>前走内容</b> 着順・勝ち馬との差・前走のクラス・走破指数</span><span><b>瞬発力</b> 終いで上げた順位・上がり勝負での着順</span><span><b>持続力</b> 前半が速いレースや長い距離での着順・先行して粘る力</span><span><b>コース適性</b> 同じ競馬場・距離での3着内率と血統</span><span><b>パワー</b> 馬体重・道悪での着順</span></div>
   <p class="upd" style="margin:10px 0 0">各軸は0〜5点(出走馬の平均が2.5点・最高5.0)。総合評価は、5つの軸の点を重み(前走25%・瞬発力20%・持続力20%・コース適性20%・パワー15%)で足し、そのレースの出走馬の中で『平均50点・上位は70〜90点・下位は10〜30点』に広げた0〜100点の相対評価です。軸の点が高い馬ほど、そのまま総合点が高くなります。各馬の上がり3Fのデータは無いため、瞬発力・持続力は着順などから見た代理の指標です。追い切り(調教)は取得していません。</p></div>`;
   const hs=r.horses;
-  const rank='<div class="card" style="margin-top:14px"><div class="scroll"><table><thead><tr><th>順位</th><th>馬</th><th class="r">総合</th>'+AX.map(a=>`<th class="r">${a}</th>`).join('')+'<th class="r">単勝</th></tr></thead><tbody>'+hs.map(h=>`<tr><td>${h.rank}</td><td>${h.um} ${esc(h.name)}<br><span class="upd">${esc(h.jockey||'')}</span></td><td class="r"><b style="font-size:18px">${h.total}</b><div class="tb"><i style="width:${h.total}%"></i></div></td>${AX.map(a=>`<td class="r" style="${h.scores[a]>=3.5?'color:var(--pos,#34d399);font-weight:700':h.scores[a]<=1.5?'color:var(--neg,#f87171)':''}">${h.scores[a].toFixed(1)}</td>`).join('')}<td class="r">${h.odds==null?'-':h.odds}</td></tr>`).join('')+'</tbody></table></div></div>';
+  const rank='<div class="card" style="margin-top:14px"><div class="scroll"><table class="stk"><thead><tr><th>順位</th><th>馬</th><th class="r">総合</th>'+AX.map(a=>`<th class="r">${a}</th>`).join('')+'<th class="r">単勝</th></tr></thead><tbody>'+hs.map(h=>`<tr><td>${h.rank}</td><td>${h.um} ${esc(h.name)}<br><span class="upd">${esc(h.jockey||'')}</span></td><td class="r"><b style="font-size:18px">${h.total}</b><div class="tb"><i style="width:${h.total}%"></i></div></td>${AX.map(a=>`<td class="r" style="${h.scores[a]>=3.5?'color:var(--pos,#34d399);font-weight:700':h.scores[a]<=1.5?'color:var(--neg,#f87171)':''}">${h.scores[a].toFixed(1)}</td>`).join('')}<td class="r">${h.odds==null?'-':h.odds}</td></tr>`).join('')+'</tbody></table></div></div>';
   const grid='<div class="dgrid">'+hs.map(h=>`<div class="hc ${h.rank<=3?'top':''}"><div class="hh"><span class="hn">${h.rank}位 ${h.um}番 ${esc(h.name)}</span><span class="ht">${h.total}<small>/100</small></span></div><div class="tb"><i style="width:${h.total}%"></i></div><div class="upd" style="margin:4px 0">${(h.strong&&h.strong.length)?'強み: '+h.strong.join('・'):'突出した強みなし'}${(h.weak&&h.weak.length)?' ／ 弱み: '+h.weak.join('・'):''}</div>${radar(h.scores,230)}<details><summary>補足の根拠</summary><ul>${h.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details></div>`).join('')+'</div>';
   el('diagbox').innerHTML=tabs+head+rank+grid;
   document.querySelectorAll('#diagbox .dtabs button').forEach(bt=>bt.onclick=()=>{cur=+bt.dataset.i;draw()})};
@@ -511,10 +588,10 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const whyBox=r=>{const ws=r.horses.filter(x=>x.mark&&x.why&&MO.indexOf(x.mark)<4).sort((a,c)=>MO.indexOf(a.mark)-MO.indexOf(c.mark));if(!ws.length)return '';
   const it=(l,cls)=>l.map(([n,v])=>`<span class="${cls}" style="white-space:nowrap">${esc(n)} ${v>0?'+':'−'}${Math.abs(v).toFixed(1)}</span>`).join('、');
   return `<details style="margin-top:6px"><summary class="upd">印の理由(◎〜△。LightGBM の勝率を、出走馬の平均と比べて上げた・下げた特徴量)</summary><div class="scroll"><table><thead><tr><th>印</th><th>馬</th><th>勝率を上げた(ポイント)</th><th>下げた</th></tr></thead><tbody>`+ws.map(x=>`<tr><td>${mb(x.mark)}</td><td style="white-space:nowrap">${x.um} ${esc(x.name)}<br><span class="upd">LightGBM ${x.why.p}%</span></td><td>${it(x.why.up,'pos')||'-'}</td><td>${it(x.why.down,'neg')||'-'}</td></tr>`).join('')+`</tbody></table></div><p class="upd" style="margin:4px 0 0">SHAP(木のモデルの予想を特徴量ごとに分ける方法)で、その特徴量の分を取り除いたときにその馬の勝率が何ポイント変わるかを出しています。印は3モデルの組み合わせで決まるので、LightGBM の理由は目安です。</p></details>`};
- let h=`<div class="card"><p style="margin:0 0 6px">印の決め方(オッズ・人気は使いません)</p><div class="mrule"><div>オッズを使わない3つのモデルがそれぞれ勝率を予想し、3つを組み合わせた<b>メインのアンサンブル(スタッキング(Ridge))の勝率</b>が高い順に印を付けます。<b>票</b>は、各モデルで勝率3位以内に入った数(0〜3票)で、参考として表示します。</div><div>3つのモデル: <b>LightGBM</b>(オッズ・人気・血統以外の全部の特徴量で学習) / <b>展開マップ</b>(展開マップの位置取り・上がり順位・CSI・突出度・ペース適性だけで学習したLightGBM) / <b>能力指数</b>(サイトの能力指数(走破指数の直近3走平均60%+直近5走の最高40%をレース内で標準化)を、過去のレースに合わせて勝率に換算)。</div><div>アンサンブルは4種類: <b>単純平均</b>(3つの平均) / <b>重み付け平均</b>(過去の成績が最も良くなる重みで平均) / <b>スタッキング(Ridge)</b>(3つの予想からRidge回帰で1着を予想し直す) / <b>ブレンディング</b>(スタッキングと同じ式を、学習の途中の時点のモデルに使う)。上から ${MO.map(m=>mb(m)+' '+MN[m]).join(' / ')} を1頭ずつ付けます。</div></div>
- <p class="upd" style="margin:8px 0 0">買い目は本命 ◎ を軸に機械的に作ります: 単勝 ◎ / 複勝 ◎ / ワイド ◎-○▲ / 馬連 ◎-○▲△ / 三連複 ◎軸で ○▲△☆ へ流し(6点)。印はオッズを使わないので、オッズが変わっても変わりません(出走取消などで頭数が変わると付け直します)。期待値で選ぶ馬券は別に「買い目」ページで買い続け、記録としてずっと残します。3つのモデルとアンサンブルは毎週の学習し直しで作り直します。</p></div>`;
+ const rule=`<details class="card"><summary>印の決め方と、印からの買い目の作り方(オッズ・人気は使いません)</summary><div class="mrule" style="margin-top:6px"><div>オッズを使わない3つのモデルがそれぞれ勝率を予想し、3つを組み合わせた<b>メインのアンサンブル(スタッキング(Ridge))の勝率</b>が高い順に印を付けます。<b>票</b>は、各モデルで勝率3位以内に入った数(0〜3票)で、参考として表示します。</div><div>3つのモデル: <b>LightGBM</b>(オッズ・人気・血統以外の全部の特徴量で学習) / <b>展開マップ</b>(展開マップの位置取り・上がり順位・CSI・突出度・ペース適性だけで学習したLightGBM) / <b>能力指数</b>(サイトの能力指数(走破指数の直近3走平均60%+直近5走の最高40%をレース内で標準化)を、過去のレースに合わせて勝率に換算)。</div><div>アンサンブルは4種類: <b>単純平均</b>(3つの平均) / <b>重み付け平均</b>(過去の成績が最も良くなる重みで平均) / <b>スタッキング(Ridge)</b>(3つの予想からRidge回帰で1着を予想し直す) / <b>ブレンディング</b>(スタッキングと同じ式を、学習の途中の時点のモデルに使う)。上から ${MO.map(m=>mb(m)+' '+MN[m]).join(' / ')} を1頭ずつ付けます。</div></div>
+ <p class="upd" style="margin:8px 0 0">買い目は本命 ◎ を軸に機械的に作ります: 単勝 ◎ / 複勝 ◎ / ワイド ◎-○▲ / 馬連 ◎-○▲△ / 三連複 ◎軸で ○▲△☆ へ流し(6点)。印はオッズを使わないので、オッズが変わっても変わりません(出走取消などで頭数が変わると付け直します)。期待値で選ぶ馬券は別に「買い目」ページで買い続け、記録としてずっと残します。3つのモデルとアンサンブルは毎週の学習し直しで作り直します。</p></details>`;let h='';
  {const K=D.mark_log;const yen=v=>(v<0?'-':'')+Math.abs(Math.round(v)).toLocaleString()+'円';const roi=q=>q.roi==null?'-':`<span class="${q.roi>=100?'pos':'neg'}">${q.roi}%</span>`;
-  let k=`<div class="card" id="mlog"><h3 style="margin:0 0 4px;font-size:14px">印と買い目の収支の記録(実際には買っていません・100円ずつ買ったことにした場合)</h3><p class="upd" style="margin:0 0 8px">印: 印の付いた馬の単勝・複勝を100円ずつ。買い目: ◎軸の買い目を1点100円ずつ。発走前の最後の印で記録し、確定したら払戻を付けます(出走取消は返還)。期待値で選んで実際に買う馬券(買い目ページ)とは別の記録です。</p>`;
+  let k=`<div class="card" id="mlog"><h3>印と買い目の収支の記録(実際には買っていません・100円ずつ買ったことにした場合)</h3><p class="upd" style="margin:0 0 8px">印: 印の付いた馬の単勝・複勝を100円ずつ。買い目: ◎軸の買い目を1点100円ずつ。発走前の最後の印で記録し、確定したら払戻を付けます(出走取消は返還)。期待値で選んで実際に買う馬券(買い目ページ)とは別の記録です。</p>`;
   if(!K||!K.all){k+=`<div class="empty">まだ確定したレースがありません。${K&&K.pending_races?`結果待ち ${K.pending_races}レース(投資 ${yen(K.pending_stake)} の予定)。`:''}</div></div>`}
   else{const tl=[['合計',K.all],['印(単勝・複勝)',K.total['印']],['買い目(◎軸)',K.total['買い目']]].filter(x=>x[1]);
    k+=`<div class="mlk">`+tl.map(([n,q])=>`<div><div class="upd">${n}</div><b style="font-size:20px">${roi(q)}</b><div class="upd">投資 ${yen(q.stake)} / 回収 ${yen(q.payout)}<br>収支 <span class="${q.profit>=0?'pos':'neg'}">${q.profit>=0?'+':''}${yen(q.profit)}</span> ・ ${q.races}レース</div></div>`).join('')+`</div>`+
@@ -527,7 +604,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
    k+=`</div>`}
   h+=k;
   {const F=K&&K.firm,FP=(K&&K.firm_pending)||[];const tb=(hd,rows)=>`<div class="scroll" style="margin-top:8px"><table><thead><tr>${hd.map((x,i)=>`<th${i?' class="r"':''}>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
-   let f=`<div class="card" id="firmk"><h3 style="margin:0 0 4px;font-size:14px">検証中: 固さ×ケリーの馬連1点(実際には買っていません)</h3><p class="upd" style="margin:0 0 8px">ルール: 新馬戦・障害・6頭以下を除き、<b>固さ</b>(スタッキングの勝率から出した、三連複で最も確率の高い組の確率)が<b>30%以上</b>のレースで、勝率1位-2位の<b>馬連1点</b>。その組が来る確率を過去の的中率に合わせて補正し、馬連オッズ(取れなければ単勝オッズから推定)を掛けた<b>期待値が1を超えるときだけ</b>買います。賭け金は<b>1/4ケリー</b>(資金の上限5%)で、10万円から始めた仮想資金と、100円ずつの両方で記録します。<br>過去の検証(2025・2026年、補正は2023・2024年で決定): 約100レース、回収率133%、10万円→19.1万円(途中の最大の落ち込み39%)。ただし30%の基準は2023〜2026年の結果を見て決めたもので、まだ見ていないレースでの確認はこれからです。</p>`;
+   let f=`<div class="card" id="firmk"><h3>検証中: 固さ×ケリーの馬連1点(実際には買っていません)</h3><p class="upd" style="margin:0 0 8px">ルール: 新馬戦・障害・6頭以下を除き、<b>固さ</b>(スタッキングの勝率から出した、三連複で最も確率の高い組の確率)が<b>30%以上</b>のレースで、勝率1位-2位の<b>馬連1点</b>。その組が来る確率を過去の的中率に合わせて補正し、馬連オッズ(取れなければ単勝オッズから推定)を掛けた<b>期待値が1を超えるときだけ</b>買います。賭け金は<b>1/4ケリー</b>(資金の上限5%)で、10万円から始めた仮想資金と、100円ずつの両方で記録します。<br>過去の検証(2025・2026年、補正は2023・2024年で決定): 約100レース、回収率133%、10万円→19.1万円(途中の最大の落ち込み39%)。ただし30%の基準は2023〜2026年の結果を見て決めたもので、まだ見ていないレースでの確認はこれからです。</p>`;
    if(F){const last=F.bank.length?F.bank[F.bank.length-1].bank:F.start;
     f+=`<div class="mlk"><div><div class="upd">100円ずつ</div><b style="font-size:20px">${roi(F)}</b><div class="upd">${F.races}レース ・ 的中 ${F.hit}<br>投資 ${yen(F.stake)} / 回収 ${yen(F.payout)}</div></div><div><div class="upd">1/4ケリーの仮想資金</div><b style="font-size:20px" class="${last>=F.start?'pos':'neg'}">${yen(last)}</b><div class="upd">${yen(F.start)}から</div></div></div>`;
     f+=tb(['日付','レース','馬連','固さ','ケリー','結果'],F.list.map(q=>`<tr><td>${esc(q.date)}</td><td>${esc(q.race)}</td><td>${esc(q.combo)}</td><td>${esc(q.firm)}</td><td class="r">${q.kelly==null?'-':q.kelly+'%'}</td><td class="r ${q.payout>100?'pos':''}">${q.status=='返還'?'返還':q.payout>0?yen(q.payout):'はずれ'}</td></tr>`))}
@@ -535,7 +612,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
    if(FP.length)f+=`<p class="upd" style="margin:8px 0 2px">結果待ち</p>`+tb(['日付','レース','馬連','固さ','ケリー'],FP.map(q=>`<tr><td>${esc(q.date)}</td><td>${esc(q.race)}</td><td>${esc(q.combo)}</td><td>${esc(q.firm)}</td><td class="r">${q.kelly==null?'-':q.kelly+'%'}</td></tr>`));
    h+=f+`</div>`}
   setTimeout(()=>{const box=document.getElementById('mlchart');if(!box||!K||!K.cum||!K.cum.length)return;
-   const SR=[['印','#338ced'],['買い目','#e76624']];const ds=[...new Set(K.cum.map(c=>c.date))].sort();if(ds.length<2){box.innerHTML='';return}
+   const SR=[['印','#38bdf8'],['買い目','#fb923c']];const ds=[...new Set(K.cum.map(c=>c.date))].sort();if(ds.length<2){box.innerHTML='';return}
    const W=Math.max(320,Math.min(box.clientWidth||600,720)),H=200,L=62,R=14,T=12,Bm=26;
    const se=SR.map(([n,c])=>({n,c,p:K.cum.filter(q=>q.kind==n).map(q=>({d:q.date,v:q.payout-q.stake}))})).filter(s=>s.p.length);
    const vs=se.flatMap(s=>s.p.map(p=>p.v)).concat([0]);let lo=Math.min(...vs),hi=Math.max(...vs);if(hi==lo){hi+=100;lo-=100}const pd=(hi-lo)*.08;lo-=pd;hi+=pd;
@@ -547,24 +624,25 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
    se.forEach(s=>{g+=`<path d="${s.p.map((p,i)=>(i?'L':'M')+X(p.d).toFixed(1)+' '+Y(p.v).toFixed(1)).join('')}" fill="none" stroke="${s.c}" stroke-width="2"/>`;const e=s.p[s.p.length-1];g+=`<circle cx="${X(e.d)}" cy="${Y(e.v)}" r="4" fill="${s.c}" stroke="var(--bg,#0b1220)" stroke-width="2"><title>${s.n} ${e.d}: ${e.v.toLocaleString()}円</title></circle>`});
    g+=`</svg><div class="gvleg">`+se.map(s=>`<span><i style="background:${s.c}"></i>${s.n}の累計収支</span>`).join('')+`</div>`;box.innerHTML=g},0);}
  if(B&&B.marks&&B.scheme=='votes'){const ys=B.years;
-  h+=`<div class="card"><h3 style="margin:0 0 8px;font-size:14px">過去の検証(${ys[0]}〜${ys[ys.length-1]}年、各年はその前の年までで学習したモデル)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">同じ人気の平均</th><th class="r">単勝回収</th><th class="r">複勝回収</th></tr></thead><tbody>`+B.marks.map(r=>`<tr><td>${mb(r.mark)} ${MN[r.mark]}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.win}%</td><td class="r ${r.top3>r.exp3?'pos':'neg'}">${r.top3}%</td><td class="r">${r.exp3}%</td><td class="r">${r.tan}%</td><td class="r">${r.fuku}%</td></tr>`).join('')+`</tbody></table></div>`+
+  h+=`<div class="card"><h3>過去の検証(${ys[0]}〜${ys[ys.length-1]}年、各年はその前の年までで学習したモデル)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th><th class="r">同じ人気の平均</th><th class="r">単勝回収</th><th class="r">複勝回収</th></tr></thead><tbody>`+B.marks.map(r=>`<tr><td>${mb(r.mark)} ${MN[r.mark]}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.win}%</td><td class="r ${r.top3>r.exp3?'pos':'neg'}">${r.top3}%</td><td class="r">${r.exp3}%</td><td class="r">${r.tan}%</td><td class="r">${r.fuku}%</td></tr>`).join('')+`</tbody></table></div>`+
   `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>買い目</th><th class="r">点数</th><th class="r">的中率</th><th class="r">回収率</th></tr></thead><tbody>`+B.bets.map(r=>`<tr><td>${esc(r.type)}</td><td class="r">${r.n.toLocaleString()}</td><td class="r">${r.hit}%</td><td class="r ${r.roi>=100?'pos':'neg'}">${r.roi}%</td></tr>`).join('')+`</tbody></table></div>`+(B.models?`<div class="scroll" style="margin-top:10px"><table><thead><tr><th>モデル</th><th class="r">対数損失(小さいほど良い。3年平均)</th></tr></thead><tbody>`+B.models.map(r=>`<tr><td>${esc({market:'参考: 市場(単勝オッズ)'}[r.model]||AJ[r.model]||r.model)}</td><td class="r">${r.nll}</td></tr>`).join('')+`</tbody></table></div>`:'')+`<p class="upd" style="margin:8px 0 0">${esc(B.note||'')}</p></div>`;}
- if(R){h+=`<div class="card"><h3 style="margin:0 0 8px;font-size:14px">直近2週間の実績(${R.races}レース)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th></tr></thead><tbody>`+MO.filter(m=>R.marks[m]).map(m=>{const q=R.marks[m];return `<tr><td>${mb(m)} ${MN[m]}</td><td class="r">${q.n}</td><td class="r">${(q.win/q.n*100).toFixed(1)}%</td><td class="r">${(q.top3/q.n*100).toFixed(1)}%</td></tr>`}).join('')+`</tbody></table></div>`+
+ if(R){h+=`<div class="card"><h3>直近2週間の実績(${R.races}レース)</h3><div class="scroll"><table><thead><tr><th>印</th><th class="r">頭数</th><th class="r">勝率</th><th class="r">3着内</th></tr></thead><tbody>`+MO.filter(m=>R.marks[m]).map(m=>{const q=R.marks[m];return `<tr><td>${mb(m)} ${MN[m]}</td><td class="r">${q.n}</td><td class="r">${(q.win/q.n*100).toFixed(1)}%</td><td class="r">${(q.top3/q.n*100).toFixed(1)}%</td></tr>`}).join('')+`</tbody></table></div>`+
   `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>買い目</th><th class="r">点数</th><th class="r">的中</th><th class="r">回収率(100円ずつ)</th></tr></thead><tbody>`+Object.entries(R.bets).map(([k,q])=>`<tr><td>${esc(k)}</td><td class="r">${q.n}</td><td class="r">${q.hit}</td><td class="r ${q.ret/q.n>=100?'pos':'neg'}">${(q.ret/q.n).toFixed(0)}%</td></tr>`).join('')+`</tbody></table></div><p class="upd" style="margin:6px 0 0">印の決め方を変える前のレースも含みます。</p></div>`;}
- if(!L.length){el('markbox').innerHTML=h+'<div class="empty">出馬表が出て予想されると、ここに全レースの印が出ます(能力モデルの学習後)。</div>';return}
- h+=L.map(r=>{
+ const recH='<h3 class="sth">印の収支の記録と検証<small>100円ずつ買ったことにした記録・過去の検証・直近の実績</small></h3>';
+ if(!L.length){el('markbox').innerHTML=rule+'<h3 class="sth">各レースの印</h3><div class="empty">出馬表が出て予想されると、ここに全レースの印が出ます(能力モデルの学習後)。</div>'+recH+h;return}
+ let mday='';const races=L.map(r=>{const dh=r.date!==mday?(mday=r.date,`<div class="dgh">${esc(r.date)}<small>${L.filter(q=>q.date===r.date).length}レース</small></div>`):'';
   const ms=r.models||[];const nv=ms.length;const bn=r.blends||[];
   const pmc=(x,k)=>{const v=x.pm&&x.pm[k];if(v==null||(k=='ability'&&x.has_hist===false))return `<td class="r upd">データなし${v!=null?'<br>('+v+'%)':''}</td>`;const rk=x.pm_rank&&x.pm_rank[k];return `<td class="r" style="${rk&&rk<=3?'color:var(--pos,#34d399);font-weight:700':''}">${v}%${rk?'<br><span class="upd">'+rk+'位</span>':''}</td>`};
   const w=r.blend_w||{};
-  const hs='<div class="scroll"><table><thead><tr><th>印</th><th>馬</th>'+(nv?'<th class="r">票</th>':'')+(bn.length?bn.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}${k==r.blend_main?'<br><span class="upd">メイン</span>':''}</th>`).join(''):'<th class="r">勝率</th>')+ms.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}</th>`).join('')+'<th class="r">3着内</th><th class="r">人気</th><th class="r">単勝</th>'+(r.done?'<th class="r">着順</th>':'')+'</tr></thead><tbody>'+r.horses.map(x=>`<tr${x.mark?'':' style="opacity:.6"'}><td>${mb(x.mark)}</td><td style="white-space:nowrap">${x.um} ${esc(x.name)}${x.has_hist===false?' <span class="badge">過去の出走データなし</span>':''}<br><span class="upd">${esc(x.jockey)}</span></td>${nv?`<td class="r"><b>${x.votes==null?'-':x.votes}</b><span class="upd">/${nv}</span></td>`:''}${bn.length?bn.map(k=>`<td class="r">${k==r.blend_main?'<b>':''}${x.pb&&x.pb[k]!=null?x.pb[k]+'%':'-'}${k==r.blend_main?'</b>':''}</td>`).join(''):`<td class="r"><b>${x.pw}%</b></td>`}${ms.map(k=>pmc(x,k)).join('')}<td class="r">${x.p3}%</td><td class="r">${x.pop==null?'-':x.pop+'番'}</td><td class="r">${x.odds==null?'-':x.odds}</td>${r.done?`<td class="r ${x.fin!=null&&x.fin<=3?'pos':''}">${x.fin==null?'-':x.fin+'着'}</td>`:''}</tr>`).join('')+'</tbody></table></div>'+whyBox(r);
+  const hs='<div class="scroll"><table class="stk"><thead><tr><th>印</th><th>馬</th>'+(nv?'<th class="r">票</th>':'')+(bn.length?bn.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}${k==r.blend_main?'<br><span class="upd">メイン</span>':''}</th>`).join(''):'<th class="r">勝率</th>')+ms.map(k=>`<th class="r" style="white-space:nowrap">${AS[k]||k}</th>`).join('')+'<th class="r">3着内</th><th class="r">人気</th><th class="r">単勝</th>'+(r.done?'<th class="r">着順</th>':'')+'</tr></thead><tbody>'+r.horses.map(x=>`<tr${x.mark?'':' style="opacity:.6"'}><td>${mb(x.mark)}</td><td style="white-space:nowrap">${x.um} ${esc(x.name)}${x.has_hist===false?' <span class="badge">過去の出走データなし</span>':''}<br><span class="upd">${esc(x.jockey)}</span></td>${nv?`<td class="r"><b>${x.votes==null?'-':x.votes}</b><span class="upd">/${nv}</span></td>`:''}${bn.length?bn.map(k=>`<td class="r">${k==r.blend_main?'<b>':''}${x.pb&&x.pb[k]!=null?x.pb[k]+'%':'-'}${k==r.blend_main?'</b>':''}</td>`).join(''):`<td class="r"><b>${x.pw}%</b></td>`}${ms.map(k=>pmc(x,k)).join('')}<td class="r">${x.p3}%</td><td class="r">${x.pop==null?'-':x.pop+'番'}</td><td class="r">${x.odds==null?'-':x.odds}</td>${r.done?`<td class="r ${x.fin!=null&&x.fin<=3?'pos':''}">${x.fin==null?'-':x.fin+'着'}</td>`:''}</tr>`).join('')+'</tbody></table></div>'+whyBox(r);
   const firmLine=r=>{const b=r.firm_bet;if(!b||!b.target)return '';return `<div class="upd" style="margin-top:6px">固さ×ケリー(検証用): 固さ${b.firm}% → `+(b.buy?`<b>馬連 ${esc(b.combo)}</b>(補正後の確率${b.p}% × オッズ${b.odds} ${esc(b.odds_src||'')} = 期待値${b.ev}、1/4ケリーで資金の${(b.kelly*100).toFixed(1)}%)`+(r.done?` <span class="${b.ret>0?'pos':''}">${b.ret>0?'的中 '+Math.round(b.ret).toLocaleString()+'円':'はずれ'}</span>`:''):`見送り(馬連 ${esc(b.combo)} の期待値${b.ev==null?'-':b.ev}が1以下)`)+`</div>`};
   const g={};r.bets.forEach(b=>{(g[b.type]=g[b.type]||[]).push(b)});
   const bs=Object.entries(g).map(([t,bb])=>`<div><b>${esc(t)}</b> ${bb.map(b=>r.done?`<span class="${b.ret>0?'pos':''}">${esc(b.combo)}${b.ret>0?'('+b.ret.toLocaleString()+'円)':''}</span>`:esc(b.combo)).join(', ')}</div>`).join('');
   const top=r.horses.filter(x=>x.mark&&MO.indexOf(x.mark)<3).sort((a,c)=>MO.indexOf(a.mark)-MO.indexOf(c.mark)).map(x=>`${x.mark}${x.um}`).join(' ');
   const tag=r.scheme=='votes'?'':'<span class="badge">旧方式の印</span>';
   const gg=r.grade?`<span class="badge gg ${esc(String(r.grade).replace('GIII','G3').replace('GII','G2').replace('GI','G1'))}">${esc(r.grade)}</span>`:'';
-  return `<details class="card"${r.grade?' open':''}><summary style="font-size:14px"><b style="font-family:var(--head);font-size:18px">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} ${gg} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> <b style="margin-left:6px">${top}</b> ${tag}${r.has_odds?'':'<span class="badge">オッズ発表前</span>'}</summary>${hs}<p class="upd" style="margin:6px 0 0">左の4列はアンサンブル(太字がメイン)、右の3列は各モデルの勝率とレース内の順位。緑の太字 = そのモデルで勝率3位以内(1票)。横にスクロールできます。</p><div class="card" style="margin:10px 0 0;padding:10px 14px"><div class="upd" style="margin-bottom:4px">印からの買い目(◎軸・100円ずつの目安)</div>${bs||'-'}</div>${firmLine(r)}</details>`}).join('');
- el('markbox').innerHTML=h;})();
+  return dh+`<details class="card"${r.grade?' open':''}><summary><b class="rtt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} ${gg} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> <b style="margin-left:6px">${top}</b> ${tag}${r.has_odds?'':'<span class="badge">オッズ発表前</span>'}</summary>${hs}<p class="upd" style="margin:6px 0 0">左の4列はアンサンブル(太字がメイン)、右の3列は各モデルの勝率とレース内の順位。緑の太字 = そのモデルで勝率3位以内(1票)。横にスクロールできます。</p><div class="card" style="margin:10px 0 0;padding:10px 14px"><div class="upd" style="margin-bottom:4px">印からの買い目(◎軸・100円ずつの目安)</div>${bs||'-'}</div>${firmLine(r)}</details>`}).join('');
+ el('markbox').innerHTML=rule+`<h3 class="sth">各レースの印<small>${L.length}レース・重賞は開いた状態。行を押すと開閉</small></h3>`+races+recH+h;})();
 // ---- 展開マップ
 (function(){const L=D.pmap||[];
  if(!L.length){el('mapbox').innerHTML='<div class="empty">出馬表が出ると、ここに全レースの展開マップが出ます。</div>';return}
@@ -636,7 +714,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const geo=(G,hs)=>{if(!G)return '<div class="empty">過去10年に同じ条件のレースが無いので、幾何学マップは出せません。</div>';
   const W=900,H=480,Lm=56,Rm=210,Tm=50,Bm=50,pw=W-Lm-Rm,ph=H-Tm-Bm,x0=-.06,x1=1.06,y0=-.12,y1=1.12;
   const sx=v=>Lm+(v-x0)/(x1-x0)*pw,sy=v=>Tm+(y1-v)/(y1-y0)*ph,id='g'+Math.random().toString(36).slice(2,8);
-  const ZC={1:'#e24d8b',2:'#338ced',3:'#0aac23'},ZN={1:'1着',2:'2着',3:'3着'};
+  const ZC={1:'#f472b6',2:'#38bdf8',3:'#0aac23'},ZN={1:'1着',2:'2着',3:'3着'};
   const star=(x,y,r,c)=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p+=(i?'L':'M')+(x+rr*Math.cos(a)).toFixed(1)+' '+(y+rr*Math.sin(a)).toFixed(1)}return `<path d="${p}Z" fill="${c}" stroke="#0d1628" stroke-width="1.2"/>`};
   const tri=(x,y,r,c)=>`<path d="M${x} ${y-r}L${x+r*.95} ${y+r*.7}L${x-r*.95} ${y+r*.7}Z" fill="${c}" stroke="#0d1628" stroke-width="1.2"/>`;
   const sq=(x,y,r,c)=>`<rect x="${x-r*.75}" y="${y-r*.75}" width="${r*1.5}" height="${r*1.5}" fill="${c}" stroke="#0d1628" stroke-width="1.2"/>`;
@@ -661,13 +739,13 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  let cur=Math.max(0,L.findIndex(r=>String(r.date)>=today));
  const pgCard=r=>{const g=r.pace_g;if(!g)return '';const p=g.pace_diff,t=g.top3_pos;
   const sg=v=>v==null?'-':(v>0?'+':v<0?'−':'±')+Math.abs(v).toFixed(1)+'秒';
-  const parts=[['コースのふだん',p.course,'#94a3b8'],['馬場('+(g.going||'不明')+')',p.going_eff,'#338ced'],['クラス・頭数・時期など',p.other,'#00a888'],['出走馬の構成',p.comp_eff,'#e76624']];
+  const parts=[['コースのふだん',p.course,'#94a3b8'],['馬場('+(g.going||'不明')+')',p.going_eff,'#38bdf8'],['クラス・頭数・時期など',p.other,'#34d399'],['出走馬の構成',p.comp_eff,'#fb923c']];
   const mx=Math.max(1,...parts.slice(1).map(x=>Math.abs(x[1]||0)),Math.abs((p.pred||0)-(p.course||0)));
   const bar=(v,c)=>{if(v==null)return '<span class="upd">-</span>';const w=Math.abs(v)/mx*50;return `<div style="position:relative;height:10px;background:var(--panel2);border-radius:5px"><div style="position:absolute;top:0;height:10px;border-radius:5px;background:${c};${v<0?`right:50%;width:${w}%`:`left:50%;width:${w}%`}"></div><div style="position:absolute;left:50%;top:-2px;width:1px;height:14px;background:var(--muted)"></div></div>`};
-  const rows=parts.map(([n,v,c],i)=>`<tr><td style="white-space:nowrap">${n}</td><td style="width:48%">${i?bar(v,c):'<span class="upd">基準</span>'}</td><td class="r">${sg(v)}</td></tr>`).join('')+`<tr><td><b>予想</b>(ふだんとの差 ${sg(p.course!=null?p.pred-p.course:null)})</td><td>${bar(p.course!=null?p.pred-p.course:null,'#e24d8b')}</td><td class="r"><b>${sg(p.pred)}</b></td></tr>`;
+  const rows=parts.map(([n,v,c],i)=>`<tr><td style="white-space:nowrap">${n}</td><td style="width:48%">${i?bar(v,c):'<span class="upd">基準</span>'}</td><td class="r">${sg(v)}</td></tr>`).join('')+`<tr><td><b>予想</b>(ふだんとの差 ${sg(p.course!=null?p.pred-p.course:null)})</td><td>${bar(p.course!=null?p.pred-p.course:null,'#f472b6')}</td><td class="r"><b>${sg(p.pred)}</b></td></tr>`;
   const gh=(g.going_hist||[]).map(q=>`<tr${q.going==g.going?' style="font-weight:700"':''}><td>${esc(q.going)}</td><td class="r">${q.n}</td><td class="r">${q.top3.toFixed(2)}</td><td class="r">${sg(q.pace)}</td></tr>`).join('');
   const ld=(g.leaders||[]).map(c=>`${c.um}番(逃げ率${Math.round(c.lead*100)}%${c.front!=null?'・最初のコーナー上位'+Math.round(c.front*100)+'%':''}・騎手の逃げ率${Math.round(c.jk*100)}%)`).join(' / ');
-  return `<div class="card"><h3 style="margin:0 0 6px;font-size:15px">展開予想(コース・馬場・出走馬の構成から): <b style="color:#e24d8b">${esc(g.label||'-')}</b> ・ 上位の馬の位置: <b>${esc(g.pos_label||'-')}</b></h3>
+  return `<div class="card"><h3>展開予想(コース・馬場・出走馬の構成から): <b style="color:#f472b6">${esc(g.label||'-')}</b> ・ 上位の馬の位置: <b>${esc(g.pos_label||'-')}</b></h3>
    <p style="margin:0 0 8px;line-height:1.7">${esc(g.text||'')}</p>
    <div class="scroll"><table><thead><tr><th>前半3F − 後半3F(マイナス = 前半が速い)</th><th></th><th class="r">秒</th></tr></thead><tbody>${rows}</tbody></table></div>
    <p class="upd" style="margin:4px 0 8px">予想の前半3F ${g.first_3f.pred.toFixed(1)}秒・後半3F ${g.last_3f.pred.toFixed(1)}秒${g.last_3f.going_eff!=null&&Math.abs(g.last_3f.going_eff)>=.1?`(後半3Fは馬場で${sg(g.last_3f.going_eff)})`:''}。上位の馬の4角の位置 ${t.pred.toFixed(2)}(このコースの平均 ${t.course!=null?t.course.toFixed(2):'-'}。0 = 先頭・1 = 最後方)。</p>
@@ -727,7 +805,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
 // ---- 重賞の検証
 (function(){const G=D.graded;if(!G||!G.axes){el('gradedev').innerHTML='<div class="empty">まだ検証していません。毎週の retrain(または Actions の task に gradedeval)で作られます。</div>';return}
  const MS=['market','stacking_ridge','lightgbm','mapmodel'],ALL=G.models,LB=G.labels;
- const COL={market:'#cbd5e1',stacking_ridge:'#338ced',lightgbm:'#e76624',mapmodel:'#00a888'};
+ const COL={market:'#cbd5e1',stacking_ridge:'#38bdf8',lightgbm:'#fb923c',mapmodel:'#34d399'};
  const MET={hit:{t:'◎の勝率',u:'%',d:'高いほど良い'},top3:{t:'◎の3着内率',u:'%',d:'高いほど良い'},tan:{t:'◎の単勝回収率',u:'%',d:'100%で元が取れる。点が少ないとぶれが大きい'},nll:{t:'対数損失',u:'',d:'勝ち馬に付けた確率の −log の平均。小さいほど良い'}};
  let ax='grade',mt='hit';
  const mark=(m,x,y,r)=>m=='market'?`<rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" transform="rotate(45 ${x} ${y})" fill="#0d1628" stroke="${COL[m]}" stroke-width="2"/>`:`<circle cx="${x}" cy="${y}" r="${r}" fill="${COL[m]}" stroke="#0d1628" stroke-width="2"/>`;
@@ -760,7 +838,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
    +`<div class="gvleg">${legend()}<span style="opacity:.7">薄い行 = 30レース未満で、ぶれが大きい</span></div><div class="gvbox" id="gvbox">${chart(rows)}<div class="gvtip" id="gvtip"></div></div>`
    +`<details style="margin-top:8px"><summary>表で見る(能力指数も含む)</summary>${table(rows)}</details></div>`;
   const E=G.experiment;
-  if(E)h+=`<div class="card"><h3 style="margin:0 0 6px;font-size:14px">改良案の検証(${esc(E.years)}年の重賞 ${E.n_races}レース・${esc(E.date)})</h3><p class="upd" style="margin:0 0 8px">${esc(E.note)}</p><div class="scroll"><table><thead><tr><th>モデル</th><th class="r">対数損失</th><th class="r">今のものとの差</th><th class="r">◎の勝率</th><th class="r">◎の3着内</th></tr></thead><tbody>`
+  if(E)h+=`<div class="card"><h3>改良案の検証(${esc(E.years)}年の重賞 ${E.n_races}レース・${esc(E.date)})</h3><p class="upd" style="margin:0 0 8px">${esc(E.note)}</p><div class="scroll"><table><thead><tr><th>モデル</th><th class="r">対数損失</th><th class="r">今のものとの差</th><th class="r">◎の勝率</th><th class="r">◎の3着内</th></tr></thead><tbody>`
    +E.rows.map(r=>`<tr><td>${esc(r.name)}</td><td class="r">${r.nll.toFixed(3)}</td><td class="r ${r.d_nll==null?'':(r.d_nll-r.ci>0?'neg':(r.d_nll+r.ci<0?'pos':''))}">${r.d_nll==null?'-':(r.d_nll>0?'+':'')+r.d_nll.toFixed(3)+' ±'+r.ci.toFixed(3)}</td><td class="r">${r.hit}%</td><td class="r">${r.top3}%</td></tr>`).join('')
    +`</tbody></table></div><p style="margin:8px 0 0"><b>結論:</b> ${esc(E.verdict)}</p></div>`;
   el('gradedev').innerHTML=h;
@@ -842,7 +920,7 @@ def build(out_dir=None):
         top = hero if fname == "index.html" else f'<div class="phead"><h1>{title}</h1><p>{sub}</p></div>'
         js = json.dumps({k: v for k, v in data.items() if k in keys}, ensure_ascii=False, allow_nan=False).replace("</", "<\\/")
         html = ("<!doctype html><html lang=\"ja\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">"
-                f"<title>{label} | 競馬AI DATA LAB</title>" + head + "</head><body>" + nav + '<div class="wrap" id="top">' + top
+                f"<title>{label} | 競馬AI DATA LAB</title>" + head + "</head><body" + (' class="one"' if len(ids) == 1 else "") + ">" + nav + '<div class="wrap" id="top">' + top
                 + "".join(secs[i] for i in ids) + foot + "</div>"
                 + f'<script id="data" type="application/json">{js}</script><script>\n{mjs}</script></body></html>')
         (out / fname).write_text(html, encoding="utf-8")
