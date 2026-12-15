@@ -493,7 +493,7 @@ def skip_reason(p, n_races=None):
 BET_JA = {"tan": "単勝", "fuku": "複勝", "umaren": "馬連", "wide": "ワイド", "sanrenpuku": "三連複"}
 
 
-def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
+def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade, odds_all=None):
     """オッズなしの各モデルの勝率から印・買い目を作り、ledger/marks.json に保存。予想の本文に足す行を返す"""
     xa = allr_ab[allr_ab["race_id"].astype(str) == rid].sort_values("um").reset_index(drop=True)
     pa, p3a, ea, ba = abilitymodel.predict_all(abundle, xa, blends=True)
@@ -520,6 +520,20 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
                        "pb": {k: round(float(v[i]) * 100, 1) for k, v in blends.items()},
                        "pm_rank": {k: int(r[i]) for k, r in mi["model_ranks"].items()}, "mark": mk[i],
                        "has_hist": bool(pd.notna(x["h_sf3"].iloc[i])) if "h_sf3" in x else None})
+    try:                                              # 印の理由(SHAP): 各馬の勝率を上げた・下げた特徴量
+        import explain
+        why = explain.race_reasons(abundle, xa)
+        for i, h in enumerate(horses):
+            h["why"] = why[ix[i]]
+    except Exception as e:
+        log.warning("印の理由の計算に失敗 %s: %s", rid, e)
+    fb = None
+    try:                                              # 固さ×ケリーの馬連1点(検証用・記録だけ)
+        import firmbet
+        cr = float(x["class_rank"].iloc[0]) if "class_rank" in x and pd.notna(x["class_rank"].iloc[0]) else None
+        fb = firmbet.decide(pw, um, odds, (odds_all or {}).get("umaren"), cr, surf)
+    except Exception as e:
+        log.warning("固さ×ケリーの判定に失敗 %s: %s", rid, e)
     mp = ledger.path("marks.json")
     try:
         mj = json.loads(mp.read_text(encoding="utf-8")) if mp.exists() else {}
@@ -530,7 +544,7 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
     mj[rid] = {"race_name": info.get("race_name", ""), "date": date_s, "venue": str(x["venue"].iloc[0]), "race_no": float(x["race_no"].iloc[0]),
                "post_time": ptime, "course": f"{surf}{int(dist)}m", "grade": grade, "scheme": "votes", "models": list(each.keys()), "blends": list(blends.keys()), "blend_main": abundle.get("blend_main", "weighted_average"),
                "blend_w": {k: round(float(v), 2) for k, v in abundle.get("blend_w", {"lightgbm": 1.0}).items()},
-               "has_odds": bool(np.isfinite(odds).all()), "horses": horses, "bets": [{"type": b, "combo": c} for b, c in bl]}
+               "has_odds": bool(np.isfinite(odds).all()), "horses": horses, "bets": [{"type": b, "combo": c} for b, c in bl], "firm_bet": fb}
     mp.write_text(json.dumps(mj, ensure_ascii=False), encoding="utf-8")
     nm = {int(u): str(x["name"].iloc[i]) for i, u in enumerate(um)}
     order = sorted(range(len(um)), key=lambda i: marks.MARKS.index(mk[i]) if mk[i] else 99)
@@ -545,6 +559,11 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade):
         for b, c in bl:
             g.setdefault(b, []).append(c)
         out.append("【印からの買い目】(◎軸)" + " / ".join(f"{BET_JA[b]} {', '.join(cs)}" for b, cs in g.items()))
+    if fb and fb.get("target"):
+        if fb.get("buy"):
+            out.append(f"【固さ×ケリー(検証用・記録のみ)】馬連 {fb['combo']} 1点  固さ{fb['firm']}% ・ 補正後の確率{fb['p']}% × オッズ{fb['odds']}({fb['odds_src']}) = 期待値{fb['ev']} ・ 1/4ケリーで資金の{fb['kelly'] * 100:.1f}%")
+        else:
+            out.append(f"【固さ×ケリー(検証用)】固さ{fb['firm']}%で対象だが、馬連 {fb['combo']} の期待値が1以下なので見送り" + (f"(期待値{fb['ev']})" if fb.get("ev") is not None else f"({fb.get('note', '')})"))
     return out
 
 
@@ -812,7 +831,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                  show.to_string(index=False)]
         if abundle is not None:
             try:
-                lines += mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade_label(info, x))
+                lines += mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade_label(info, x), odds)
             except Exception as e:
                 log.warning("印の作成に失敗 %s: %s", rid, e)
         lines.append("\n【馬連(1-2着)の上位】" + " / ".join(f"{um[i]}-{um[j]}:{p * 100:.1f}%" for (i, j), p in sorted(umaren.items(), key=lambda kv: -kv[1])[:5]))

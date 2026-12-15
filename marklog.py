@@ -3,6 +3,7 @@
 ledger/mark_bets.csv に1点1行で貯める。marks.json は2週間で消えるが、こちらはずっと残す。
 - 印: 印の付いた馬それぞれの 単勝・複勝 を 100円ずつ
 - 買い目: 印からの買い目(◎軸)を 1点 100円ずつ
+- 固さケリー: 固さ30%以上・期待値1超えのときの馬連1点(firmbet.py)。100円ずつと、1/4ケリーの仮想資金(kelly 列)の両方で集計
 結果が出る前の行は status=pending で、再予想で印が変わると付け直す。確定した行(settled)は変えない。
 """
 import json
@@ -14,7 +15,7 @@ import config
 
 FILE = "mark_bets.csv"
 COLS = ["race_id", "date", "venue", "race_no", "race_name", "grade", "kind", "mark", "bet_type", "combo",
-        "stake", "status", "payout", "recorded_at"]
+        "stake", "status", "payout", "recorded_at", "kelly"]
 STAKE = 100
 BT = {"tan": "単勝", "fuku": "複勝", "umaren": "馬連", "wide": "ワイド", "sanrenpuku": "三連複", "umatan": "馬単", "sanrentan": "三連単"}
 JST = timezone(timedelta(hours=9))
@@ -28,7 +29,7 @@ def read():
     p = path()
     if not p.exists():
         return pd.DataFrame(columns=COLS)
-    return pd.read_csv(p, dtype={"race_id": str, "combo": str})
+    return pd.read_csv(p, dtype={"race_id": str, "combo": str}).reindex(columns=COLS)
 
 
 def _rows(rid, v):
@@ -41,6 +42,10 @@ def _rows(rid, v):
                 out.append({**base, "kind": "印", "mark": h["mark"], "bet_type": bt, "combo": str(int(h["um"]))})
     for b in v.get("bets", []):
         out.append({**base, "kind": "買い目", "mark": "◎軸", "bet_type": b["type"], "combo": str(b["combo"])})
+    fb = v.get("firm_bet") or {}
+    if fb.get("buy"):
+        out.append({**base, "kind": "固さケリー", "mark": f"固さ{fb.get('firm')}%", "bet_type": "umaren", "combo": str(fb["combo"]),
+                    "kelly": fb.get("kelly")})
     return out
 
 
@@ -81,8 +86,13 @@ def summary(df=None):
         return None
     s = df[df["status"] != "pending"].copy()
     pend = df[df["status"] == "pending"]
+    fp = pend[pend["kind"] == "固さケリー"]
+    firm_pending = [{"date": str(r.date), "race": f"{r.venue}{int(float(r.race_no)) if pd.notna(r.race_no) else ''}R {r.race_name}",
+                     "combo": r.combo, "firm": r.mark, "kelly": None if pd.isna(r.kelly) else round(float(r.kelly) * 100, 1)}
+                    for r in fp.itertuples()]
     if s.empty:
-        return {"n_races": 0, "pending_races": int(pend["race_id"].nunique()), "pending_stake": int(pend["stake"].sum())}
+        return {"n_races": 0, "pending_races": int(pend["race_id"].nunique()), "pending_stake": int(pend["stake"].sum()),
+                "firm_pending": firm_pending}
     s["stake"] = pd.to_numeric(s["stake"], errors="coerce").fillna(0)
     s["payout"] = pd.to_numeric(s["payout"], errors="coerce").fillna(0)
     s["hit"] = (s["payout"] > 0) & (s["status"] == "settled")
@@ -96,6 +106,20 @@ def summary(df=None):
            "pending_stake": int(pd.to_numeric(pend["stake"], errors="coerce").sum()),
            "first": str(s["date"].min()), "last": str(s["date"].max())}
     out["total"] = {k: agg(g) for k, g in s.groupby("kind")}
+    fk = s[s["kind"] == "固さケリー"]
+    s = s[s["kind"] != "固さケリー"]                       # 合計・月別などは印と買い目だけ(固さケリーは別に出す)
+    if len(fk):
+        import firmbet
+        fk = fk.sort_values(["date", "race_no", "race_id"])
+        out["firm"] = {**agg(fk), "start": firmbet.START,
+                       "bank": firmbet.bankroll([(str(r.date), r.kelly if pd.notna(r.kelly) else 0, r.payout / r.stake * 100 if r.stake else 0)
+                                                for r in fk.itertuples()]),
+                       "list": [{"date": str(r.date), "race": f"{r.venue}{int(float(r.race_no)) if pd.notna(r.race_no) else ''}R {r.race_name}",
+                                 "combo": r.combo, "firm": r.mark, "kelly": None if pd.isna(r.kelly) else round(float(r.kelly) * 100, 1),
+                                 "status": r.status, "payout": int(round(r.payout))} for r in fk.sort_values("date", ascending=False).head(50).itertuples()]}
+    out["firm_pending"] = firm_pending
+    if s.empty:
+        return out
     out["all"] = agg(s)
     mo = ["◎", "○", "▲", "△", "☆", "×"]
     m = s[s["kind"] == "印"]
