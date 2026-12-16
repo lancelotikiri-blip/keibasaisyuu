@@ -20,8 +20,16 @@ def filter_rows(df):
     d = df.copy()
     d["date"] = pd.to_datetime(d["date"])
     n0 = len(d)
-    d = d[d["time_sec"].notna() & d["finish_rank"].notna()]
-    log.info("  着順・タイムが数字でない行(競走中止/取消/除外など)を除外: %s → %s", f"{n0:,}", f"{len(d):,}")
+    # 競走中止など(発走したが着順なし。単勝オッズがある)は最下位として残す。除くと、中止した馬(人気馬のことも)の分の確率が
+    # ほかの馬に回り、検証が甘くなる。出走馬の中での順位などの特徴量も、発走した全頭で作る。取消・除外(オッズなし)は除く
+    st = d["status"].astype(object) if "status" in d.columns else pd.Series(np.nan, index=d.index)
+    odds = pd.to_numeric(d["odds"], errors="coerce") if "odds" in d.columns else pd.Series(np.nan, index=d.index)
+    dnf = d["finish_rank"].isna() & odds.gt(0) & ~st.isin(["取消", "除外", "出走取消", "競走除外"])
+    d["dnf"] = dnf.astype(int)
+    d = d[(d["time_sec"].notna() & d["finish_rank"].notna()) | dnf]
+    last = d.groupby("race_id")["um"].transform("size")
+    d["finish_rank"] = d["finish_rank"].where(d["dnf"] == 0, last).astype(d["finish_rank"].dtype)
+    log.info("  着順・タイムが数字でない行(取消/除外など)を除外: %s → %s (競走中止 %s 頭は最下位で残す)", f"{n0:,}", f"{len(d):,}", f"{int(d['dnf'].sum()):,}")
     if config.EXCLUDE_JUMP and "is_jump" in d.columns:
         n1 = len(d)
         d = d[d["is_jump"] == 0]
@@ -65,6 +73,8 @@ def add_features(d):
     d["is_top3_"] = (d["finish_rank"] <= 3).astype(float)
     d["fin_pct"] = (d["finish_rank"] - 1) / (n - 1)
     zf = d["z_speed"].fillna(0.0)
+    if "dnf" in d.columns:                            # 競走中止は、そのレースで一番遅かった馬と同じ速さとして数える
+        zf = zf.mask(d["dnf"] == 1, d.groupby("race_id")["z_speed"].transform("min").fillna(0.0))
     d["_z0"] = zf
 
     h = d.groupby("horse_key", sort=False)

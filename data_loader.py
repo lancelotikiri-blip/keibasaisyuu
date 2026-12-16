@@ -66,6 +66,8 @@ def load_data(path=None):
             extra = harmonize_new_rows(extra, df)
             df = pd.concat([df, extra], ignore_index=True)
             log.info("  台帳の確定済みレースを追加: %s 行 (%s レース)", f"{len(extra):,}", extra["race_id"].nunique())
+    import fix_results                     # 着順が欠けたレースを取り直した分で上書き(ledger/result_fix.csv)
+    df = fix_results.apply(df)
     return fix_class_rank(df)
 
 
