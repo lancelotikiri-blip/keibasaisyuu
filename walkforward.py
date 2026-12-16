@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """ウォークフォワード検証: 『それ以前の年だけで学習 → その年で評価』を年ごとに繰り返し、
-買い方の設定(期待値の基準・オッズの上限・市場とのブレンド)を、回収率−1標準誤差が最大のものに決める。
+買い方の設定(期待値の基準・オッズの上限・市場とのブレンド)を採点する。
 
-  python walkforward.py                       # 検証 2023・2024・2025 / 本番テスト 2026(設定の選択には一切使わない)
-  python walkforward.py --val 2022 2023 2024 --holdout 2025
+  python walkforward.py                       # 今の設定(ledger/tuned.json)を採点するだけ。設定は変えない(毎週の自動実行はこれ)
+  python walkforward.py --reselect            # 選ぶ年(2023・2024)で、回収率−1標準誤差が最大の設定を選び直して保存する
+  期間の決まり: 2022年まで=学習 / 2023・2024年=設定を選ぶ / 2025・2026年=採点だけ(選択には一切使わない)
   python walkforward.py --fallback --max-rows 60000 --iters 60   # ライブラリ未導入の環境での動作確認(代用モデル)
 
 出力: ledger/tuned.json(選ばれた設定。config.pyが自動で読み込む) / ledger/walkforward.json(ホームページ用) / ledger/walkforward_grid.csv(全設定の成績)
@@ -28,7 +29,7 @@ log = logging.getLogger("keiba")
 MIXES = [0.5, 0.6, 0.75, 0.9, 1.0]
 EV_THS = [1.0, 1.05, 1.1, 1.2, 1.3, 1.5]
 CAPS = [10, 20, 30, 50, 100]
-MIN_BETS_TOTAL, MIN_BETS_YEAR = 600, 50
+MIN_BETS_TOTAL, MIN_BETS_YEAR = 400, 50     # 選ぶ年が2年なので合計400点(1年あたり200点)
 N_SIM = 6000
 DEFAULT_PARAMS = {
     "lightgbm": dict(learning_rate=0.06, num_leaves=63, min_child_samples=50, subsample=0.8, colsample_bytree=0.8, reg_lambda=1.0, reg_alpha=0.01),
@@ -133,10 +134,62 @@ def evaluate(b, mix, ev_th, cap):
     return {"n": n, "roi": float(r.mean() * 100), "se": float(r.std(ddof=1) / np.sqrt(n) * 100), "hit": float((r > 0).mean() * 100)}
 
 
+def fill_win_return(d, pay):
+    """単勝の払戻(win_return、外れは0)が無い行を払戻データから補う(台帳から足した2026年分には列が無い)。
+    払戻が見つからないレースは NaN のまま(採点から外れる)"""
+    if pay is None:
+        return d
+    t = pay[pay["bet_type"] == "tan"].copy()
+    t["_k"] = t["race_id"].astype(str)
+    um = pd.to_numeric(t["combo"], errors="coerce")
+    t = t[um.notna()].assign(_u=um[um.notna()].astype(int))
+    won = t.drop_duplicates(["_k", "_u"]).set_index(["_k", "_u"])["payout"]
+    d = d.copy()
+    rid = d["race_id"].astype(str)
+    miss = d["win_return"].isna() & rid.isin(set(t["_k"]))
+    ix = pd.MultiIndex.from_arrays([rid[miss], d.loc[miss, "um"].astype(int)])
+    d.loc[miss, "win_return"] = won.reindex(ix).fillna(0).to_numpy(dtype=float)
+    return d
+
+
+def current_setting():
+    """今使っている設定(ledger/tuned.json)を (mix, ev_th, cap) で返す。無い・勝率モデル用でないときは None"""
+    f = config.LEDGER_DIR / "tuned.json"
+    if not f.exists():
+        return None
+    t = json.loads(f.read_text(encoding="utf-8"))
+    if t.get("engine") != "winmodel":
+        return None
+    return float(t["market_model_weight"]), float(t["ev_threshold"]), int(t["max_odds_single"])
+
+
+def grid_row(grid, setting):
+    """設定の一覧から (mix, ev_th, cap) の行を返す。無ければ None"""
+    m = grid[np.isclose(grid["mix"], setting[0]) & np.isclose(grid["ev_th"], setting[1]) & (grid["odds_cap"] == setting[2])]
+    return None if m.empty else m.iloc[0]
+
+
+def summarize(r, years):
+    f = lambda v: None if pd.isna(v) else round(float(v), 1)
+    return {"mix": float(r["mix"]), "ev_th": float(r["ev_th"]), "odds_cap": int(r["odds_cap"]), "n": int(r["n"]), "roi": f(r["roi"]), "se": f(r["se"]),
+            "years": {str(y): f(r[f"roi_{y}"]) for y in years}}
+
+
+def is_passed(s):
+    """設定を信用してよいかの最低条件: 選ぶ年の合計の95%下限が100%以上で、どの年も100%以上"""
+    return bool(s["roi"] is not None and s["roi"] - 1.96 * s["se"] >= 100 and all(v is not None and v >= 100 for v in s["years"].values()))
+
+
+def check_years(val, holdout):
+    if set(val) & set(holdout) or max(val) >= min(holdout):
+        raise ValueError("採点だけに使う年(--holdout)は、設定を選ぶ年(--val)より後の年にしてください")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--val", nargs="+", type=int, default=[2023, 2024, 2025], help="検証する年(それ以前で学習)")
-    ap.add_argument("--holdout", type=int, default=2026, help="設定の選択に使わない、最後の本番テストの年")
+    ap.add_argument("--val", nargs="+", type=int, default=[2023, 2024], help="設定を選ぶ年(それ以前で学習)")
+    ap.add_argument("--holdout", nargs="+", type=int, default=[2025, 2026], help="設定の選択に使わず、採点だけに使う年")
+    ap.add_argument("--reselect", action="store_true", help="設定を選び直して tuned.json に保存する(付けなければ今の設定を採点するだけ)")
     ap.add_argument("--model", default="lightgbm", choices=["lightgbm", "xgboost"])
     ap.add_argument("--engine", default="win", choices=["win", "time"], help="win=市場補正型の勝率モデル(既定) / time=従来のタイム回帰+シミュレーション")
     ap.add_argument("--fallback", action="store_true")
@@ -144,6 +197,7 @@ def main(argv=None):
     ap.add_argument("--iters", type=int, help="代用モデルの動作確認用に反復回数を制限")
     ap.add_argument("--no-apply", action="store_true", help="tuned.json を書かない(結果の確認だけ)")
     a = ap.parse_args(argv if argv is not None else sys.argv[1:])
+    check_years(a.val, a.holdout)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
     if a.fallback:
         config.ALLOW_FALLBACK = True
@@ -154,6 +208,10 @@ def main(argv=None):
     d = preprocess.add_features(preprocess.filter_rows(df))
     del df
     d["year"] = d["date"].dt.year
+    d = fill_win_return(d, data_loader.load_payouts())
+    short = (d.groupby("race_id").size() < d.groupby("race_id")["field_size"].first() * 0.8)
+    if short.any():
+        log.warning("頭数が出走頭数の8割に満たないレースが %d あります(着順の欠けで成績が甘くなるので確認してください)", int(short.sum()))
     # ---- 年ごとの予想 ----
     per, ll = {}, {}
     for y in a.val:
@@ -186,44 +244,56 @@ def main(argv=None):
     base_roi = {y: float((per[y]["win_return"] / 100).mean() * 100) for y in per}
     jst = timezone(timedelta(hours=9))
     out = {"updated": datetime.now(jst).strftime("%Y-%m-%d %H:%M JST"), "model": a.model + ("(代用)" if models.is_standin(a.model) else ""),
-           "val_years": list(per), "holdout_year": a.holdout, "all_horses_roi": {str(y): round(v, 1) for y, v in base_roi.items()},
+           "val_years": list(per), "holdout_year": "・".join(str(y) for y in a.holdout), "use_pedigree": config.USE_PEDIGREE, "all_horses_roi": {str(y): round(v, 1) for y, v in base_roi.items()},
            "engine": a.engine, "logloss": {str(y): {"market": round(v["nll_market"], 4), "model": round(v["nll_model"], 4), "races": v["races"]} for y, v in ll.items()},
            "top": [], "chosen": None, "holdout": None}
-    for r in ok.head(6).itertuples():
-        out["top"].append({"mix": r.mix, "ev_th": r.ev_th, "odds_cap": int(r.odds_cap), "n": int(r.n), "roi": round(r.roi, 1), "se": round(r.se, 1),
-                           "years": {str(y): (None if pd.isna(getattr(r, f"roi_{y}")) else round(getattr(r, f"roi_{y}"), 1)) for y in per}})
-    if ok.empty:
+    out["top"] = [summarize(r, per) for _, r in ok.head(6).iterrows()]
+    cur = current_setting()
+    reselect = a.reselect or cur is None
+    c = (None if ok.empty else ok.iloc[0]) if reselect else grid_row(grid, cur)
+    out["reselected"] = reselect
+    if c is None and not reselect:
+        log.warning("今の設定 %s が候補の一覧に無いため採点できません", cur)
+    elif c is None:
         log.warning("購入数の条件(合計%d点・各年%d点以上)を満たす設定がありません。設定は変更しません", MIN_BETS_TOTAL, MIN_BETS_YEAR)
     else:
-        c = ok.iloc[0]
-        out["chosen"] = out["top"][0]
-        log.info("選ばれた設定: model_weight=%.2f EV>=%.2f オッズ<=%d  (検証 %d点 回収率%.1f%% ±%.1f)", c.mix, c.ev_th, c.odds_cap, c.n, c.roi, c.se)
-        # ---- 本番テスト(設定の選択に使っていない最後の年) ----
-        try:
-            if a.engine == "win":
-                te, hres = fit_predict_win(d, a.holdout, a.model, a.max_rows, a.iters)
-                hb = _with_mkt(te)
-            else:
-                te, sg = fit_predict(d, a.holdout, a.model, a.max_rows, a.iters)
-                hb = prep_bets(te, sg)
-                hres = None
+        out["chosen"] = summarize(c, per)
+        out["passed"] = is_passed(out["chosen"])
+        log.info("%s: model_weight=%.2f EV>=%.2f オッズ<=%d  (選ぶ年 %d点 回収率%.1f%% ±%.1f / 合格条件 %s)", "選び直した設定" if reselect else "今の設定",
+                 c.mix, c.ev_th, c.odds_cap, c.n, c.roi, c.se, "満たす" if out["passed"] else "満たさない")
+        # ---- 採点(設定の選択に使っていない年) ----
+        hbs, years = [], {}
+        r1 = lambda v: None if pd.isna(v) else round(float(v), 1)
+        for y in a.holdout:
+            try:
+                if a.engine == "win":
+                    te, hres = fit_predict_win(d, y, a.model, a.max_rows, a.iters)
+                    hb = _with_mkt(te)
+                else:
+                    te, sg = fit_predict(d, y, a.model, a.max_rows, a.iters)
+                    hb, hres = prep_bets(te, sg), None
+            except ValueError as e:
+                log.warning("採点(%d年)はデータが足りないため省略: %s", y, e)
+                continue
             hv = evaluate(hb, c.mix, c.ev_th, c.odds_cap)
-            out["holdout"] = {"year": a.holdout, "races": int(hb["race_id"].nunique()), "n": hv["n"],
-                              "roi": None if pd.isna(hv["roi"]) else round(hv["roi"], 1), "se": None if pd.isna(hv["se"]) else round(hv["se"], 1),
-                              "hit": None if pd.isna(hv["hit"]) else round(hv["hit"], 1), "all_horses_roi": round(float((hb["win_return"] / 100).mean() * 100), 1),
-                              "nll_market": None if not hres else round(hres["nll_market"], 4), "nll_model": None if not hres else round(hres["nll_model"], 4)}
-            log.info("本番テスト %d年: %s", a.holdout, out["holdout"])
-        except ValueError as e:
-            log.warning("本番テスト(%d年)はデータが足りないため省略: %s", a.holdout, e)
-        except Exception as e:
-            log.warning("本番テストに失敗: %s", e)
-        if not a.no_apply and not models.is_standin(a.model):
+            hbs.append(hb)
+            years[str(y)] = {"races": int(hb["race_id"].nunique()), "n": hv["n"], "roi": r1(hv["roi"]), "se": r1(hv["se"]), "hit": r1(hv["hit"]),
+                             "nll_market": None if not hres else round(hres["nll_market"], 4), "nll_model": None if not hres else round(hres["nll_model"], 4)}
+            log.info("採点 %d年: %s", y, years[str(y)])
+        if hbs:
+            hb = pd.concat(hbs)
+            hv = evaluate(hb, c.mix, c.ev_th, c.odds_cap)
+            out["holdout"] = {"year": "・".join(years), "races": int(hb["race_id"].nunique()), "n": hv["n"], "roi": r1(hv["roi"]), "se": r1(hv["se"]),
+                              "hit": r1(hv["hit"]), "all_horses_roi": r1((hb["win_return"] / 100).mean() * 100), "years": years}
+            log.info("採点の合計: %s点 回収率 %s%% ±%s", hv["n"], out["holdout"]["roi"], out["holdout"]["se"])
+        if reselect and not a.no_apply and not models.is_standin(a.model):
             (ledger_dir / "tuned.json").write_text(json.dumps(
                 {"engine": "winmodel" if a.engine == "win" else "time", "market_model_weight": float(c.mix), "ev_threshold": float(c.ev_th), "max_odds_single": int(c.odds_cap),
-                 "selected_at": out["updated"], "val_years": list(per), "roi": round(float(c.roi), 1), "se": round(float(c.se), 1), "n": int(c.n)},
+                 "selected_at": out["updated"], "val_years": list(per), "roi": round(float(c.roi), 1), "se": round(float(c.se), 1), "n": int(c.n),
+                 "passed": out["passed"], "use_pedigree": config.USE_PEDIGREE},
                 ensure_ascii=False, indent=1), encoding="utf-8")
             log.info("設定を ledger/tuned.json に保存しました(次回の予想から自動で使われます)")
-        elif models.is_standin(a.model):
+        elif reselect and models.is_standin(a.model):
             log.info("代用モデルの結果なので、設定(tuned.json)は書きません")
     (ledger_dir / "walkforward.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     log.info("完了 (%.0f秒)", time.time() - t0)

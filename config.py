@@ -116,7 +116,10 @@ EXTRA_FEATURES = [
     "h_class_last", "class_change", "h_prize_last", "bw_vs_avg", "bias_wk", "jt_top3",
     "h_pos1_3", "h_pos4_3", "h_gain3", "n_front", "pos1_rank", "pos1_rel",
 ]
-HISTORY_FEATURES = HISTORY_FEATURES + EXTRA_FEATURES + PEDIGREE_FEATURES
+# 血統の収録率は年で大きく違い(最近まで走った馬ほど有る)、古い年では「この先も走る馬」の目印=未来情報になる。
+# そのため学習にも検証にも使わない。全年の血統がそろったら True に戻す
+USE_PEDIGREE = False
+HISTORY_FEATURES = HISTORY_FEATURES + EXTRA_FEATURES + (PEDIGREE_FEATURES if USE_PEDIGREE else [])
 
 # --- 締切直前に買い目を変えるかどうかの判断 ---
 RUSH_MKT_GAIN = 0.05        # 市場評価(複勝オッズから見た3着内確率)が、直近15分でこの割合以上上がっていること

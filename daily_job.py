@@ -305,7 +305,8 @@ def cmd_laps(a):
 
 
 def cmd_walkforward(a):
-    """ウォークフォワード検証で、期待値の基準・オッズの上限・市場とのブレンドを選び直す(時間がかかる)"""
+    """ウォークフォワード検証で、今の設定(期待値の基準・オッズの上限・市場とのブレンド)を採点し直す(時間がかかる)。
+    毎週の実行では設定を変えない。選び直すのは python walkforward.py --reselect を手で実行したときだけ"""
     import walkforward
     walkforward.main([])
     build_site.build()
