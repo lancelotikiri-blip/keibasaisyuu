@@ -241,9 +241,9 @@ def _parse_payouts(soup, rid):
 
 
 def fetch_result(race):
-    """結果ページ → (着順list[dict(um,finish_rank,time_sec)], 払戻list[dict(race_id,bet_type,combo,payout)])"""
+    """結果ページ → (着順list[dict(um,finish_rank,time_sec,odds=確定単勝オッズ)], 払戻list[dict(race_id,bet_type,combo,payout)])"""
     info, horses, pay = fetch_result_full(race)
-    res = [{"um": h["um"], "finish_rank": h["finish_rank"], "time_sec": h["time_sec"]} for h in horses]
+    res = [{"um": h["um"], "finish_rank": h["finish_rank"], "time_sec": h["time_sec"], "odds": h.get("odds")} for h in horses]
     log.info("結果: %s  着順%d頭 / 払戻%d行", info["race_id"], len(res), len(pay))
     return res, pay
 

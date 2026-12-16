@@ -11,6 +11,7 @@
 import argparse
 import logging
 import sys
+import time
 
 import numpy as np
 import pandas as pd
@@ -32,6 +33,51 @@ def settle_bets(bets, pay):
     return out
 
 
+def final_odds(ent, res):
+    """出走表(予想した時点のオッズ)の odds・popularity を、結果ページの確定オッズに置き換える(1レース分)。
+    取消・除外(着順もオッズも無い)は空にする。結果にオッズが無いとき(手入力など)は変えない"""
+    if "odds" not in res or "odds" not in ent:
+        return ent
+    fin = pd.to_numeric(res.set_index("um")["odds"], errors="coerce")
+    if not fin.gt(0).any():
+        return ent
+    rank = pd.to_numeric(res.set_index("um")["finish_rank"], errors="coerce")
+    um = pd.to_numeric(ent["um"], errors="coerce")
+    new, ran = um.map(fin), um.map(rank).notna()
+    out = ent.copy()
+    out["odds"] = new.where(new.gt(0) | ~ran, pd.to_numeric(ent["odds"], errors="coerce"))
+    out["popularity"] = out["odds"].rank(method="min")        # 過去データ・予想と同じ決め方
+    return out
+
+
+def fix_odds(since, sleep=1.0):
+    """台帳(new_ml_rows)の since 以降のレースのうち、1着馬のオッズが単勝の払戻と合わないものを、結果ページの確定オッズに直す"""
+    nr = ledger.read("new_ml_rows.csv", low_memory=False)
+    p = ledger.read("payouts_new.csv")
+    p = p[p["bet_type"] == "tan"]
+    pay = {(r.race_id, int(r.combo)): float(r.payout) / 100 for r in p.itertuples()}
+    rid = nr["race_id"].astype(str)
+
+    def bad(ids):
+        w = nr[rid.isin(ids) & (nr["finish_rank"] == 1)]
+        return [r.race_id for r in w.itertuples() if abs(pay.get((r.race_id, int(r.um)), r.odds) - r.odds) > 0.051]
+    ids = sorted(set(bad(set(rid[nr["date"].astype(str) >= since]))))
+    log.info("確定オッズになっていないレース: %d", len(ids))
+    fail = []
+    for i, r in enumerate(ids):
+        try:
+            res = pd.DataFrame(netkeiba.fetch_result(r)[0])
+            m = rid == r
+            nr.loc[m, ["odds", "popularity"]] = final_odds(nr[m], res)[["odds", "popularity"]]
+        except Exception as e:
+            log.warning("取得に失敗 %s: %s", r, e)
+            fail.append(r)
+        time.sleep(sleep)
+    if ids:
+        ledger.write(nr, "new_ml_rows.csv")
+    log.info("直したレース: %d / 取得に失敗: %s / まだ払戻と合わない: %s", len(ids) - len(fail), fail, sorted(set(bad(set(ids)))))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--race")
@@ -39,8 +85,12 @@ def main(argv=None):
     ap.add_argument("--payout-csv", help="手入力の払戻: bet_type,combo,payout (100円あたり。例: tan,5,420 / umaren,3-5,1560)")
     ap.add_argument("--no-fetch", action="store_true")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--fix-odds", metavar="YYYY-MM-DD", help="この日以降の台帳のうち、確定オッズでないレースを取り直す")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
+    if a.fix_odds:
+        fix_odds(a.fix_odds)
+        return
     if a.summary or not a.race:
         print(ledger.summary_text())
         return
@@ -84,6 +134,7 @@ def main(argv=None):
         ent = pe[pe["race_id"].astype(str) == rid].copy()
         ent = ent.drop(columns=[c for c in ("finish_rank", "time_sec") if c in ent])
         ent = ent.merge(res[["um", "finish_rank", "time_sec"]], on="um", how="left")
+        ent = final_odds(ent, res)
         ent["time_diff_win"] = ent["time_sec"] - ent["time_sec"].min()
         ent["is_win"], ent["is_top3"] = (ent["finish_rank"] == 1).astype(int), (ent["finish_rank"] <= 3).astype(int)
         nr = ledger.read("new_ml_rows.csv", low_memory=False)
