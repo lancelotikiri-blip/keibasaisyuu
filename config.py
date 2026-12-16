@@ -73,6 +73,7 @@ RACE_BUDGET_FRACTION = 0.08           # 1レースあたりの総額上限(資�
 N_SIM = 40000                         # 勝率・3着内率を出すモンテカルロの回数
 MIN_BET = 100
 PEDIGREE_WEIGHT = 0.0                 # 血統補正(秒/標準偏差)。検証できていないので既定は0(=補正しない)
+ODDS_LOG_KEEP_DAYS = None             # オッズ記録(ledger/odds_log)を残す日数。None=消さない(1開催日 約0.4MB)
 REQUEST_INTERVAL = 1.5                # netkeibaへのアクセス間隔(秒)
 MARKET_MODEL_WEIGHT = 0.5             # 勝率をモデルと市場(単勝オッズ)で混ぜる比率。1=モデルのみ、0=市場のみ。穴馬の過大評価を抑える
 MAX_ODDS_SINGLE = 50                  # 単勝・複勝はこの倍率以下だけ候補にする(穴馬の確率過大評価で期待値が水増しされるため)

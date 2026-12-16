@@ -80,7 +80,11 @@ def record_items(items, ts=None):
     return sum(record(d, ts, o) for d, o in by_day.items())
 
 
-def prune(keep_days=60):
+def prune(keep_days=None):
+    """古いオッズ記録を消す。日数が None なら何も消さない(直前オッズでの検証に使うため、既定は残す)"""
+    keep_days = config.ODDS_LOG_KEEP_DAYS if keep_days is None else keep_days
+    if keep_days is None:
+        return
     lim = (now_jst() - timedelta(days=keep_days)).strftime("%Y-%m-%d")
     for f in _dir().glob("*.csv.gz"):
         if f.name[:10] < lim:
