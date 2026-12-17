@@ -330,6 +330,11 @@ def cmd_retrain(a):
         abilitymodel.main([])                           # オッズなしの能力モデル(印・印からの買い目に使う)
     except Exception as e:
         print("能力モデル(印)の学習に失敗:", e)
+    try:
+        from index_model import model as index_model_
+        index_model_.save()                             # 7つの指数の総合予想(サイトの参考欄だけに使う)
+    except Exception as e:
+        print("7つの指数の学習に失敗:", e)
     if config.TRAIN_TIME_MODELS or not winmodel.exists():
         import train_model                              # 従来のタイム回帰(3モデル+Optuna+アンサンブル)。既定では学習しない
         train_model.main(["--trials", str(a.trials)] if a.trials else [])

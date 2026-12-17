@@ -249,6 +249,12 @@ def collect():
         pmap = []
     mk_list, mk_rec, mk_bt = marks_data()
     try:
+        from index_model import site as index_site
+        ix = index_site.read([v["race_id"] for v in mk_list])      # 7つの指数(参考欄)
+    except Exception as e:
+        print("7つの指数の読み込みに失敗:", e)
+        ix = {}
+    try:
         gev = json.loads((config.LEDGER_DIR / "graded_eval.json").read_text(encoding="utf-8")) if (config.LEDGER_DIR / "graded_eval.json").exists() else None
     except Exception:
         gev = None
@@ -258,7 +264,7 @@ def collect():
     except Exception as e:
         print("印の収支の集計に失敗:", e)
         mlog = None
-    return {"graded": gev, "marks": mk_list, "marks_rec": mk_rec, "mark_log": mlog, "marks_bt": mk_bt, "pmap": pmap, "diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
+    return {"graded": gev, "marks": mk_list, "ix": ix, "marks_rec": mk_rec, "mark_log": mlog, "marks_bt": mk_bt, "pmap": pmap, "diag": diag, "gperf": gperf, "winm": wm, "walk": wf, "tuned": tn, "rush": rush_list, "odds_calib": oc, "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "perf": perfs, "plan_sum": plan_sum,
             "history": history, "upcoming": upcoming,
             "repo": os.environ.get("GITHUB_REPOSITORY") or config.REPO, "model": model, "data": data_info, "pending_bets": int(len(pend))}
 
@@ -587,6 +593,12 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
  const AJ={lightgbm:'LightGBM',mapmodel:'展開マップ',ability:'能力指数',xgboost:'XGBoost',catboost:'CatBoost',simple_average:'単純平均',weighted_average:'重み付け平均',stacking_ridge:'スタッキング(Ridge)',blending:'ブレンディング'};
  const AS={simple_average:'単純<br>平均',weighted_average:'重み付け<br>平均',stacking_ridge:'Ridge',blending:'ブレン<br>ディング',lightgbm:'Light<br>GBM',mapmodel:'展開<br>マップ',ability:'能力<br>指数',xgboost:'XG<br>Boost',catboost:'Cat<br>Boost'};
  const mb=m=>m?`<b style="color:${MC[m]};font-size:17px">${m}</b>`:'';
+ const IXN=['枠番','騎手','先行','追込','TIME','レース<br>なり','能力'];
+ const ixBox=r=>{const H=(D.ix||{})[r.race_id];if(!H||!H.length)return '';const mk={};r.horses.forEach(h=>mk[h.um]=h.mark);
+  const no=H.every(h=>!h.hist),c=(v,g)=>`<td class="r" style="${v>=60?'color:var(--cy);font-weight:700':v<40?'color:var(--muted)':''}">${g?'-':v}</td>`;
+  return `<details class="ixb" style="margin-top:6px"><summary class="upd">参考: 7つの指数(出走馬の中での偏差値。印・買い目には使っていません)</summary><div class="scroll"><table><thead><tr><th>印</th><th>馬</th><th class="r">総合</th>${IXN.map(x=>`<th class="r">${x}</th>`).join('')}<th class="r">1着率</th><th class="r">3着内率</th></tr></thead><tbody>`
+   +H.map(h=>`<tr><td>${mb(mk[h.um])}</td><td style="white-space:nowrap">${h.um} ${esc(h.name)}</td><td class="r"><b>${h.total}</b></td>${h.ix.map((v,i)=>c(v,i>1&&!h.hist)).join('')}<td class="r">${h.pw}%</td><td class="r">${h.p3}%</td></tr>`).join('')
+   +`</tbody></table></div><p class="upd" style="margin:4px 0 0">平均は50、60以上は青。「-」は過去5年の走りが無い馬です${no?'(このレースは全頭)':''}。枠番・騎手=過去5年の同じ競馬場・距離帯での3着内率 / 先行・追込・TIME=レースなりと能力の平均 / レースなり=同じレースの馬との比較 / 能力=同じコースを走った全頭との比較。<br>2025〜2026年の検証では、総合1位の勝率27.1%・3着内率58.5%・単勝回収率75%で、スタッキング(印のモデル)の精度には届いていません。各馬の強みと弱みを見るための資料です。</p></details>`};
  const whyBox=r=>{const ws=r.horses.filter(x=>x.mark&&x.why&&MO.indexOf(x.mark)<4).sort((a,c)=>MO.indexOf(a.mark)-MO.indexOf(c.mark));if(!ws.length)return '';
   const it=(l,cls)=>l.map(([n,v])=>`<span class="${cls}" style="white-space:nowrap">${esc(n)} ${v>0?'+':'−'}${Math.abs(v).toFixed(1)}</span>`).join('、');
   return `<details style="margin-top:6px"><summary class="upd">印の理由(◎〜△。LightGBM の勝率を、出走馬の平均と比べて上げた・下げた特徴量)</summary><div class="scroll"><table><thead><tr><th>印</th><th>馬</th><th>勝率を上げた(ポイント)</th><th>下げた</th></tr></thead><tbody>`+ws.map(x=>`<tr><td>${mb(x.mark)}</td><td style="white-space:nowrap">${x.um} ${esc(x.name)}<br><span class="upd">LightGBM ${x.why.p}%</span></td><td>${it(x.why.up,'pos')||'-'}</td><td>${it(x.why.down,'neg')||'-'}</td></tr>`).join('')+`</tbody></table></div><p class="upd" style="margin:4px 0 0">SHAP(木のモデルの予想を特徴量ごとに分ける方法)で、その特徴量の分を取り除いたときにその馬の勝率が何ポイント変わるかを出しています。印は3モデルの組み合わせで決まるので、LightGBM の理由は目安です。</p></details>`};
@@ -643,7 +655,7 @@ el('upcoming').innerHTML=D.upcoming.length?D.upcoming.map(r=>{
   const top=r.horses.filter(x=>x.mark&&MO.indexOf(x.mark)<3).sort((a,c)=>MO.indexOf(a.mark)-MO.indexOf(c.mark)).map(x=>`${x.mark}${x.um}`).join(' ');
   const tag=r.scheme=='votes'?'':'<span class="badge">旧方式の印</span>';
   const gg=r.grade?`<span class="badge gg ${esc(String(r.grade).replace('GIII','G3').replace('GII','G2').replace('GI','G1'))}">${esc(r.grade)}</span>`:'';
-  return dh+`<details class="card"${r.grade?' open':''}><summary><b class="rtt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} ${gg} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> <b style="margin-left:6px">${top}</b> ${tag}${r.has_odds?'':'<span class="badge">オッズ発表前</span>'}</summary>${hs}<p class="upd" style="margin:6px 0 0">左の4列はアンサンブル(太字がメイン)、右の3列は各モデルの勝率とレース内の順位。緑の太字 = そのモデルで勝率3位以内(1票)。横にスクロールできます。</p><div class="card" style="margin:10px 0 0;padding:10px 14px"><div class="upd" style="margin-bottom:4px">印からの買い目(◎軸・100円ずつの目安)</div>${bs||'-'}</div>${firmLine(r)}</details>`}).join('');
+  return dh+`<details class="card"${r.grade?' open':''}><summary><b class="rtt">${esc(r.venue)}${r.race_no?Math.round(r.race_no)+'R':''}</b> ${esc(r.race_name)} ${gg} <span class="upd">${esc(r.date)} ${esc(r.post_time)} ・ ${esc(r.course)}</span> <b style="margin-left:6px">${top}</b> ${tag}${r.has_odds?'':'<span class="badge">オッズ発表前</span>'}</summary>${hs}<p class="upd" style="margin:6px 0 0">左の4列はアンサンブル(太字がメイン)、右の3列は各モデルの勝率とレース内の順位。緑の太字 = そのモデルで勝率3位以内(1票)。横にスクロールできます。</p><div class="card" style="margin:10px 0 0;padding:10px 14px"><div class="upd" style="margin-bottom:4px">印からの買い目(◎軸・100円ずつの目安)</div>${bs||'-'}</div>${firmLine(r)}${ixBox(r)}</details>`}).join('');
  el('markbox').innerHTML=rule+`<h3 class="sth">各レースの印<small>${L.length}レース・重賞は開いた状態。行を押すと開閉</small></h3>`+races+recH+h;})();
 // ---- 展開マップ
 (function(){const L=D.pmap||[];
@@ -1140,7 +1152,7 @@ PAGES = [
     ("index.html", "今日", "今日の買い目", "買うレース・馬券・金額・理由と、締切直前の動き", ["plan", "rush"], {"repo", "updated", "data", "plan_sum", "upcoming", "rush", "perf"}),
     ("races.html", "全レース", "全レースの予想", "信頼度(S〜D)・勝率・3着内。見送ったレースは『もし買うなら』も見られます", ["all"], {"repo", "updated", "data", "upcoming"}),
     ("diag.html", "全頭診断", "重賞の全頭診断", "G1・G2・G3の出走馬すべてを5つの軸で採点", ["diag"], {"repo", "updated", "data", "diag"}),
-    ("marks.html", "印・買い目", "印と買い目", "オッズなしの3モデル(LightGBM・展開マップ・能力指数)と4種類のアンサンブルの勝率、スタッキングの勝率順の印(◎○▲△☆×)と、◎軸の買い目", ["marks"], {"repo", "updated", "data", "marks", "marks_rec", "marks_bt", "mark_log"}),
+    ("marks.html", "印・買い目", "印と買い目", "オッズなしの3モデル(LightGBM・展開マップ・能力指数)と4種類のアンサンブルの勝率、スタッキングの勝率順の印(◎○▲△☆×)と、◎軸の買い目", ["marks"], {"repo", "updated", "data", "marks", "ix", "marks_rec", "marks_bt", "mark_log"}),
     ("map.html", "展開マップ", "展開マップ", "位置取り・上がり順位・能力指数(CSI)・個別ラップ(推定)を、馬ごとに図で見る(全レース)", ["pmap"], {"repo", "updated", "data", "pmap"}),
     ("results.html", "収益・履歴", "収益と履歴", "買ったレースの収益と、これまでの買い目すべて", ["perf", "hist"], {"repo", "updated", "data", "perf", "history"}),
     ("model.html", "モデル・検証", "モデルと検証", "モデルの精度・重賞での成績(格・芝ダ・距離・競馬場別)・ウォークフォワード検証・オッズ変動の分析", ["model", "graded", "walk", "odds"],

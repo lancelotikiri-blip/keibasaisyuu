@@ -583,6 +583,11 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
     fut = pd.concat(futs, ignore_index=True)
     allr = pd.concat([hist, fut], ignore_index=True)
     allr["date"] = pd.to_datetime(allr["date"])
+    try:                                          # 7つの指数(サイトの参考欄だけ。印・買い目には使わない)
+        from index_model import site as index_site
+        index_site.save(allr, [it["info"]["race_id"] for it in items])
+    except Exception as e:
+        log.warning("7つの指数の作成に失敗: %s", e)
     allr = preprocess.add_features(allr.sort_values(["date", "venue", "race_no", "um"], kind="stable").reset_index(drop=True))
     wbundle = winmodel.load() if winmodel.exists() else None
     mods = [] if wbundle is not None else load_models()
