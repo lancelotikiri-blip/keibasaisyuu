@@ -101991,65 +101991,181 @@
    "race_no": 11.0,
    "race_name": "タンザナイトS",
    "post_time": "15:30",
-   "updated": "15:23:21",
-   "mtp": 6.6,
+   "updated": "15:26:27",
+   "mtp": 3.5,
+   "horses": [
+    {
+     "um": 12,
+     "name": "サンアントワーヌ",
+     "tan_ref": 5.6,
+     "tan_now": 4.2,
+     "tan_drop": 0.25,
+     "share_ref": 14.22,
+     "share_now": 18.699,
+     "fuku_drop": 0.304,
+     "combo_drop": 0.032,
+     "score": 0.357
+    },
+    {
+     "um": 5,
+     "name": "ジャスパーディビネ",
+     "tan_ref": 2.7,
+     "tan_now": 2.3,
+     "tan_drop": 0.148,
+     "share_ref": 29.494,
+     "share_now": 34.147,
+     "fuku_drop": 0.188,
+     "combo_drop": 0.012,
+     "score": 0.211
+    },
+    {
+     "um": 13,
+     "name": "ナムラローズマリー",
+     "tan_ref": 16.7,
+     "tan_now": 15.5,
+     "tan_drop": 0.072,
+     "share_ref": 4.768,
+     "share_now": 5.067,
+     "fuku_drop": 0.194,
+     "combo_drop": 0.051,
+     "score": 0.156
+    },
+    {
+     "um": 8,
+     "name": "ベイビーキッス",
+     "tan_ref": 9.4,
+     "tan_now": 8.9,
+     "tan_drop": 0.053,
+     "share_ref": 8.472,
+     "share_now": 8.824,
+     "fuku_drop": 0.148,
+     "combo_drop": -0.025,
+     "score": 0.098
+    },
+    {
+     "um": 3,
+     "name": "ティニア",
+     "tan_ref": 14.1,
+     "tan_now": 15.3,
+     "tan_drop": -0.085,
+     "share_ref": 5.648,
+     "share_now": 5.133,
+     "fuku_drop": 0.243,
+     "combo_drop": 0.012,
+     "score": 0.079
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 62.8,
+     "now": 43.7,
+     "drop": 0.304
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 4.0,
+     "now": 3.3,
+     "drop": 0.175
+    },
+    {
+     "bt": "wide",
+     "combo": "3-12",
+     "ref": 10.1,
+     "now": 8.7,
+     "drop": 0.139
+    },
+    {
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 17.6,
+     "now": 15.2,
+     "drop": 0.136
+    },
+    {
+     "bt": "wide",
+     "combo": "12-13",
+     "ref": 12.7,
+     "now": 11.0,
+     "drop": 0.134
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 12番サンアントワーヌに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル42%・市場評価30%→40%、合成41%)。"
+  },
+  {
+   "race_id": "202606050511",
+   "date": "2026-12-19",
+   "venue": "中山",
+   "race_no": 11.0,
+   "race_name": "ターコイズS",
+   "post_time": "15:45",
+   "updated": "15:26:20",
+   "mtp": 18.7,
    "horses": [
     {
      "um": 1,
-     "name": "プロトポロス",
-     "tan_ref": 14.1,
-     "tan_now": 14.1,
+     "name": "ミアネーロ",
+     "tan_ref": 15.0,
+     "tan_now": 15.0,
      "tan_drop": 0.0,
-     "share_ref": 5.648,
-     "share_now": 5.648,
+     "share_ref": 5.292,
+     "share_now": 5.292,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 2,
-     "name": "テーオーダヴィンチ",
-     "tan_ref": 42.3,
-     "tan_now": 42.3,
+     "name": "エリカエクスプレス",
+     "tan_ref": 4.8,
+     "tan_now": 4.8,
      "tan_drop": 0.0,
-     "share_ref": 1.883,
-     "share_now": 1.883,
+     "share_ref": 16.538,
+     "share_now": 16.538,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "ティニア",
-     "tan_ref": 14.1,
-     "tan_now": 14.1,
+     "name": "ワイドラトゥール",
+     "tan_ref": 100.2,
+     "tan_now": 100.2,
      "tan_drop": 0.0,
-     "share_ref": 5.648,
-     "share_now": 5.648,
+     "share_ref": 0.792,
+     "share_now": 0.792,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "ブーケファロス",
-     "tan_ref": 67.5,
-     "tan_now": 67.5,
+     "name": "タイセイボーグ",
+     "tan_ref": 12.4,
+     "tan_now": 12.4,
      "tan_drop": 0.0,
-     "share_ref": 1.18,
-     "share_now": 1.18,
+     "share_ref": 6.402,
+     "share_now": 6.402,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "ジャスパーディビネ",
-     "tan_ref": 2.7,
-     "tan_now": 2.7,
+     "name": "ランフォーヴァウ",
+     "tan_ref": 62.0,
+     "tan_now": 62.0,
      "tan_drop": 0.0,
-     "share_ref": 29.494,
-     "share_now": 29.494,
+     "share_ref": 1.28,
+     "share_now": 1.28,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -102058,46 +102174,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 71.4,
-     "now": 71.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 19.6,
-     "now": 19.6,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 43.9,
-     "now": 43.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "6-14",
-     "ref": 41.4,
-     "now": 41.4,
+     "ref": 57.8,
+     "now": 57.8,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-16",
-     "ref": 74.9,
-     "now": 74.9,
+     "ref": 55.3,
+     "now": 55.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-12",
+     "ref": 47.7,
+     "now": 47.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 71.0,
+     "now": 71.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 59.5,
+     "now": 59.5,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -102192,7 +102305,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 15:23 JST",
+ "updated": "2026-12-19 15:26 JST",
  "perf": {
   "buy": {
    "kpi": {
