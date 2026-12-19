@@ -14065,6 +14065,7 @@
  },
  "202606050504": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -14075,114 +14076,115 @@
    "race_no": 4.0,
    "race_name": "2歳新馬",
    "post_time": "11:35",
-   "updated": "11:29:05",
-   "mtp": 5.9,
+   "updated": "11:32:05",
+   "mtp": 2.9,
    "horses": [
     {
-     "um": 1,
-     "name": "メガブーン",
-     "tan_ref": 15.9,
-     "tan_now": 15.9,
-     "tan_drop": 0.0,
-     "share_ref": 5.002,
-     "share_now": 5.002,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "エバーサニーサイド",
+     "tan_ref": 38.7,
+     "tan_now": 17.1,
+     "tan_drop": 0.558,
+     "share_ref": 2.055,
+     "share_now": 4.631,
+     "fuku_drop": 0.463,
+     "combo_drop": 0.356,
+     "score": 0.875
     },
     {
-     "um": 2,
-     "name": "アマランテ",
-     "tan_ref": 52.8,
-     "tan_now": 52.8,
-     "tan_drop": 0.0,
-     "share_ref": 1.506,
-     "share_now": 1.506,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ジーティートリオン",
-     "tan_ref": 80.6,
-     "tan_now": 80.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.987,
-     "share_now": 0.987,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ブラックバレル",
-     "tan_ref": 11.0,
-     "tan_now": 11.0,
-     "tan_drop": 0.0,
-     "share_ref": 7.231,
-     "share_now": 7.231,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "ダンディゾン",
+     "tan_ref": 4.3,
+     "tan_now": 2.1,
+     "tan_drop": 0.512,
+     "share_ref": 18.497,
+     "share_now": 37.713,
+     "fuku_drop": 0.077,
+     "combo_drop": 0.044,
+     "score": 0.557
     },
     {
      "um": 5,
      "name": "マルゴ",
      "tan_ref": 8.0,
-     "tan_now": 8.0,
-     "tan_drop": 0.0,
+     "tan_now": 6.0,
+     "tan_drop": 0.25,
      "share_ref": 9.942,
-     "share_now": 9.942,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 13.199,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.079,
+     "score": 0.293
+    },
+    {
+     "um": 16,
+     "name": "ウイントレゾール",
+     "tan_ref": 2.9,
+     "tan_now": 7.9,
+     "tan_drop": -1.724,
+     "share_ref": 27.427,
+     "share_now": 10.025,
+     "fuku_drop": 0.381,
+     "combo_drop": 0.211,
+     "score": 0.22
+    },
+    {
+     "um": 1,
+     "name": "メガブーン",
+     "tan_ref": 15.9,
+     "tan_now": 13.8,
+     "tan_drop": 0.132,
+     "share_ref": 5.002,
+     "share_now": 5.739,
+     "fuku_drop": 0.133,
+     "combo_drop": -0.072,
+     "score": 0.172
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 21.1,
-     "now": 21.1,
-     "drop": 0.0
+     "combo": "12-16",
+     "ref": 44.3,
+     "now": 13.3,
+     "drop": 0.7
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 60.6,
-     "now": 60.6,
-     "drop": 0.0
+     "combo": "7-12",
+     "ref": 15.5,
+     "now": 5.5,
+     "drop": 0.645
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 18.2,
-     "now": 18.2,
-     "drop": 0.0
+     "combo": "8-12",
+     "ref": 37.4,
+     "now": 16.6,
+     "drop": 0.556
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 15.6,
-     "now": 15.6,
-     "drop": 0.0
+     "combo": "7-16",
+     "ref": 9.2,
+     "now": 4.8,
+     "drop": 0.478
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 25.7,
-     "now": 25.7,
-     "drop": 0.0
+     "combo": "1-12",
+     "ref": 27.6,
+     "now": 14.7,
+     "drop": 0.467
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
