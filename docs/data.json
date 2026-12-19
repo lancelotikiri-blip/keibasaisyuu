@@ -98939,44 +98939,44 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:35",
-   "updated": "10:29:05",
-   "mtp": 5.9,
+   "updated": "10:32:04",
+   "mtp": 2.9,
    "horses": [
     {
      "um": 1,
      "name": "セイウンラミエル",
      "tan_ref": 4.1,
-     "tan_now": 4.1,
-     "tan_drop": 0.0,
+     "tan_now": 3.5,
+     "tan_drop": 0.146,
      "share_ref": 19.35,
-     "share_now": 19.35,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 22.186,
+     "fuku_drop": 0.083,
+     "combo_drop": -0.068,
+     "score": 0.171
     },
     {
-     "um": 16,
-     "name": "スミダコンジャク",
-     "tan_ref": 103.7,
-     "tan_now": 103.7,
-     "tan_drop": 0.0,
-     "share_ref": 0.765,
-     "share_now": 0.765,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "テリオスブギ",
+     "tan_ref": 16.5,
+     "tan_now": 15.5,
+     "tan_drop": 0.061,
+     "share_ref": 4.808,
+     "share_now": 5.01,
+     "fuku_drop": 0.208,
+     "combo_drop": 0.029,
+     "score": 0.137
     },
     {
-     "um": 2,
-     "name": "オペレッタテソーロ",
-     "tan_ref": 59.5,
-     "tan_now": 59.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.333,
-     "share_now": 1.333,
+     "um": 9,
+     "name": "ベルグラース",
+     "tan_ref": 1.7,
+     "tan_now": 1.5,
+     "tan_drop": 0.118,
+     "share_ref": 46.667,
+     "share_now": 51.767,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.035,
+     "score": 0.118
     },
     {
      "um": 4,
@@ -98985,67 +98985,68 @@
      "tan_now": 6.6,
      "tan_drop": 0.0,
      "share_ref": 12.02,
-     "share_now": 12.02,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 11.765,
+     "fuku_drop": 0.071,
+     "combo_drop": 0.039,
+     "score": 0.041
     },
     {
-     "um": 5,
-     "name": "エルエシック",
-     "tan_ref": 82.6,
-     "tan_now": 82.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.96,
-     "share_now": 0.96,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "チークキス",
+     "tan_ref": 29.5,
+     "tan_now": 52.2,
+     "tan_drop": -0.769,
+     "share_ref": 2.689,
+     "share_now": 1.488,
+     "fuku_drop": 0.083,
+     "combo_drop": 0.003,
+     "score": 0.027
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "9-13",
-     "ref": 24.6,
-     "now": 24.6,
-     "drop": 0.0
+     "combo": "4-6",
+     "ref": 23.4,
+     "now": 17.8,
+     "drop": 0.239
     },
     {
      "bt": "wide",
-     "combo": "9-11",
-     "ref": 3.7,
-     "now": 3.7,
-     "drop": 0.0
+     "combo": "7-9",
+     "ref": 38.8,
+     "now": 29.7,
+     "drop": 0.235
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-6-9",
+     "ref": 36.6,
+     "now": 29.2,
+     "drop": 0.202
     },
     {
      "bt": "wide",
-     "combo": "9-10",
-     "ref": 33.0,
-     "now": 33.0,
-     "drop": 0.0
+     "combo": "4-11",
+     "ref": 10.4,
+     "now": 8.3,
+     "drop": 0.202
     },
     {
      "bt": "wide",
-     "combo": "8-11",
-     "ref": 32.7,
-     "now": 32.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-9",
-     "ref": 10.0,
-     "now": 10.0,
-     "drop": 0.0
+     "combo": "1-11",
+     "ref": 7.2,
+     "now": 5.8,
+     "drop": 0.194
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202607040503",
@@ -99054,13 +99055,112 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:45",
-   "updated": "10:29:12",
-   "mtp": 15.8,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "10:32:12",
+   "mtp": 12.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ツァレヴナ",
+     "tan_ref": 15.6,
+     "tan_now": 15.6,
+     "tan_drop": 0.0,
+     "share_ref": 5.105,
+     "share_now": 5.105,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "メイショウハッケイ",
+     "tan_ref": 8.9,
+     "tan_now": 8.9,
+     "tan_drop": 0.0,
+     "share_ref": 8.948,
+     "share_now": 8.948,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "タイセイブロウ",
+     "tan_ref": 27.9,
+     "tan_now": 27.9,
+     "tan_drop": 0.0,
+     "share_ref": 2.854,
+     "share_now": 2.854,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ミラビリオン",
+     "tan_ref": 16.5,
+     "tan_now": 16.5,
+     "tan_drop": 0.0,
+     "share_ref": 4.827,
+     "share_now": 4.827,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "レオナルドスター",
+     "tan_ref": 58.2,
+     "tan_now": 58.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.368,
+     "share_now": 1.368,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 9.1,
+     "now": 9.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 5.2,
+     "now": 5.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 29.5,
+     "now": 29.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 16.3,
+     "now": 16.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 27.2,
+     "now": 27.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -99155,7 +99255,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 10:29 JST",
+ "updated": "2026-12-19 10:32 JST",
  "perf": {
   "buy": {
    "kpi": {
