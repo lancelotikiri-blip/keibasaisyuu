@@ -99040,68 +99040,68 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:45",
-   "updated": "10:41:05",
-   "mtp": 3.9,
+   "updated": "10:44:05",
+   "mtp": 0.9,
    "horses": [
     {
      "um": 10,
      "name": "ジーティーエスピ",
      "tan_ref": 13.1,
-     "tan_now": 13.1,
-     "tan_drop": 0.0,
+     "tan_now": 8.6,
+     "tan_drop": 0.344,
      "share_ref": 6.079,
-     "share_now": 6.079,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.108,
-     "score": 0.054
-    },
-    {
-     "um": 13,
-     "name": "マイネルブリオン",
-     "tan_ref": 16.1,
-     "tan_now": 16.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.947,
-     "share_now": 4.947,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.068,
-     "score": 0.034
-    },
-    {
-     "um": 9,
-     "name": "ミスターバッドガイ",
-     "tan_ref": 18.9,
-     "tan_now": 18.9,
-     "tan_drop": 0.0,
-     "share_ref": 4.214,
-     "share_now": 4.214,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.067,
-     "score": 0.034
-    },
-    {
-     "um": 2,
-     "name": "メイショウハッケイ",
-     "tan_ref": 8.9,
-     "tan_now": 8.9,
-     "tan_drop": 0.0,
-     "share_ref": 8.948,
-     "share_now": 8.948,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.049,
-     "score": 0.024
+     "share_now": 9.238,
+     "fuku_drop": 0.468,
+     "combo_drop": 0.137,
+     "score": 0.553
     },
     {
      "um": 6,
      "name": "タイガーロード",
      "tan_ref": 9.0,
-     "tan_now": 9.0,
-     "tan_drop": 0.0,
+     "tan_now": 6.4,
+     "tan_drop": 0.289,
      "share_ref": 8.849,
-     "share_now": 8.849,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.012,
-     "score": 0.006
+     "share_now": 12.414,
+     "fuku_drop": 0.393,
+     "combo_drop": 0.021,
+     "score": 0.417
+    },
+    {
+     "um": 12,
+     "name": "エイユーサクラ",
+     "tan_ref": 6.5,
+     "tan_now": 4.7,
+     "tan_drop": 0.277,
+     "share_ref": 12.252,
+     "share_now": 16.904,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.04,
+     "score": 0.32
+    },
+    {
+     "um": 13,
+     "name": "マイネルブリオン",
+     "tan_ref": 16.1,
+     "tan_now": 14.5,
+     "tan_drop": 0.099,
+     "share_ref": 4.947,
+     "share_now": 5.479,
+     "fuku_drop": 0.283,
+     "combo_drop": 0.077,
+     "score": 0.223
+    },
+    {
+     "um": 8,
+     "name": "ビスケットアソート",
+     "tan_ref": 5.5,
+     "tan_now": 4.6,
+     "tan_drop": 0.164,
+     "share_ref": 14.48,
+     "share_now": 17.271,
+     "fuku_drop": 0.111,
+     "combo_drop": -0.008,
+     "score": 0.197
     }
    ],
    "combos": [
@@ -99111,6 +99111,13 @@
      "ref": 40.8,
      "now": 20.1,
      "drop": 0.507
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-10",
+     "ref": 60.5,
+     "now": 35.4,
+     "drop": 0.415
     },
     {
      "bt": "wide",
@@ -99132,13 +99139,6 @@
      "ref": 16.3,
      "now": 10.3,
      "drop": 0.368
-    },
-    {
-     "bt": "wide",
-     "combo": "10-12",
-     "ref": 11.2,
-     "now": 7.2,
-     "drop": 0.357
     }
    ],
    "cps": [
@@ -99156,8 +99156,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:55",
-   "updated": "10:41:12",
-   "mtp": 13.8,
+   "updated": "10:44:12",
+   "mtp": 10.8,
    "horses": [
     {
      "um": 1,
@@ -99356,7 +99356,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 10:41 JST",
+ "updated": "2026-12-19 10:44 JST",
  "perf": {
   "buy": {
    "kpi": {
