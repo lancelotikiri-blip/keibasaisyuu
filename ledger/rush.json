@@ -16703,8 +16703,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:01",
-   "updated": "15:47:21",
-   "mtp": 13.6,
+   "updated": "15:50:20",
+   "mtp": 10.7,
    "horses": [
     {
      "um": 1,
@@ -16811,5 +16811,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050512": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050512",
+   "date": "2026-12-19",
+   "venue": "阪神",
+   "race_no": 12.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "16:10",
+   "updated": "15:50:27",
+   "mtp": 19.5,
+   "horses": [
+    {
+     "um": 1,
+     "name": "クイーンズデイ",
+     "tan_ref": 24.6,
+     "tan_now": 24.6,
+     "tan_drop": 0.0,
+     "share_ref": 3.227,
+     "share_now": 3.227,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "マナボニート",
+     "tan_ref": 7.5,
+     "tan_now": 7.5,
+     "tan_drop": 0.0,
+     "share_ref": 10.583,
+     "share_now": 10.583,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "メランコリニスタ",
+     "tan_ref": 5.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.0,
+     "share_ref": 15.875,
+     "share_now": 15.875,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "デイトナチャンプ",
+     "tan_ref": 9.7,
+     "tan_now": 9.7,
+     "tan_drop": 0.0,
+     "share_ref": 8.183,
+     "share_now": 8.183,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "シーグルロス",
+     "tan_ref": 49.4,
+     "tan_now": 49.4,
+     "tan_drop": 0.0,
+     "share_ref": 1.607,
+     "share_now": 1.607,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 17.1,
+     "now": 17.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 39.2,
+     "now": 39.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 62.9,
+     "now": 62.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 13.5,
+     "now": 13.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 65.1,
+     "now": 65.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
