@@ -16818,6 +16818,7 @@
  },
  "202609050512": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -16828,115 +16829,116 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:10",
-   "updated": "16:05:27",
-   "mtp": 4.5,
+   "updated": "16:08:27",
+   "mtp": 1.5,
    "horses": [
     {
-     "um": 1,
-     "name": "クイーンズデイ",
-     "tan_ref": 24.6,
-     "tan_now": 24.6,
-     "tan_drop": 0.0,
-     "share_ref": 3.227,
-     "share_now": 3.227,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "マウンテンバローズ",
+     "tan_ref": 4.2,
+     "tan_now": 2.2,
+     "tan_drop": 0.476,
+     "share_ref": 18.899,
+     "share_now": 35.901,
+     "fuku_drop": 0.333,
+     "combo_drop": 0.098,
+     "score": 0.625
+    },
+    {
+     "um": 6,
+     "name": "グッドピース",
+     "tan_ref": 9.0,
+     "tan_now": 8.2,
+     "tan_drop": 0.089,
+     "share_ref": 8.819,
+     "share_now": 9.632,
+     "fuku_drop": 0.095,
+     "combo_drop": -0.057,
+     "score": 0.117
+    },
+    {
+     "um": 10,
+     "name": "タナスーペルノーバ",
+     "tan_ref": 12.3,
+     "tan_now": 14.0,
+     "tan_drop": -0.138,
+     "share_ref": 6.453,
+     "share_now": 5.642,
+     "fuku_drop": 0.19,
+     "combo_drop": 0.06,
+     "score": 0.087
     },
     {
      "um": 2,
      "name": "マナボニート",
      "tan_ref": 7.5,
-     "tan_now": 7.5,
-     "tan_drop": 0.0,
+     "tan_now": 9.8,
+     "tan_drop": -0.307,
      "share_ref": 10.583,
-     "share_now": 10.583,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 8.059,
+     "fuku_drop": 0.25,
+     "combo_drop": -0.048,
+     "score": 0.075
     },
     {
      "um": 3,
      "name": "メランコリニスタ",
      "tan_ref": 5.0,
-     "tan_now": 5.0,
-     "tan_drop": 0.0,
+     "tan_now": 6.0,
+     "tan_drop": -0.2,
      "share_ref": 15.875,
-     "share_now": 15.875,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "デイトナチャンプ",
-     "tan_ref": 9.7,
-     "tan_now": 9.7,
-     "tan_drop": 0.0,
-     "share_ref": 8.183,
-     "share_now": 8.183,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "シーグルロス",
-     "tan_ref": 49.4,
-     "tan_now": 49.4,
-     "tan_drop": 0.0,
-     "share_ref": 1.607,
-     "share_now": 1.607,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 13.164,
+     "fuku_drop": 0.154,
+     "combo_drop": -0.055,
+     "score": 0.046
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 17.1,
-     "now": 17.1,
-     "drop": 0.0
+     "combo": "3-13",
+     "ref": 6.9,
+     "now": 4.5,
+     "drop": 0.348
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 39.2,
-     "now": 39.2,
-     "drop": 0.0
+     "combo": "10-13",
+     "ref": 9.2,
+     "now": 6.5,
+     "drop": 0.293
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 62.9,
-     "now": 62.9,
-     "drop": 0.0
+     "combo": "6-13",
+     "ref": 5.5,
+     "now": 3.9,
+     "drop": 0.291
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-13-14",
+     "ref": 66.5,
+     "now": 48.3,
+     "drop": 0.274
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 13.5,
-     "now": 13.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 65.1,
-     "now": 65.1,
-     "drop": 0.0
+     "combo": "2-13",
+     "ref": 5.8,
+     "now": 4.3,
+     "drop": 0.259
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 13番マウンテンバローズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル51%・市場評価39%→55%、合成53%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 13番マウンテンバローズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル51%・市場評価39%→55%、合成53%)。"
  },
  "202606050512": {
   "cps": [
@@ -16949,8 +16951,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:20",
-   "updated": "16:05:21",
-   "mtp": 14.6,
+   "updated": "16:08:20",
+   "mtp": 11.7,
    "horses": [
     {
      "um": 1,
