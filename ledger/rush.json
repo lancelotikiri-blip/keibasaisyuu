@@ -14437,6 +14437,7 @@
  },
  "202606050505": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -14447,65 +14448,187 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:25",
-   "updated": "12:19:05",
-   "mtp": 5.9,
+   "updated": "12:22:05",
+   "mtp": 2.9,
+   "horses": [
+    {
+     "um": 13,
+     "name": "セントベルナール",
+     "tan_ref": 3.2,
+     "tan_now": 2.4,
+     "tan_drop": 0.25,
+     "share_ref": 24.901,
+     "share_now": 32.794,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.039,
+     "score": 0.329
+    },
+    {
+     "um": 2,
+     "name": "オベロンテソーロ",
+     "tan_ref": 8.5,
+     "tan_now": 7.7,
+     "tan_drop": 0.094,
+     "share_ref": 9.374,
+     "share_now": 10.222,
+     "fuku_drop": 0.32,
+     "combo_drop": -0.054,
+     "score": 0.19
+    },
+    {
+     "um": 12,
+     "name": "フィールブリスフル",
+     "tan_ref": 15.9,
+     "tan_now": 15.5,
+     "tan_drop": 0.025,
+     "share_ref": 5.011,
+     "share_now": 5.078,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.037,
+     "score": 0.094
+    },
+    {
+     "um": 10,
+     "name": "カントアンジェリコ",
+     "tan_ref": 2.7,
+     "tan_now": 2.7,
+     "tan_drop": 0.0,
+     "share_ref": 29.512,
+     "share_now": 29.151,
+     "fuku_drop": 0.267,
+     "combo_drop": -0.042,
+     "score": 0.08
+    },
+    {
+     "um": 7,
+     "name": "ワイワイエンペラー",
+     "tan_ref": 14.9,
+     "tan_now": 17.4,
+     "tan_drop": -0.168,
+     "share_ref": 5.348,
+     "share_now": 4.523,
+     "fuku_drop": 0.139,
+     "combo_drop": 0.075,
+     "score": 0.079
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-15",
+     "ref": 73.7,
+     "now": 53.5,
+     "drop": 0.274
+    },
+    {
+     "bt": "wide",
+     "combo": "10-13",
+     "ref": 2.2,
+     "now": 1.6,
+     "drop": 0.273
+    },
+    {
+     "bt": "wide",
+     "combo": "12-13",
+     "ref": 6.8,
+     "now": 5.0,
+     "drop": 0.265
+    },
+    {
+     "bt": "wide",
+     "combo": "7-12",
+     "ref": 29.1,
+     "now": 21.4,
+     "drop": 0.265
+    },
+    {
+     "bt": "umaren",
+     "combo": "12-13",
+     "ref": 27.8,
+     "now": 20.5,
+     "drop": 0.263
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 13番セントベルナールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル66%・市場評価44%→51%、合成60%)。"
+  },
+  "note": "4分前の確認: 13番セントベルナールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル66%・市場評価44%→51%、合成60%)。"
+ },
+ "202607040506": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202607040506",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 6.0,
+   "race_name": "2歳未勝利",
+   "post_time": "12:35",
+   "updated": "12:22:12",
+   "mtp": 12.8,
    "horses": [
     {
      "um": 1,
-     "name": "グコウイザン",
-     "tan_ref": 64.5,
-     "tan_now": 64.5,
+     "name": "ヴェルソドルチェ",
+     "tan_ref": 17.3,
+     "tan_now": 17.3,
      "tan_drop": 0.0,
-     "share_ref": 1.235,
-     "share_now": 1.235,
+     "share_ref": 4.601,
+     "share_now": 4.601,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 2,
-     "name": "オベロンテソーロ",
-     "tan_ref": 8.5,
-     "tan_now": 8.5,
+     "name": "ポルターガイスト",
+     "tan_ref": 13.9,
+     "tan_now": 13.9,
      "tan_drop": 0.0,
-     "share_ref": 9.374,
-     "share_now": 9.374,
+     "share_ref": 5.726,
+     "share_now": 5.726,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "スリーブレイヴ",
-     "tan_ref": 34.1,
-     "tan_now": 34.1,
+     "name": "ナイトインチュニス",
+     "tan_ref": 11.6,
+     "tan_now": 11.6,
      "tan_drop": 0.0,
-     "share_ref": 2.337,
-     "share_now": 2.337,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ラディアントボンド",
-     "tan_ref": 21.0,
-     "tan_now": 21.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.794,
-     "share_now": 3.794,
+     "share_ref": 6.862,
+     "share_now": 6.862,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "アナザーサタディ",
-     "tan_ref": 60.5,
-     "tan_now": 60.5,
+     "name": "マンハッタンモーン",
+     "tan_ref": 152.5,
+     "tan_now": 152.5,
      "tan_drop": 0.0,
-     "share_ref": 1.317,
-     "share_now": 1.317,
+     "share_ref": 0.522,
+     "share_now": 0.522,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "スロノス",
+     "tan_ref": 7.9,
+     "tan_now": 7.9,
+     "tan_drop": 0.0,
+     "share_ref": 10.075,
+     "share_now": 10.075,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -14514,65 +14637,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 8.0,
-     "now": 8.0,
+     "combo": "6-15",
+     "ref": 16.9,
+     "now": 16.9,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 29.1,
-     "now": 29.1,
+     "combo": "6-16",
+     "ref": 32.7,
+     "now": 32.7,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 9.6,
-     "now": 9.6,
+     "combo": "6-17",
+     "ref": 15.5,
+     "now": 15.5,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-14",
-     "ref": 40.1,
-     "now": 40.1,
+     "combo": "6-18",
+     "ref": 60.2,
+     "now": 60.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-15",
-     "ref": 73.7,
-     "now": 73.7,
+     "combo": "7-9",
+     "ref": 20.0,
+     "now": 20.0,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202607040506": {
-  "cps": [],
-  "last": {
-   "race_id": "202607040506",
-   "date": "2026-12-19",
-   "venue": "中京",
-   "race_no": 6.0,
-   "race_name": "2歳未勝利",
-   "post_time": "12:35",
-   "updated": "12:19:12",
-   "mtp": 15.8,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
