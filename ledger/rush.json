@@ -13941,6 +13941,7 @@
  },
  "202609050504": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -13951,115 +13952,116 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害OP",
    "post_time": "11:25",
-   "updated": "11:20:11",
-   "mtp": 4.8,
+   "updated": "11:23:12",
+   "mtp": 1.8,
    "horses": [
-    {
-     "um": 1,
-     "name": "サマーアゲイン",
-     "tan_ref": 18.1,
-     "tan_now": 18.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.382,
-     "share_now": 4.382,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 3,
      "name": "アルマーザアミール",
      "tan_ref": 4.4,
-     "tan_now": 4.4,
-     "tan_drop": 0.0,
+     "tan_now": 3.1,
+     "tan_drop": 0.295,
      "share_ref": 18.025,
-     "share_now": 18.025,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 25.455,
+     "fuku_drop": 0.143,
+     "combo_drop": 0.023,
+     "score": 0.35
     },
     {
-     "um": 4,
-     "name": "ロードオールライト",
+     "um": 13,
+     "name": "タガノバルコス",
+     "tan_ref": 4.3,
+     "tan_now": 3.9,
+     "tan_drop": 0.093,
+     "share_ref": 18.444,
+     "share_now": 20.233,
+     "fuku_drop": 0.211,
+     "combo_drop": 0.03,
+     "score": 0.171
+    },
+    {
+     "um": 9,
+     "name": "エーオーキング",
+     "tan_ref": 10.8,
+     "tan_now": 11.3,
+     "tan_drop": -0.046,
+     "share_ref": 7.344,
+     "share_now": 6.983,
+     "fuku_drop": 0.28,
+     "combo_drop": 0.048,
+     "score": 0.108
+    },
+    {
+     "um": 12,
+     "name": "ブラックシールド",
+     "tan_ref": 13.2,
+     "tan_now": 12.1,
+     "tan_drop": 0.083,
+     "share_ref": 6.008,
+     "share_now": 6.521,
+     "fuku_drop": -0.152,
+     "combo_drop": 0.009,
+     "score": 0.088
+    },
+    {
+     "um": 8,
+     "name": "ハーバーライト",
      "tan_ref": 7.0,
-     "tan_now": 7.0,
-     "tan_drop": 0.0,
+     "tan_now": 7.3,
+     "tan_drop": -0.043,
      "share_ref": 11.33,
-     "share_now": 11.33,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ビーンスターク",
-     "tan_ref": 60.8,
-     "tan_now": 60.8,
-     "tan_drop": 0.0,
-     "share_ref": 1.304,
-     "share_now": 1.304,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "コンバスチョン",
-     "tan_ref": 26.4,
-     "tan_now": 26.4,
-     "tan_drop": 0.0,
-     "share_ref": 3.004,
-     "share_now": 3.004,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 10.81,
+     "fuku_drop": 0.217,
+     "combo_drop": 0.011,
+     "score": 0.071
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 26.2,
-     "now": 26.2,
-     "drop": 0.0
+     "combo": "8-9",
+     "ref": 12.1,
+     "now": 8.8,
+     "drop": 0.273
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 52.0,
-     "now": 52.0,
-     "drop": 0.0
+     "combo": "3-8",
+     "ref": 4.8,
+     "now": 3.5,
+     "drop": 0.271
     },
     {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 52.7,
-     "now": 52.7,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "3-8",
+     "ref": 12.8,
+     "now": 9.8,
+     "drop": 0.234
     },
     {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 27.6,
-     "now": 27.6,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "8-12-13",
+     "ref": 91.7,
+     "now": 70.4,
+     "drop": 0.232
     },
     {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 13.0,
-     "now": 13.0,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "8-9-13",
+     "ref": 59.3,
+     "now": 45.6,
+     "drop": 0.231
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番アルマーザアミールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル49%・市場評価49%→55%、合成52%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 3番アルマーザアミールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル49%・市場評価49%→55%、合成52%)。"
  },
  "202606050504": {
   "cps": [
@@ -14072,10 +14074,107 @@
    "race_no": 4.0,
    "race_name": "2歳新馬",
    "post_time": "11:35",
-   "updated": "11:20:04",
-   "mtp": 14.9,
-   "horses": [],
-   "combos": [],
+   "updated": "11:23:05",
+   "mtp": 11.9,
+   "horses": [
+    {
+     "um": 1,
+     "name": "メガブーン",
+     "tan_ref": 15.9,
+     "tan_now": 15.9,
+     "tan_drop": 0.0,
+     "share_ref": 5.002,
+     "share_now": 5.002,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "アマランテ",
+     "tan_ref": 52.8,
+     "tan_now": 52.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.506,
+     "share_now": 1.506,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ジーティートリオン",
+     "tan_ref": 80.6,
+     "tan_now": 80.6,
+     "tan_drop": 0.0,
+     "share_ref": 0.987,
+     "share_now": 0.987,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ブラックバレル",
+     "tan_ref": 11.0,
+     "tan_now": 11.0,
+     "tan_drop": 0.0,
+     "share_ref": 7.231,
+     "share_now": 7.231,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "マルゴ",
+     "tan_ref": 8.0,
+     "tan_now": 8.0,
+     "tan_drop": 0.0,
+     "share_ref": 9.942,
+     "share_now": 9.942,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 21.1,
+     "now": 21.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 60.6,
+     "now": 60.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 18.2,
+     "now": 18.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-16",
+     "ref": 15.6,
+     "now": 15.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 25.7,
+     "now": 25.7,
+     "drop": 0.0
+    }
+   ],
    "cps": [
     15
    ],
