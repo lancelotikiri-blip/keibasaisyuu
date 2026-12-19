@@ -101589,6 +101589,58 @@
    ],
    "proposal": null,
    "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040510",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 10.0,
+   "race_name": "ヤングJSFR中京第2戦",
+   "post_time": "14:45",
+   "updated": "14:44:21",
+   "mtp": 0.6,
+   "horses": [],
+   "combos": [],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050510",
+   "date": "2026-12-19",
+   "venue": "阪神",
+   "race_no": 10.0,
+   "race_name": "境港特別",
+   "post_time": "14:55",
+   "updated": "14:47:27",
+   "mtp": 7.5,
+   "horses": [],
+   "combos": [],
+   "cps": [
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050510",
+   "date": "2026-12-19",
+   "venue": "中山",
+   "race_no": 10.0,
+   "race_name": "香取特別",
+   "post_time": "15:05",
+   "updated": "14:47:21",
+   "mtp": 17.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -101683,7 +101735,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 14:25 JST",
+ "updated": "2026-12-19 14:47 JST",
  "perf": {
   "buy": {
    "kpi": {
