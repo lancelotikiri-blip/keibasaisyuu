@@ -101856,8 +101856,8 @@
    "race_no": 11.0,
    "race_name": "尾頭橋S",
    "post_time": "15:20",
-   "updated": "15:11:20",
-   "mtp": 8.7,
+   "updated": "15:14:21",
+   "mtp": 5.6,
    "horses": [
     {
      "um": 1,
@@ -101958,10 +101958,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202609050511",
@@ -101970,10 +101971,107 @@
    "race_no": 11.0,
    "race_name": "タンザナイトS",
    "post_time": "15:30",
-   "updated": "15:11:27",
-   "mtp": 18.5,
-   "horses": [],
-   "combos": [],
+   "updated": "15:14:28",
+   "mtp": 15.5,
+   "horses": [
+    {
+     "um": 1,
+     "name": "プロトポロス",
+     "tan_ref": 14.1,
+     "tan_now": 14.1,
+     "tan_drop": 0.0,
+     "share_ref": 5.648,
+     "share_now": 5.648,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "テーオーダヴィンチ",
+     "tan_ref": 42.3,
+     "tan_now": 42.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.883,
+     "share_now": 1.883,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ティニア",
+     "tan_ref": 14.1,
+     "tan_now": 14.1,
+     "tan_drop": 0.0,
+     "share_ref": 5.648,
+     "share_now": 5.648,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ブーケファロス",
+     "tan_ref": 67.5,
+     "tan_now": 67.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.18,
+     "share_now": 1.18,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ジャスパーディビネ",
+     "tan_ref": 2.7,
+     "tan_now": 2.7,
+     "tan_drop": 0.0,
+     "share_ref": 29.494,
+     "share_now": 29.494,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 71.4,
+     "now": 71.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 19.6,
+     "now": 19.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 43.9,
+     "now": 43.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 41.4,
+     "now": 41.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-16",
+     "ref": 74.9,
+     "now": 74.9,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -102071,7 +102169,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 15:11 JST",
+ "updated": "2026-12-19 15:14 JST",
  "perf": {
   "buy": {
    "kpi": {
