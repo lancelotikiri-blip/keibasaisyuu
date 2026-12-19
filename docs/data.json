@@ -99967,8 +99967,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:15",
-   "updated": "12:07:12",
-   "mtp": 7.8,
+   "updated": "12:10:12",
+   "mtp": 4.8,
    "horses": [
     {
      "um": 1,
@@ -100082,13 +100082,112 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:25",
-   "updated": "12:07:05",
-   "mtp": 17.9,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:10:05",
+   "mtp": 14.9,
+   "horses": [
+    {
+     "um": 1,
+     "name": "グコウイザン",
+     "tan_ref": 64.5,
+     "tan_now": 64.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.235,
+     "share_now": 1.235,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "オベロンテソーロ",
+     "tan_ref": 8.5,
+     "tan_now": 8.5,
+     "tan_drop": 0.0,
+     "share_ref": 9.374,
+     "share_now": 9.374,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "スリーブレイヴ",
+     "tan_ref": 34.1,
+     "tan_now": 34.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.337,
+     "share_now": 2.337,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ラディアントボンド",
+     "tan_ref": 21.0,
+     "tan_now": 21.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.794,
+     "share_now": 3.794,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "アナザーサタディ",
+     "tan_ref": 60.5,
+     "tan_now": 60.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.317,
+     "share_now": 1.317,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 8.0,
+     "now": 8.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-12",
+     "ref": 29.1,
+     "now": 29.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 9.6,
+     "now": 9.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-14",
+     "ref": 40.1,
+     "now": 40.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-15",
+     "ref": 73.7,
+     "now": 73.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -100183,7 +100282,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 12:07 JST",
+ "updated": "2026-12-19 12:10 JST",
  "perf": {
   "buy": {
    "kpi": {
