@@ -13208,8 +13208,8 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:25",
-   "updated": "10:23:12",
-   "mtp": 1.8,
+   "updated": "10:24:12",
+   "mtp": 0.8,
    "horses": [
     {
      "um": 13,
@@ -13330,8 +13330,8 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:35",
-   "updated": "10:23:05",
-   "mtp": 11.9,
+   "updated": "10:26:05",
+   "mtp": 8.9,
    "horses": [
     {
      "um": 1,
@@ -13370,13 +13370,13 @@
      "score": 0.0
     },
     {
-     "um": 4,
-     "name": "ラルコ",
-     "tan_ref": 6.6,
-     "tan_now": 6.6,
+     "um": 3,
+     "name": "レムニスケート",
+     "tan_ref": 20.7,
+     "tan_now": 20.7,
      "tan_drop": 0.0,
-     "share_ref": 12.02,
-     "share_now": 12.02,
+     "share_ref": 3.833,
+     "share_now": 3.833,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -13404,9 +13404,9 @@
     },
     {
      "bt": "wide",
-     "combo": "9-11",
-     "ref": 3.7,
-     "now": 3.7,
+     "combo": "9-12",
+     "ref": 17.0,
+     "now": 17.0,
      "drop": 0.0
     },
     {
@@ -13438,5 +13438,23 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040503": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040503",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 3.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "10:45",
+   "updated": "10:26:12",
+   "mtp": 18.8,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
