@@ -15801,6 +15801,7 @@
  },
  "202609050509": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -15811,118 +15812,121 @@
    "race_no": 9.0,
    "race_name": "ポインセチアS",
    "post_time": "14:20",
-   "updated": "14:13:12",
-   "mtp": 6.8,
+   "updated": "14:16:12",
+   "mtp": 3.8,
    "horses": [
+    {
+     "um": 8,
+     "name": "エピドゥブレ",
+     "tan_ref": 4.4,
+     "tan_now": 3.4,
+     "tan_drop": 0.227,
+     "share_ref": 18.063,
+     "share_now": 23.323,
+     "fuku_drop": 0.235,
+     "combo_drop": 0.029,
+     "score": 0.312
+    },
+    {
+     "um": 10,
+     "name": "デュランバローズ",
+     "tan_ref": 12.2,
+     "tan_now": 9.5,
+     "tan_drop": 0.221,
+     "share_ref": 6.515,
+     "share_now": 8.347,
+     "fuku_drop": 0.235,
+     "combo_drop": -0.061,
+     "score": 0.292
+    },
     {
      "um": 1,
      "name": "サンライズレガシー",
      "tan_ref": 4.5,
-     "tan_now": 4.5,
-     "tan_drop": 0.0,
+     "tan_now": 4.0,
+     "tan_drop": 0.111,
      "share_ref": 17.662,
-     "share_now": 17.662,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 19.825,
+     "fuku_drop": 0.32,
+     "combo_drop": -0.0,
+     "score": 0.207
     },
     {
-     "um": 2,
-     "name": "ティエルニート",
-     "tan_ref": 69.6,
-     "tan_now": 69.6,
-     "tan_drop": 0.0,
-     "share_ref": 1.142,
-     "share_now": 1.142,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ニシノマサムネ",
-     "tan_ref": 27.2,
-     "tan_now": 27.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.922,
-     "share_now": 2.922,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "チュウワアーチ",
+     "tan_ref": 7.9,
+     "tan_now": 6.9,
+     "tan_drop": 0.127,
+     "share_ref": 10.061,
+     "share_now": 11.493,
+     "fuku_drop": -0.176,
+     "combo_drop": 0.04,
+     "score": 0.147
     },
     {
      "um": 4,
      "name": "ワンダーマーベル",
      "tan_ref": 13.1,
-     "tan_now": 13.1,
-     "tan_drop": 0.0,
+     "tan_now": 14.2,
+     "tan_drop": -0.084,
      "share_ref": 6.067,
-     "share_now": 6.067,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ストライクアロー",
-     "tan_ref": 5.8,
-     "tan_now": 5.8,
-     "tan_drop": 0.0,
-     "share_ref": 13.703,
-     "share_now": 13.703,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.584,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.048,
+     "score": 0.06
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 13.5,
-     "now": 13.5,
-     "drop": 0.0
+     "combo": "1-8",
+     "ref": 4.6,
+     "now": 3.4,
+     "drop": 0.261
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 14.7,
-     "now": 14.7,
-     "drop": 0.0
+     "combo": "7-11",
+     "ref": 66.8,
+     "now": 49.5,
+     "drop": 0.259
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 23.6,
-     "now": 23.6,
-     "drop": 0.0
+     "combo": "8-11",
+     "ref": 5.7,
+     "now": 4.4,
+     "drop": 0.228
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-8-11",
+     "ref": 71.4,
+     "now": 56.0,
+     "drop": 0.216
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 58.3,
-     "now": 58.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 47.9,
-     "now": 47.9,
-     "drop": 0.0
+     "combo": "5-8",
+     "ref": 7.5,
+     "now": 6.0,
+     "drop": 0.2
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(このレースは買う予定がないため、買い目は追加しない(変化だけを記録))。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前: 提案はあるが反映できない(このレースは買う予定がないため、買い目は追加しない(変化だけを記録))。"
  },
  "202606050509": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050509",
    "date": "2026-12-19",
@@ -15930,13 +15934,113 @@
    "race_no": 9.0,
    "race_name": "ひいらぎ賞",
    "post_time": "14:31",
-   "updated": "14:13:05",
-   "mtp": 17.9,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "14:16:05",
+   "mtp": 14.9,
+   "horses": [
+    {
+     "um": 1,
+     "name": "アヴィアトーレ",
+     "tan_ref": 27.7,
+     "tan_now": 27.7,
+     "tan_drop": 0.0,
+     "share_ref": 2.844,
+     "share_now": 2.844,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "スパリエーラ",
+     "tan_ref": 13.6,
+     "tan_now": 13.6,
+     "tan_drop": 0.0,
+     "share_ref": 5.792,
+     "share_now": 5.792,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "サトノフルーク",
+     "tan_ref": 8.9,
+     "tan_now": 8.9,
+     "tan_drop": 0.0,
+     "share_ref": 8.851,
+     "share_now": 8.851,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ラードンチェイス",
+     "tan_ref": 10.7,
+     "tan_now": 10.7,
+     "tan_drop": 0.0,
+     "share_ref": 7.362,
+     "share_now": 7.362,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "レッドシーカー",
+     "tan_ref": 4.5,
+     "tan_now": 4.5,
+     "tan_drop": 0.0,
+     "share_ref": 17.505,
+     "share_now": 17.505,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-8",
+     "ref": 41.7,
+     "now": 41.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-7",
+     "ref": 32.6,
+     "now": 32.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-6",
+     "ref": 43.4,
+     "now": 43.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-5",
+     "ref": 18.9,
+     "now": 18.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-4",
+     "ref": 77.2,
+     "now": 77.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }

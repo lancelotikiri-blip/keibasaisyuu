@@ -9371,19 +9371,19 @@
      "odds": 4.1,
      "pop": 1,
      "rank": 1,
-     "pw": 25.2,
-     "p3": 44.4,
+     "pw": 26.7,
+     "p3": 48.6,
      "votes": 3,
      "pm": {
-      "lightgbm": 24.0,
+      "lightgbm": 25.7,
       "mapmodel": 26.2,
       "ability": 14.8
      },
      "pb": {
-      "simple_average": 21.6,
-      "weighted_average": 24.1,
-      "stacking_ridge": 25.2,
-      "blending": 29.3
+      "simple_average": 22.2,
+      "weighted_average": 25.7,
+      "stacking_ridge": 26.7,
+      "blending": 27.4
      },
      "pm_rank": {
       "lightgbm": 1,
@@ -9396,28 +9396,28 @@
       "up": [
        [
         "走破指数の順位(出走馬の中で)",
-        8.7
+        9.3
        ],
        [
         "前走の速さ",
-        5.1
+        5.4
        ],
        [
         "直近3走の着順",
-        3.8
+        4.0
        ]
       ],
       "down": [
        [
         "騎手の3着内率",
-        -2.8
+        -3.0
        ],
        [
         "直近3走の走破指数",
-        -1.3
+        -1.2
        ]
       ],
-      "p": 24.0
+      "p": 25.7
      },
      "fin": null
     },
@@ -9428,19 +9428,19 @@
      "odds": 4.8,
      "pop": 2,
      "rank": 2,
-     "pw": 15.2,
-     "p3": 41.6,
+     "pw": 15.6,
+     "p3": 46.8,
      "votes": 3,
      "pm": {
-      "lightgbm": 15.1,
+      "lightgbm": 15.6,
       "mapmodel": 16.2,
       "ability": 15.1
      },
      "pb": {
-      "simple_average": 15.5,
-      "weighted_average": 15.1,
-      "stacking_ridge": 15.2,
-      "blending": 16.0
+      "simple_average": 15.6,
+      "weighted_average": 15.6,
+      "stacking_ridge": 15.6,
+      "blending": 15.8
      },
      "pm_rank": {
       "lightgbm": 2,
@@ -9453,11 +9453,11 @@
       "up": [
        [
         "走破指数の順位(出走馬の中で)",
-        3.8
+        3.9
        ],
        [
         "前走の速さ",
-        3.1
+        3.4
        ],
        [
         "直近3走の着順",
@@ -9467,14 +9467,14 @@
       "down": [
        [
         "騎手の3着内率",
-        -1.9
+        -2.1
        ],
        [
         "3着内率(通算)",
-        -0.9
+        -1.0
        ]
       ],
-      "p": 15.1
+      "p": 15.6
      },
      "fin": null
     },
@@ -9485,19 +9485,19 @@
      "odds": 6.9,
      "pop": 3,
      "rank": 3,
-     "pw": 10.9,
-     "p3": 30.1,
+     "pw": 13.4,
+     "p3": 33.3,
      "votes": 2,
      "pm": {
-      "lightgbm": 10.0,
+      "lightgbm": 12.6,
       "mapmodel": 13.4,
       "ability": 5.3
      },
      "pb": {
-      "simple_average": 9.5,
-      "weighted_average": 10.1,
-      "stacking_ridge": 10.9,
-      "blending": 8.5
+      "simple_average": 10.4,
+      "weighted_average": 12.6,
+      "stacking_ridge": 13.4,
+      "blending": 11.0
      },
      "pm_rank": {
       "lightgbm": 3,
@@ -9510,28 +9510,28 @@
       "up": [
        [
         "直近3走の着順",
-        1.8
+        2.2
        ],
        [
         "出走回数",
-        1.1
+        1.4
        ],
        [
         "年齢",
-        1.1
+        1.3
        ]
       ],
       "down": [
        [
         "通算の走破指数",
-        -0.7
+        -0.8
        ],
        [
-        "前走の速さ",
+        "直近3走の勝ち馬との差",
         -0.5
        ]
       ],
-      "p": 10.0
+      "p": 12.6
      },
      "fin": null
     },
@@ -9542,8 +9542,8 @@
      "odds": 9.0,
      "pop": 4,
      "rank": 4,
-     "pw": 8.7,
-     "p3": 18.8,
+     "pw": 8.6,
+     "p3": 21.3,
      "votes": 1,
      "pm": {
       "lightgbm": 9.2,
@@ -9553,8 +9553,8 @@
      "pb": {
       "simple_average": 10.0,
       "weighted_average": 9.1,
-      "stacking_ridge": 8.7,
-      "blending": 10.6
+      "stacking_ridge": 8.6,
+      "blending": 8.7
      },
      "pm_rank": {
       "lightgbm": 4,
@@ -9584,7 +9584,7 @@
         -1.5
        ],
        [
-        "休み明けの日数",
+        "道中で上げた位置(直近3走)",
         -1.1
        ]
       ],
@@ -9593,59 +9593,59 @@
      "fin": null
     },
     {
-     "um": 12,
-     "name": "シュレン",
-     "jockey": "中山遥",
-     "odds": 11.3,
-     "pop": 6,
+     "um": 14,
+     "name": "タマモジャスミン",
+     "jockey": "新庄海",
+     "odds": 9.9,
+     "pop": 5,
      "rank": 5,
-     "pw": 7.8,
-     "p3": 31.8,
+     "pw": 6.8,
+     "p3": 27.5,
      "votes": 0,
      "pm": {
-      "lightgbm": 7.6,
-      "mapmodel": 10.2,
-      "ability": 9.6
+      "lightgbm": 6.9,
+      "mapmodel": 7.3,
+      "ability": 8.3
      },
      "pb": {
-      "simple_average": 9.1,
-      "weighted_average": 7.8,
-      "stacking_ridge": 7.8,
-      "blending": 7.2
+      "simple_average": 7.5,
+      "weighted_average": 6.9,
+      "stacking_ridge": 6.8,
+      "blending": 6.9
      },
      "pm_rank": {
-      "lightgbm": 6,
-      "mapmodel": 4,
-      "ability": 4
+      "lightgbm": 5,
+      "mapmodel": 6,
+      "ability": 5
      },
      "mark": "☆",
      "has_hist": true,
      "why": {
       "up": [
        [
-        "直近3走の着順",
-        1.6
-       ],
-       [
         "同じ芝ダでの速さ",
-        1.3
+        1.1
        ],
        [
         "走破指数の順位(出走馬の中で)",
-        1.3
+        1.0
+       ],
+       [
+        "走破指数(出走馬の中で)",
+        0.8
        ]
       ],
       "down": [
        [
-        "直近3走の走破指数",
-        -0.7
+        "出走回数",
+        -0.6
        ],
        [
-        "前走の先行の速さ",
-        -0.3
+        "休み明けの日数",
+        -0.4
        ]
       ],
-      "p": 7.6
+      "p": 6.9
      },
      "fin": null
     },
@@ -9656,22 +9656,22 @@
      "odds": 14.3,
      "pop": 7,
      "rank": 6,
-     "pw": 7.6,
-     "p3": 13.7,
+     "pw": 6.6,
+     "p3": 11.5,
      "votes": 0,
      "pm": {
-      "lightgbm": 7.8,
+      "lightgbm": 6.7,
       "mapmodel": 3.6,
       "ability": 1.9
      },
      "pb": {
-      "simple_average": 4.4,
-      "weighted_average": 7.5,
-      "stacking_ridge": 7.6,
+      "simple_average": 4.1,
+      "weighted_average": 6.6,
+      "stacking_ridge": 6.6,
       "blending": 5.9
      },
      "pm_rank": {
-      "lightgbm": 5,
+      "lightgbm": 6,
       "mapmodel": 8,
       "ability": 14
      },
@@ -9681,61 +9681,65 @@
       "up": [
        [
         "前走の速さ",
-        2.0
+        1.8
        ],
        [
         "直近3走の着順",
-        1.4
+        1.2
        ],
        [
         "先行力(出走馬の中で)",
-        1.1
+        0.9
        ]
       ],
       "down": [
        [
         "走破指数の順位(出走馬の中で)",
-        -2.0
+        -1.7
        ],
        [
         "走破指数(出走馬の中で)",
-        -1.0
+        -0.8
        ]
       ],
-      "p": 7.8
+      "p": 6.7
      },
      "fin": null
     },
     {
-     "um": 14,
-     "name": "タマモジャスミン",
-     "jockey": "新庄海",
-     "odds": 9.9,
-     "pop": 5,
+     "um": 12,
+     "name": "シュレン",
+     "jockey": "中山遥",
+     "odds": 11.3,
+     "pop": 6,
      "rank": 7,
-     "pw": 6.3,
-     "p3": 26.8,
+     "pw": 5.4,
+     "p3": 20.9,
      "votes": 0,
      "pm": {
-      "lightgbm": 6.4,
-      "mapmodel": 7.3,
-      "ability": 8.3
+      "lightgbm": 5.1,
+      "mapmodel": 10.2,
+      "ability": 9.6
      },
      "pb": {
-      "simple_average": 7.3,
-      "weighted_average": 6.4,
-      "stacking_ridge": 6.3,
-      "blending": 6.6
+      "simple_average": 8.3,
+      "weighted_average": 5.4,
+      "stacking_ridge": 5.4,
+      "blending": 4.5
      },
      "pm_rank": {
-      "lightgbm": 7,
-      "mapmodel": 6,
-      "ability": 5
+      "lightgbm": 8,
+      "mapmodel": 4,
+      "ability": 4
      },
      "mark": "",
      "has_hist": true,
      "why": {
       "up": [
+       [
+        "直近3走の着順",
+        1.1
+       ],
        [
         "同じ芝ダでの速さ",
         1.0
@@ -9743,23 +9747,19 @@
        [
         "走破指数の順位(出走馬の中で)",
         0.9
-       ],
-       [
-        "走破指数(出走馬の中で)",
-        0.8
        ]
       ],
       "down": [
        [
-        "出走回数",
-        -0.5
+        "馬体重",
+        -3.5
        ],
        [
-        "休み明けの日数",
-        -0.5
+        "直近3走の走破指数",
+        -0.4
        ]
       ],
-      "p": 6.4
+      "p": 5.1
      },
      "fin": null
     },
@@ -9770,22 +9770,22 @@
      "odds": 19.4,
      "pop": 9,
      "rank": 8,
-     "pw": 5.6,
-     "p3": 21.3,
+     "pw": 4.9,
+     "p3": 22.5,
      "votes": 0,
      "pm": {
-      "lightgbm": 6.2,
+      "lightgbm": 5.3,
       "mapmodel": 2.9,
       "ability": 4.4
      },
      "pb": {
-      "simple_average": 4.5,
-      "weighted_average": 6.0,
-      "stacking_ridge": 5.6,
-      "blending": 3.6
+      "simple_average": 4.2,
+      "weighted_average": 5.2,
+      "stacking_ridge": 4.9,
+      "blending": 5.1
      },
      "pm_rank": {
-      "lightgbm": 8,
+      "lightgbm": 7,
       "mapmodel": 10,
       "ability": 11
      },
@@ -9794,29 +9794,29 @@
      "why": {
       "up": [
        [
-        "3着内率(通算)",
-        0.7
-       ],
-       [
         "先行力(出走馬の中で)",
-        0.7
+        0.6
        ],
        [
-        "直近3走の着順",
-        0.5
+        "3着内率(通算)",
+        0.6
+       ],
+       [
+        "道中で上げた位置(直近3走)",
+        0.4
        ]
       ],
       "down": [
        [
         "前走の速さ",
-        -0.7
+        -0.6
        ],
        [
         "走破指数の順位(出走馬の中で)",
-        -0.6
+        -0.5
        ]
       ],
-      "p": 6.2
+      "p": 5.3
      },
      "fin": null
     },
@@ -9827,19 +9827,19 @@
      "odds": 26.7,
      "pop": 11,
      "rank": 9,
-     "pw": 3.7,
-     "p3": 25.9,
+     "pw": 4.0,
+     "p3": 23.6,
      "votes": 0,
      "pm": {
-      "lightgbm": 3.7,
+      "lightgbm": 4.0,
       "mapmodel": 4.7,
       "ability": 5.4
      },
      "pb": {
-      "simple_average": 4.6,
-      "weighted_average": 3.7,
-      "stacking_ridge": 3.7,
-      "blending": 3.3
+      "simple_average": 4.7,
+      "weighted_average": 4.0,
+      "stacking_ridge": 4.0,
+      "blending": 4.4
      },
      "pm_rank": {
       "lightgbm": 9,
@@ -9856,11 +9856,11 @@
        ],
        [
         "道中で上げた位置(直近3走)",
-        0.4
+        0.5
        ],
        [
         "直近5走の最高の走破指数",
-        0.3
+        0.4
        ]
       ],
       "down": [
@@ -9869,11 +9869,11 @@
         -0.7
        ],
        [
-        "直近3走の着順",
+        "走破指数の順位(出走馬の中で)",
         -0.6
        ]
       ],
-      "p": 3.7
+      "p": 4.0
      },
      "fin": null
     },
@@ -9884,22 +9884,22 @@
      "odds": 46.1,
      "pop": 13,
      "rank": 10,
-     "pw": 2.4,
-     "p3": 13.1,
+     "pw": 2.3,
+     "p3": 12.6,
      "votes": 0,
      "pm": {
-      "lightgbm": 2.5,
+      "lightgbm": 2.4,
       "mapmodel": 3.1,
       "ability": 5.6
      },
      "pb": {
       "simple_average": 3.7,
-      "weighted_average": 2.5,
-      "stacking_ridge": 2.4,
-      "blending": 1.8
+      "weighted_average": 2.4,
+      "stacking_ridge": 2.3,
+      "blending": 2.7
      },
      "pm_rank": {
-      "lightgbm": 11,
+      "lightgbm": 10,
       "mapmodel": 9,
       "ability": 6
      },
@@ -9913,11 +9913,11 @@
         -0.9
        ],
        [
-        "調教師(出走数)",
+        "前走の速さ",
         -0.4
        ]
       ],
-      "p": 2.5
+      "p": 2.4
      },
      "fin": null
     },
@@ -9928,22 +9928,22 @@
      "odds": 30.8,
      "pop": 12,
      "rank": 11,
-     "pw": 2.3,
-     "p3": 12.0,
+     "pw": 1.9,
+     "p3": 11.4,
      "votes": 0,
      "pm": {
-      "lightgbm": 2.7,
+      "lightgbm": 2.2,
       "mapmodel": 1.4,
       "ability": 4.9
      },
      "pb": {
-      "simple_average": 3.0,
-      "weighted_average": 2.6,
-      "stacking_ridge": 2.3,
-      "blending": 2.3
+      "simple_average": 2.8,
+      "weighted_average": 2.2,
+      "stacking_ridge": 1.9,
+      "blending": 2.4
      },
      "pm_rank": {
-      "lightgbm": 10,
+      "lightgbm": 11,
       "mapmodel": 11,
       "ability": 9
      },
@@ -9953,15 +9953,15 @@
       "up": [],
       "down": [
        [
-        "直近3走の着順",
-        -0.4
+        "前走の速さ",
+        -0.3
        ],
        [
-        "前走の速さ",
+        "直近3走の着順",
         -0.3
        ]
       ],
-      "p": 2.7
+      "p": 2.2
      },
      "fin": null
     },
@@ -9972,19 +9972,19 @@
      "odds": 20.5,
      "pop": 10,
      "rank": 12,
-     "pw": 1.8,
-     "p3": 9.4,
+     "pw": 1.3,
+     "p3": 8.5,
      "votes": 0,
      "pm": {
-      "lightgbm": 2.1,
+      "lightgbm": 1.5,
       "mapmodel": 0.9,
       "ability": 4.4
      },
      "pb": {
-      "simple_average": 2.5,
-      "weighted_average": 2.1,
-      "stacking_ridge": 1.8,
-      "blending": 1.5
+      "simple_average": 2.3,
+      "weighted_average": 1.5,
+      "stacking_ridge": 1.3,
+      "blending": 1.7
      },
      "pm_rank": {
       "lightgbm": 12,
@@ -9998,14 +9998,14 @@
       "down": [
        [
         "走破指数の順位(出走馬の中で)",
-        -0.5
+        -0.4
        ],
        [
         "直近3走の着順",
-        -0.4
+        -0.3
        ]
       ],
-      "p": 2.1
+      "p": 1.5
      },
      "fin": null
     },
@@ -10016,19 +10016,19 @@
      "odds": 18.8,
      "pop": 8,
      "rank": 13,
-     "pw": 1.1,
-     "p3": 4.7,
+     "pw": 1.0,
+     "p3": 4.8,
      "votes": 0,
      "pm": {
-      "lightgbm": 1.2,
+      "lightgbm": 1.1,
       "mapmodel": 1.0,
       "ability": 2.5
      },
      "pb": {
-      "simple_average": 1.6,
-      "weighted_average": 1.2,
-      "stacking_ridge": 1.1,
-      "blending": 1.1
+      "simple_average": 1.5,
+      "weighted_average": 1.1,
+      "stacking_ridge": 1.0,
+      "blending": 1.3
      },
      "pm_rank": {
       "lightgbm": 13,
@@ -10040,7 +10040,7 @@
      "why": {
       "up": [],
       "down": [],
-      "p": 1.2
+      "p": 1.1
      },
      "fin": null
     },
@@ -10052,7 +10052,7 @@
      "pop": 14,
      "rank": 14,
      "pw": 1.0,
-     "p3": 4.9,
+     "p3": 5.2,
      "votes": 0,
      "pm": {
       "lightgbm": 1.1,
@@ -10063,7 +10063,7 @@
       "simple_average": 1.6,
       "weighted_average": 1.1,
       "stacking_ridge": 1.0,
-      "blending": 1.4
+      "blending": 1.3
      },
      "pm_rank": {
       "lightgbm": 14,
@@ -10078,6 +10078,10 @@
        [
         "直近3走の着順",
         -0.4
+       ],
+       [
+        "走破指数の順位(出走馬の中で)",
+        -0.3
        ]
       ],
       "p": 1.1
@@ -10092,16 +10096,16 @@
      "pop": 16,
      "rank": 15,
      "pw": 0.3,
-     "p3": 1.1,
+     "p3": 1.2,
      "votes": 0,
      "pm": {
-      "lightgbm": 0.4,
+      "lightgbm": 0.3,
       "mapmodel": 0.3,
       "ability": 1.2
      },
      "pb": {
       "simple_average": 0.6,
-      "weighted_average": 0.4,
+      "weighted_average": 0.3,
       "stacking_ridge": 0.3,
       "blending": 0.5
      },
@@ -10115,7 +10119,7 @@
      "why": {
       "up": [],
       "down": [],
-      "p": 0.4
+      "p": 0.3
      },
      "fin": null
     },
@@ -10138,7 +10142,7 @@
       "simple_average": 0.4,
       "weighted_average": 0.2,
       "stacking_ridge": 0.2,
-      "blending": 0.4
+      "blending": 0.3
      },
      "pm_rank": {
       "lightgbm": 16,
@@ -10213,7 +10217,7 @@
     {
      "type": "三連複",
      "key": "sanrenpuku",
-     "combo": "5-12-16",
+     "combo": "5-14-16",
      "ret": null
     },
     {
@@ -10225,13 +10229,13 @@
     {
      "type": "三連複",
      "key": "sanrenpuku",
-     "combo": "5-12-15",
+     "combo": "5-14-15",
      "ret": null
     },
     {
      "type": "三連複",
      "key": "sanrenpuku",
-     "combo": "5-9-12",
+     "combo": "5-9-14",
      "ret": null
     }
    ],
@@ -11033,11 +11037,11 @@
      "um": 14,
      "name": "フロンティエール",
      "jockey": "吉原 寛人",
-     "odds": 7.7,
+     "odds": 7.8,
      "pop": 3,
      "rank": 1,
      "pw": 16.8,
-     "p3": 40.1,
+     "p3": 41.5,
      "votes": 2,
      "pm": {
       "lightgbm": 18.7,
@@ -11069,7 +11073,7 @@
        ],
        [
         "同じ芝ダでの速さ",
-        4.3
+        4.2
        ]
       ],
       "down": [
@@ -11090,11 +11094,11 @@
      "um": 4,
      "name": "ヤマニンアレシス",
      "jockey": "鮫島良太",
-     "odds": 7.6,
+     "odds": 7.1,
      "pop": 2,
      "rank": 2,
      "pw": 10.9,
-     "p3": 34.5,
+     "p3": 34.4,
      "votes": 2,
      "pm": {
       "lightgbm": 10.5,
@@ -11147,11 +11151,11 @@
      "um": 18,
      "name": "モンシーク",
      "jockey": "秋山 稔樹",
-     "odds": 8.5,
+     "odds": 9.0,
      "pop": 4,
      "rank": 3,
      "pw": 9.4,
-     "p3": 23.0,
+     "p3": 22.9,
      "votes": 3,
      "pm": {
       "lightgbm": 8.7,
@@ -11204,11 +11208,11 @@
      "um": 2,
      "name": "ペプチドドリーム",
      "jockey": "丸山 元気",
-     "odds": 20.8,
-     "pop": 12,
+     "odds": 20.0,
+     "pop": 11,
      "rank": 4,
      "pw": 8.2,
-     "p3": 30.4,
+     "p3": 30.2,
      "votes": 0,
      "pm": {
       "lightgbm": 8.4,
@@ -11232,7 +11236,7 @@
       "up": [
        [
         "前走の速さ",
-        1.7
+        1.6
        ],
        [
         "道中で上げた位置(直近3走)",
@@ -11261,11 +11265,11 @@
      "um": 10,
      "name": "ペールノエル",
      "jockey": "亀田 温心",
-     "odds": 16.5,
-     "pop": 8,
+     "odds": 17.0,
+     "pop": 9,
      "rank": 5,
      "pw": 7.4,
-     "p3": 25.7,
+     "p3": 25.5,
      "votes": 0,
      "pm": {
       "lightgbm": 7.4,
@@ -11322,7 +11326,7 @@
      "pop": 1,
      "rank": 6,
      "pw": 7.3,
-     "p3": 15.1,
+     "p3": 15.0,
      "votes": 1,
      "pm": {
       "lightgbm": 7.6,
@@ -11375,11 +11379,11 @@
      "um": 6,
      "name": "ラプランセス",
      "jockey": "丸田 恭介",
-     "odds": 19.0,
-     "pop": 11,
+     "odds": 20.4,
+     "pop": 12,
      "rank": 7,
      "pw": 6.7,
-     "p3": 14.9,
+     "p3": 14.8,
      "votes": 1,
      "pm": {
       "lightgbm": 5.8,
@@ -11432,11 +11436,11 @@
      "um": 12,
      "name": "カズノダイジョウ",
      "jockey": "石田 拓郎",
-     "odds": 17.1,
-     "pop": 9,
+     "odds": 17.4,
+     "pop": 10,
      "rank": 8,
      "pw": 6.5,
-     "p3": 26.0,
+     "p3": 25.9,
      "votes": 0,
      "pm": {
       "lightgbm": 6.1,
@@ -11489,11 +11493,11 @@
      "um": 7,
      "name": "ホーリーステップ",
      "jockey": "藤懸 貴志",
-     "odds": 14.4,
+     "odds": 14.8,
      "pop": 7,
      "rank": 9,
      "pw": 5.7,
-     "p3": 24.1,
+     "p3": 24.0,
      "votes": 0,
      "pm": {
       "lightgbm": 5.5,
@@ -11546,11 +11550,11 @@
      "um": 8,
      "name": "マテンロウカナロア",
      "jockey": "永島まなみ",
-     "odds": 11.3,
+     "odds": 10.9,
      "pop": 5,
      "rank": 10,
      "pw": 5.5,
-     "p3": 13.6,
+     "p3": 13.5,
      "votes": 0,
      "pm": {
       "lightgbm": 5.4,
@@ -11603,11 +11607,11 @@
      "um": 9,
      "name": "スリラーナイト",
      "jockey": "松本 大輝",
-     "odds": 24.5,
+     "odds": 26.4,
      "pop": 13,
      "rank": 11,
      "pw": 5.3,
-     "p3": 16.0,
+     "p3": 15.9,
      "votes": 0,
      "pm": {
       "lightgbm": 5.6,
@@ -11660,11 +11664,11 @@
      "um": 16,
      "name": "トワニ",
      "jockey": "田山 旺佑",
-     "odds": 12.0,
+     "odds": 12.5,
      "pop": 6,
      "rank": 12,
      "pw": 2.9,
-     "p3": 10.0,
+     "p3": 9.9,
      "votes": 0,
      "pm": {
       "lightgbm": 3.1,
@@ -11704,7 +11708,7 @@
      "um": 1,
      "name": "タイキオーベロン",
      "jockey": "河原田菜々",
-     "odds": 47.2,
+     "odds": 48.8,
      "pop": 16,
      "rank": 13,
      "pw": 2.1,
@@ -11744,11 +11748,11 @@
      "um": 3,
      "name": "セクシーマージュ",
      "jockey": "酒井 学",
-     "odds": 41.3,
+     "odds": 42.2,
      "pop": 15,
      "rank": 14,
      "pw": 1.9,
-     "p3": 10.0,
+     "p3": 9.9,
      "votes": 0,
      "pm": {
       "lightgbm": 2.0,
@@ -11788,7 +11792,7 @@
      "um": 13,
      "name": "シャインフォーミー",
      "jockey": "長浜 鴻緒",
-     "odds": 30.4,
+     "odds": 30.5,
      "pop": 14,
      "rank": 15,
      "pw": 1.4,
@@ -11832,7 +11836,7 @@
      "um": 17,
      "name": "ベイリークロア",
      "jockey": "荻野 琢真",
-     "odds": 70.5,
+     "odds": 76.1,
      "pop": 17,
      "rank": 16,
      "pw": 1.3,
@@ -11872,8 +11876,8 @@
      "um": 15,
      "name": "ソリスディエス",
      "jockey": "富田 暁",
-     "odds": 18.5,
-     "pop": 10,
+     "odds": 16.5,
+     "pop": 8,
      "rank": 17,
      "pw": 0.7,
      "p3": 2.0,
@@ -11912,7 +11916,7 @@
      "um": 5,
      "name": "コヴェナント",
      "jockey": "水沼 元輝",
-     "odds": 110.6,
+     "odds": 124.0,
      "pop": 18,
      "rank": 18,
      "pw": 0.1,
@@ -12029,9 +12033,9 @@
     "combo": "4-14",
     "target": false,
     "p": 2.8,
-    "odds": 17.1,
+    "odds": 17.0,
     "odds_src": "実オッズ",
-    "ev": 0.48,
+    "ev": 0.47,
     "kelly": 0.0,
     "buy": false
    },
@@ -19372,22 +19376,22 @@
      "um": 1,
      "name": "シャローファースト",
      "jockey": "横山 和生",
-     "odds": 2.5,
+     "odds": 2.7,
      "pop": 2,
      "rank": 1,
-     "pw": 37.6,
-     "p3": 62.0,
+     "pw": 36.5,
+     "p3": 60.9,
      "votes": 3,
      "pm": {
-      "lightgbm": 35.6,
+      "lightgbm": 34.5,
       "mapmodel": 50.7,
       "ability": 38.0
      },
      "pb": {
-      "simple_average": 41.5,
-      "weighted_average": 36.4,
-      "stacking_ridge": 37.6,
-      "blending": 29.1
+      "simple_average": 41.1,
+      "weighted_average": 35.3,
+      "stacking_ridge": 36.5,
+      "blending": 33.1
      },
      "pm_rank": {
       "lightgbm": 1,
@@ -19404,7 +19408,7 @@
        ],
        [
         "走破指数(出走馬の中で)",
-        4.4
+        4.3
        ],
        [
         "年齢",
@@ -19417,11 +19421,11 @@
         -1.9
        ],
        [
-        "前走の速さ",
-        -1.7
+        "通算の走破指数",
+        -1.6
        ]
       ],
-      "p": 35.6
+      "p": 34.5
      },
      "fin": null
     },
@@ -19429,22 +19433,22 @@
      "um": 7,
      "name": "タケルムサシ",
      "jockey": "岩田 康誠",
-     "odds": 2.4,
+     "odds": 2.0,
      "pop": 1,
      "rank": 2,
-     "pw": 26.8,
-     "p3": 71.8,
+     "pw": 27.5,
+     "p3": 68.7,
      "votes": 3,
      "pm": {
-      "lightgbm": 26.7,
+      "lightgbm": 27.5,
       "mapmodel": 18.0,
       "ability": 11.9
      },
      "pb": {
-      "simple_average": 18.9,
-      "weighted_average": 26.3,
-      "stacking_ridge": 26.8,
-      "blending": 26.6
+      "simple_average": 19.1,
+      "weighted_average": 27.0,
+      "stacking_ridge": 27.5,
+      "blending": 28.0
      },
      "pm_rank": {
       "lightgbm": 2,
@@ -19457,28 +19461,28 @@
       "up": [
        [
         "前走の速さ",
-        4.8
+        5.0
        ],
        [
         "年齢",
-        3.3
+        3.4
        ],
        [
         "前走の上がり順位",
-        2.4
+        2.3
        ]
       ],
       "down": [
        [
         "前走よりメンバーが弱いか",
-        -4.5
+        -4.4
        ],
        [
         "道中で上げた位置(直近3走)",
-        -1.5
+        -1.6
        ]
       ],
-      "p": 26.7
+      "p": 27.5
      },
      "fin": null
     },
@@ -19486,22 +19490,22 @@
      "um": 5,
      "name": "リラゲイル",
      "jockey": "木幡 巧也",
-     "odds": 12.2,
+     "odds": 13.5,
      "pop": 4,
      "rank": 3,
-     "pw": 8.2,
-     "p3": 34.6,
+     "pw": 7.8,
+     "p3": 34.9,
      "votes": 1,
      "pm": {
-      "lightgbm": 9.0,
+      "lightgbm": 8.6,
       "mapmodel": 4.5,
       "ability": 7.5
      },
      "pb": {
-      "simple_average": 7.0,
-      "weighted_average": 8.8,
-      "stacking_ridge": 8.2,
-      "blending": 10.4
+      "simple_average": 6.8,
+      "weighted_average": 8.4,
+      "stacking_ridge": 7.8,
+      "blending": 8.0
      },
      "pm_rank": {
       "lightgbm": 3,
@@ -19514,7 +19518,7 @@
       "up": [
        [
         "前走の速さ",
-        1.5
+        1.4
        ],
        [
         "年齢",
@@ -19522,7 +19526,7 @@
        ],
        [
         "前走よりメンバーが弱いか",
-        0.7
+        0.6
        ]
       ],
       "down": [
@@ -19535,7 +19539,7 @@
         -0.6
        ]
       ],
-      "p": 9.0
+      "p": 8.6
      },
      "fin": null
     },
@@ -19543,22 +19547,22 @@
      "um": 3,
      "name": "エーデル",
      "jockey": "丹内 祐次",
-     "odds": 27.8,
+     "odds": 31.2,
      "pop": 9,
      "rank": 4,
-     "pw": 7.1,
-     "p3": 29.0,
+     "pw": 7.2,
+     "p3": 32.1,
      "votes": 2,
      "pm": {
-      "lightgbm": 7.2,
+      "lightgbm": 7.4,
       "mapmodel": 9.6,
       "ability": 16.3
      },
      "pb": {
-      "simple_average": 11.0,
-      "weighted_average": 7.3,
-      "stacking_ridge": 7.1,
-      "blending": 7.9
+      "simple_average": 11.1,
+      "weighted_average": 7.5,
+      "stacking_ridge": 7.2,
+      "blending": 7.5
      },
      "pm_rank": {
       "lightgbm": 4,
@@ -19571,7 +19575,7 @@
       "up": [
        [
         "走破指数の順位(出走馬の中で)",
-        1.3
+        1.4
        ],
        [
         "走破指数(出走馬の中で)",
@@ -19592,7 +19596,121 @@
         -0.5
        ]
       ],
-      "p": 7.2
+      "p": 7.4
+     },
+     "fin": null
+    },
+    {
+     "um": 9,
+     "name": "ホークライト",
+     "jockey": "佐々木大輔",
+     "odds": 9.1,
+     "pop": 3,
+     "rank": 5,
+     "pw": 5.9,
+     "p3": 19.7,
+     "votes": 0,
+     "pm": {
+      "lightgbm": 5.7,
+      "mapmodel": 4.6,
+      "ability": 2.5
+     },
+     "pb": {
+      "simple_average": 4.3,
+      "weighted_average": 5.7,
+      "stacking_ridge": 5.9,
+      "blending": 7.5
+     },
+     "pm_rank": {
+      "lightgbm": 6,
+      "mapmodel": 4,
+      "ability": 9
+     },
+     "mark": "☆",
+     "has_hist": true,
+     "why": {
+      "up": [
+       [
+        "同じ芝ダでの速さ",
+        0.9
+       ],
+       [
+        "3着内率(通算)",
+        0.7
+       ],
+       [
+        "年齢",
+        0.6
+       ]
+      ],
+      "down": [
+       [
+        "走破指数の順位(出走馬の中で)",
+        -1.6
+       ],
+       [
+        "走破指数(出走馬の中で)",
+        -0.8
+       ]
+      ],
+      "p": 5.7
+     },
+     "fin": null
+    },
+    {
+     "um": 4,
+     "name": "トクシースタローン",
+     "jockey": "M.デムーロ",
+     "odds": 14.2,
+     "pop": 5,
+     "rank": 6,
+     "pw": 5.6,
+     "p3": 37.8,
+     "votes": 0,
+     "pm": {
+      "lightgbm": 6.1,
+      "mapmodel": 4.4,
+      "ability": 10.6
+     },
+     "pb": {
+      "simple_average": 7.0,
+      "weighted_average": 6.0,
+      "stacking_ridge": 5.6,
+      "blending": 5.6
+     },
+     "pm_rank": {
+      "lightgbm": 5,
+      "mapmodel": 6,
+      "ability": 4
+     },
+     "mark": "×",
+     "has_hist": true,
+     "why": {
+      "up": [
+       [
+        "騎手の勝率",
+        1.1
+       ],
+       [
+        "同じ芝ダでの速さ",
+        1.0
+       ],
+       [
+        "走破指数の順位(出走馬の中で)",
+        0.7
+       ]
+      ],
+      "down": [
+       [
+        "年齢",
+        -3.0
+       ],
+       [
+        "出走回数",
+        -1.0
+       ]
+      ],
+      "p": 6.1
      },
      "fin": null
     },
@@ -19600,39 +19718,39 @@
      "um": 6,
      "name": "ジェーケーボンバー",
      "jockey": "永野 猛蔵",
-     "odds": 19.4,
+     "odds": 21.8,
      "pop": 6,
-     "rank": 5,
-     "pw": 5.3,
-     "p3": 16.1,
+     "rank": 7,
+     "pw": 5.0,
+     "p3": 16.0,
      "votes": 0,
      "pm": {
-      "lightgbm": 5.6,
+      "lightgbm": 5.3,
       "mapmodel": 3.7,
       "ability": 4.4
      },
      "pb": {
-      "simple_average": 4.6,
-      "weighted_average": 5.5,
-      "stacking_ridge": 5.3,
-      "blending": 5.6
+      "simple_average": 4.5,
+      "weighted_average": 5.2,
+      "stacking_ridge": 5.0,
+      "blending": 5.4
      },
      "pm_rank": {
-      "lightgbm": 5,
+      "lightgbm": 7,
       "mapmodel": 7,
       "ability": 7
      },
-     "mark": "☆",
+     "mark": "",
      "has_hist": true,
      "why": {
       "up": [
        [
         "出走回数",
-        0.9
+        0.8
        ],
        [
         "年齢",
-        0.6
+        0.5
        ],
        [
         "直近3走の着順",
@@ -19649,121 +19767,7 @@
         -0.8
        ]
       ],
-      "p": 5.6
-     },
-     "fin": null
-    },
-    {
-     "um": 4,
-     "name": "トクシースタローン",
-     "jockey": "M.デムーロ",
-     "odds": 13.3,
-     "pop": 5,
-     "rank": 6,
-     "pw": 5.1,
-     "p3": 34.8,
-     "votes": 0,
-     "pm": {
-      "lightgbm": 5.5,
-      "mapmodel": 4.4,
-      "ability": 10.6
-     },
-     "pb": {
-      "simple_average": 6.8,
-      "weighted_average": 5.5,
-      "stacking_ridge": 5.1,
-      "blending": 7.9
-     },
-     "pm_rank": {
-      "lightgbm": 6,
-      "mapmodel": 6,
-      "ability": 4
-     },
-     "mark": "×",
-     "has_hist": true,
-     "why": {
-      "up": [
-       [
-        "騎手の勝率",
-        1.0
-       ],
-       [
-        "同じ芝ダでの速さ",
-        1.0
-       ],
-       [
-        "走破指数の順位(出走馬の中で)",
-        0.7
-       ]
-      ],
-      "down": [
-       [
-        "年齢",
-        -2.7
-       ],
-       [
-        "出走回数",
-        -0.9
-       ]
-      ],
-      "p": 5.5
-     },
-     "fin": null
-    },
-    {
-     "um": 9,
-     "name": "ホークライト",
-     "jockey": "佐々木大輔",
-     "odds": 8.3,
-     "pop": 3,
-     "rank": 7,
-     "pw": 5.0,
-     "p3": 19.5,
-     "votes": 0,
-     "pm": {
-      "lightgbm": 4.8,
-      "mapmodel": 4.6,
-      "ability": 2.5
-     },
-     "pb": {
-      "simple_average": 4.0,
-      "weighted_average": 4.8,
-      "stacking_ridge": 5.0,
-      "blending": 6.6
-     },
-     "pm_rank": {
-      "lightgbm": 7,
-      "mapmodel": 4,
-      "ability": 9
-     },
-     "mark": "",
-     "has_hist": true,
-     "why": {
-      "up": [
-       [
-        "同じ芝ダでの速さ",
-        0.7
-       ],
-       [
-        "3着内率(通算)",
-        0.6
-       ],
-       [
-        "年齢",
-        0.5
-       ]
-      ],
-      "down": [
-       [
-        "走破指数の順位(出走馬の中で)",
-        -1.3
-       ],
-       [
-        "走破指数(出走馬の中で)",
-        -0.8
-       ]
-      ],
-      "p": 4.8
+      "p": 5.3
      },
      "fin": null
     },
@@ -19771,22 +19775,22 @@
      "um": 2,
      "name": "エンマ",
      "jockey": "石橋 脩",
-     "odds": 21.1,
+     "odds": 24.1,
      "pop": 7,
      "rank": 8,
-     "pw": 4.1,
-     "p3": 25.9,
+     "pw": 3.6,
+     "p3": 23.9,
      "votes": 0,
      "pm": {
-      "lightgbm": 4.6,
+      "lightgbm": 4.1,
       "mapmodel": 2.2,
       "ability": 5.0
      },
      "pb": {
-      "simple_average": 3.9,
-      "weighted_average": 4.5,
-      "stacking_ridge": 4.1,
-      "blending": 4.9
+      "simple_average": 3.8,
+      "weighted_average": 4.0,
+      "stacking_ridge": 3.6,
+      "blending": 3.9
      },
      "pm_rank": {
       "lightgbm": 8,
@@ -19799,11 +19803,11 @@
       "up": [
        [
         "年齢",
-        0.5
+        0.4
        ],
        [
         "3着内率(通算)",
-        0.4
+        0.3
        ]
       ],
       "down": [
@@ -19813,10 +19817,10 @@
        ],
        [
         "出走回数",
-        -0.6
+        -0.5
        ]
       ],
-      "p": 4.6
+      "p": 4.1
      },
      "fin": null
     },
@@ -19824,10 +19828,10 @@
      "um": 8,
      "name": "スカイドゥエラー",
      "jockey": "田口 貫太",
-     "odds": 23.6,
+     "odds": 27.1,
      "pop": 8,
      "rank": 9,
-     "pw": 0.9,
+     "pw": 0.8,
      "p3": 6.2,
      "votes": 0,
      "pm": {
@@ -19838,8 +19842,8 @@
      "pb": {
       "simple_average": 2.4,
       "weighted_average": 0.9,
-      "stacking_ridge": 0.9,
-      "blending": 0.8
+      "stacking_ridge": 0.8,
+      "blending": 0.9
      },
      "pm_rank": {
       "lightgbm": 9,
@@ -19854,10 +19858,6 @@
        [
         "年齢",
         -0.4
-       ],
-       [
-        "走破指数(出走馬の中で)",
-        -0.3
        ]
       ],
       "p": 0.8
@@ -19923,7 +19923,7 @@
     {
      "type": "三連複",
      "key": "sanrenpuku",
-     "combo": "1-6-7",
+     "combo": "1-7-9",
      "ret": null
     },
     {
@@ -19935,13 +19935,13 @@
     {
      "type": "三連複",
      "key": "sanrenpuku",
-     "combo": "1-5-6",
+     "combo": "1-5-9",
      "ret": null
     },
     {
      "type": "三連複",
      "key": "sanrenpuku",
-     "combo": "1-3-6",
+     "combo": "1-3-9",
      "ret": null
     }
    ],
@@ -19996,7 +19996,7 @@
       "simple_average": 10.8,
       "weighted_average": 16.0,
       "stacking_ridge": 17.1,
-      "blending": 22.4
+      "blending": 22.3
      },
      "pm_rank": {
       "lightgbm": 1,
@@ -20155,18 +20155,18 @@
      "odds": 11.6,
      "pop": 3,
      "rank": 4,
-     "pw": 10.6,
+     "pw": 10.5,
      "p3": 19.2,
      "votes": 0,
      "pm": {
-      "lightgbm": 10.1,
+      "lightgbm": 10.0,
       "mapmodel": 10.5,
       "ability": 4.9
      },
      "pb": {
       "simple_average": 8.5,
-      "weighted_average": 10.1,
-      "stacking_ridge": 10.6,
+      "weighted_average": 10.0,
+      "stacking_ridge": 10.5,
       "blending": 9.0
      },
      "pm_rank": {
@@ -20194,14 +20194,14 @@
       "down": [
        [
         "走破指数の順位(出走馬の中で)",
-        -1.9
+        -1.8
        ],
        [
         "騎手の勝率",
         -1.3
        ]
       ],
-      "p": 10.1
+      "p": 10.0
      },
      "fin": null
     },
@@ -20224,7 +20224,7 @@
       "simple_average": 5.1,
       "weighted_average": 8.1,
       "stacking_ridge": 8.2,
-      "blending": 7.3
+      "blending": 7.2
      },
      "pm_rank": {
       "lightgbm": 5,
@@ -20241,7 +20241,7 @@
        ],
        [
         "年齢",
-        1.0
+        0.9
        ],
        [
         "直近3走の着順",
@@ -20281,7 +20281,7 @@
       "simple_average": 9.5,
       "weighted_average": 6.7,
       "stacking_ridge": 6.8,
-      "blending": 5.2
+      "blending": 5.3
      },
      "pm_rank": {
       "lightgbm": 6,
@@ -20338,7 +20338,7 @@
       "simple_average": 6.8,
       "weighted_average": 5.7,
       "stacking_ridge": 5.4,
-      "blending": 6.6
+      "blending": 6.5
      },
      "pm_rank": {
       "lightgbm": 7,
@@ -20395,7 +20395,7 @@
       "simple_average": 6.3,
       "weighted_average": 4.3,
       "stacking_ridge": 4.2,
-      "blending": 4.6
+      "blending": 4.5
      },
      "pm_rank": {
       "lightgbm": 8,
@@ -20623,7 +20623,7 @@
       "simple_average": 4.0,
       "weighted_average": 3.0,
       "stacking_ridge": 2.8,
-      "blending": 2.6
+      "blending": 2.5
      },
      "pm_rank": {
       "lightgbm": 12,
@@ -20710,7 +20710,7 @@
      },
      "pb": {
       "simple_average": 4.2,
-      "weighted_average": 2.7,
+      "weighted_average": 2.8,
       "stacking_ridge": 2.6,
       "blending": 2.8
      },
@@ -29279,22 +29279,22 @@
      "um": 7,
      "name": "レイクラシック",
      "jockey": "岩田 望来",
-     "odds": 1.9,
+     "odds": 1.8,
      "pop": 1,
      "rank": 1,
-     "pw": 31.1,
-     "p3": 62.7,
+     "pw": 30.0,
+     "p3": 61.3,
      "votes": 2,
      "pm": {
-      "lightgbm": 29.6,
+      "lightgbm": 28.6,
       "mapmodel": 21.4,
       "ability": 6.6
      },
      "pb": {
-      "simple_average": 19.2,
-      "weighted_average": 29.2,
-      "stacking_ridge": 31.1,
-      "blending": 31.3
+      "simple_average": 18.9,
+      "weighted_average": 28.2,
+      "stacking_ridge": 30.0,
+      "blending": 33.0
      },
      "pm_rank": {
       "lightgbm": 1,
@@ -29315,77 +29315,20 @@
        ],
        [
         "同じ芝ダでの速さ",
-        4.1
+        4.0
        ]
       ],
       "down": [
        [
         "走破指数の順位(出走馬の中で)",
-        -1.8
+        -1.9
        ],
        [
         "上がり順位(直近3走)",
-        -0.7
+        -0.9
        ]
       ],
-      "p": 29.6
-     },
-     "fin": null
-    },
-    {
-     "um": 1,
-     "name": "ニュークレド",
-     "jockey": "川田 将雅",
-     "odds": 7.5,
-     "pop": 4,
-     "rank": 2,
-     "pw": 25.5,
-     "p3": 69.7,
-     "votes": 3,
-     "pm": {
-      "lightgbm": 26.7,
-      "mapmodel": 21.6,
-      "ability": 26.3
-     },
-     "pb": {
-      "simple_average": 24.8,
-      "weighted_average": 26.4,
-      "stacking_ridge": 25.5,
-      "blending": 29.5
-     },
-     "pm_rank": {
-      "lightgbm": 2,
-      "mapmodel": 2,
-      "ability": 2
-     },
-     "mark": "○",
-     "has_hist": true,
-     "why": {
-      "up": [
-       [
-        "騎手の勝率",
-        4.8
-       ],
-       [
-        "同じ芝ダでの速さ",
-        4.8
-       ],
-       [
-        "前走の速さ",
-        4.2
-       ]
-      ],
-      "down": [
-       [
-        "道中で上げた位置(直近3走)",
-        -1.4
-       ],
-       [
-        "4コーナーの位置(直近3走)",
-        -1.0
-       ]
-      ],
-      "p": 26.7
+      "p": 28.6
      },
      "fin": null
     },
@@ -29393,56 +29336,113 @@
      "um": 3,
      "name": "メディテラニアン",
      "jockey": "松山 弘平",
-     "odds": 3.6,
+     "odds": 3.8,
      "pop": 2,
-     "rank": 3,
-     "pw": 17.9,
-     "p3": 56.3,
+     "rank": 2,
+     "pw": 22.4,
+     "p3": 56.9,
      "votes": 3,
      "pm": {
-      "lightgbm": 17.4,
+      "lightgbm": 22.2,
       "mapmodel": 30.8,
       "ability": 30.1
      },
      "pb": {
-      "simple_average": 26.1,
-      "weighted_average": 18.1,
-      "stacking_ridge": 17.9,
-      "blending": 17.3
+      "simple_average": 27.7,
+      "weighted_average": 22.6,
+      "stacking_ridge": 22.4,
+      "blending": 20.3
      },
      "pm_rank": {
       "lightgbm": 3,
       "mapmodel": 1,
       "ability": 1
      },
-     "mark": "▲",
+     "mark": "○",
      "has_hist": true,
      "why": {
       "up": [
        [
         "走破指数の順位(出走馬の中で)",
-        4.1
+        5.2
        ],
        [
         "直近3走の着順",
-        2.4
+        2.9
        ],
        [
         "走破指数(出走馬の中で)",
-        2.2
+        2.7
        ]
       ],
       "down": [
        [
         "前走よりメンバーが弱いか",
-        -2.0
+        -2.5
        ],
        [
         "直近3走の走破指数",
-        -0.7
+        -0.8
        ]
       ],
-      "p": 17.4
+      "p": 22.2
+     },
+     "fin": null
+    },
+    {
+     "um": 1,
+     "name": "ニュークレド",
+     "jockey": "川田 将雅",
+     "odds": 7.4,
+     "pop": 4,
+     "rank": 3,
+     "pw": 21.8,
+     "p3": 67.3,
+     "votes": 3,
+     "pm": {
+      "lightgbm": 22.5,
+      "mapmodel": 21.6,
+      "ability": 26.3
+     },
+     "pb": {
+      "simple_average": 23.5,
+      "weighted_average": 22.5,
+      "stacking_ridge": 21.8,
+      "blending": 24.6
+     },
+     "pm_rank": {
+      "lightgbm": 2,
+      "mapmodel": 2,
+      "ability": 2
+     },
+     "mark": "▲",
+     "has_hist": true,
+     "why": {
+      "up": [
+       [
+        "同じ芝ダでの速さ",
+        4.2
+       ],
+       [
+        "騎手の勝率",
+        4.2
+       ],
+       [
+        "前走の速さ",
+        3.8
+       ]
+      ],
+      "down": [
+       [
+        "馬体重",
+        -4.6
+       ],
+       [
+        "道中で上げた位置(直近3走)",
+        -1.1
+       ]
+      ],
+      "p": 22.5
      },
      "fin": null
     },
@@ -29450,22 +29450,22 @@
      "um": 4,
      "name": "スズカミエール",
      "jockey": "坂井 瑠星",
-     "odds": 30.4,
+     "odds": 30.1,
      "pop": 6,
      "rank": 4,
-     "pw": 15.6,
-     "p3": 53.8,
+     "pw": 15.2,
+     "p3": 57.7,
      "votes": 0,
      "pm": {
-      "lightgbm": 15.9,
+      "lightgbm": 15.5,
       "mapmodel": 11.8,
       "ability": 9.1
      },
      "pb": {
-      "simple_average": 12.3,
-      "weighted_average": 15.7,
-      "stacking_ridge": 15.6,
-      "blending": 10.7
+      "simple_average": 12.2,
+      "weighted_average": 15.3,
+      "stacking_ridge": 15.2,
+      "blending": 10.6
      },
      "pm_rank": {
       "lightgbm": 4,
@@ -29478,15 +29478,15 @@
       "up": [
        [
         "同じ芝ダでの速さ",
-        2.9
+        2.8
        ],
        [
         "前走の先行の速さ",
-        2.5
+        2.8
        ],
        [
         "直近3走の着順",
-        2.3
+        2.2
        ]
       ],
       "down": [
@@ -29495,11 +29495,11 @@
         -1.2
        ],
        [
-        "道中で上げた位置(直近3走)",
+        "3着内率(通算)",
         -1.2
        ]
       ],
-      "p": 15.9
+      "p": 15.5
      },
      "fin": null
     },
@@ -29507,22 +29507,22 @@
      "um": 9,
      "name": "メイショウナルカミ",
      "jockey": "幸 英明",
-     "odds": 6.8,
+     "odds": 7.3,
      "pop": 3,
      "rank": 5,
-     "pw": 5.5,
-     "p3": 24.3,
+     "pw": 6.1,
+     "p3": 24.7,
      "votes": 1,
      "pm": {
-      "lightgbm": 6.0,
+      "lightgbm": 6.7,
       "mapmodel": 5.1,
       "ability": 10.0
      },
      "pb": {
-      "simple_average": 7.0,
-      "weighted_average": 5.9,
-      "stacking_ridge": 5.5,
-      "blending": 5.8
+      "simple_average": 7.3,
+      "weighted_average": 6.6,
+      "stacking_ridge": 6.1,
+      "blending": 6.6
      },
      "pm_rank": {
       "lightgbm": 5,
@@ -29535,28 +29535,28 @@
       "up": [
        [
         "走破指数の順位(出走馬の中で)",
-        1.0
-       ],
-       [
-        "走破指数(出走馬の中で)",
-        0.7
+        1.1
        ],
        [
         "3着内率(通算)",
-        0.6
+        0.8
+       ],
+       [
+        "走破指数(出走馬の中で)",
+        0.8
        ]
       ],
       "down": [
        [
         "前走の速さ",
-        -0.8
+        -1.0
        ],
        [
         "騎手の勝率",
-        -0.8
+        -0.9
        ]
       ],
-      "p": 6.0
+      "p": 6.7
      },
      "fin": null
     },
@@ -29564,21 +29564,21 @@
      "um": 2,
      "name": "シホノペルフェット",
      "jockey": "高杉 吏麒",
-     "odds": 10.8,
+     "odds": 10.6,
      "pop": 5,
      "rank": 6,
-     "pw": 1.8,
-     "p3": 15.8,
+     "pw": 2.2,
+     "p3": 13.3,
      "votes": 0,
      "pm": {
-      "lightgbm": 1.7,
+      "lightgbm": 2.1,
       "mapmodel": 4.4,
       "ability": 3.8
      },
      "pb": {
-      "simple_average": 3.3,
-      "weighted_average": 1.9,
-      "stacking_ridge": 1.8,
+      "simple_average": 3.5,
+      "weighted_average": 2.2,
+      "stacking_ridge": 2.2,
       "blending": 2.0
      },
      "pm_rank": {
@@ -29593,14 +29593,14 @@
       "down": [
        [
         "同じ芝ダでの速さ",
-        -0.6
+        -0.8
        ],
        [
         "走破指数の順位(出走馬の中で)",
-        -0.4
+        -0.5
        ]
       ],
-      "p": 1.7
+      "p": 2.1
      },
      "fin": null
     },
@@ -29608,22 +29608,22 @@
      "um": 8,
      "name": "ライフセービング",
      "jockey": "古川 吉洋",
-     "odds": 47.0,
-     "pop": 7,
+     "odds": 52.0,
+     "pop": 8,
      "rank": 7,
-     "pw": 1.6,
-     "p3": 10.0,
+     "pw": 1.5,
+     "p3": 11.4,
      "votes": 0,
      "pm": {
-      "lightgbm": 1.7,
+      "lightgbm": 1.5,
       "mapmodel": 2.3,
       "ability": 5.3
      },
      "pb": {
       "simple_average": 3.1,
-      "weighted_average": 1.8,
-      "stacking_ridge": 1.6,
-      "blending": 2.0
+      "weighted_average": 1.6,
+      "stacking_ridge": 1.5,
+      "blending": 1.7
      },
      "pm_rank": {
       "lightgbm": 7,
@@ -29644,7 +29644,7 @@
         -0.3
        ]
       ],
-      "p": 1.7
+      "p": 1.5
      },
      "fin": null
     },
@@ -29652,14 +29652,14 @@
      "um": 5,
      "name": "アルベリック",
      "jockey": "角田大和",
-     "odds": 92.4,
+     "odds": 104.1,
      "pop": 9,
      "rank": 8,
      "pw": 0.5,
-     "p3": 4.6,
+     "p3": 5.1,
      "votes": 0,
      "pm": {
-      "lightgbm": 0.6,
+      "lightgbm": 0.5,
       "mapmodel": 1.2,
       "ability": 5.3
      },
@@ -29679,7 +29679,7 @@
      "why": {
       "up": [],
       "down": [],
-      "p": 0.6
+      "p": 0.5
      },
      "fin": null
     },
@@ -29687,14 +29687,14 @@
      "um": 6,
      "name": "ハイディージェン",
      "jockey": "松若 風馬",
-     "odds": 47.5,
-     "pop": 8,
+     "odds": 50.2,
+     "pop": 7,
      "rank": 9,
      "pw": 0.4,
-     "p3": 2.8,
+     "p3": 2.3,
      "votes": 0,
      "pm": {
-      "lightgbm": 0.5,
+      "lightgbm": 0.4,
       "mapmodel": 1.3,
       "ability": 3.5
      },
@@ -29702,7 +29702,7 @@
       "simple_average": 1.7,
       "weighted_average": 0.5,
       "stacking_ridge": 0.4,
-      "blending": 0.5
+      "blending": 0.4
      },
      "pm_rank": {
       "lightgbm": 9,
@@ -29714,7 +29714,7 @@
      "why": {
       "up": [],
       "down": [],
-      "p": 0.5
+      "p": 0.4
      },
      "fin": null
     }
@@ -29735,18 +29735,12 @@
     {
      "type": "ワイド",
      "key": "wide",
-     "combo": "1-7",
+     "combo": "3-7",
      "ret": null
     },
     {
      "type": "ワイド",
      "key": "wide",
-     "combo": "3-7",
-     "ret": null
-    },
-    {
-     "type": "馬連",
-     "key": "umaren",
      "combo": "1-7",
      "ret": null
     },
@@ -29754,6 +29748,12 @@
      "type": "馬連",
      "key": "umaren",
      "combo": "3-7",
+     "ret": null
+    },
+    {
+     "type": "馬連",
+     "key": "umaren",
+     "combo": "1-7",
      "ret": null
     },
     {
@@ -29771,18 +29771,6 @@
     {
      "type": "三連複",
      "key": "sanrenpuku",
-     "combo": "1-4-7",
-     "ret": null
-    },
-    {
-     "type": "三連複",
-     "key": "sanrenpuku",
-     "combo": "1-7-9",
-     "ret": null
-    },
-    {
-     "type": "三連複",
-     "key": "sanrenpuku",
      "combo": "3-4-7",
      "ret": null
     },
@@ -29790,6 +29778,18 @@
      "type": "三連複",
      "key": "sanrenpuku",
      "combo": "3-7-9",
+     "ret": null
+    },
+    {
+     "type": "三連複",
+     "key": "sanrenpuku",
+     "combo": "1-4-7",
+     "ret": null
+    },
+    {
+     "type": "三連複",
+     "key": "sanrenpuku",
+     "combo": "1-7-9",
      "ret": null
     },
     {
@@ -30776,10 +30776,10 @@
      "um": 13,
      "name": "マウンテンバローズ",
      "jockey": "川田 将雅",
-     "odds": 3.7,
+     "odds": 4.1,
      "pop": 1,
      "rank": 1,
-     "pw": 25.3,
+     "pw": 25.2,
      "p3": 54.7,
      "votes": 3,
      "pm": {
@@ -30788,9 +30788,9 @@
       "ability": 14.8
      },
      "pb": {
-      "simple_average": 18.7,
-      "weighted_average": 25.6,
-      "stacking_ridge": 25.3,
+      "simple_average": 18.6,
+      "weighted_average": 25.5,
+      "stacking_ridge": 25.2,
       "blending": 25.3
      },
      "pm_rank": {
@@ -30833,21 +30833,21 @@
      "um": 4,
      "name": "デイトナチャンプ",
      "jockey": "吉村誠之助",
-     "odds": 11.1,
+     "odds": 10.4,
      "pop": 6,
      "rank": 2,
-     "pw": 20.6,
-     "p3": 51.1,
+     "pw": 20.7,
+     "p3": 51.5,
      "votes": 3,
      "pm": {
-      "lightgbm": 20.7,
+      "lightgbm": 20.8,
       "mapmodel": 15.7,
       "ability": 14.5
      },
      "pb": {
       "simple_average": 17.0,
-      "weighted_average": 20.5,
-      "stacking_ridge": 20.6,
+      "weighted_average": 20.6,
+      "stacking_ridge": 20.7,
       "blending": 20.6
      },
      "pm_rank": {
@@ -30875,14 +30875,14 @@
       "down": [
        [
         "騎手の勝率",
-        -1.8
+        -1.9
        ],
        [
         "直近3走の走破指数",
         -0.9
        ]
       ],
-      "p": 20.7
+      "p": 20.8
      },
      "fin": null
     },
@@ -30890,20 +30890,20 @@
      "um": 14,
      "name": "スウィッチインラヴ",
      "jockey": "北村 友一",
-     "odds": 7.0,
+     "odds": 6.6,
      "pop": 3,
      "rank": 3,
      "pw": 10.6,
      "p3": 30.2,
      "votes": 1,
      "pm": {
-      "lightgbm": 10.5,
+      "lightgbm": 10.6,
       "mapmodel": 9.0,
       "ability": 7.4
      },
      "pb": {
       "simple_average": 9.0,
-      "weighted_average": 10.4,
+      "weighted_average": 10.5,
       "stacking_ridge": 10.6,
       "blending": 8.0
      },
@@ -30939,7 +30939,7 @@
         -0.4
        ]
       ],
-      "p": 10.5
+      "p": 10.6
      },
      "fin": null
     },
@@ -30947,11 +30947,11 @@
      "um": 2,
      "name": "マナボニート",
      "jockey": "菱田 裕二",
-     "odds": 7.6,
+     "odds": 7.2,
      "pop": 4,
      "rank": 4,
      "pw": 8.8,
-     "p3": 31.1,
+     "p3": 31.0,
      "votes": 1,
      "pm": {
       "lightgbm": 8.0,
@@ -30979,7 +30979,7 @@
        ],
        [
         "3着内率(通算)",
-        1.0
+        0.9
        ],
        [
         "出走回数",
@@ -31004,7 +31004,7 @@
      "um": 6,
      "name": "グッドピース",
      "jockey": "鮫島克駿",
-     "odds": 9.0,
+     "odds": 9.3,
      "pop": 5,
      "rank": 5,
      "pw": 6.4,
@@ -31061,7 +31061,7 @@
      "um": 10,
      "name": "タナスーペルノーバ",
      "jockey": "高杉 吏麒",
-     "odds": 14.2,
+     "odds": 13.2,
      "pop": 7,
      "rank": 6,
      "pw": 5.6,
@@ -31118,10 +31118,10 @@
      "um": 3,
      "name": "メランコリニスタ",
      "jockey": "岩田 望来",
-     "odds": 5.4,
+     "odds": 5.3,
      "pop": 2,
      "rank": 7,
-     "pw": 5.0,
+     "pw": 4.9,
      "p3": 16.9,
      "votes": 0,
      "pm": {
@@ -31131,8 +31131,8 @@
      },
      "pb": {
       "simple_average": 2.8,
-      "weighted_average": 5.0,
-      "stacking_ridge": 5.0,
+      "weighted_average": 4.9,
+      "stacking_ridge": 4.9,
       "blending": 5.0
      },
      "pm_rank": {
@@ -31175,7 +31175,7 @@
      "um": 1,
      "name": "クイーンズデイ",
      "jockey": "国分 恭介",
-     "odds": 25.6,
+     "odds": 24.1,
      "pop": 9,
      "rank": 8,
      "pw": 4.3,
@@ -31188,7 +31188,7 @@
      },
      "pb": {
       "simple_average": 7.0,
-      "weighted_average": 4.3,
+      "weighted_average": 4.2,
       "stacking_ridge": 4.3,
       "blending": 5.5
      },
@@ -31232,14 +31232,14 @@
      "um": 12,
      "name": "ツーネサーン",
      "jockey": "坂井 瑠星",
-     "odds": 24.0,
+     "odds": 22.3,
      "pop": 8,
      "rank": 9,
      "pw": 3.5,
      "p3": 15.2,
      "votes": 0,
      "pm": {
-      "lightgbm": 3.8,
+      "lightgbm": 3.7,
       "mapmodel": 2.0,
       "ability": 2.9
      },
@@ -31277,7 +31277,7 @@
         -0.8
        ]
       ],
-      "p": 3.8
+      "p": 3.7
      },
      "fin": null
     },
@@ -31285,10 +31285,10 @@
      "um": 7,
      "name": "スイミーユニバンス",
      "jockey": "浜中 俊",
-     "odds": 25.6,
+     "odds": 25.0,
      "pop": 10,
      "rank": 10,
-     "pw": 2.2,
+     "pw": 2.1,
      "p3": 7.6,
      "votes": 1,
      "pm": {
@@ -31299,7 +31299,7 @@
      "pb": {
       "simple_average": 7.0,
       "weighted_average": 2.3,
-      "stacking_ridge": 2.2,
+      "stacking_ridge": 2.1,
       "blending": 2.8
      },
      "pm_rank": {
@@ -31337,7 +31337,7 @@
      "odds": 46.2,
      "pop": 14,
      "rank": 11,
-     "pw": 1.9,
+     "pw": 1.8,
      "p3": 6.2,
      "votes": 0,
      "pm": {
@@ -31348,7 +31348,7 @@
      "pb": {
       "simple_average": 2.5,
       "weighted_average": 1.8,
-      "stacking_ridge": 1.9,
+      "stacking_ridge": 1.8,
       "blending": 2.1
      },
      "pm_rank": {
@@ -31374,7 +31374,7 @@
      "um": 8,
      "name": "スネーフリンガ",
      "jockey": "幸 英明",
-     "odds": 33.9,
+     "odds": 37.2,
      "pop": 12,
      "rank": 12,
      "pw": 1.7,
@@ -31414,7 +31414,7 @@
      "um": 16,
      "name": "パリコレジェンヌ",
      "jockey": "松山 弘平",
-     "odds": 34.1,
+     "odds": 37.5,
      "pop": 13,
      "rank": 13,
      "pw": 1.6,
@@ -31462,7 +31462,7 @@
      "pop": 11,
      "rank": 14,
      "pw": 1.2,
-     "p3": 5.3,
+     "p3": 5.2,
      "votes": 0,
      "pm": {
       "lightgbm": 1.4,
@@ -31502,7 +31502,7 @@
      "um": 9,
      "name": "ミキノバカラ",
      "jockey": "太宰 啓介",
-     "odds": 83.5,
+     "odds": 84.4,
      "pop": 16,
      "rank": 15,
      "pw": 0.9,
@@ -31537,7 +31537,7 @@
      "um": 15,
      "name": "シュブロンレーヴル",
      "jockey": "小沢 大仁",
-     "odds": 58.9,
+     "odds": 65.1,
      "pop": 15,
      "rank": 16,
      "pw": 0.6,
@@ -31654,10 +31654,10 @@
     "combo": "4-13",
     "target": false,
     "p": 10.5,
-    "odds": 13.3,
+    "odds": 13.6,
     "odds_src": "実オッズ",
-    "ev": 1.4,
-    "kelly": 0.0081,
+    "ev": 1.43,
+    "kelly": 0.0085,
     "buy": false
    },
    "race_id": "202609050512",
@@ -56087,7 +56087,7 @@
    "post_time": "14:45",
    "course": "ダート1400m",
    "going": "稍重",
-   "going_note": "当日の発表・13:44時点",
+   "going_note": "当日の発表・14:12時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -57626,7 +57626,7 @@
    "post_time": "15:20",
    "course": "ダート1800m",
    "going": "稍重",
-   "going_note": "当日の発表・13:44時点",
+   "going_note": "当日の発表・14:12時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -59030,7 +59030,7 @@
    "post_time": "16:01",
    "course": "芝1400m",
    "going": "良",
-   "going_note": "当日の発表・13:44時点",
+   "going_note": "当日の発表・14:12時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -73641,7 +73641,7 @@
    "post_time": "15:05",
    "course": "ダート2400m",
    "going": "稍重",
-   "going_note": "当日の発表・13:43時点",
+   "going_note": "当日の発表・14:11時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -74918,7 +74918,7 @@
    "post_time": "15:45",
    "course": "芝1600m",
    "going": "良",
-   "going_note": "当日の発表・13:43時点",
+   "going_note": "当日の発表・14:11時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "G3",
@@ -76445,7 +76445,7 @@
    "post_time": "16:20",
    "course": "ダート1200m",
    "going": "稍重",
-   "going_note": "当日の発表・13:43時点",
+   "going_note": "当日の発表・14:11時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -89616,7 +89616,7 @@
    "post_time": "14:55",
    "course": "芝2400m",
    "going": "良",
-   "going_note": "当日の発表・13:43時点",
+   "going_note": "当日の発表・14:11時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -90699,7 +90699,7 @@
    "post_time": "15:30",
    "course": "芝1200m",
    "going": "良",
-   "going_note": "当日の発表・13:44時点",
+   "going_note": "当日の発表・14:11時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -92113,7 +92113,7 @@
    "post_time": "16:10",
    "course": "芝1200m",
    "going": "良",
-   "going_note": "当日の発表・13:44時点",
+   "going_note": "当日の発表・14:11時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "",
@@ -97547,7 +97547,7 @@
    "post_time": "15:45",
    "course": "芝1600m",
    "going": "良",
-   "going_note": "当日の発表・13:43時点",
+   "going_note": "当日の発表・14:11時点",
    "weather": "曇",
    "weather_forecast": true,
    "grade": "G3",
@@ -101366,113 +101366,114 @@
    "race_no": 9.0,
    "race_name": "ポインセチアS",
    "post_time": "14:20",
-   "updated": "14:13:12",
-   "mtp": 6.8,
+   "updated": "14:16:12",
+   "mtp": 3.8,
    "horses": [
+    {
+     "um": 8,
+     "name": "エピドゥブレ",
+     "tan_ref": 4.4,
+     "tan_now": 3.4,
+     "tan_drop": 0.227,
+     "share_ref": 18.063,
+     "share_now": 23.323,
+     "fuku_drop": 0.235,
+     "combo_drop": 0.029,
+     "score": 0.312
+    },
+    {
+     "um": 10,
+     "name": "デュランバローズ",
+     "tan_ref": 12.2,
+     "tan_now": 9.5,
+     "tan_drop": 0.221,
+     "share_ref": 6.515,
+     "share_now": 8.347,
+     "fuku_drop": 0.235,
+     "combo_drop": -0.061,
+     "score": 0.292
+    },
     {
      "um": 1,
      "name": "サンライズレガシー",
      "tan_ref": 4.5,
-     "tan_now": 4.5,
-     "tan_drop": 0.0,
+     "tan_now": 4.0,
+     "tan_drop": 0.111,
      "share_ref": 17.662,
-     "share_now": 17.662,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 19.825,
+     "fuku_drop": 0.32,
+     "combo_drop": -0.0,
+     "score": 0.207
     },
     {
-     "um": 2,
-     "name": "ティエルニート",
-     "tan_ref": 69.6,
-     "tan_now": 69.6,
-     "tan_drop": 0.0,
-     "share_ref": 1.142,
-     "share_now": 1.142,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ニシノマサムネ",
-     "tan_ref": 27.2,
-     "tan_now": 27.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.922,
-     "share_now": 2.922,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "チュウワアーチ",
+     "tan_ref": 7.9,
+     "tan_now": 6.9,
+     "tan_drop": 0.127,
+     "share_ref": 10.061,
+     "share_now": 11.493,
+     "fuku_drop": -0.176,
+     "combo_drop": 0.04,
+     "score": 0.147
     },
     {
      "um": 4,
      "name": "ワンダーマーベル",
      "tan_ref": 13.1,
-     "tan_now": 13.1,
-     "tan_drop": 0.0,
+     "tan_now": 14.2,
+     "tan_drop": -0.084,
      "share_ref": 6.067,
-     "share_now": 6.067,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ストライクアロー",
-     "tan_ref": 5.8,
-     "tan_now": 5.8,
-     "tan_drop": 0.0,
-     "share_ref": 13.703,
-     "share_now": 13.703,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.584,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.048,
+     "score": 0.06
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 13.5,
-     "now": 13.5,
-     "drop": 0.0
+     "combo": "1-8",
+     "ref": 4.6,
+     "now": 3.4,
+     "drop": 0.261
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 14.7,
-     "now": 14.7,
-     "drop": 0.0
+     "combo": "7-11",
+     "ref": 66.8,
+     "now": 49.5,
+     "drop": 0.259
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 23.6,
-     "now": 23.6,
-     "drop": 0.0
+     "combo": "8-11",
+     "ref": 5.7,
+     "now": 4.4,
+     "drop": 0.228
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-8-11",
+     "ref": 71.4,
+     "now": 56.0,
+     "drop": 0.216
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 58.3,
-     "now": 58.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 47.9,
-     "now": 47.9,
-     "drop": 0.0
+     "combo": "5-8",
+     "ref": 7.5,
+     "now": 6.0,
+     "drop": 0.2
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(このレースは買う予定がないため、買い目は追加しない(変化だけを記録))。"
   },
   {
    "race_id": "202606050509",
@@ -101481,13 +101482,112 @@
    "race_no": 9.0,
    "race_name": "ひいらぎ賞",
    "post_time": "14:31",
-   "updated": "14:13:05",
-   "mtp": 17.9,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "14:16:05",
+   "mtp": 14.9,
+   "horses": [
+    {
+     "um": 1,
+     "name": "アヴィアトーレ",
+     "tan_ref": 27.7,
+     "tan_now": 27.7,
+     "tan_drop": 0.0,
+     "share_ref": 2.844,
+     "share_now": 2.844,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "スパリエーラ",
+     "tan_ref": 13.6,
+     "tan_now": 13.6,
+     "tan_drop": 0.0,
+     "share_ref": 5.792,
+     "share_now": 5.792,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "サトノフルーク",
+     "tan_ref": 8.9,
+     "tan_now": 8.9,
+     "tan_drop": 0.0,
+     "share_ref": 8.851,
+     "share_now": 8.851,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ラードンチェイス",
+     "tan_ref": 10.7,
+     "tan_now": 10.7,
+     "tan_drop": 0.0,
+     "share_ref": 7.362,
+     "share_now": 7.362,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "レッドシーカー",
+     "tan_ref": 4.5,
+     "tan_now": 4.5,
+     "tan_drop": 0.0,
+     "share_ref": 17.505,
+     "share_now": 17.505,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-8",
+     "ref": 41.7,
+     "now": 41.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-7",
+     "ref": 32.6,
+     "now": 32.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-6",
+     "ref": 43.4,
+     "now": 43.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-5",
+     "ref": 18.9,
+     "now": 18.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-4",
+     "ref": 77.2,
+     "now": 77.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -101582,7 +101682,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 14:13 JST",
+ "updated": "2026-12-19 14:16 JST",
  "perf": {
   "buy": {
    "kpi": {
@@ -101999,12 +102099,12 @@
    "combo": "1-7",
    "stake": 100.0,
    "odds": 1.5,
-   "prob": 62.41,
-   "ev": 0.94,
+   "prob": 67.47,
+   "ev": 1.01,
    "status": "pending",
    "payout": null,
    "profit": null,
-   "reason": "【候補の馬券】本命は1番シャローファースト(能力指数72、展開に向く、予想2位)。 本命の買い目: ワイド 1-7(確率62.4%、いま1.5倍→最終予想1.5倍、期待値0.94)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): ワイド 1-9(確率25.7%、2.6→2.6倍、期待値0.67、1番能力指数72・9番能力指数34)、馬連 1-7(確率32.0%、2.7→2.7倍、期待値0.86、1番能力指数72・7番能力指数56)、単勝 1(確率32.0%、2.5→2.5倍、期待値0.80、1番能力指数72)、複勝 1(確率69.4%、1.1→1.1倍、期待値0.76、1番能力指数72)、馬連 1-9(確率7.5%、7→7.0倍、期待値0.53、1番能力指数72・9番能力指数34)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は7・1・9番、モデルの予想上位3頭は7・1・9番(重なり3頭)。 7番 単勝2.4倍(市場41.7%→モデル33.4%)、複勝1.2倍(市場83.3%→モデル70.3%) / 1番 単勝2.5倍(市場40.0%→モデル32.0%)、複勝1.1倍(市場90.9%→モデル69.4%) / 9番 単勝8.3倍(市場12.0%→モデル9.3%)、複勝1.7倍(市場58.8%→モデル36.1%)。 馬券の種類ごとの最大期待値: 馬連 7-8(オッズ73.2倍・期待値2.18)、ワイド 7-8(オッズ14.3倍・期待値1.26)、複勝 7(オッズ1.2倍・期待値0.84)、単勝 7(オッズ2.4倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 1.7倍 → 約1時間前 1.5倍 → 約30分前 1.5倍 → 約15分前 1.5倍 → 最新 1.5倍。下がっている(人気が集まっている)。 最終オッズの予想 1.5倍(いま1.5倍)。\n【展開の予想】ダート2400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重のため良より前半が速くなりやすい(−0.1秒)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+1.0秒)。逃げたい馬1頭(1番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 38.5・後半3F 38.2(差 +0.4秒) = スロー。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.41、このコースの平均 0.37。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった250レースでは、上位の馬の4角の位置が0.20(良は0.22)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 1番シャローファースト。 1番シャローファーストは「逃げ・先行」タイプ(最初のコーナーで上位12%、最終コーナーで上位16%)で、この展開では向きにくい。能力指数72。 7番タケルムサシは「好位」タイプ(最初のコーナーで上位39%、最終コーナーで上位50%)で、この展開では有利不利は小さい。能力指数56。\n【もし買うなら】本命は1番シャローファースト(能力指数72)。ワイド 1-7を買う(確率62.4%、いま1.5倍→最終予想1.5倍、期待値0.94)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.94で、基準1.5に届かない)"
+   "reason": "【候補の馬券】本命は1番シャローファースト(能力指数72、展開に向く、予想2位)。 本命の買い目: ワイド 1-7(確率67.5%、いま1.5倍→最終予想1.5倍、期待値1.01)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): ワイド 1-9(確率24.6%、2.6→2.6倍、期待値0.64、1番能力指数72・9番能力指数34)、馬連 1-7(確率36.0%、2.6→2.6倍、期待値0.94、1番能力指数72・7番能力指数56)、単勝 1(確率29.4%、2.7→2.7倍、期待値0.79、1番能力指数72)、複勝 1(確率68.3%、1.1→1.1倍、期待値0.75、1番能力指数72)、馬連 1-9(確率6.0%、7→7.0倍、期待値0.42、1番能力指数72・9番能力指数34)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は7・1・9番、モデルの予想上位3頭は7・1・9番(重なり3頭)。 7番 単勝2倍(市場50.0%→モデル39.8%)、複勝1.1倍(市場90.9%→モデル76.5%) / 1番 単勝2.7倍(市場37.0%→モデル29.4%)、複勝1.1倍(市場90.9%→モデル68.3%) / 9番 単勝9.1倍(市場11.0%→モデル8.4%)、複勝1.7倍(市場58.8%→モデル35.3%)。 馬券の種類ごとの最大期待値: 馬連 7-8(オッズ72.3倍・期待値2.35)、ワイド 7-8(オッズ14.1倍・期待値1.29)、複勝 7(オッズ1.1倍・期待値0.84)、単勝 7(オッズ2倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 1.7倍 → 約1時間前 1.5倍 → 約30分前 1.5倍 → 約15分前 1.5倍 → 最新 1.5倍。下がっている(人気が集まっている)。 最終オッズの予想 1.5倍(いま1.5倍)。\n【展開の予想】ダート2400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重のため良より前半が速くなりやすい(−0.1秒)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+1.0秒)。逃げたい馬1頭(1番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 38.5・後半3F 38.2(差 +0.4秒) = スロー。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.41、このコースの平均 0.37。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった250レースでは、上位の馬の4角の位置が0.20(良は0.22)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 1番シャローファースト。 1番シャローファーストは「逃げ・先行」タイプ(最初のコーナーで上位12%、最終コーナーで上位16%)で、この展開では向きにくい。能力指数72。 7番タケルムサシは「好位」タイプ(最初のコーナーで上位39%、最終コーナーで上位50%)で、この展開では有利不利は小さい。能力指数56。\n【もし買うなら】本命は1番シャローファースト(能力指数72)。ワイド 1-7を買う(確率67.5%、いま1.5倍→最終予想1.5倍、期待値1.01)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は1.01で、基準1.5に届かない)"
   },
   {
    "date": "2026-12-19",
@@ -102020,7 +102120,7 @@
    "status": "pending",
    "payout": null,
    "profit": null,
-   "reason": "【候補の馬券】本命は8番セフィロ(能力指数60、展開に向く、予想11位)。 本命の買い目: 単勝 8(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 馬連 1-8(確率0.3%、138.4→146.9倍、期待値0.44、1番能力指数59・8番能力指数60)、複勝 8(確率10.3%、4.2→3.8倍、期待値0.39、8番能力指数60)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は12・2・14番、モデルの予想上位3頭は12・2・14番(重なり3頭)。 12番 単勝2.1倍(市場47.6%→モデル38.5%)、複勝1.2倍(市場83.3%→モデル69.5%) / 2番 単勝4.8倍(市場20.8%→モデル16.5%)、複勝1.8倍(市場55.6%→モデル44.8%) / 14番 単勝11.6倍(市場8.6%→モデル6.7%)、複勝3倍(市場33.3%→モデル24.5%)。 馬券の種類ごとの最大期待値: 馬連 7-12(オッズ194.7倍・期待値1.90)、ワイド 2-12(オッズ3.3倍・期待値1.31)、複勝 12(オッズ1.2倍・期待値0.83)、単勝 12(オッズ2.1倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 29.2倍 → 約1時間前 32.8倍 → 約30分前 32.8倍 → 約15分前 32.8倍 → 最新 34倍。上がっている(人気が離れている)。 最終オッズの予想 34.0倍(いま34倍)。\n【展開の予想】芝1600m・馬場良。このコースのふだんの前半3F−後半3Fは+0.1秒(マイナス = 前半が速い)。クラス・頭数・時期などの条件から前半が速くなりやすい(−0.5秒)。逃げたい馬1頭(2番 逃げ率60%)、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 34.9・後半3F 34.8(差 +0.1秒) = 平均。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.24。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 2番エリカエクスプレス、15番ワタシマツワ、12番ジョイフルニュース、16番ルージュソリテール。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 8番セフィロは「中団」タイプ(最初のコーナーで上位66%、最終コーナーで上位66%)で、この展開では向く。能力指数60。\n【もし買うなら】本命は8番セフィロ(能力指数60)。単勝 8を買う(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)"
+   "reason": "【候補の馬券】本命は8番セフィロ(能力指数60、展開に向く、予想11位)。 本命の買い目: 単勝 8(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 馬連 1-8(確率0.3%、138.4→146.9倍、期待値0.44、1番能力指数59・8番能力指数60)、複勝 8(確率10.3%、4.2→3.8倍、期待値0.39、8番能力指数60)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は12・2・14番、モデルの予想上位3頭は12・2・14番(重なり3頭)。 12番 単勝2.1倍(市場47.6%→モデル38.5%)、複勝1.2倍(市場83.3%→モデル69.5%) / 2番 単勝4.8倍(市場20.8%→モデル16.5%)、複勝1.8倍(市場55.6%→モデル44.8%) / 14番 単勝11.6倍(市場8.6%→モデル6.7%)、複勝3倍(市場33.3%→モデル24.5%)。 馬券の種類ごとの最大期待値: 馬連 7-12(オッズ194.7倍・期待値1.90)、ワイド 2-12(オッズ3.3倍・期待値1.31)、複勝 12(オッズ1.2倍・期待値0.83)、単勝 12(オッズ2.1倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 33.5倍 → 約1時間前 32.8倍 → 約30分前 34倍 → 約15分前 34倍 → 最新 34倍。ほぼ横ばい。 最終オッズの予想 34.0倍(いま34倍)。\n【展開の予想】芝1600m・馬場良。このコースのふだんの前半3F−後半3Fは+0.1秒(マイナス = 前半が速い)。クラス・頭数・時期などの条件から前半が速くなりやすい(−0.5秒)。逃げたい馬1頭(2番 逃げ率60%)、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 34.9・後半3F 34.8(差 +0.1秒) = 平均。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.24。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 2番エリカエクスプレス、15番ワタシマツワ、12番ジョイフルニュース、16番ルージュソリテール。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 8番セフィロは「中団」タイプ(最初のコーナーで上位66%、最終コーナーで上位66%)で、この展開では向く。能力指数60。\n【もし買うなら】本命は8番セフィロ(能力指数60)。単勝 8を買う(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)"
   },
   {
    "date": "2026-12-19",
@@ -102212,7 +102312,7 @@
    "status": "pending",
    "payout": null,
    "profit": null,
-   "reason": "【候補の馬券】本命は9番プチブール(能力指数65、展開に向く、予想4位)。 本命の買い目: 複勝 9(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 単勝 9(確率8.8%、9→8.1倍、期待値0.71、9番能力指数65)、馬連 9-12(確率1.4%、43.5→46.2倍、期待値0.64、9番能力指数65・12番能力指数60)、馬連 9-10(確率0.7%、46.6→49.5倍、期待値0.34、9番能力指数65・10番能力指数49)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は5・16・15番、モデルの予想上位3頭は5・16・15番(重なり3頭)。 5番 単勝4.1倍(市場24.4%→モデル19.5%)、複勝1.8倍(市場55.6%→モデル46.2%) / 16番 単勝4.8倍(市場20.8%→モデル16.7%)、複勝2.4倍(市場41.7%→モデル42.0%) / 15番 単勝6.9倍(市場14.5%→モデル11.5%)、複勝2.1倍(市場47.6%→モデル32.5%)。 馬券の種類ごとの最大期待値: 馬連 5-11(オッズ174.7倍・期待値2.14)、ワイド 6-14(オッズ70.6倍・期待値1.84)、複勝 16(オッズ2.4倍・期待値1.01)、単勝 13(オッズ19.4倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.6倍 → 約1時間前 2.8倍 → 約30分前 2.8倍 → 約15分前 2.8倍 → 最新 2.8倍。ほぼ横ばい。 最終オッズの予想 2.8倍(いま2.8倍)。\n【展開の予想】ダート1400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-2.9秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.5秒)。逃げたい馬1頭(7番 逃げ率50%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.9・後半3F 36.9(差 -2.2秒) = スロー。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.35、このコースの平均 0.28。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 4番タイセイピューマ、6番フェデルミエール、7番セレーノ、1番サンコンクエスト、16番ダイシンリンク。 ※2頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 9番プチブールは「後方」タイプ(最初のコーナーで上位81%、最終コーナーで上位64%)で、この展開では向く。能力指数65。\n【もし買うなら】本命は9番プチブール(能力指数65)。複勝 9を買う(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)"
+   "reason": "【候補の馬券】本命は9番プチブール(能力指数65、展開に向く、予想4位)。 本命の買い目: 複勝 9(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 単勝 9(確率8.8%、9→8.1倍、期待値0.71、9番能力指数65)、馬連 9-12(確率1.4%、43.5→46.2倍、期待値0.64、9番能力指数65・12番能力指数60)、馬連 9-10(確率0.7%、46.6→49.5倍、期待値0.34、9番能力指数65・10番能力指数49)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は5・16・15番、モデルの予想上位3頭は5・16・15番(重なり3頭)。 5番 単勝4.1倍(市場24.4%→モデル19.5%)、複勝1.8倍(市場55.6%→モデル46.2%) / 16番 単勝4.8倍(市場20.8%→モデル16.7%)、複勝2.4倍(市場41.7%→モデル41.9%) / 15番 単勝6.9倍(市場14.5%→モデル11.5%)、複勝2.1倍(市場47.6%→モデル32.5%)。 馬券の種類ごとの最大期待値: 馬連 5-11(オッズ174.7倍・期待値2.14)、ワイド 6-14(オッズ70.6倍・期待値1.84)、複勝 16(オッズ2.4倍・期待値1.01)、単勝 13(オッズ19.4倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.7倍 → 約1時間前 2.8倍 → 約30分前 2.8倍 → 約15分前 2.8倍 → 最新 2.8倍。ほぼ横ばい。 最終オッズの予想 2.8倍(いま2.8倍)。\n【展開の予想】ダート1400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-2.9秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.5秒)。逃げたい馬1頭(7番 逃げ率50%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.9・後半3F 36.9(差 -2.2秒) = スロー。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.35、このコースの平均 0.28。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 4番タイセイピューマ、6番フェデルミエール、7番セレーノ、1番サンコンクエスト、16番ダイシンリンク。 ※2頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 9番プチブールは「後方」タイプ(最初のコーナーで上位81%、最終コーナーで上位64%)で、この展開では向く。能力指数65。\n【もし買うなら】本命は9番プチブール(能力指数65)。複勝 9を買う(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)"
   },
   {
    "date": "2026-12-19",
@@ -102228,7 +102328,7 @@
    "status": "pending",
    "payout": null,
    "profit": null,
-   "reason": "【候補の馬券】本命は1番アラレタバシル(能力指数56、展開に向く、予想2位)。 本命の買い目: 単勝 1(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 1(確率35.7%、1.9→1.9倍、期待値0.68、1番能力指数56)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は6・1・10番、モデルの予想上位3頭は6・1・10番(重なり3頭)。 6番 単勝2.4倍(市場41.7%→モデル34.2%)、複勝1.4倍(市場71.4%→モデル65.1%) / 1番 単勝6.7倍(市場14.9%→モデル11.5%)、複勝1.9倍(市場52.6%→モデル35.7%) / 10番 単勝7.3倍(市場13.7%→モデル10.6%)、複勝2倍(市場50.0%→モデル33.6%)。 馬券の種類ごとの最大期待値: 馬連 4-6(オッズ79.5倍・期待値2.28)、ワイド 2-6(オッズ12.9倍・期待値1.46)、複勝 6(オッズ1.4倍・期待値0.91)、単勝 6(オッズ2.4倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 6.6倍 → 約1時間前 6.6倍 → 約30分前 6.7倍 → 約15分前 6.7倍 → 最新 6.7倍。ほぼ横ばい。 最終オッズの予想 6.0倍(いま6.7倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】ダート1800m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.3秒)。逃げたい馬2頭(3番 逃げ率60%・8番 逃げ率60%)、出走馬の構成からは前半が速くなりそう(−0.2秒)。予想: 前半3F 37.0・後半3F 37.4(差 -0.6秒) = やや遅い。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.26。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 8番ジョータルマエ、3番ロードヴォイジャー、9番ドラゴン、5番タマモキャリコ。 1番アラレタバシルは「中団」タイプ(最初のコーナーで上位68%、最終コーナーで上位54%)で、この展開では向く。能力指数56。\n【もし買うなら】本命は1番アラレタバシル(能力指数56)。単勝 1を買う(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.69で、基準1.5に届かない)"
+   "reason": "【候補の馬券】本命は1番アラレタバシル(能力指数56、展開に向く、予想2位)。 本命の買い目: 単勝 1(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 1(確率35.7%、1.9→1.9倍、期待値0.68、1番能力指数56)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は6・1・10番、モデルの予想上位3頭は6・1・10番(重なり3頭)。 6番 単勝2.4倍(市場41.7%→モデル34.2%)、複勝1.4倍(市場71.4%→モデル65.1%) / 1番 単勝6.7倍(市場14.9%→モデル11.5%)、複勝1.9倍(市場52.6%→モデル35.7%) / 10番 単勝7.3倍(市場13.7%→モデル10.6%)、複勝2倍(市場50.0%→モデル33.6%)。 馬券の種類ごとの最大期待値: 馬連 4-6(オッズ79.5倍・期待値2.28)、ワイド 2-6(オッズ12.9倍・期待値1.46)、複勝 6(オッズ1.4倍・期待値0.91)、単勝 6(オッズ2.4倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 6.6倍 → 約1時間前 6.7倍 → 約30分前 6.7倍 → 約15分前 6.7倍 → 最新 6.7倍。ほぼ横ばい。 最終オッズの予想 6.0倍(いま6.7倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】ダート1800m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.3秒)。逃げたい馬2頭(3番 逃げ率60%・8番 逃げ率60%)、出走馬の構成からは前半が速くなりそう(−0.2秒)。予想: 前半3F 37.0・後半3F 37.4(差 -0.6秒) = やや遅い。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.26。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 8番ジョータルマエ、3番ロードヴォイジャー、9番ドラゴン、5番タマモキャリコ。 1番アラレタバシルは「中団」タイプ(最初のコーナーで上位68%、最終コーナーで上位54%)で、この展開では向く。能力指数56。\n【もし買うなら】本命は1番アラレタバシル(能力指数56)。単勝 1を買う(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.69で、基準1.5に届かない)"
   },
   {
    "date": "2026-12-19",
@@ -102238,13 +102338,13 @@
    "type": "複勝",
    "combo": "4",
    "stake": 100.0,
-   "odds": 2.7,
-   "prob": 28.91,
-   "ev": 0.78,
+   "odds": 2.6,
+   "prob": 30.54,
+   "ev": 0.79,
    "status": "pending",
    "payout": null,
    "profit": null,
-   "reason": "【候補の馬券】本命は4番ヤマニンアレシス(能力指数58、展開に向く、予想2位)。 本命の買い目: 複勝 4(確率28.9%、いま2.7倍→最終予想2.7倍、期待値0.78)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 単勝 4(確率10.4%、7.6→6.8倍、期待値0.71、4番能力指数58)、馬連 4-8(確率1.6%、41.3→43.9倍、期待値0.70、4番能力指数58・8番能力指数54)、馬連 4-10(確率1.0%、38.4→40.8倍、期待値0.40、4番能力指数58・10番能力指数60)、馬連 4-14(確率2.4%、17.1→16.1倍、期待値0.38、4番能力指数58・14番能力指数67)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は11・4・14番、モデルの予想上位3頭は11・4・14番(重なり3頭)。 11番 単勝4.5倍(市場22.2%→モデル17.7%)、複勝2.5倍(市場40.0%→モデル41.7%) / 4番 単勝7.6倍(市場13.2%→モデル10.4%)、複勝2.7倍(市場37.0%→モデル28.9%) / 14番 単勝7.7倍(市場13.0%→モデル10.2%)、複勝2.5倍(市場40.0%→モデル28.8%)。 馬券の種類ごとの最大期待値: 馬連 11-15(オッズ196.8倍・期待値3.44)、ワイド 11-15(オッズ58.6倍・期待値3.11)、複勝 15(オッズ8.2倍・期待値1.05)、単勝 9(オッズ24.5倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.8倍 → 約1時間前 2.7倍 → 約30分前 2.7倍 → 約15分前 2.7倍 → 最新 2.7倍。ほぼ横ばい。 最終オッズの予想 2.7倍(いま2.7倍)。\n【展開の予想】芝1400m・馬場良。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。逃げたい馬3頭(7番 逃げ率50%・6番 逃げ率40%・11番 逃げ率40%)、出走馬の構成からはペースへの影響は小さい。予想: 前半3F 34.5・後半3F 35.0(差 -0.7秒) = 平均。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.36、このコースの平均 0.34。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 12番カズノダイジョウ、15番ソリスディエス、18番モンシーク、2番ペプチドドリーム、11番ベルサ。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 4番ヤマニンアレシスは「中団」タイプ(最初のコーナーで上位58%、最終コーナーで上位58%)で、この展開では向く。能力指数58。\n【もし買うなら】本命は4番ヤマニンアレシス(能力指数58)。複勝 4を買う(確率28.9%、いま2.7倍→最終予想2.7倍、期待値0.78)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.78で、基準1.5に届かない)"
+   "reason": "【候補の馬券】本命は4番ヤマニンアレシス(能力指数58、展開に向く、予想2位)。 本命の買い目: 複勝 4(確率30.5%、いま2.6倍→最終予想2.6倍、期待値0.79)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 馬連 4-8(確率1.8%、38.9→41.3倍、期待値0.73、4番能力指数58・8番能力指数54)、単勝 4(確率11.2%、7.1→6.4倍、期待値0.71、4番能力指数58)、馬連 4-14(確率2.6%、17→16.0倍、期待値0.41、4番能力指数58・14番能力指数67)、馬連 4-10(確率1.1%、35.7→37.9倍、期待値0.40、4番能力指数58・10番能力指数60)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は11・4・14番、モデルの予想上位3頭は11・4・14番(重なり3頭)。 11番 単勝4.5倍(市場22.2%→モデル17.8%)、複勝2.5倍(市場40.0%→モデル41.9%) / 4番 単勝7.1倍(市場14.1%→モデル11.2%)、複勝2.6倍(市場38.5%→モデル30.5%) / 14番 単勝7.8倍(市場12.8%→モデル10.1%)、複勝2.6倍(市場38.5%→モデル28.6%)。 馬券の種類ごとの最大期待値: ワイド 11-15(オッズ62.8倍・期待値3.78)、馬連 4-15(オッズ197.8倍・期待値2.66)、複勝 11(オッズ2.5倍・期待値1.05)、単勝 9(オッズ26.4倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.8倍 → 約1時間前 2.7倍 → 約30分前 2.7倍 → 約15分前 2.7倍 → 最新 2.6倍。ほぼ横ばい。 最終オッズの予想 2.6倍(いま2.6倍)。\n【展開の予想】芝1400m・馬場良。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。逃げたい馬3頭(7番 逃げ率50%・6番 逃げ率40%・11番 逃げ率40%)、出走馬の構成からはペースへの影響は小さい。予想: 前半3F 34.5・後半3F 35.0(差 -0.7秒) = 平均。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.36、このコースの平均 0.34。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 12番カズノダイジョウ、15番ソリスディエス、18番モンシーク、2番ペプチドドリーム、11番ベルサ。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 4番ヤマニンアレシスは「中団」タイプ(最初のコーナーで上位58%、最終コーナーで上位58%)で、この展開では向く。能力指数58。\n【もし買うなら】本命は4番ヤマニンアレシス(能力指数58)。複勝 4を買う(確率30.5%、いま2.6倍→最終予想2.6倍、期待値0.79)。信頼度C(37点)。\n【見送る理由】信頼度がC(37点)で、買うのはSとAだけ。(この買い目の期待値は0.79で、基準1.5に届かない)"
   },
   {
    "date": "2026-12-19",
@@ -102398,13 +102498,13 @@
    "type": "単勝",
    "combo": "3",
    "stake": 100.0,
-   "odds": 3.6,
-   "prob": 21.91,
-   "ev": 0.71,
+   "odds": 3.8,
+   "prob": 20.42,
+   "ev": 0.7,
    "status": "pending",
    "payout": null,
    "profit": null,
-   "reason": "【候補の馬券】本命は3番メディテラニアン(能力指数68、展開の有利不利は小さい、予想2位)。 本命の買い目: 単勝 3(確率21.9%、いま3.6倍→最終予想3.2倍、期待値0.71)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 3(確率61.4%、1.1→1.1倍、期待値0.68、3番能力指数68)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は7・3・9番、モデルの予想上位3頭は7・3・9番(重なり3頭)。 7番 単勝1.9倍(市場52.6%→モデル42.9%)、複勝1.1倍(市場90.9%→モデル78.9%) / 3番 単勝3.6倍(市場27.8%→モデル21.9%)、複勝1.1倍(市場90.9%→モデル61.4%) / 9番 単勝6.8倍(市場14.7%→モデル11.3%)、複勝1.5倍(市場66.7%→モデル43.8%)。 馬券の種類ごとの最大期待値: 馬連 2-7(オッズ32.5倍・期待値2.98)、ワイド 2-7(オッズ8.6倍・期待値2.07)、複勝 2(オッズ2.7倍・期待値0.88)、単勝 7(オッズ1.9倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 4.1倍 → 約1時間前 3.5倍 → 約30分前 3.6倍 → 約15分前 3.6倍 → 最新 3.6倍。下がっている(人気が集まっている)。 最終オッズの予想 3.2倍(いま3.6倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】芝2400m・馬場良。このコースのふだんの前半3F−後半3Fは+2.5秒(マイナス = 前半が速い)。はっきりした逃げ馬はおらず、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 37.8・後半3F 34.8(差 +3.1秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.37、このコースの平均 0.33。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: なし。 ただし展開が読みにくいレース(展開に向く馬がいない)。展開に関係なく、能力指数が高い馬を本命にする。 3番メディテラニアンは「好位」タイプ(最初のコーナーで上位37%、最終コーナーで上位31%)で、この展開では有利不利は小さい。能力指数68。\n【もし買うなら】本命は3番メディテラニアン(能力指数68)。単勝 3を買う(確率21.9%、いま3.6倍→最終予想3.2倍、期待値0.71)。信頼度B(43点)。\n【見送る理由】信頼度がB(43点)で、買うのはSとAだけ。(この買い目の期待値は0.71で、基準1.5に届かない)"
+   "reason": "【候補の馬券】本命は3番メディテラニアン(能力指数68、展開の有利不利は小さい、予想2位)。 本命の買い目: 単勝 3(確率20.4%、いま3.8倍→最終予想3.4倍、期待値0.70)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 3(確率60.4%、1.1→1.1倍、期待値0.66、3番能力指数68)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は7・3・9番、モデルの予想上位3頭は7・3・9番(重なり3頭)。 7番 単勝1.8倍(市場55.6%→モデル45.7%)、複勝1.1倍(市場90.9%→モデル80.7%) / 3番 単勝3.8倍(市場26.3%→モデル20.4%)、複勝1.1倍(市場90.9%→モデル60.4%) / 9番 単勝7.3倍(市場13.7%→モデル10.4%)、複勝1.5倍(市場66.7%→モデル42.5%)。 馬券の種類ごとの最大期待値: 馬連 2-7(オッズ35倍・期待値3.53)、ワイド 2-7(オッズ7.5倍・期待値1.93)、複勝 2(オッズ2.8倍・期待値0.94)、単勝 7(オッズ1.8倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 3.5倍 → 約1時間前 3.6倍 → 約30分前 3.6倍 → 約15分前 3.6倍 → 最新 3.8倍。ほぼ横ばい。 最終オッズの予想 3.4倍(いま3.8倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】芝2400m・馬場良。このコースのふだんの前半3F−後半3Fは+2.5秒(マイナス = 前半が速い)。はっきりした逃げ馬はおらず、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 37.8・後半3F 34.8(差 +3.1秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.37、このコースの平均 0.33。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: なし。 ただし展開が読みにくいレース(展開に向く馬がいない)。展開に関係なく、能力指数が高い馬を本命にする。 3番メディテラニアンは「好位」タイプ(最初のコーナーで上位37%、最終コーナーで上位31%)で、この展開では有利不利は小さい。能力指数68。\n【もし買うなら】本命は3番メディテラニアン(能力指数68)。単勝 3を買う(確率20.4%、いま3.8倍→最終予想3.4倍、期待値0.70)。信頼度B(43点)。\n【見送る理由】信頼度がB(43点)で、買うのはSとAだけ。(この買い目の期待値は0.70で、基準1.5に届かない)"
   },
   {
    "date": "2026-12-19",
@@ -102430,13 +102530,13 @@
    "type": "単勝",
    "combo": "7",
    "stake": 100.0,
-   "odds": 25.6,
-   "prob": 2.98,
-   "ev": 0.76,
+   "odds": 25.0,
+   "prob": 3.06,
+   "ev": 0.77,
    "status": "pending",
    "payout": null,
    "profit": null,
-   "reason": "【候補の馬券】本命は7番スイミーユニバンス(能力指数61、展開に向く、予想10位)。 本命の買い目: 単勝 7(確率3.0%、いま25.6倍→最終予想25.6倍、期待値0.76)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 7(確率11.7%、4.1→3.7倍、期待値0.43、7番能力指数61)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は13・3・14番、モデルの予想上位3頭は13・3・14番(重なり3頭)。 13番 単勝3.7倍(市場27.0%→モデル21.7%)、複勝1.7倍(市場58.8%→モデル49.1%) / 3番 単勝5.4倍(市場18.5%→モデル14.9%)、複勝2.4倍(市場41.7%→モデル38.5%) / 14番 単勝7倍(市場14.3%→モデル11.3%)、複勝3倍(市場33.3%→モデル32.3%)。 馬券の種類ごとの最大期待値: 馬連 3-14(オッズ83.2倍・期待値3.26)、ワイド 3-14(オッズ25.8倍・期待値2.70)、複勝 3(オッズ2.4倍・期待値0.92)、単勝 5(オッズ46.2倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 26.6倍 → 約1時間前 25.9倍 → 約30分前 25.6倍 → 約15分前 25.6倍 → 最新 25.6倍。ほぼ横ばい。 最終オッズの予想 25.6倍(いま25.6倍)。\n【展開の予想】芝1200m・馬場良。このコースのふだんの前半3F−後半3Fは-0.4秒(マイナス = 前半が速い)。逃げたい馬2頭(2番 逃げ率40%・3番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.4・後半3F 34.4(差 -0.3秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.29、このコースの平均 0.27。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 10番タナスーペルノーバ、14番スウィッチインラヴ、2番マナボニート、5番シーグルロス。 ※13頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 7番スイミーユニバンスは「後方」タイプ(最初のコーナーで上位75%、最終コーナーで上位75%)で、この展開では向く。能力指数61。\n【もし買うなら】本命は7番スイミーユニバンス(能力指数61)。単勝 7を買う(確率3.0%、いま25.6倍→最終予想25.6倍、期待値0.76)。信頼度C(36点)。\n【見送る理由】信頼度がC(36点)で、買うのはSとAだけ。(この買い目の期待値は0.76で、基準1.5に届かない)"
+   "reason": "【候補の馬券】本命は7番スイミーユニバンス(能力指数61、展開に向く、予想10位)。 本命の買い目: 単勝 7(確率3.1%、いま25倍→最終予想25.0倍、期待値0.77)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 7(確率11.9%、3.8→3.4倍、期待値0.41、7番能力指数61)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は13・3・14番、モデルの予想上位3頭は13・3・14番(重なり3頭)。 13番 単勝4.1倍(市場24.4%→モデル19.2%)、複勝1.8倍(市場55.6%→モデル45.9%) / 3番 単勝5.3倍(市場18.9%→モデル15.4%)、複勝2.6倍(市場38.5%→モデル38.8%) / 14番 単勝6.6倍(市場15.2%→モデル12.0%)、複勝2.6倍(市場38.5%→モデル33.6%)。 馬券の種類ごとの最大期待値: 馬連 3-14(オッズ79.8倍・期待値3.42)、ワイド 3-14(オッズ26.2倍・期待値2.97)、複勝 3(オッズ2.6倍・期待値1.01)、単勝 5(オッズ46.2倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 26.6倍 → 約1時間前 25.6倍 → 約30分前 25.6倍 → 約15分前 25.6倍 → 最新 25倍。ほぼ横ばい。 最終オッズの予想 25.0倍(いま25倍)。\n【展開の予想】芝1200m・馬場良。このコースのふだんの前半3F−後半3Fは-0.4秒(マイナス = 前半が速い)。逃げたい馬2頭(2番 逃げ率40%・3番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.4・後半3F 34.4(差 -0.3秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.29、このコースの平均 0.27。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 10番タナスーペルノーバ、14番スウィッチインラヴ、2番マナボニート、5番シーグルロス。 ※13頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 7番スイミーユニバンスは「後方」タイプ(最初のコーナーで上位75%、最終コーナーで上位75%)で、この展開では向く。能力指数61。\n【もし買うなら】本命は7番スイミーユニバンス(能力指数61)。単勝 7を買う(確率3.1%、いま25倍→最終予想25.0倍、期待値0.77)。信頼度C(36点)。\n【見送る理由】信頼度がC(36点)で、買うのはSとAだけ。(この買い目の期待値は0.77で、基準1.5に届かない)"
   },
   {
    "date": "2026-12-13",
@@ -105938,7 +106038,7 @@
     "odds": 2.8,
     "prob": 26.8,
     "ev": 0.75,
-    "reason": "【候補の馬券】本命は9番プチブール(能力指数65、展開に向く、予想4位)。 本命の買い目: 複勝 9(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 単勝 9(確率8.8%、9→8.1倍、期待値0.71、9番能力指数65)、馬連 9-12(確率1.4%、43.5→46.2倍、期待値0.64、9番能力指数65・12番能力指数60)、馬連 9-10(確率0.7%、46.6→49.5倍、期待値0.34、9番能力指数65・10番能力指数49)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は5・16・15番、モデルの予想上位3頭は5・16・15番(重なり3頭)。 5番 単勝4.1倍(市場24.4%→モデル19.5%)、複勝1.8倍(市場55.6%→モデル46.2%) / 16番 単勝4.8倍(市場20.8%→モデル16.7%)、複勝2.4倍(市場41.7%→モデル42.0%) / 15番 単勝6.9倍(市場14.5%→モデル11.5%)、複勝2.1倍(市場47.6%→モデル32.5%)。 馬券の種類ごとの最大期待値: 馬連 5-11(オッズ174.7倍・期待値2.14)、ワイド 6-14(オッズ70.6倍・期待値1.84)、複勝 16(オッズ2.4倍・期待値1.01)、単勝 13(オッズ19.4倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.6倍 → 約1時間前 2.8倍 → 約30分前 2.8倍 → 約15分前 2.8倍 → 最新 2.8倍。ほぼ横ばい。 最終オッズの予想 2.8倍(いま2.8倍)。\n【展開の予想】ダート1400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-2.9秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.5秒)。逃げたい馬1頭(7番 逃げ率50%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.9・後半3F 36.9(差 -2.2秒) = スロー。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.35、このコースの平均 0.28。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 4番タイセイピューマ、6番フェデルミエール、7番セレーノ、1番サンコンクエスト、16番ダイシンリンク。 ※2頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 9番プチブールは「後方」タイプ(最初のコーナーで上位81%、最終コーナーで上位64%)で、この展開では向く。能力指数65。\n【もし買うなら】本命は9番プチブール(能力指数65)。複勝 9を買う(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)",
+    "reason": "【候補の馬券】本命は9番プチブール(能力指数65、展開に向く、予想4位)。 本命の買い目: 複勝 9(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 単勝 9(確率8.8%、9→8.1倍、期待値0.71、9番能力指数65)、馬連 9-12(確率1.4%、43.5→46.2倍、期待値0.64、9番能力指数65・12番能力指数60)、馬連 9-10(確率0.7%、46.6→49.5倍、期待値0.34、9番能力指数65・10番能力指数49)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は5・16・15番、モデルの予想上位3頭は5・16・15番(重なり3頭)。 5番 単勝4.1倍(市場24.4%→モデル19.5%)、複勝1.8倍(市場55.6%→モデル46.2%) / 16番 単勝4.8倍(市場20.8%→モデル16.7%)、複勝2.4倍(市場41.7%→モデル41.9%) / 15番 単勝6.9倍(市場14.5%→モデル11.5%)、複勝2.1倍(市場47.6%→モデル32.5%)。 馬券の種類ごとの最大期待値: 馬連 5-11(オッズ174.7倍・期待値2.14)、ワイド 6-14(オッズ70.6倍・期待値1.84)、複勝 16(オッズ2.4倍・期待値1.01)、単勝 13(オッズ19.4倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.7倍 → 約1時間前 2.8倍 → 約30分前 2.8倍 → 約15分前 2.8倍 → 最新 2.8倍。ほぼ横ばい。 最終オッズの予想 2.8倍(いま2.8倍)。\n【展開の予想】ダート1400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-2.9秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.5秒)。逃げたい馬1頭(7番 逃げ率50%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.9・後半3F 36.9(差 -2.2秒) = スロー。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.35、このコースの平均 0.28。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 4番タイセイピューマ、6番フェデルミエール、7番セレーノ、1番サンコンクエスト、16番ダイシンリンク。 ※2頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 9番プチブールは「後方」タイプ(最初のコーナーで上位81%、最終コーナーで上位64%)で、この展開では向く。能力指数65。\n【もし買うなら】本命は9番プチブール(能力指数65)。複勝 9を買う(確率26.8%、いま2.8倍→最終予想2.8倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)",
     "why": "信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)"
    },
    "gmode": "none",
@@ -105964,7 +106064,7 @@
      "jockey": "大久保友雅",
      "odds": 4.8,
      "p_win": 16.7,
-     "p_top3": 42.0,
+     "p_top3": 41.9,
      "rank": 2
     },
     {
@@ -105990,7 +106090,7 @@
      "name": "タマモジャスミン",
      "jockey": "新庄海",
      "odds": 9.9,
-     "p_win": 8.1,
+     "p_win": 8.0,
      "p_top3": 25.0,
      "rank": 5
     },
@@ -106000,7 +106100,7 @@
      "jockey": "中山遥",
      "odds": 11.3,
      "p_win": 7.0,
-     "p_top3": 22.7,
+     "p_top3": 22.8,
      "rank": 6
     }
    ],
@@ -106039,7 +106139,7 @@
     "odds": 6.7,
     "prob": 11.5,
     "ev": 0.69,
-    "reason": "【候補の馬券】本命は1番アラレタバシル(能力指数56、展開に向く、予想2位)。 本命の買い目: 単勝 1(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 1(確率35.7%、1.9→1.9倍、期待値0.68、1番能力指数56)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は6・1・10番、モデルの予想上位3頭は6・1・10番(重なり3頭)。 6番 単勝2.4倍(市場41.7%→モデル34.2%)、複勝1.4倍(市場71.4%→モデル65.1%) / 1番 単勝6.7倍(市場14.9%→モデル11.5%)、複勝1.9倍(市場52.6%→モデル35.7%) / 10番 単勝7.3倍(市場13.7%→モデル10.6%)、複勝2倍(市場50.0%→モデル33.6%)。 馬券の種類ごとの最大期待値: 馬連 4-6(オッズ79.5倍・期待値2.28)、ワイド 2-6(オッズ12.9倍・期待値1.46)、複勝 6(オッズ1.4倍・期待値0.91)、単勝 6(オッズ2.4倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 6.6倍 → 約1時間前 6.6倍 → 約30分前 6.7倍 → 約15分前 6.7倍 → 最新 6.7倍。ほぼ横ばい。 最終オッズの予想 6.0倍(いま6.7倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】ダート1800m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.3秒)。逃げたい馬2頭(3番 逃げ率60%・8番 逃げ率60%)、出走馬の構成からは前半が速くなりそう(−0.2秒)。予想: 前半3F 37.0・後半3F 37.4(差 -0.6秒) = やや遅い。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.26。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 8番ジョータルマエ、3番ロードヴォイジャー、9番ドラゴン、5番タマモキャリコ。 1番アラレタバシルは「中団」タイプ(最初のコーナーで上位68%、最終コーナーで上位54%)で、この展開では向く。能力指数56。\n【もし買うなら】本命は1番アラレタバシル(能力指数56)。単勝 1を買う(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.69で、基準1.5に届かない)",
+    "reason": "【候補の馬券】本命は1番アラレタバシル(能力指数56、展開に向く、予想2位)。 本命の買い目: 単勝 1(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 1(確率35.7%、1.9→1.9倍、期待値0.68、1番能力指数56)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は6・1・10番、モデルの予想上位3頭は6・1・10番(重なり3頭)。 6番 単勝2.4倍(市場41.7%→モデル34.2%)、複勝1.4倍(市場71.4%→モデル65.1%) / 1番 単勝6.7倍(市場14.9%→モデル11.5%)、複勝1.9倍(市場52.6%→モデル35.7%) / 10番 単勝7.3倍(市場13.7%→モデル10.6%)、複勝2倍(市場50.0%→モデル33.6%)。 馬券の種類ごとの最大期待値: 馬連 4-6(オッズ79.5倍・期待値2.28)、ワイド 2-6(オッズ12.9倍・期待値1.46)、複勝 6(オッズ1.4倍・期待値0.91)、単勝 6(オッズ2.4倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 6.6倍 → 約1時間前 6.7倍 → 約30分前 6.7倍 → 約15分前 6.7倍 → 最新 6.7倍。ほぼ横ばい。 最終オッズの予想 6.0倍(いま6.7倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】ダート1800m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重でもペースへの影響はほぼなし(良と比べて)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+0.3秒)。逃げたい馬2頭(3番 逃げ率60%・8番 逃げ率60%)、出走馬の構成からは前半が速くなりそう(−0.2秒)。予想: 前半3F 37.0・後半3F 37.4(差 -0.6秒) = やや遅い。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.26。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった121レースでは、上位の馬の4角の位置が0.27(良は0.27)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 8番ジョータルマエ、3番ロードヴォイジャー、9番ドラゴン、5番タマモキャリコ。 1番アラレタバシルは「中団」タイプ(最初のコーナーで上位68%、最終コーナーで上位54%)で、この展開では向く。能力指数56。\n【もし買うなら】本命は1番アラレタバシル(能力指数56)。単勝 1を買う(確率11.5%、いま6.7倍→最終予想6.0倍、期待値0.69)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.69で、基準1.5に届かない)",
     "why": "信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.69で、基準1.5に届かない)"
    },
    "gmode": "none",
@@ -106123,9 +106223,9 @@
   {
    "race_id": "202607040512",
    "grade": "C",
-   "score": 34.3,
+   "score": 37.4,
    "gparts": {
-    "的中の見込み": 1.3,
+    "的中の見込み": 4.4,
     "期待値の余裕": 20.0,
     "展開の確かさ": 3.0,
     "能力の抜け": 0.0,
@@ -106137,11 +106237,11 @@
     "name": "ヤマニンアレシス",
     "type": "複勝",
     "combo": "4",
-    "odds": 2.7,
-    "prob": 28.9,
-    "ev": 0.78,
-    "reason": "【候補の馬券】本命は4番ヤマニンアレシス(能力指数58、展開に向く、予想2位)。 本命の買い目: 複勝 4(確率28.9%、いま2.7倍→最終予想2.7倍、期待値0.78)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 単勝 4(確率10.4%、7.6→6.8倍、期待値0.71、4番能力指数58)、馬連 4-8(確率1.6%、41.3→43.9倍、期待値0.70、4番能力指数58・8番能力指数54)、馬連 4-10(確率1.0%、38.4→40.8倍、期待値0.40、4番能力指数58・10番能力指数60)、馬連 4-14(確率2.4%、17.1→16.1倍、期待値0.38、4番能力指数58・14番能力指数67)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は11・4・14番、モデルの予想上位3頭は11・4・14番(重なり3頭)。 11番 単勝4.5倍(市場22.2%→モデル17.7%)、複勝2.5倍(市場40.0%→モデル41.7%) / 4番 単勝7.6倍(市場13.2%→モデル10.4%)、複勝2.7倍(市場37.0%→モデル28.9%) / 14番 単勝7.7倍(市場13.0%→モデル10.2%)、複勝2.5倍(市場40.0%→モデル28.8%)。 馬券の種類ごとの最大期待値: 馬連 11-15(オッズ196.8倍・期待値3.44)、ワイド 11-15(オッズ58.6倍・期待値3.11)、複勝 15(オッズ8.2倍・期待値1.05)、単勝 9(オッズ24.5倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.8倍 → 約1時間前 2.7倍 → 約30分前 2.7倍 → 約15分前 2.7倍 → 最新 2.7倍。ほぼ横ばい。 最終オッズの予想 2.7倍(いま2.7倍)。\n【展開の予想】芝1400m・馬場良。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。逃げたい馬3頭(7番 逃げ率50%・6番 逃げ率40%・11番 逃げ率40%)、出走馬の構成からはペースへの影響は小さい。予想: 前半3F 34.5・後半3F 35.0(差 -0.7秒) = 平均。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.36、このコースの平均 0.34。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 12番カズノダイジョウ、15番ソリスディエス、18番モンシーク、2番ペプチドドリーム、11番ベルサ。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 4番ヤマニンアレシスは「中団」タイプ(最初のコーナーで上位58%、最終コーナーで上位58%)で、この展開では向く。能力指数58。\n【もし買うなら】本命は4番ヤマニンアレシス(能力指数58)。複勝 4を買う(確率28.9%、いま2.7倍→最終予想2.7倍、期待値0.78)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.78で、基準1.5に届かない)",
-    "why": "信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.78で、基準1.5に届かない)"
+    "odds": 2.6,
+    "prob": 30.5,
+    "ev": 0.79,
+    "reason": "【候補の馬券】本命は4番ヤマニンアレシス(能力指数58、展開に向く、予想2位)。 本命の買い目: 複勝 4(確率30.5%、いま2.6倍→最終予想2.6倍、期待値0.79)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 馬連 4-8(確率1.8%、38.9→41.3倍、期待値0.73、4番能力指数58・8番能力指数54)、単勝 4(確率11.2%、7.1→6.4倍、期待値0.71、4番能力指数58)、馬連 4-14(確率2.6%、17→16.0倍、期待値0.41、4番能力指数58・14番能力指数67)、馬連 4-10(確率1.1%、35.7→37.9倍、期待値0.40、4番能力指数58・10番能力指数60)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は11・4・14番、モデルの予想上位3頭は11・4・14番(重なり3頭)。 11番 単勝4.5倍(市場22.2%→モデル17.8%)、複勝2.5倍(市場40.0%→モデル41.9%) / 4番 単勝7.1倍(市場14.1%→モデル11.2%)、複勝2.6倍(市場38.5%→モデル30.5%) / 14番 単勝7.8倍(市場12.8%→モデル10.1%)、複勝2.6倍(市場38.5%→モデル28.6%)。 馬券の種類ごとの最大期待値: ワイド 11-15(オッズ62.8倍・期待値3.78)、馬連 4-15(オッズ197.8倍・期待値2.66)、複勝 11(オッズ2.5倍・期待値1.05)、単勝 9(オッズ26.4倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 2.8倍 → 約1時間前 2.7倍 → 約30分前 2.7倍 → 約15分前 2.7倍 → 最新 2.6倍。ほぼ横ばい。 最終オッズの予想 2.6倍(いま2.6倍)。\n【展開の予想】芝1400m・馬場良。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。逃げたい馬3頭(7番 逃げ率50%・6番 逃げ率40%・11番 逃げ率40%)、出走馬の構成からはペースへの影響は小さい。予想: 前半3F 34.5・後半3F 35.0(差 -0.7秒) = 平均。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.36、このコースの平均 0.34。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 12番カズノダイジョウ、15番ソリスディエス、18番モンシーク、2番ペプチドドリーム、11番ベルサ。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 4番ヤマニンアレシスは「中団」タイプ(最初のコーナーで上位58%、最終コーナーで上位58%)で、この展開では向く。能力指数58。\n【もし買うなら】本命は4番ヤマニンアレシス(能力指数58)。複勝 4を買う(確率30.5%、いま2.6倍→最終予想2.6倍、期待値0.79)。信頼度C(37点)。\n【見送る理由】信頼度がC(37点)で、買うのはSとAだけ。(この買い目の期待値は0.79で、基準1.5に届かない)",
+    "why": "信頼度がC(37点)で、買うのはSとAだけ。(この買い目の期待値は0.79で、基準1.5に届かない)"
    },
    "gmode": "none",
    "date": "2026-12-19",
@@ -106156,53 +106256,53 @@
      "name": "ベルサ",
      "jockey": "今村 聖奈",
      "odds": 4.5,
-     "p_win": 17.7,
-     "p_top3": 41.7,
+     "p_win": 17.8,
+     "p_top3": 41.9,
      "rank": 1
     },
     {
      "um": 4,
      "name": "ヤマニンアレシス",
      "jockey": "鮫島良太",
-     "odds": 7.6,
-     "p_win": 10.4,
-     "p_top3": 28.9,
+     "odds": 7.1,
+     "p_win": 11.2,
+     "p_top3": 30.5,
      "rank": 2
     },
     {
      "um": 14,
      "name": "フロンティエール",
      "jockey": "吉原 寛人",
-     "odds": 7.7,
-     "p_win": 10.2,
-     "p_top3": 28.8,
+     "odds": 7.8,
+     "p_win": 10.1,
+     "p_top3": 28.6,
      "rank": 3
     },
     {
      "um": 18,
      "name": "モンシーク",
      "jockey": "秋山 稔樹",
-     "odds": 8.5,
-     "p_win": 9.4,
-     "p_top3": 26.6,
+     "odds": 9.0,
+     "p_win": 8.9,
+     "p_top3": 25.6,
      "rank": 4
     },
     {
      "um": 8,
      "name": "マテンロウカナロア",
      "jockey": "永島まなみ",
-     "odds": 11.3,
-     "p_win": 7.0,
-     "p_top3": 21.4,
+     "odds": 10.9,
+     "p_win": 7.3,
+     "p_top3": 22.2,
      "rank": 5
     },
     {
      "um": 16,
      "name": "トワニ",
      "jockey": "田山 旺佑",
-     "odds": 12.0,
-     "p_win": 6.6,
-     "p_top3": 20.4,
+     "odds": 12.5,
+     "p_win": 6.4,
+     "p_top3": 19.9,
      "rank": 6
     }
    ],
@@ -106212,7 +106312,7 @@
      "type": "複勝",
      "combo": "4",
      "stake": 100.0,
-     "odds": 2.7
+     "odds": 2.6
     }
    ],
    "limits": {
@@ -107164,9 +107264,9 @@
   {
    "race_id": "202606050510",
    "grade": "C",
-   "score": 35.2,
+   "score": 35.4,
    "gparts": {
-    "的中の見込み": 2.2,
+    "的中の見込み": 2.4,
     "期待値の余裕": 20.0,
     "展開の確かさ": 3.0,
     "能力の抜け": 0.0,
@@ -107179,10 +107279,10 @@
     "type": "ワイド",
     "combo": "1-7",
     "odds": 1.5,
-    "prob": 62.4,
-    "ev": 0.94,
-    "reason": "【候補の馬券】本命は1番シャローファースト(能力指数72、展開に向く、予想2位)。 本命の買い目: ワイド 1-7(確率62.4%、いま1.5倍→最終予想1.5倍、期待値0.94)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): ワイド 1-9(確率25.7%、2.6→2.6倍、期待値0.67、1番能力指数72・9番能力指数34)、馬連 1-7(確率32.0%、2.7→2.7倍、期待値0.86、1番能力指数72・7番能力指数56)、単勝 1(確率32.0%、2.5→2.5倍、期待値0.80、1番能力指数72)、複勝 1(確率69.4%、1.1→1.1倍、期待値0.76、1番能力指数72)、馬連 1-9(確率7.5%、7→7.0倍、期待値0.53、1番能力指数72・9番能力指数34)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は7・1・9番、モデルの予想上位3頭は7・1・9番(重なり3頭)。 7番 単勝2.4倍(市場41.7%→モデル33.4%)、複勝1.2倍(市場83.3%→モデル70.3%) / 1番 単勝2.5倍(市場40.0%→モデル32.0%)、複勝1.1倍(市場90.9%→モデル69.4%) / 9番 単勝8.3倍(市場12.0%→モデル9.3%)、複勝1.7倍(市場58.8%→モデル36.1%)。 馬券の種類ごとの最大期待値: 馬連 7-8(オッズ73.2倍・期待値2.18)、ワイド 7-8(オッズ14.3倍・期待値1.26)、複勝 7(オッズ1.2倍・期待値0.84)、単勝 7(オッズ2.4倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 1.7倍 → 約1時間前 1.5倍 → 約30分前 1.5倍 → 約15分前 1.5倍 → 最新 1.5倍。下がっている(人気が集まっている)。 最終オッズの予想 1.5倍(いま1.5倍)。\n【展開の予想】ダート2400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重のため良より前半が速くなりやすい(−0.1秒)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+1.0秒)。逃げたい馬1頭(1番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 38.5・後半3F 38.2(差 +0.4秒) = スロー。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.41、このコースの平均 0.37。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった250レースでは、上位の馬の4角の位置が0.20(良は0.22)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 1番シャローファースト。 1番シャローファーストは「逃げ・先行」タイプ(最初のコーナーで上位12%、最終コーナーで上位16%)で、この展開では向きにくい。能力指数72。 7番タケルムサシは「好位」タイプ(最初のコーナーで上位39%、最終コーナーで上位50%)で、この展開では有利不利は小さい。能力指数56。\n【もし買うなら】本命は1番シャローファースト(能力指数72)。ワイド 1-7を買う(確率62.4%、いま1.5倍→最終予想1.5倍、期待値0.94)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.94で、基準1.5に届かない)",
-    "why": "信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は0.94で、基準1.5に届かない)"
+    "prob": 67.5,
+    "ev": 1.01,
+    "reason": "【候補の馬券】本命は1番シャローファースト(能力指数72、展開に向く、予想2位)。 本命の買い目: ワイド 1-7(確率67.5%、いま1.5倍→最終予想1.5倍、期待値1.01)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): ワイド 1-9(確率24.6%、2.6→2.6倍、期待値0.64、1番能力指数72・9番能力指数34)、馬連 1-7(確率36.0%、2.6→2.6倍、期待値0.94、1番能力指数72・7番能力指数56)、単勝 1(確率29.4%、2.7→2.7倍、期待値0.79、1番能力指数72)、複勝 1(確率68.3%、1.1→1.1倍、期待値0.75、1番能力指数72)、馬連 1-9(確率6.0%、7→7.0倍、期待値0.42、1番能力指数72・9番能力指数34)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は7・1・9番、モデルの予想上位3頭は7・1・9番(重なり3頭)。 7番 単勝2倍(市場50.0%→モデル39.8%)、複勝1.1倍(市場90.9%→モデル76.5%) / 1番 単勝2.7倍(市場37.0%→モデル29.4%)、複勝1.1倍(市場90.9%→モデル68.3%) / 9番 単勝9.1倍(市場11.0%→モデル8.4%)、複勝1.7倍(市場58.8%→モデル35.3%)。 馬券の種類ごとの最大期待値: 馬連 7-8(オッズ72.3倍・期待値2.35)、ワイド 7-8(オッズ14.1倍・期待値1.29)、複勝 7(オッズ1.1倍・期待値0.84)、単勝 7(オッズ2倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 1.7倍 → 約1時間前 1.5倍 → 約30分前 1.5倍 → 約15分前 1.5倍 → 最新 1.5倍。下がっている(人気が集まっている)。 最終オッズの予想 1.5倍(いま1.5倍)。\n【展開の予想】ダート2400m・馬場稍重。このコースのふだんの前半3F−後半3Fは-0.7秒(マイナス = 前半が速い)。稍重のため良より前半が速くなりやすい(−0.1秒)。クラス・頭数・時期などの条件から前半が遅くなりやすい(+1.0秒)。逃げたい馬1頭(1番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 38.5・後半3F 38.2(差 +0.4秒) = スロー。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.41、このコースの平均 0.37。0 = 先頭・1 = 最後方)。この競馬場のダートで稍重だった250レースでは、上位の馬の4角の位置が0.20(良は0.22)で、良とほぼ同じ。 最初のコーナーで前めにいた馬: 1番シャローファースト。 1番シャローファーストは「逃げ・先行」タイプ(最初のコーナーで上位12%、最終コーナーで上位16%)で、この展開では向きにくい。能力指数72。 7番タケルムサシは「好位」タイプ(最初のコーナーで上位39%、最終コーナーで上位50%)で、この展開では有利不利は小さい。能力指数56。\n【もし買うなら】本命は1番シャローファースト(能力指数72)。ワイド 1-7を買う(確率67.5%、いま1.5倍→最終予想1.5倍、期待値1.01)。信頼度C(35点)。\n【見送る理由】信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は1.01で、基準1.5に届かない)",
+    "why": "信頼度がC(35点)で、買うのはSとAだけ。(この買い目の期待値は1.01で、基準1.5に届かない)"
    },
    "gmode": "none",
    "date": "2026-12-19",
@@ -107196,54 +107296,54 @@
      "um": 7,
      "name": "タケルムサシ",
      "jockey": "岩田 康誠",
-     "odds": 2.4,
-     "p_win": 33.4,
-     "p_top3": 70.3,
+     "odds": 2.0,
+     "p_win": 39.8,
+     "p_top3": 76.5,
      "rank": 1
     },
     {
      "um": 1,
      "name": "シャローファースト",
      "jockey": "横山 和生",
-     "odds": 2.5,
-     "p_win": 32.0,
-     "p_top3": 69.4,
+     "odds": 2.7,
+     "p_win": 29.4,
+     "p_top3": 68.3,
      "rank": 2
     },
     {
      "um": 9,
      "name": "ホークライト",
      "jockey": "佐々木大輔",
-     "odds": 8.3,
-     "p_win": 9.3,
-     "p_top3": 36.1,
+     "odds": 9.1,
+     "p_win": 8.4,
+     "p_top3": 35.3,
      "rank": 3
     },
     {
      "um": 5,
      "name": "リラゲイル",
      "jockey": "木幡 巧也",
-     "odds": 12.2,
-     "p_win": 6.2,
-     "p_top3": 28.0,
+     "odds": 13.5,
+     "p_win": 5.6,
+     "p_top3": 27.2,
      "rank": 4
     },
     {
      "um": 4,
      "name": "トクシースタローン",
      "jockey": "M.デムーロ",
-     "odds": 13.3,
-     "p_win": 5.7,
-     "p_top3": 26.3,
+     "odds": 14.2,
+     "p_win": 5.2,
+     "p_top3": 26.2,
      "rank": 5
     },
     {
      "um": 6,
      "name": "ジェーケーボンバー",
      "jockey": "永野 猛蔵",
-     "odds": 19.4,
-     "p_win": 3.9,
-     "p_top3": 19.6,
+     "odds": 21.8,
+     "p_win": 3.4,
+     "p_top3": 18.8,
      "rank": 6
     }
    ],
@@ -107282,7 +107382,7 @@
     "odds": 34.0,
     "prob": 2.2,
     "ev": 0.75,
-    "reason": "【候補の馬券】本命は8番セフィロ(能力指数60、展開に向く、予想11位)。 本命の買い目: 単勝 8(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 馬連 1-8(確率0.3%、138.4→146.9倍、期待値0.44、1番能力指数59・8番能力指数60)、複勝 8(確率10.3%、4.2→3.8倍、期待値0.39、8番能力指数60)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は12・2・14番、モデルの予想上位3頭は12・2・14番(重なり3頭)。 12番 単勝2.1倍(市場47.6%→モデル38.5%)、複勝1.2倍(市場83.3%→モデル69.5%) / 2番 単勝4.8倍(市場20.8%→モデル16.5%)、複勝1.8倍(市場55.6%→モデル44.8%) / 14番 単勝11.6倍(市場8.6%→モデル6.7%)、複勝3倍(市場33.3%→モデル24.5%)。 馬券の種類ごとの最大期待値: 馬連 7-12(オッズ194.7倍・期待値1.90)、ワイド 2-12(オッズ3.3倍・期待値1.31)、複勝 12(オッズ1.2倍・期待値0.83)、単勝 12(オッズ2.1倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 29.2倍 → 約1時間前 32.8倍 → 約30分前 32.8倍 → 約15分前 32.8倍 → 最新 34倍。上がっている(人気が離れている)。 最終オッズの予想 34.0倍(いま34倍)。\n【展開の予想】芝1600m・馬場良。このコースのふだんの前半3F−後半3Fは+0.1秒(マイナス = 前半が速い)。クラス・頭数・時期などの条件から前半が速くなりやすい(−0.5秒)。逃げたい馬1頭(2番 逃げ率60%)、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 34.9・後半3F 34.8(差 +0.1秒) = 平均。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.24。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 2番エリカエクスプレス、15番ワタシマツワ、12番ジョイフルニュース、16番ルージュソリテール。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 8番セフィロは「中団」タイプ(最初のコーナーで上位66%、最終コーナーで上位66%)で、この展開では向く。能力指数60。\n【もし買うなら】本命は8番セフィロ(能力指数60)。単勝 8を買う(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)",
+    "reason": "【候補の馬券】本命は8番セフィロ(能力指数60、展開に向く、予想11位)。 本命の買い目: 単勝 8(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 馬連 1-8(確率0.3%、138.4→146.9倍、期待値0.44、1番能力指数59・8番能力指数60)、複勝 8(確率10.3%、4.2→3.8倍、期待値0.39、8番能力指数60)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは3点を買う。\n【オッズの分析】市場の1〜3番人気は12・2・14番、モデルの予想上位3頭は12・2・14番(重なり3頭)。 12番 単勝2.1倍(市場47.6%→モデル38.5%)、複勝1.2倍(市場83.3%→モデル69.5%) / 2番 単勝4.8倍(市場20.8%→モデル16.5%)、複勝1.8倍(市場55.6%→モデル44.8%) / 14番 単勝11.6倍(市場8.6%→モデル6.7%)、複勝3倍(市場33.3%→モデル24.5%)。 馬券の種類ごとの最大期待値: 馬連 7-12(オッズ194.7倍・期待値1.90)、ワイド 2-12(オッズ3.3倍・期待値1.31)、複勝 12(オッズ1.2倍・期待値0.83)、単勝 12(オッズ2.1倍・期待値0.81)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 33.5倍 → 約1時間前 32.8倍 → 約30分前 34倍 → 約15分前 34倍 → 最新 34倍。ほぼ横ばい。 最終オッズの予想 34.0倍(いま34倍)。\n【展開の予想】芝1600m・馬場良。このコースのふだんの前半3F−後半3Fは+0.1秒(マイナス = 前半が速い)。クラス・頭数・時期などの条件から前半が速くなりやすい(−0.5秒)。逃げたい馬1頭(2番 逃げ率60%)、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 34.9・後半3F 34.8(差 +0.1秒) = 平均。上位に来る馬の4角の位置は差し・追い込み有利の見込み(予想 0.32、このコースの平均 0.24。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 2番エリカエクスプレス、15番ワタシマツワ、12番ジョイフルニュース、16番ルージュソリテール。 ※7頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 8番セフィロは「中団」タイプ(最初のコーナーで上位66%、最終コーナーで上位66%)で、この展開では向く。能力指数60。\n【もし買うなら】本命は8番セフィロ(能力指数60)。単勝 8を買う(確率2.2%、いま34倍→最終予想34.0倍、期待値0.75)。信頼度C(34点)。\n【見送る理由】信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)",
     "why": "信頼度がC(34点)で、買うのはSとAだけ。(この買い目の期待値は0.75で、基準1.5に届かない)"
    },
    "gmode": "none",
@@ -108402,9 +108502,9 @@
   {
    "race_id": "202609050510",
    "grade": "B",
-   "score": 42.7,
+   "score": 43.4,
    "gparts": {
-    "的中の見込み": 6.7,
+    "的中の見込み": 7.4,
     "期待値の余裕": 20.0,
     "展開の確かさ": 6.0,
     "能力の抜け": 0.0,
@@ -108416,11 +108516,11 @@
     "name": "メディテラニアン",
     "type": "単勝",
     "combo": "3",
-    "odds": 3.6,
-    "prob": 21.9,
-    "ev": 0.71,
-    "reason": "【候補の馬券】本命は3番メディテラニアン(能力指数68、展開の有利不利は小さい、予想2位)。 本命の買い目: 単勝 3(確率21.9%、いま3.6倍→最終予想3.2倍、期待値0.71)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 3(確率61.4%、1.1→1.1倍、期待値0.68、3番能力指数68)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は7・3・9番、モデルの予想上位3頭は7・3・9番(重なり3頭)。 7番 単勝1.9倍(市場52.6%→モデル42.9%)、複勝1.1倍(市場90.9%→モデル78.9%) / 3番 単勝3.6倍(市場27.8%→モデル21.9%)、複勝1.1倍(市場90.9%→モデル61.4%) / 9番 単勝6.8倍(市場14.7%→モデル11.3%)、複勝1.5倍(市場66.7%→モデル43.8%)。 馬券の種類ごとの最大期待値: 馬連 2-7(オッズ32.5倍・期待値2.98)、ワイド 2-7(オッズ8.6倍・期待値2.07)、複勝 2(オッズ2.7倍・期待値0.88)、単勝 7(オッズ1.9倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 4.1倍 → 約1時間前 3.5倍 → 約30分前 3.6倍 → 約15分前 3.6倍 → 最新 3.6倍。下がっている(人気が集まっている)。 最終オッズの予想 3.2倍(いま3.6倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】芝2400m・馬場良。このコースのふだんの前半3F−後半3Fは+2.5秒(マイナス = 前半が速い)。はっきりした逃げ馬はおらず、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 37.8・後半3F 34.8(差 +3.1秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.37、このコースの平均 0.33。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: なし。 ただし展開が読みにくいレース(展開に向く馬がいない)。展開に関係なく、能力指数が高い馬を本命にする。 3番メディテラニアンは「好位」タイプ(最初のコーナーで上位37%、最終コーナーで上位31%)で、この展開では有利不利は小さい。能力指数68。\n【もし買うなら】本命は3番メディテラニアン(能力指数68)。単勝 3を買う(確率21.9%、いま3.6倍→最終予想3.2倍、期待値0.71)。信頼度B(43点)。\n【見送る理由】信頼度がB(43点)で、買うのはSとAだけ。(この買い目の期待値は0.71で、基準1.5に届かない)",
-    "why": "信頼度がB(43点)で、買うのはSとAだけ。(この買い目の期待値は0.71で、基準1.5に届かない)"
+    "odds": 3.8,
+    "prob": 20.4,
+    "ev": 0.7,
+    "reason": "【候補の馬券】本命は3番メディテラニアン(能力指数68、展開の有利不利は小さい、予想2位)。 本命の買い目: 単勝 3(確率20.4%、いま3.8倍→最終予想3.4倍、期待値0.70)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 3(確率60.4%、1.1→1.1倍、期待値0.66、3番能力指数68)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は7・3・9番、モデルの予想上位3頭は7・3・9番(重なり3頭)。 7番 単勝1.8倍(市場55.6%→モデル45.7%)、複勝1.1倍(市場90.9%→モデル80.7%) / 3番 単勝3.8倍(市場26.3%→モデル20.4%)、複勝1.1倍(市場90.9%→モデル60.4%) / 9番 単勝7.3倍(市場13.7%→モデル10.4%)、複勝1.5倍(市場66.7%→モデル42.5%)。 馬券の種類ごとの最大期待値: 馬連 2-7(オッズ35倍・期待値3.53)、ワイド 2-7(オッズ7.5倍・期待値1.93)、複勝 2(オッズ2.8倍・期待値0.94)、単勝 7(オッズ1.8倍・期待値0.82)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 3.5倍 → 約1時間前 3.6倍 → 約30分前 3.6倍 → 約15分前 3.6倍 → 最新 3.8倍。ほぼ横ばい。 最終オッズの予想 3.4倍(いま3.8倍、過去86件の的中馬券で見た「確定は締切前より-10%」の補正)。\n【展開の予想】芝2400m・馬場良。このコースのふだんの前半3F−後半3Fは+2.5秒(マイナス = 前半が速い)。はっきりした逃げ馬はおらず、出走馬の構成からは前半が遅くなりそう(+0.5秒)。予想: 前半3F 37.8・後半3F 34.8(差 +3.1秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.37、このコースの平均 0.33。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: なし。 ただし展開が読みにくいレース(展開に向く馬がいない)。展開に関係なく、能力指数が高い馬を本命にする。 3番メディテラニアンは「好位」タイプ(最初のコーナーで上位37%、最終コーナーで上位31%)で、この展開では有利不利は小さい。能力指数68。\n【もし買うなら】本命は3番メディテラニアン(能力指数68)。単勝 3を買う(確率20.4%、いま3.8倍→最終予想3.4倍、期待値0.70)。信頼度B(43点)。\n【見送る理由】信頼度がB(43点)で、買うのはSとAだけ。(この買い目の期待値は0.70で、基準1.5に届かない)",
+    "why": "信頼度がB(43点)で、買うのはSとAだけ。(この買い目の期待値は0.70で、基準1.5に届かない)"
    },
    "gmode": "none",
    "date": "2026-12-19",
@@ -108434,54 +108534,54 @@
      "um": 7,
      "name": "レイクラシック",
      "jockey": "岩田 望来",
-     "odds": 1.9,
-     "p_win": 42.9,
-     "p_top3": 78.9,
+     "odds": 1.8,
+     "p_win": 45.7,
+     "p_top3": 80.7,
      "rank": 1
     },
     {
      "um": 3,
      "name": "メディテラニアン",
      "jockey": "松山 弘平",
-     "odds": 3.6,
-     "p_win": 21.9,
-     "p_top3": 61.4,
+     "odds": 3.8,
+     "p_win": 20.4,
+     "p_top3": 60.4,
      "rank": 2
     },
     {
      "um": 9,
      "name": "メイショウナルカミ",
      "jockey": "幸 英明",
-     "odds": 6.8,
-     "p_win": 11.3,
-     "p_top3": 43.8,
+     "odds": 7.3,
+     "p_win": 10.4,
+     "p_top3": 42.5,
      "rank": 3
     },
     {
      "um": 1,
      "name": "ニュークレド",
      "jockey": "川田 将雅",
-     "odds": 7.5,
+     "odds": 7.4,
      "p_win": 10.0,
-     "p_top3": 41.3,
+     "p_top3": 42.1,
      "rank": 4
     },
     {
      "um": 2,
      "name": "シホノペルフェット",
      "jockey": "高杉 吏麒",
-     "odds": 10.8,
-     "p_win": 7.2,
-     "p_top3": 32.6,
+     "odds": 10.6,
+     "p_win": 7.3,
+     "p_top3": 33.5,
      "rank": 5
     },
     {
      "um": 4,
      "name": "スズカミエール",
      "jockey": "坂井 瑠星",
-     "odds": 30.4,
+     "odds": 30.1,
      "p_win": 2.5,
-     "p_top3": 15.1,
+     "p_top3": 15.5,
      "rank": 6
     }
    ],
@@ -108491,7 +108591,7 @@
      "type": "単勝",
      "combo": "3",
      "stake": 100.0,
-     "odds": 3.6
+     "odds": 3.8
     }
    ],
    "limits": {
@@ -108604,9 +108704,9 @@
   {
    "race_id": "202609050512",
    "grade": "C",
-   "score": 35.9,
+   "score": 36.1,
    "gparts": {
-    "的中の見込み": 2.9,
+    "的中の見込み": 3.1,
     "期待値の余裕": 20.0,
     "展開の確かさ": 3.0,
     "能力の抜け": 0.0,
@@ -108618,11 +108718,11 @@
     "name": "スイミーユニバンス",
     "type": "単勝",
     "combo": "7",
-    "odds": 25.6,
-    "prob": 3.0,
-    "ev": 0.76,
-    "reason": "【候補の馬券】本命は7番スイミーユニバンス(能力指数61、展開に向く、予想10位)。 本命の買い目: 単勝 7(確率3.0%、いま25.6倍→最終予想25.6倍、期待値0.76)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 7(確率11.7%、4.1→3.7倍、期待値0.43、7番能力指数61)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は13・3・14番、モデルの予想上位3頭は13・3・14番(重なり3頭)。 13番 単勝3.7倍(市場27.0%→モデル21.7%)、複勝1.7倍(市場58.8%→モデル49.1%) / 3番 単勝5.4倍(市場18.5%→モデル14.9%)、複勝2.4倍(市場41.7%→モデル38.5%) / 14番 単勝7倍(市場14.3%→モデル11.3%)、複勝3倍(市場33.3%→モデル32.3%)。 馬券の種類ごとの最大期待値: 馬連 3-14(オッズ83.2倍・期待値3.26)、ワイド 3-14(オッズ25.8倍・期待値2.70)、複勝 3(オッズ2.4倍・期待値0.92)、単勝 5(オッズ46.2倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 26.6倍 → 約1時間前 25.9倍 → 約30分前 25.6倍 → 約15分前 25.6倍 → 最新 25.6倍。ほぼ横ばい。 最終オッズの予想 25.6倍(いま25.6倍)。\n【展開の予想】芝1200m・馬場良。このコースのふだんの前半3F−後半3Fは-0.4秒(マイナス = 前半が速い)。逃げたい馬2頭(2番 逃げ率40%・3番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.4・後半3F 34.4(差 -0.3秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.29、このコースの平均 0.27。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 10番タナスーペルノーバ、14番スウィッチインラヴ、2番マナボニート、5番シーグルロス。 ※13頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 7番スイミーユニバンスは「後方」タイプ(最初のコーナーで上位75%、最終コーナーで上位75%)で、この展開では向く。能力指数61。\n【もし買うなら】本命は7番スイミーユニバンス(能力指数61)。単勝 7を買う(確率3.0%、いま25.6倍→最終予想25.6倍、期待値0.76)。信頼度C(36点)。\n【見送る理由】信頼度がC(36点)で、買うのはSとAだけ。(この買い目の期待値は0.76で、基準1.5に届かない)",
-    "why": "信頼度がC(36点)で、買うのはSとAだけ。(この買い目の期待値は0.76で、基準1.5に届かない)"
+    "odds": 25.0,
+    "prob": 3.1,
+    "ev": 0.77,
+    "reason": "【候補の馬券】本命は7番スイミーユニバンス(能力指数61、展開に向く、予想10位)。 本命の買い目: 単勝 7(確率3.1%、いま25倍→最終予想25.0倍、期待値0.77)。 他の候補(展開に向き、脚質のデータがあり、期待値の基準を満たすもの): 複勝 7(確率11.9%、3.8→3.4倍、期待値0.41、7番能力指数61)。 馬連・ワイドは最大3点まで。候補が3点を超えるときは本命の単勝か複勝だけにする。このレースは2点を買う。\n【オッズの分析】市場の1〜3番人気は13・3・14番、モデルの予想上位3頭は13・3・14番(重なり3頭)。 13番 単勝4.1倍(市場24.4%→モデル19.2%)、複勝1.8倍(市場55.6%→モデル45.9%) / 3番 単勝5.3倍(市場18.9%→モデル15.4%)、複勝2.6倍(市場38.5%→モデル38.8%) / 14番 単勝6.6倍(市場15.2%→モデル12.0%)、複勝2.6倍(市場38.5%→モデル33.6%)。 馬券の種類ごとの最大期待値: 馬連 3-14(オッズ79.8倍・期待値3.42)、ワイド 3-14(オッズ26.2倍・期待値2.97)、複勝 3(オッズ2.6倍・期待値1.01)、単勝 5(オッズ46.2倍・期待値0.80)。 【オッズの推移と最終オッズ予想】推移: 約2時間前 26.6倍 → 約1時間前 25.6倍 → 約30分前 25.6倍 → 約15分前 25.6倍 → 最新 25倍。ほぼ横ばい。 最終オッズの予想 25.0倍(いま25倍)。\n【展開の予想】芝1200m・馬場良。このコースのふだんの前半3F−後半3Fは-0.4秒(マイナス = 前半が速い)。逃げたい馬2頭(2番 逃げ率40%・3番 逃げ率40%)、出走馬の構成からは前半が遅くなりそう(+0.2秒)。予想: 前半3F 34.4・後半3F 34.4(差 -0.3秒) = やや遅い。上位に来る馬の4角の位置はやや差し有利の見込み(予想 0.29、このコースの平均 0.27。0 = 先頭・1 = 最後方)。 最初のコーナーで前めにいた馬: 10番タナスーペルノーバ、14番スウィッチインラヴ、2番マナボニート、5番シーグルロス。 ※13頭は最初のコーナーの記録がなく、最終コーナーでの位置で代用している。 7番スイミーユニバンスは「後方」タイプ(最初のコーナーで上位75%、最終コーナーで上位75%)で、この展開では向く。能力指数61。\n【もし買うなら】本命は7番スイミーユニバンス(能力指数61)。単勝 7を買う(確率3.1%、いま25倍→最終予想25.0倍、期待値0.77)。信頼度C(36点)。\n【見送る理由】信頼度がC(36点)で、買うのはSとAだけ。(この買い目の期待値は0.77で、基準1.5に届かない)",
+    "why": "信頼度がC(36点)で、買うのはSとAだけ。(この買い目の期待値は0.77で、基準1.5に届かない)"
    },
    "gmode": "none",
    "date": "2026-12-19",
@@ -108636,54 +108736,54 @@
      "um": 13,
      "name": "マウンテンバローズ",
      "jockey": "川田 将雅",
-     "odds": 3.7,
-     "p_win": 21.7,
-     "p_top3": 49.1,
+     "odds": 4.1,
+     "p_win": 19.2,
+     "p_top3": 45.9,
      "rank": 1
     },
     {
      "um": 3,
      "name": "メランコリニスタ",
      "jockey": "岩田 望来",
-     "odds": 5.4,
-     "p_win": 14.9,
-     "p_top3": 38.5,
+     "odds": 5.3,
+     "p_win": 15.4,
+     "p_top3": 38.8,
      "rank": 2
     },
     {
      "um": 14,
      "name": "スウィッチインラヴ",
      "jockey": "北村 友一",
-     "odds": 7.0,
-     "p_win": 11.3,
-     "p_top3": 32.3,
+     "odds": 6.6,
+     "p_win": 12.0,
+     "p_top3": 33.6,
      "rank": 3
     },
     {
      "um": 2,
      "name": "マナボニート",
      "jockey": "菱田 裕二",
-     "odds": 7.6,
-     "p_win": 10.3,
-     "p_top3": 30.4,
+     "odds": 7.2,
+     "p_win": 10.9,
+     "p_top3": 31.5,
      "rank": 4
     },
     {
      "um": 6,
      "name": "グッドピース",
      "jockey": "鮫島克駿",
-     "odds": 9.0,
-     "p_win": 8.7,
-     "p_top3": 26.9,
+     "odds": 9.3,
+     "p_win": 8.5,
+     "p_top3": 26.1,
      "rank": 5
     },
     {
      "um": 4,
      "name": "デイトナチャンプ",
      "jockey": "吉村誠之助",
-     "odds": 11.1,
-     "p_win": 7.1,
-     "p_top3": 23.2,
+     "odds": 10.4,
+     "p_win": 7.6,
+     "p_top3": 24.3,
      "rank": 6
     }
    ],
@@ -108693,7 +108793,7 @@
      "type": "単勝",
      "combo": "7",
      "stake": 100.0,
-     "odds": 25.6
+     "odds": 25.0
     }
    ],
    "limits": {
