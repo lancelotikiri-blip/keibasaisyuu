@@ -99156,8 +99156,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:55",
-   "updated": "10:53:11",
-   "mtp": 1.8,
+   "updated": "10:54:12",
+   "mtp": 0.8,
    "horses": [
     {
      "um": 14,
@@ -99272,8 +99272,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:05",
-   "updated": "10:53:04",
-   "mtp": 11.9,
+   "updated": "10:56:04",
+   "mtp": 8.9,
    "horses": [
     {
      "um": 1,
@@ -99378,6 +99378,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040504",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:15",
+   "updated": "10:56:12",
+   "mtp": 18.8,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -99472,7 +99487,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 10:53 JST",
+ "updated": "2026-12-19 10:56 JST",
  "perf": {
   "buy": {
    "kpi": {
