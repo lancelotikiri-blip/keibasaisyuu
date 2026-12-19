@@ -99691,8 +99691,8 @@
    "race_no": 4.0,
    "race_name": "2歳新馬",
    "post_time": "11:35",
-   "updated": "11:32:05",
-   "mtp": 2.9,
+   "updated": "11:34:05",
+   "mtp": 0.9,
    "horses": [
     {
      "um": 12,
@@ -99799,6 +99799,21 @@
    ],
    "proposal": null,
    "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040505",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 5.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:05",
+   "updated": "11:46:05",
+   "mtp": 18.9,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -99893,7 +99908,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 11:32 JST",
+ "updated": "2026-12-19 11:46 JST",
  "perf": {
   "buy": {
    "kpi": {
