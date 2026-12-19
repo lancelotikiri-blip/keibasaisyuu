@@ -16322,6 +16322,7 @@
  },
  "202607040511": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -16332,118 +16333,121 @@
    "race_no": 11.0,
    "race_name": "尾頭橋S",
    "post_time": "15:20",
-   "updated": "15:14:21",
-   "mtp": 5.6,
+   "updated": "15:17:20",
+   "mtp": 2.7,
    "horses": [
     {
      "um": 1,
      "name": "アラレタバシル",
      "tan_ref": 6.6,
-     "tan_now": 6.6,
-     "tan_drop": 0.0,
+     "tan_now": 4.9,
+     "tan_drop": 0.258,
      "share_ref": 11.918,
-     "share_now": 11.918,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 16.25,
+     "fuku_drop": 0.316,
+     "combo_drop": 0.017,
+     "score": 0.361
     },
     {
-     "um": 2,
-     "name": "ミスタージーティー",
-     "tan_ref": 16.1,
-     "tan_now": 16.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.886,
-     "share_now": 4.886,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "ショウサンジョージ",
+     "tan_ref": 7.5,
+     "tan_now": 6.5,
+     "tan_drop": 0.133,
+     "share_ref": 10.488,
+     "share_now": 12.25,
+     "fuku_drop": 0.1,
+     "combo_drop": 0.028,
+     "score": 0.177
     },
     {
      "um": 3,
      "name": "ロードヴォイジャー",
      "tan_ref": 13.8,
-     "tan_now": 13.8,
-     "tan_drop": 0.0,
+     "tan_now": 12.6,
+     "tan_drop": 0.087,
      "share_ref": 5.7,
-     "share_now": 5.7,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 6.319,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.088,
+     "score": 0.124
+    },
+    {
+     "um": 6,
+     "name": "タガノアバンドーネ",
+     "tan_ref": 2.2,
+     "tan_now": 2.4,
+     "tan_drop": -0.091,
+     "share_ref": 35.755,
+     "share_now": 33.177,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.013,
+     "score": 0.043
     },
     {
      "um": 4,
      "name": "ケーヴァラ",
      "tan_ref": 28.4,
-     "tan_now": 28.4,
-     "tan_drop": 0.0,
+     "tan_now": 43.3,
+     "tan_drop": -0.525,
      "share_ref": 2.77,
-     "share_now": 2.77,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "タマモキャリコ",
-     "tan_ref": 13.8,
-     "tan_now": 13.8,
-     "tan_drop": 0.0,
-     "share_ref": 5.7,
-     "share_now": 5.7,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 1.839,
+     "fuku_drop": 0.13,
+     "combo_drop": -0.22,
+     "score": 0.039
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 68.9,
-     "now": 68.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 6.8,
-     "now": 6.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "6-8",
      "ref": 7.0,
-     "now": 7.0,
-     "drop": 0.0
+     "now": 5.6,
+     "drop": 0.2
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-10",
+     "ref": 7.9,
+     "now": 6.6,
+     "drop": 0.165
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 8.0,
-     "now": 8.0,
-     "drop": 0.0
+     "combo": "1-10",
+     "ref": 6.1,
+     "now": 5.1,
+     "drop": 0.164
     },
     {
      "bt": "wide",
      "combo": "6-10",
      "ref": 3.7,
-     "now": 3.7,
-     "drop": 0.0
+     "now": 3.1,
+     "drop": 0.162
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 8.5,
+     "now": 7.3,
+     "drop": 0.141
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 1番アラレタバシルに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル38%・市場評価36%→49%、合成42%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 1番アラレタバシルに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル38%・市場評価36%→49%、合成42%)。"
  },
  "202609050511": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050511",
    "date": "2026-12-19",
@@ -16451,8 +16455,8 @@
    "race_no": 11.0,
    "race_name": "タンザナイトS",
    "post_time": "15:30",
-   "updated": "15:14:28",
-   "mtp": 15.5,
+   "updated": "15:17:27",
+   "mtp": 12.5,
    "horses": [
     {
      "um": 1,
@@ -16552,9 +16556,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
