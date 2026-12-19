@@ -13693,6 +13693,7 @@
  },
  "202606050503": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -13703,65 +13704,187 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:05",
-   "updated": "10:59:05",
-   "mtp": 5.9,
+   "updated": "11:02:05",
+   "mtp": 2.9,
    "horses": [
-    {
-     "um": 1,
-     "name": "コンクレデンツァ",
-     "tan_ref": 89.9,
-     "tan_now": 89.9,
-     "tan_drop": 0.0,
-     "share_ref": 0.879,
-     "share_now": 0.879,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 2,
      "name": "サトノエスパーダ",
      "tan_ref": 7.2,
-     "tan_now": 7.2,
-     "tan_drop": 0.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.306,
      "share_ref": 10.972,
-     "share_now": 10.972,
+     "share_now": 15.767,
+     "fuku_drop": 0.304,
+     "combo_drop": 0.077,
+     "score": 0.435
+    },
+    {
+     "um": 14,
+     "name": "メイダイ",
+     "tan_ref": 5.4,
+     "tan_now": 4.5,
+     "tan_drop": 0.167,
+     "share_ref": 14.629,
+     "share_now": 17.519,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.06,
+     "score": 0.167
+    },
+    {
+     "um": 8,
+     "name": "ホウオウビリーヴ",
+     "tan_ref": 3.2,
+     "tan_now": 2.8,
+     "tan_drop": 0.125,
+     "share_ref": 24.686,
+     "share_now": 28.155,
+     "fuku_drop": 0.067,
+     "combo_drop": -0.069,
+     "score": 0.145
+    },
+    {
+     "um": 6,
+     "name": "カペラテソーロ",
+     "tan_ref": 6.0,
+     "tan_now": 5.6,
+     "tan_drop": 0.067,
+     "share_ref": 13.166,
+     "share_now": 14.077,
+     "fuku_drop": 0.222,
+     "combo_drop": -0.022,
+     "score": 0.133
+    },
+    {
+     "um": 3,
+     "name": "マイネルヘルリッヒ",
+     "tan_ref": 20.6,
+     "tan_now": 30.3,
+     "tan_drop": -0.471,
+     "share_ref": 3.835,
+     "share_now": 2.602,
+     "fuku_drop": 0.106,
+     "combo_drop": -0.087,
+     "score": 0.032
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-10-12",
+     "ref": 79.5,
+     "now": 53.9,
+     "drop": 0.322
+    },
+    {
+     "bt": "umaren",
+     "combo": "2-10",
+     "ref": 38.9,
+     "now": 27.7,
+     "drop": 0.288
+    },
+    {
+     "bt": "wide",
+     "combo": "2-9",
+     "ref": 33.2,
+     "now": 23.8,
+     "drop": 0.283
+    },
+    {
+     "bt": "wide",
+     "combo": "2-10",
+     "ref": 12.4,
+     "now": 8.9,
+     "drop": 0.282
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 3.1,
+     "now": 2.3,
+     "drop": 0.258
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040504": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202607040504",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:15",
+   "updated": "11:02:12",
+   "mtp": 12.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "バードギール",
+     "tan_ref": 26.8,
+     "tan_now": 26.8,
+     "tan_drop": 0.0,
+     "share_ref": 2.962,
+     "share_now": 2.962,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "マイネルヘルリッヒ",
-     "tan_ref": 20.6,
-     "tan_now": 20.6,
+     "name": "エデンヴァレー",
+     "tan_ref": 23.0,
+     "tan_now": 23.0,
      "tan_drop": 0.0,
-     "share_ref": 3.835,
-     "share_now": 3.835,
+     "share_ref": 3.451,
+     "share_now": 3.451,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "タッカーヴィーチェ",
+     "tan_ref": 38.1,
+     "tan_now": 38.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.084,
+     "share_now": 2.084,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "ニシノメガミサマ",
-     "tan_ref": 36.6,
-     "tan_now": 36.6,
+     "name": "ヴェスタル",
+     "tan_ref": 18.5,
+     "tan_now": 18.5,
      "tan_drop": 0.0,
-     "share_ref": 2.158,
-     "share_now": 2.158,
+     "share_ref": 4.291,
+     "share_now": 4.291,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "カペラテソーロ",
-     "tan_ref": 6.0,
-     "tan_now": 6.0,
+     "name": "アニエーネ",
+     "tan_ref": 4.1,
+     "tan_now": 4.1,
      "tan_drop": 0.0,
-     "share_ref": 13.166,
-     "share_now": 13.166,
+     "share_ref": 19.361,
+     "share_now": 19.361,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -13770,65 +13893,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 67.9,
-     "now": 67.9,
+     "combo": "5-12",
+     "ref": 46.3,
+     "now": 46.3,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 6.0,
-     "now": 6.0,
+     "combo": "5-14",
+     "ref": 39.2,
+     "now": 39.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-16",
-     "ref": 21.8,
-     "now": 21.8,
+     "combo": "6-7",
+     "ref": 18.7,
+     "now": 18.7,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 60.2,
-     "now": 60.2,
+     "combo": "6-8",
+     "ref": 14.9,
+     "now": 14.9,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 5.8,
-     "now": 5.8,
+     "combo": "6-9",
+     "ref": 13.6,
+     "now": 13.6,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202607040504": {
-  "cps": [],
-  "last": {
-   "race_id": "202607040504",
-   "date": "2026-12-19",
-   "venue": "中京",
-   "race_no": 4.0,
-   "race_name": "2歳未勝利",
-   "post_time": "11:15",
-   "updated": "10:59:12",
-   "mtp": 15.8,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
