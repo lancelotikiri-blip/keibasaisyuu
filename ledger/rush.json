@@ -13817,6 +13817,7 @@
  },
  "202607040504": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -13826,8 +13827,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:15",
-   "updated": "11:05:05",
-   "mtp": 9.9,
+   "updated": "11:08:05",
+   "mtp": 6.9,
    "horses": [
     {
      "um": 1,
@@ -13928,11 +13929,127 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050504": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050504",
+   "date": "2026-12-19",
+   "venue": "阪神",
+   "race_no": 4.0,
+   "race_name": "3歳以上障害OP",
+   "post_time": "11:25",
+   "updated": "11:08:12",
+   "mtp": 16.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "サマーアゲイン",
+     "tan_ref": 18.1,
+     "tan_now": 18.1,
+     "tan_drop": 0.0,
+     "share_ref": 4.382,
+     "share_now": 4.382,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "アルマーザアミール",
+     "tan_ref": 4.4,
+     "tan_now": 4.4,
+     "tan_drop": 0.0,
+     "share_ref": 18.025,
+     "share_now": 18.025,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ロードオールライト",
+     "tan_ref": 7.0,
+     "tan_now": 7.0,
+     "tan_drop": 0.0,
+     "share_ref": 11.33,
+     "share_now": 11.33,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ビーンスターク",
+     "tan_ref": 60.8,
+     "tan_now": 60.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.304,
+     "share_now": 1.304,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "コンバスチョン",
+     "tan_ref": 26.4,
+     "tan_now": 26.4,
+     "tan_drop": 0.0,
+     "share_ref": 3.004,
+     "share_now": 3.004,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 26.2,
+     "now": 26.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 52.0,
+     "now": 52.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 52.7,
+     "now": 52.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 27.6,
+     "now": 27.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 13.0,
+     "now": 13.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
