@@ -14572,105 +14572,105 @@
    "race_no": 6.0,
    "race_name": "2歳未勝利",
    "post_time": "12:35",
-   "updated": "12:31:05",
-   "mtp": 3.9,
+   "updated": "12:34:05",
+   "mtp": 0.9,
    "horses": [
     {
-     "um": 1,
-     "name": "ヴェルソドルチェ",
+     "um": 7,
+     "name": "アルフレッド",
      "tan_ref": 17.3,
-     "tan_now": 17.3,
-     "tan_drop": 0.0,
+     "tan_now": 9.9,
+     "tan_drop": 0.428,
      "share_ref": 4.601,
-     "share_now": 4.601,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ポルターガイスト",
-     "tan_ref": 13.9,
-     "tan_now": 13.9,
-     "tan_drop": 0.0,
-     "share_ref": 5.726,
-     "share_now": 5.726,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 8.037,
+     "fuku_drop": 0.235,
+     "combo_drop": 0.119,
+     "score": 0.558
     },
     {
      "um": 3,
      "name": "ナイトインチュニス",
      "tan_ref": 11.6,
-     "tan_now": 11.6,
-     "tan_drop": 0.0,
+     "tan_now": 7.9,
+     "tan_drop": 0.319,
      "share_ref": 6.862,
-     "share_now": 6.862,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 10.072,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.034,
+     "score": 0.382
     },
     {
-     "um": 5,
-     "name": "マンハッタンモーン",
-     "tan_ref": 152.5,
-     "tan_now": 152.5,
-     "tan_drop": 0.0,
-     "share_ref": 0.522,
-     "share_now": 0.522,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "プリームスリール",
+     "tan_ref": 5.4,
+     "tan_now": 3.7,
+     "tan_drop": 0.315,
+     "share_ref": 14.74,
+     "share_now": 21.505,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.0,
+     "score": 0.352
     },
     {
      "um": 6,
      "name": "スロノス",
      "tan_ref": 7.9,
-     "tan_now": 7.9,
-     "tan_drop": 0.0,
+     "tan_now": 6.4,
+     "tan_drop": 0.19,
      "share_ref": 10.075,
-     "share_now": 10.075,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 12.432,
+     "fuku_drop": 0.174,
+     "combo_drop": 0.065,
+     "score": 0.275
+    },
+    {
+     "um": 2,
+     "name": "ポルターガイスト",
+     "tan_ref": 13.9,
+     "tan_now": 12.9,
+     "tan_drop": 0.072,
+     "share_ref": 5.726,
+     "share_now": 6.168,
+     "fuku_drop": 0.229,
+     "combo_drop": -0.037,
+     "score": 0.141
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "6-15",
-     "ref": 16.9,
-     "now": 16.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-16",
-     "ref": 32.7,
-     "now": 32.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-17",
-     "ref": 15.5,
-     "now": 15.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-18",
-     "ref": 60.2,
-     "now": 60.2,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "7-9",
+     "ref": 86.6,
+     "now": 14.8,
+     "drop": 0.829
     },
     {
      "bt": "wide",
      "combo": "7-9",
      "ref": 20.0,
-     "now": 20.0,
-     "drop": 0.0
+     "now": 8.6,
+     "drop": 0.57
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-6-15",
+     "ref": 93.2,
+     "now": 56.5,
+     "drop": 0.394
+    },
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 16.9,
+     "now": 10.7,
+     "drop": 0.367
+    },
+    {
+     "bt": "wide",
+     "combo": "3-7",
+     "ref": 11.2,
+     "now": 7.1,
+     "drop": 0.366
     }
    ],
    "cps": [
@@ -14694,8 +14694,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:45",
-   "updated": "12:31:12",
-   "mtp": 13.8,
+   "updated": "12:34:12",
+   "mtp": 10.8,
    "horses": [
     {
      "um": 1,
