@@ -14933,6 +14933,7 @@
  },
  "202607040507": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -14943,118 +14944,121 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:05",
-   "updated": "12:58:05",
-   "mtp": 6.9,
+   "updated": "13:01:05",
+   "mtp": 3.9,
    "horses": [
     {
-     "um": 1,
-     "name": "ラグナトーレ",
-     "tan_ref": 35.5,
-     "tan_now": 35.5,
-     "tan_drop": 0.0,
-     "share_ref": 2.227,
-     "share_now": 2.227,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "ギンケイ",
+     "tan_ref": 10.2,
+     "tan_now": 4.3,
+     "tan_drop": 0.578,
+     "share_ref": 7.75,
+     "share_now": 18.461,
+     "fuku_drop": 0.4,
+     "combo_drop": 0.134,
+     "score": 0.765
     },
     {
-     "um": 2,
-     "name": "サルワールカミーズ",
-     "tan_ref": 8.1,
-     "tan_now": 8.1,
-     "tan_drop": 0.0,
-     "share_ref": 9.76,
-     "share_now": 9.76,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "ブルーメサンライズ",
+     "tan_ref": 7.0,
+     "tan_now": 4.8,
+     "tan_drop": 0.314,
+     "share_ref": 11.293,
+     "share_now": 16.538,
+     "fuku_drop": 0.292,
+     "combo_drop": -0.038,
+     "score": 0.402
     },
     {
      "um": 3,
      "name": "エコロストーム",
      "tan_ref": 14.0,
-     "tan_now": 14.0,
-     "tan_drop": 0.0,
+     "tan_now": 11.1,
+     "tan_drop": 0.207,
      "share_ref": 5.647,
-     "share_now": 5.647,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 7.151,
+     "fuku_drop": 0.281,
+     "combo_drop": -0.014,
+     "score": 0.292
     },
     {
      "um": 4,
      "name": "ワイルドミュール",
      "tan_ref": 22.5,
-     "tan_now": 22.5,
-     "tan_drop": 0.0,
+     "tan_now": 17.4,
+     "tan_drop": 0.227,
      "share_ref": 3.513,
-     "share_now": 3.513,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.562,
+     "fuku_drop": 0.128,
+     "combo_drop": 0.044,
+     "score": 0.287
     },
     {
-     "um": 5,
-     "name": "ベルソテイラ",
-     "tan_ref": 2.8,
-     "tan_now": 2.8,
-     "tan_drop": 0.0,
-     "share_ref": 28.233,
-     "share_now": 28.233,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "コイタマチャン",
+     "tan_ref": 53.4,
+     "tan_now": 45.8,
+     "tan_drop": 0.142,
+     "share_ref": 1.48,
+     "share_now": 1.733,
+     "fuku_drop": 0.062,
+     "combo_drop": 0.117,
+     "score": 0.219
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-15",
-     "ref": 55.1,
-     "now": 55.1,
-     "drop": 0.0
+     "combo": "7-11",
+     "ref": 36.5,
+     "now": 18.8,
+     "drop": 0.485
     },
     {
      "bt": "wide",
-     "combo": "6-16",
-     "ref": 77.1,
-     "now": 77.1,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 16.0,
+     "now": 8.9,
+     "drop": 0.444
     },
     {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 16.5,
-     "now": 16.5,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "5-7-10",
+     "ref": 74.8,
+     "now": 48.0,
+     "drop": 0.358
     },
     {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 19.2,
-     "now": 19.2,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "5-7",
+     "ref": 50.4,
+     "now": 34.1,
+     "drop": 0.323
     },
     {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 5.0,
-     "now": 5.0,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "4-7",
+     "ref": 44.8,
+     "now": 30.5,
+     "drop": 0.319
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 7番ギンケイに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル24%・市場評価29%→45%、合成32%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 7番ギンケイに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル24%・市場評価29%→45%、合成32%)。"
  },
  "202609050507": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050507",
    "date": "2026-12-19",
@@ -15062,8 +15066,8 @@
    "race_no": 7.0,
    "race_name": "2歳未勝利",
    "post_time": "13:15",
-   "updated": "12:58:12",
-   "mtp": 16.8,
+   "updated": "13:01:12",
+   "mtp": 13.8,
    "horses": [
     {
      "um": 1,
@@ -15163,9 +15167,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
