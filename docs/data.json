@@ -99807,13 +99807,112 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:05",
-   "updated": "11:49:05",
-   "mtp": 15.9,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:52:05",
+   "mtp": 12.9,
+   "horses": [
+    {
+     "um": 1,
+     "name": "シビックミニスター",
+     "tan_ref": 27.7,
+     "tan_now": 27.7,
+     "tan_drop": 0.0,
+     "share_ref": 2.797,
+     "share_now": 2.797,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "オースミルーナ",
+     "tan_ref": 94.2,
+     "tan_now": 94.2,
+     "tan_drop": 0.0,
+     "share_ref": 0.823,
+     "share_now": 0.823,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "セレナオトワ",
+     "tan_ref": 106.1,
+     "tan_now": 106.1,
+     "tan_drop": 0.0,
+     "share_ref": 0.73,
+     "share_now": 0.73,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "エクセルスレーブ",
+     "tan_ref": 48.0,
+     "tan_now": 48.0,
+     "tan_drop": 0.0,
+     "share_ref": 1.614,
+     "share_now": 1.614,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "カウペンス",
+     "tan_ref": 15.7,
+     "tan_now": 15.7,
+     "tan_drop": 0.0,
+     "share_ref": 4.935,
+     "share_now": 4.935,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 81.4,
+     "now": 81.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 13.2,
+     "now": 13.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 40.1,
+     "now": 40.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 31.5,
+     "now": 31.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 75.3,
+     "now": 75.3,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -99908,7 +100007,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 11:49 JST",
+ "updated": "2026-12-19 11:52 JST",
  "perf": {
   "buy": {
    "kpi": {
