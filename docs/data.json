@@ -101250,113 +101250,114 @@
    "race_no": 9.0,
    "race_name": "クリスマスローズS",
    "post_time": "14:10",
-   "updated": "14:04:05",
-   "mtp": 5.9,
+   "updated": "14:07:05",
+   "mtp": 2.9,
    "horses": [
-    {
-     "um": 1,
-     "name": "タイフーンナイン",
-     "tan_ref": 15.7,
-     "tan_now": 15.7,
-     "tan_drop": 0.0,
-     "share_ref": 5.009,
-     "share_now": 5.009,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 11,
      "name": "ジャスパートレノ",
      "tan_ref": 3.1,
-     "tan_now": 3.1,
-     "tan_drop": 0.0,
+     "tan_now": 2.8,
+     "tan_drop": 0.097,
      "share_ref": 25.37,
-     "share_now": 25.37,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 10,
-     "name": "ベルメサージュ",
-     "tan_ref": 107.4,
-     "tan_now": 107.4,
-     "tan_drop": 0.0,
-     "share_ref": 0.732,
-     "share_now": 0.732,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 28.333,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.026,
+     "score": 0.14
     },
     {
      "um": 9,
      "name": "ベニーバローズ",
      "tan_ref": 5.8,
-     "tan_now": 5.8,
-     "tan_drop": 0.0,
+     "tan_now": 5.4,
+     "tan_drop": 0.069,
      "share_ref": 13.56,
-     "share_now": 13.56,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 14.691,
+     "fuku_drop": 0.111,
+     "combo_drop": -0.026,
+     "score": 0.102
     },
     {
-     "um": 8,
-     "name": "タナコクシテンホウ",
-     "tan_ref": 54.5,
-     "tan_now": 54.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.443,
-     "share_now": 1.443,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 5,
+     "name": "シグレ",
+     "tan_ref": 3.8,
+     "tan_now": 3.5,
+     "tan_drop": 0.079,
+     "share_ref": 20.697,
+     "share_now": 22.666,
+     "fuku_drop": 0.062,
+     "combo_drop": -0.001,
+     "score": 0.098
+    },
+    {
+     "um": 1,
+     "name": "タイフーンナイン",
+     "tan_ref": 15.7,
+     "tan_now": 19.1,
+     "tan_drop": -0.217,
+     "share_ref": 5.009,
+     "share_now": 4.153,
+     "fuku_drop": 0.034,
+     "combo_drop": 0.045,
+     "score": 0.033
+    },
+    {
+     "um": 6,
+     "name": "コパノアクション",
+     "tan_ref": 34.1,
+     "tan_now": 40.2,
+     "tan_drop": -0.179,
+     "share_ref": 2.306,
+     "share_now": 1.973,
+     "fuku_drop": 0.098,
+     "combo_drop": -0.079,
+     "score": 0.029
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 65.3,
-     "now": 65.3,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "1-4",
+     "ref": 87.3,
+     "now": 66.5,
+     "drop": 0.238
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-9",
+     "ref": 38.2,
+     "now": 29.3,
+     "drop": 0.233
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 4.0,
-     "now": 4.0,
-     "drop": 0.0
+     "combo": "5-9",
+     "ref": 5.3,
+     "now": 4.2,
+     "drop": 0.208
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 40.4,
-     "now": 40.4,
-     "drop": 0.0
+     "combo": "1-5",
+     "ref": 12.2,
+     "now": 9.8,
+     "drop": 0.197
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 12.5,
-     "now": 12.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 17.2,
-     "now": 17.2,
-     "drop": 0.0
+     "combo": "1-11",
+     "ref": 9.7,
+     "now": 7.9,
+     "drop": 0.186
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202609050509",
@@ -101365,13 +101366,112 @@
    "race_no": 9.0,
    "race_name": "ポインセチアS",
    "post_time": "14:20",
-   "updated": "14:04:12",
-   "mtp": 15.8,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "14:07:12",
+   "mtp": 12.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "サンライズレガシー",
+     "tan_ref": 4.5,
+     "tan_now": 4.5,
+     "tan_drop": 0.0,
+     "share_ref": 17.662,
+     "share_now": 17.662,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ティエルニート",
+     "tan_ref": 69.6,
+     "tan_now": 69.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.142,
+     "share_now": 1.142,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ニシノマサムネ",
+     "tan_ref": 27.2,
+     "tan_now": 27.2,
+     "tan_drop": 0.0,
+     "share_ref": 2.922,
+     "share_now": 2.922,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ワンダーマーベル",
+     "tan_ref": 13.1,
+     "tan_now": 13.1,
+     "tan_drop": 0.0,
+     "share_ref": 6.067,
+     "share_now": 6.067,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ストライクアロー",
+     "tan_ref": 5.8,
+     "tan_now": 5.8,
+     "tan_drop": 0.0,
+     "share_ref": 13.703,
+     "share_now": 13.703,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 13.5,
+     "now": 13.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 14.7,
+     "now": 14.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 23.6,
+     "now": 23.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 58.3,
+     "now": 58.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 47.9,
+     "now": 47.9,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -101466,7 +101566,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 14:04 JST",
+ "updated": "2026-12-19 14:07 JST",
  "perf": {
   "buy": {
    "kpi": {
