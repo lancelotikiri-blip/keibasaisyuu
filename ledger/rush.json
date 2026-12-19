@@ -16704,105 +16704,105 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:01",
-   "updated": "15:53:20",
-   "mtp": 7.7,
+   "updated": "15:56:20",
+   "mtp": 4.7,
    "horses": [
     {
-     "um": 1,
-     "name": "タイキオーベロン",
-     "tan_ref": 49.7,
-     "tan_now": 49.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.601,
-     "share_now": 1.601,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "フロンティエール",
+     "tan_ref": 7.5,
+     "tan_now": 4.5,
+     "tan_drop": 0.4,
+     "share_ref": 10.612,
+     "share_now": 17.614,
+     "fuku_drop": 0.32,
+     "combo_drop": -0.016,
+     "score": 0.496
     },
     {
-     "um": 2,
-     "name": "ペプチドドリーム",
-     "tan_ref": 20.5,
-     "tan_now": 20.5,
-     "tan_drop": 0.0,
-     "share_ref": 3.882,
-     "share_now": 3.882,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "カズノダイジョウ",
+     "tan_ref": 18.8,
+     "tan_now": 14.5,
+     "tan_drop": 0.229,
+     "share_ref": 4.234,
+     "share_now": 5.466,
+     "fuku_drop": 0.1,
+     "combo_drop": 0.053,
+     "score": 0.285
     },
     {
-     "um": 3,
-     "name": "セクシーマージュ",
-     "tan_ref": 44.9,
-     "tan_now": 44.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.773,
-     "share_now": 1.773,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 18,
+     "name": "モンシーク",
+     "tan_ref": 8.5,
+     "tan_now": 7.0,
+     "tan_drop": 0.176,
+     "share_ref": 9.364,
+     "share_now": 11.323,
+     "fuku_drop": 0.241,
+     "combo_drop": -0.032,
+     "score": 0.249
     },
     {
-     "um": 4,
-     "name": "ヤマニンアレシス",
-     "tan_ref": 6.0,
-     "tan_now": 6.0,
-     "tan_drop": 0.0,
-     "share_ref": 13.265,
-     "share_now": 13.265,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "ベルサ",
+     "tan_ref": 4.9,
+     "tan_now": 4.2,
+     "tan_drop": 0.143,
+     "share_ref": 16.243,
+     "share_now": 18.872,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.029,
+     "score": 0.232
     },
     {
-     "um": 5,
-     "name": "コヴェナント",
-     "tan_ref": 133.2,
-     "tan_now": 133.2,
-     "tan_drop": 0.0,
-     "share_ref": 0.598,
-     "share_now": 0.598,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "ホーリーステップ",
+     "tan_ref": 14.4,
+     "tan_now": 14.7,
+     "tan_drop": -0.021,
+     "share_ref": 5.527,
+     "share_now": 5.392,
+     "fuku_drop": 0.151,
+     "combo_drop": 0.087,
+     "score": 0.089
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-16",
-     "ref": 70.2,
-     "now": 70.2,
-     "drop": 0.0
+     "combo": "7-11",
+     "ref": 18.1,
+     "now": 12.0,
+     "drop": 0.337
     },
     {
      "bt": "wide",
-     "combo": "6-18",
-     "ref": 35.6,
-     "now": 35.6,
-     "drop": 0.0
+     "combo": "4-11",
+     "ref": 8.8,
+     "now": 6.6,
+     "drop": 0.25
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 27.1,
-     "now": 27.1,
-     "drop": 0.0
+     "combo": "8-12",
+     "ref": 31.2,
+     "now": 23.8,
+     "drop": 0.237
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 61.7,
-     "now": 61.7,
-     "drop": 0.0
+     "combo": "11-18",
+     "ref": 7.8,
+     "now": 6.2,
+     "drop": 0.205
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 30.7,
-     "now": 30.7,
-     "drop": 0.0
+     "combo": "4-14",
+     "ref": 7.1,
+     "now": 5.7,
+     "drop": 0.197
     }
    ],
    "cps": [
@@ -16815,7 +16815,9 @@
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202609050512": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050512",
    "date": "2026-12-19",
@@ -16823,8 +16825,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:10",
-   "updated": "15:53:27",
-   "mtp": 16.5,
+   "updated": "15:56:27",
+   "mtp": 13.5,
    "horses": [
     {
      "um": 1,
@@ -16924,9 +16926,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
