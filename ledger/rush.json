@@ -15316,105 +15316,105 @@
    "race_no": 8.0,
    "race_name": "ヤングJSFR中京第1戦",
    "post_time": "13:35",
-   "updated": "13:31:05",
-   "mtp": 3.9,
+   "updated": "13:34:05",
+   "mtp": 0.9,
    "horses": [
     {
-     "um": 4,
-     "name": "レッドレグルス",
-     "tan_ref": 4.0,
-     "tan_now": 4.0,
-     "tan_drop": 0.0,
-     "share_ref": 19.903,
-     "share_now": 19.903,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.034,
-     "score": 0.017
+     "um": 12,
+     "name": "ジェゼロ",
+     "tan_ref": 8.9,
+     "tan_now": 7.4,
+     "tan_drop": 0.169,
+     "share_ref": 8.945,
+     "share_now": 10.718,
+     "fuku_drop": 0.259,
+     "combo_drop": 0.069,
+     "score": 0.281
+    },
+    {
+     "um": 9,
+     "name": "シュプリームレルム",
+     "tan_ref": 4.6,
+     "tan_now": 3.4,
+     "tan_drop": 0.261,
+     "share_ref": 17.307,
+     "share_now": 23.327,
+     "fuku_drop": -0.154,
+     "combo_drop": -0.055,
+     "score": 0.261
     },
     {
      "um": 11,
      "name": "ブリガンティン",
      "tan_ref": 9.2,
-     "tan_now": 9.2,
-     "tan_drop": 0.0,
+     "tan_now": 8.1,
+     "tan_drop": 0.12,
      "share_ref": 8.654,
-     "share_now": 8.654,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.026,
-     "score": 0.013
+     "share_now": 9.792,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.075,
+     "score": 0.217
     },
     {
-     "um": 12,
-     "name": "ジェゼロ",
-     "tan_ref": 8.9,
-     "tan_now": 8.9,
-     "tan_drop": 0.0,
-     "share_ref": 8.945,
-     "share_now": 8.945,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.024,
-     "score": 0.012
+     "um": 4,
+     "name": "レッドレグルス",
+     "tan_ref": 4.0,
+     "tan_now": 3.5,
+     "tan_drop": 0.125,
+     "share_ref": 19.903,
+     "share_now": 22.66,
+     "fuku_drop": 0.158,
+     "combo_drop": 0.063,
+     "score": 0.204
     },
     {
-     "um": 3,
-     "name": "コレデヨカロウ",
-     "tan_ref": 9.7,
-     "tan_now": 9.7,
-     "tan_drop": 0.0,
-     "share_ref": 8.208,
-     "share_now": 8.208,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.018,
-     "score": 0.009
-    },
-    {
-     "um": 1,
-     "name": "ウインヘリオドール",
-     "tan_ref": 19.2,
-     "tan_now": 19.2,
-     "tan_drop": 0.0,
-     "share_ref": 4.147,
-     "share_now": 4.147,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.008,
-     "score": 0.004
+     "um": 13,
+     "name": "ユメシルベ",
+     "tan_ref": 15.6,
+     "tan_now": 14.4,
+     "tan_drop": 0.077,
+     "share_ref": 5.103,
+     "share_now": 5.508,
+     "fuku_drop": 0.032,
+     "combo_drop": 0.004,
+     "score": 0.089
     }
    ],
    "combos": [
+    {
+     "bt": "wide",
+     "combo": "4-11",
+     "ref": 10.1,
+     "now": 6.5,
+     "drop": 0.356
+    },
+    {
+     "bt": "wide",
+     "combo": "4-5",
+     "ref": 25.4,
+     "now": 18.8,
+     "drop": 0.26
+    },
+    {
+     "bt": "wide",
+     "combo": "4-12",
+     "ref": 5.9,
+     "now": 4.5,
+     "drop": 0.237
+    },
+    {
+     "bt": "wide",
+     "combo": "4-15",
+     "ref": 48.2,
+     "now": 37.4,
+     "drop": 0.224
+    },
     {
      "bt": "sanrenpuku",
      "combo": "3-4-12",
      "ref": 87.8,
      "now": 69.8,
      "drop": 0.205
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "4-11-12",
-     "ref": 53.0,
-     "now": 42.9,
-     "drop": 0.191
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "4-11-13",
-     "ref": 89.8,
-     "now": 73.2,
-     "drop": 0.185
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "4-7-11",
-     "ref": 95.1,
-     "now": 78.2,
-     "drop": 0.178
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "4-12-13",
-     "ref": 78.7,
-     "now": 65.5,
-     "drop": 0.168
     }
    ],
    "cps": [
@@ -15438,8 +15438,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:45",
-   "updated": "13:31:12",
-   "mtp": 13.8,
+   "updated": "13:34:12",
+   "mtp": 10.8,
    "horses": [
     {
      "um": 1,
