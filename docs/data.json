@@ -101134,65 +101134,181 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:55",
-   "updated": "13:49:05",
-   "mtp": 5.9,
+   "updated": "13:52:05",
+   "mtp": 2.9,
+   "horses": [
+    {
+     "um": 7,
+     "name": "ステラノヴァ",
+     "tan_ref": 7.1,
+     "tan_now": 5.7,
+     "tan_drop": 0.197,
+     "share_ref": 11.204,
+     "share_now": 13.913,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.012,
+     "score": 0.253
+    },
+    {
+     "um": 15,
+     "name": "パープルガーネット",
+     "tan_ref": 13.8,
+     "tan_now": 11.5,
+     "tan_drop": 0.167,
+     "share_ref": 5.764,
+     "share_now": 6.896,
+     "fuku_drop": 0.047,
+     "combo_drop": 0.127,
+     "score": 0.244
+    },
+    {
+     "um": 13,
+     "name": "マーガレットクレア",
+     "tan_ref": 6.2,
+     "tan_now": 5.1,
+     "tan_drop": 0.177,
+     "share_ref": 12.831,
+     "share_now": 15.55,
+     "fuku_drop": 0.143,
+     "combo_drop": 0.005,
+     "score": 0.223
+    },
+    {
+     "um": 16,
+     "name": "チケットトゥヘブン",
+     "tan_ref": 6.5,
+     "tan_now": 6.4,
+     "tan_drop": 0.015,
+     "share_ref": 12.238,
+     "share_now": 12.391,
+     "fuku_drop": 0.174,
+     "combo_drop": 0.007,
+     "score": 0.071
+    },
+    {
+     "um": 6,
+     "name": "ブーケドリス",
+     "tan_ref": 2.9,
+     "tan_now": 2.7,
+     "tan_drop": 0.069,
+     "share_ref": 27.431,
+     "share_now": 29.371,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.003,
+     "score": 0.07
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-15",
+     "ref": 15.3,
+     "now": 9.4,
+     "drop": 0.386
+    },
+    {
+     "bt": "wide",
+     "combo": "9-11",
+     "ref": 61.6,
+     "now": 38.6,
+     "drop": 0.373
+    },
+    {
+     "bt": "wide",
+     "combo": "1-15",
+     "ref": 88.4,
+     "now": 55.5,
+     "drop": 0.372
+    },
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 9.8,
+     "now": 6.7,
+     "drop": 0.316
+    },
+    {
+     "bt": "wide",
+     "combo": "3-9",
+     "ref": 32.6,
+     "now": 24.3,
+     "drop": 0.255
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 7番ステラノヴァに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル35%・市場評価36%→43%、合成39%)。"
+  },
+  {
+   "race_id": "202607040509",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 9.0,
+   "race_name": "クリスマスローズS",
+   "post_time": "14:10",
+   "updated": "13:52:12",
+   "mtp": 17.8,
    "horses": [
     {
      "um": 1,
-     "name": "パシーヴ",
-     "tan_ref": 30.4,
-     "tan_now": 30.4,
+     "name": "タイフーンナイン",
+     "tan_ref": 15.7,
+     "tan_now": 15.7,
      "tan_drop": 0.0,
-     "share_ref": 2.617,
-     "share_now": 2.617,
+     "share_ref": 5.009,
+     "share_now": 5.009,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 2,
-     "name": "シスター",
-     "tan_ref": 19.0,
-     "tan_now": 19.0,
+     "um": 11,
+     "name": "ジャスパートレノ",
+     "tan_ref": 3.1,
+     "tan_now": 3.1,
      "tan_drop": 0.0,
-     "share_ref": 4.187,
-     "share_now": 4.187,
+     "share_ref": 25.37,
+     "share_now": 25.37,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 3,
-     "name": "エルムラント",
-     "tan_ref": 13.3,
-     "tan_now": 13.3,
+     "um": 10,
+     "name": "ベルメサージュ",
+     "tan_ref": 107.4,
+     "tan_now": 107.4,
      "tan_drop": 0.0,
-     "share_ref": 5.981,
-     "share_now": 5.981,
+     "share_ref": 0.732,
+     "share_now": 0.732,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 4,
-     "name": "ハニーオーケストラ",
-     "tan_ref": 35.3,
-     "tan_now": 35.3,
+     "um": 9,
+     "name": "ベニーバローズ",
+     "tan_ref": 5.8,
+     "tan_now": 5.8,
      "tan_drop": 0.0,
-     "share_ref": 2.254,
-     "share_now": 2.254,
+     "share_ref": 13.56,
+     "share_now": 13.56,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 5,
-     "name": "ヴェネチアンキング",
-     "tan_ref": 87.7,
-     "tan_now": 87.7,
+     "um": 8,
+     "name": "タナコクシテンホウ",
+     "tan_ref": 54.5,
+     "tan_now": 54.5,
      "tan_drop": 0.0,
-     "share_ref": 0.907,
-     "share_now": 0.907,
+     "share_ref": 1.443,
+     "share_now": 1.443,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -101201,46 +101317,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-15",
-     "ref": 9.8,
-     "now": 9.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-16",
-     "ref": 3.2,
-     "now": 3.2,
+     "combo": "7-10",
+     "ref": 65.3,
+     "now": 65.3,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "7-9",
-     "ref": 15.4,
-     "now": 15.4,
+     "ref": 4.0,
+     "now": 4.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 42.8,
-     "now": 42.8,
+     "combo": "7-8",
+     "ref": 40.4,
+     "now": 40.4,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 20.5,
-     "now": 20.5,
+     "combo": "6-11",
+     "ref": 12.5,
+     "now": 12.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 17.2,
+     "now": 17.2,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -101335,7 +101448,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 13:49 JST",
+ "updated": "2026-12-19 13:52 JST",
  "perf": {
   "buy": {
    "kpi": {
