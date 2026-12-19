@@ -101016,8 +101016,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:45",
-   "updated": "13:37:12",
-   "mtp": 7.8,
+   "updated": "13:40:12",
+   "mtp": 4.8,
    "horses": [
     {
      "um": 1,
@@ -101131,13 +101131,112 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:55",
-   "updated": "13:37:05",
-   "mtp": 17.9,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "13:40:05",
+   "mtp": 14.9,
+   "horses": [
+    {
+     "um": 1,
+     "name": "パシーヴ",
+     "tan_ref": 30.4,
+     "tan_now": 30.4,
+     "tan_drop": 0.0,
+     "share_ref": 2.617,
+     "share_now": 2.617,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "シスター",
+     "tan_ref": 19.0,
+     "tan_now": 19.0,
+     "tan_drop": 0.0,
+     "share_ref": 4.187,
+     "share_now": 4.187,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "エルムラント",
+     "tan_ref": 13.3,
+     "tan_now": 13.3,
+     "tan_drop": 0.0,
+     "share_ref": 5.981,
+     "share_now": 5.981,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ハニーオーケストラ",
+     "tan_ref": 35.3,
+     "tan_now": 35.3,
+     "tan_drop": 0.0,
+     "share_ref": 2.254,
+     "share_now": 2.254,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ヴェネチアンキング",
+     "tan_ref": 87.7,
+     "tan_now": 87.7,
+     "tan_drop": 0.0,
+     "share_ref": 0.907,
+     "share_now": 0.907,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 9.8,
+     "now": 9.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-16",
+     "ref": 3.2,
+     "now": 3.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 15.4,
+     "now": 15.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 42.8,
+     "now": 42.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 20.5,
+     "now": 20.5,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -101232,7 +101331,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 13:37 JST",
+ "updated": "2026-12-19 13:40 JST",
  "perf": {
   "buy": {
    "kpi": {
