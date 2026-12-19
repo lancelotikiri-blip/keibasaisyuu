@@ -16705,8 +16705,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:01",
-   "updated": "15:59:21",
-   "mtp": 1.6,
+   "updated": "16:00:28",
+   "mtp": 0.5,
    "horses": [
     {
      "um": 14,
@@ -16717,7 +16717,7 @@
      "share_ref": 10.612,
      "share_now": 17.614,
      "fuku_drop": 0.32,
-     "combo_drop": -0.016,
+     "combo_drop": -0.015,
      "score": 0.496
     },
     {
@@ -16729,8 +16729,8 @@
      "share_ref": 4.234,
      "share_now": 5.466,
      "fuku_drop": 0.1,
-     "combo_drop": 0.053,
-     "score": 0.285
+     "combo_drop": 0.051,
+     "score": 0.284
     },
     {
      "um": 18,
@@ -16741,7 +16741,7 @@
      "share_ref": 9.364,
      "share_now": 11.323,
      "fuku_drop": 0.241,
-     "combo_drop": -0.032,
+     "combo_drop": -0.03,
      "score": 0.249
     },
     {
@@ -16753,7 +16753,7 @@
      "share_ref": 16.243,
      "share_now": 18.872,
      "fuku_drop": 0.25,
-     "combo_drop": 0.029,
+     "combo_drop": 0.027,
      "score": 0.232
     },
     {
@@ -16765,8 +16765,8 @@
      "share_ref": 5.527,
      "share_now": 5.392,
      "fuku_drop": 0.151,
-     "combo_drop": 0.087,
-     "score": 0.089
+     "combo_drop": 0.071,
+     "score": 0.081
     }
    ],
    "combos": [
@@ -16818,6 +16818,7 @@
  },
  "202609050512": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -16827,8 +16828,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:10",
-   "updated": "15:59:28",
-   "mtp": 10.5,
+   "updated": "16:02:27",
+   "mtp": 7.5,
    "horses": [
     {
      "um": 1,
@@ -16929,11 +16930,30 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202606050512": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050512",
+   "date": "2026-12-19",
+   "venue": "中山",
+   "race_no": 12.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "16:20",
+   "updated": "16:02:20",
+   "mtp": 17.7,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
