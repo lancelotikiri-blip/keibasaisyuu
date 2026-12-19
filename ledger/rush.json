@@ -13817,6 +13817,7 @@
  },
  "202607040504": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -13827,118 +13828,121 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:15",
-   "updated": "11:08:05",
-   "mtp": 6.9,
+   "updated": "11:11:05",
+   "mtp": 3.9,
    "horses": [
     {
-     "um": 1,
-     "name": "バードギール",
-     "tan_ref": 26.8,
-     "tan_now": 26.8,
-     "tan_drop": 0.0,
-     "share_ref": 2.962,
-     "share_now": 2.962,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "イグナイトフィール",
+     "tan_ref": 7.4,
+     "tan_now": 3.6,
+     "tan_drop": 0.514,
+     "share_ref": 10.727,
+     "share_now": 22.142,
+     "fuku_drop": 0.263,
+     "combo_drop": 0.115,
+     "score": 0.65
     },
     {
-     "um": 3,
-     "name": "エデンヴァレー",
-     "tan_ref": 23.0,
-     "tan_now": 23.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.451,
-     "share_now": 3.451,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "ウィンザーローズ",
+     "tan_ref": 14.3,
+     "tan_now": 12.3,
+     "tan_drop": 0.14,
+     "share_ref": 5.551,
+     "share_now": 6.481,
+     "fuku_drop": 0.341,
+     "combo_drop": 0.022,
+     "score": 0.253
     },
     {
-     "um": 4,
-     "name": "タッカーヴィーチェ",
-     "tan_ref": 38.1,
-     "tan_now": 38.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.084,
-     "share_now": 2.084,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 2,
+     "name": "ラッパースヴィル",
+     "tan_ref": 12.8,
+     "tan_now": 11.9,
+     "tan_drop": 0.07,
+     "share_ref": 6.202,
+     "share_now": 6.698,
+     "fuku_drop": 0.314,
+     "combo_drop": 0.02,
+     "score": 0.174
     },
     {
      "um": 5,
      "name": "ヴェスタル",
      "tan_ref": 18.5,
-     "tan_now": 18.5,
-     "tan_drop": 0.0,
+     "tan_now": 17.1,
+     "tan_drop": 0.076,
      "share_ref": 4.291,
-     "share_now": 4.291,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.661,
+     "fuku_drop": 0.032,
+     "combo_drop": -0.118,
+     "score": 0.085
     },
     {
-     "um": 6,
-     "name": "アニエーネ",
-     "tan_ref": 4.1,
-     "tan_now": 4.1,
-     "tan_drop": 0.0,
-     "share_ref": 19.361,
-     "share_now": 19.361,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 1,
+     "name": "バードギール",
+     "tan_ref": 26.8,
+     "tan_now": 33.6,
+     "tan_drop": -0.254,
+     "share_ref": 2.962,
+     "share_now": 2.372,
+     "fuku_drop": -0.182,
+     "combo_drop": 0.123,
+     "score": 0.062
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-12",
-     "ref": 46.3,
-     "now": 46.3,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "7-10",
+     "ref": 55.6,
+     "now": 34.4,
+     "drop": 0.381
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 39.2,
-     "now": 39.2,
-     "drop": 0.0
+     "combo": "10-15",
+     "ref": 13.4,
+     "now": 8.4,
+     "drop": 0.373
+    },
+    {
+     "bt": "umaren",
+     "combo": "10-15",
+     "ref": 31.4,
+     "now": 21.3,
+     "drop": 0.322
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 18.7,
-     "now": 18.7,
-     "drop": 0.0
+     "combo": "1-2",
+     "ref": 57.0,
+     "now": 38.7,
+     "drop": 0.321
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 14.9,
-     "now": 14.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 13.6,
-     "now": 13.6,
-     "drop": 0.0
+     "combo": "1-10",
+     "ref": 26.5,
+     "now": 18.3,
+     "drop": 0.309
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 10番イグナイトフィールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル32%・市場評価36%→47%、合成38%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 10番イグナイトフィールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル32%・市場評価36%→47%、合成38%)。"
  },
  "202609050504": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050504",
    "date": "2026-12-19",
@@ -13946,8 +13950,8 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害OP",
    "post_time": "11:25",
-   "updated": "11:08:12",
-   "mtp": 16.8,
+   "updated": "11:11:12",
+   "mtp": 13.8,
    "horses": [
     {
      "um": 1,
@@ -14047,9 +14051,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
