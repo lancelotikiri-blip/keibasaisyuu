@@ -100216,8 +100216,8 @@
    "race_no": 6.0,
    "race_name": "2歳未勝利",
    "post_time": "12:35",
-   "updated": "12:25:05",
-   "mtp": 9.9,
+   "updated": "12:28:05",
+   "mtp": 6.9,
    "horses": [
     {
      "um": 1,
@@ -100318,10 +100318,123 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050506",
+   "date": "2026-12-19",
+   "venue": "阪神",
+   "race_no": 6.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:45",
+   "updated": "12:28:12",
+   "mtp": 16.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "サンパレイユ",
+     "tan_ref": 2.2,
+     "tan_now": 2.2,
+     "tan_drop": 0.0,
+     "share_ref": 35.975,
+     "share_now": 35.975,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "リサーガム",
+     "tan_ref": 3.9,
+     "tan_now": 3.9,
+     "tan_drop": 0.0,
+     "share_ref": 20.294,
+     "share_now": 20.294,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ウィザードビルド",
+     "tan_ref": 64.3,
+     "tan_now": 64.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.231,
+     "share_now": 1.231,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "キャディクラシコ",
+     "tan_ref": 25.6,
+     "tan_now": 25.6,
+     "tan_drop": 0.0,
+     "share_ref": 3.092,
+     "share_now": 3.092,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "タイキブルーイエン",
+     "tan_ref": 19.7,
+     "tan_now": 19.7,
+     "tan_drop": 0.0,
+     "share_ref": 4.018,
+     "share_now": 4.018,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 67.0,
+     "now": 67.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 35.1,
+     "now": 35.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 40.6,
+     "now": 40.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 9.0,
+     "now": 9.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 8.4,
+     "now": 8.4,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -100416,7 +100529,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 12:25 JST",
+ "updated": "2026-12-19 12:28 JST",
  "perf": {
   "buy": {
    "kpi": {
