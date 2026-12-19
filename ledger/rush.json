@@ -15305,6 +15305,7 @@
  },
  "202607040508": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -15315,32 +15316,44 @@
    "race_no": 8.0,
    "race_name": "ヤングJSFR中京第1戦",
    "post_time": "13:35",
-   "updated": "13:28:05",
-   "mtp": 6.9,
+   "updated": "13:31:05",
+   "mtp": 3.9,
    "horses": [
     {
-     "um": 1,
-     "name": "ウインヘリオドール",
-     "tan_ref": 19.2,
-     "tan_now": 19.2,
+     "um": 4,
+     "name": "レッドレグルス",
+     "tan_ref": 4.0,
+     "tan_now": 4.0,
      "tan_drop": 0.0,
-     "share_ref": 4.147,
-     "share_now": 4.147,
+     "share_ref": 19.903,
+     "share_now": 19.903,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.034,
+     "score": 0.017
     },
     {
-     "um": 2,
-     "name": "ケイツールピア",
-     "tan_ref": 56.6,
-     "tan_now": 56.6,
+     "um": 11,
+     "name": "ブリガンティン",
+     "tan_ref": 9.2,
+     "tan_now": 9.2,
      "tan_drop": 0.0,
-     "share_ref": 1.407,
-     "share_now": 1.407,
+     "share_ref": 8.654,
+     "share_now": 8.654,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.026,
+     "score": 0.013
+    },
+    {
+     "um": 12,
+     "name": "ジェゼロ",
+     "tan_ref": 8.9,
+     "tan_now": 8.9,
+     "tan_drop": 0.0,
+     "share_ref": 8.945,
+     "share_now": 8.945,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.024,
+     "score": 0.012
     },
     {
      "um": 3,
@@ -15351,82 +15364,73 @@
      "share_ref": 8.208,
      "share_now": 8.208,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.018,
+     "score": 0.009
     },
     {
-     "um": 4,
-     "name": "レッドレグルス",
-     "tan_ref": 4.0,
-     "tan_now": 4.0,
+     "um": 1,
+     "name": "ウインヘリオドール",
+     "tan_ref": 19.2,
+     "tan_now": 19.2,
      "tan_drop": 0.0,
-     "share_ref": 19.903,
-     "share_now": 19.903,
+     "share_ref": 4.147,
+     "share_now": 4.147,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "サイモンノーブル",
-     "tan_ref": 44.1,
-     "tan_now": 44.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.805,
-     "share_now": 1.805,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.008,
+     "score": 0.004
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-9",
-     "ref": 17.4,
-     "now": 17.4,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "3-4-12",
+     "ref": 87.8,
+     "now": 69.8,
+     "drop": 0.205
     },
     {
-     "bt": "wide",
-     "combo": "5-12",
-     "ref": 35.0,
-     "now": 35.0,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "4-11-12",
+     "ref": 53.0,
+     "now": 42.9,
+     "drop": 0.191
     },
     {
-     "bt": "wide",
-     "combo": "5-16",
-     "ref": 68.3,
-     "now": 68.3,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "4-11-13",
+     "ref": 89.8,
+     "now": 73.2,
+     "drop": 0.185
     },
     {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 97.8,
-     "now": 97.8,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "4-7-11",
+     "ref": 95.1,
+     "now": 78.2,
+     "drop": 0.178
     },
     {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 9.6,
-     "now": 9.6,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "4-12-13",
+     "ref": 78.7,
+     "now": 65.5,
+     "drop": 0.168
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202609050508": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050508",
    "date": "2026-12-19",
@@ -15434,8 +15438,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:45",
-   "updated": "13:28:12",
-   "mtp": 16.8,
+   "updated": "13:31:12",
+   "mtp": 13.8,
    "horses": [
     {
      "um": 1,
@@ -15535,9 +15539,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
