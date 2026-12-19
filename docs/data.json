@@ -101875,8 +101875,8 @@
    "race_no": 11.0,
    "race_name": "尾頭橋S",
    "post_time": "15:20",
-   "updated": "15:17:20",
-   "mtp": 2.7,
+   "updated": "15:19:21",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 1,
@@ -101991,8 +101991,8 @@
    "race_no": 11.0,
    "race_name": "タンザナイトS",
    "post_time": "15:30",
-   "updated": "15:17:27",
-   "mtp": 12.5,
+   "updated": "15:20:20",
+   "mtp": 9.7,
    "horses": [
     {
      "um": 1,
@@ -102191,7 +102191,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 15:17 JST",
+ "updated": "2026-12-19 15:20 JST",
  "perf": {
   "buy": {
    "kpi": {
