@@ -16198,6 +16198,7 @@
  },
  "202606050510": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -16208,114 +16209,133 @@
    "race_no": 10.0,
    "race_name": "香取特別",
    "post_time": "15:05",
-   "updated": "14:59:20",
-   "mtp": 5.7,
+   "updated": "15:02:20",
+   "mtp": 2.7,
    "horses": [
-    {
-     "um": 1,
-     "name": "シャローファースト",
-     "tan_ref": 2.7,
-     "tan_now": 2.7,
-     "tan_drop": 0.0,
-     "share_ref": 28.911,
-     "share_now": 28.911,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 9,
      "name": "ホークライト",
      "tan_ref": 9.1,
-     "tan_now": 9.1,
-     "tan_drop": 0.0,
+     "tan_now": 7.8,
+     "tan_drop": 0.143,
      "share_ref": 8.578,
-     "share_now": 8.578,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 10.035,
+     "fuku_drop": 0.118,
+     "combo_drop": -0.023,
+     "score": 0.178
     },
     {
-     "um": 8,
-     "name": "スカイドゥエラー",
-     "tan_ref": 27.1,
-     "tan_now": 27.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.88,
-     "share_now": 2.88,
+     "um": 4,
+     "name": "トクシースタローン",
+     "tan_ref": 14.2,
+     "tan_now": 12.5,
+     "tan_drop": 0.12,
+     "share_ref": 5.497,
+     "share_now": 6.262,
+     "fuku_drop": 0.158,
+     "combo_drop": -0.008,
+     "score": 0.167
+    },
+    {
+     "um": 1,
+     "name": "シャローファースト",
+     "tan_ref": 2.7,
+     "tan_now": 2.3,
+     "tan_drop": 0.148,
+     "share_ref": 28.911,
+     "share_now": 34.031,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.058,
+     "score": 0.148
     },
     {
      "um": 7,
      "name": "タケルムサシ",
      "tan_ref": 2.0,
-     "tan_now": 2.0,
-     "tan_drop": 0.0,
+     "tan_now": 2.1,
+     "tan_drop": -0.05,
      "share_ref": 39.03,
-     "share_now": 39.03,
+     "share_now": 37.272,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.014,
+     "score": 0.007
     },
     {
-     "um": 6,
-     "name": "ジェーケーボンバー",
-     "tan_ref": 21.8,
-     "tan_now": 21.8,
-     "tan_drop": 0.0,
-     "share_ref": 3.581,
-     "share_now": 3.581,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "um": 8,
+     "name": "スカイドゥエラー",
+     "tan_ref": 27.1,
+     "tan_now": 53.6,
+     "tan_drop": -0.978,
+     "share_ref": 2.88,
+     "share_now": 1.46,
+     "fuku_drop": -0.576,
+     "combo_drop": -0.196,
      "score": 0.0
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 22.7,
-     "now": 22.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 65.2,
-     "now": 65.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "6-7",
      "ref": 9.8,
-     "now": 9.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-9",
-     "ref": 7.8,
      "now": 7.8,
-     "drop": 0.0
+     "drop": 0.204
     },
     {
      "bt": "wide",
-     "combo": "5-8",
-     "ref": 39.6,
-     "now": 39.6,
-     "drop": 0.0
+     "combo": "4-9",
+     "ref": 8.3,
+     "now": 7.1,
+     "drop": 0.145
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-7-9",
+     "ref": 88.3,
+     "now": 76.6,
+     "drop": 0.133
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-7",
+     "ref": 2.6,
+     "now": 2.3,
+     "drop": 0.115
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-7-9",
+     "ref": 50.2,
+     "now": 44.5,
+     "drop": 0.114
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番ホークライトに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル35%・市場評価37%→43%、合成38%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 9番ホークライトに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル35%・市場評価37%→43%、合成38%)。"
+ },
+ "202607040511": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040511",
+   "date": "2026-12-19",
+   "venue": "中京",
+   "race_no": 11.0,
+   "race_name": "尾頭橋S",
+   "post_time": "15:20",
+   "updated": "15:02:27",
+   "mtp": 17.5,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
