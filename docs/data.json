@@ -100448,113 +100448,114 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:55",
-   "updated": "12:49:05",
-   "mtp": 5.9,
+   "updated": "12:52:05",
+   "mtp": 2.9,
    "horses": [
     {
-     "um": 1,
-     "name": "キタノウインクル",
-     "tan_ref": 104.6,
-     "tan_now": 104.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.761,
-     "share_now": 0.761,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 4,
+     "name": "スプロケット",
+     "tan_ref": 3.2,
+     "tan_now": 2.6,
+     "tan_drop": 0.188,
+     "share_ref": 24.891,
+     "share_now": 30.403,
+     "fuku_drop": 0.133,
+     "combo_drop": 0.016,
+     "score": 0.236
+    },
+    {
+     "um": 9,
+     "name": "サマーグリーン",
+     "tan_ref": 21.7,
+     "tan_now": 19.1,
+     "tan_drop": 0.12,
+     "share_ref": 3.671,
+     "share_now": 4.139,
+     "fuku_drop": 0.032,
+     "combo_drop": 0.192,
+     "score": 0.225
+    },
+    {
+     "um": 15,
+     "name": "ブリリアントアイズ",
+     "tan_ref": 26.8,
+     "tan_now": 23.3,
+     "tan_drop": 0.131,
+     "share_ref": 2.972,
+     "share_now": 3.393,
+     "fuku_drop": 0.079,
+     "combo_drop": -0.002,
+     "score": 0.154
     },
     {
      "um": 2,
      "name": "マーゴットミニョン",
      "tan_ref": 77.2,
-     "tan_now": 77.2,
-     "tan_drop": 0.0,
+     "tan_now": 99.7,
+     "tan_drop": -0.291,
      "share_ref": 1.032,
-     "share_now": 1.032,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 0.793,
+     "fuku_drop": 0.185,
+     "combo_drop": 0.081,
+     "score": 0.096
     },
     {
-     "um": 3,
-     "name": "モドゥットゥイオ",
-     "tan_ref": 110.8,
-     "tan_now": 110.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.719,
-     "share_now": 0.719,
+     "um": 12,
+     "name": "シスタリーララ",
+     "tan_ref": 3.8,
+     "tan_now": 3.5,
+     "tan_drop": 0.079,
+     "share_ref": 20.961,
+     "share_now": 22.585,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "スプロケット",
-     "tan_ref": 3.2,
-     "tan_now": 3.2,
-     "tan_drop": 0.0,
-     "share_ref": 24.891,
-     "share_now": 24.891,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ダンスチャフト",
-     "tan_ref": 90.7,
-     "tan_now": 90.7,
-     "tan_drop": 0.0,
-     "share_ref": 0.878,
-     "share_now": 0.878,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.006,
+     "score": 0.079
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 31.5,
-     "now": 31.5,
-     "drop": 0.0
+     "combo": "6-9",
+     "ref": 42.8,
+     "now": 27.7,
+     "drop": 0.353
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 22.3,
-     "now": 22.3,
-     "drop": 0.0
+     "combo": "9-11",
+     "ref": 29.4,
+     "now": 19.1,
+     "drop": 0.35
     },
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 7.6,
-     "now": 7.6,
-     "drop": 0.0
+     "combo": "9-15",
+     "ref": 36.8,
+     "now": 24.1,
+     "drop": 0.345
     },
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 32.4,
-     "now": 32.4,
-     "drop": 0.0
+     "combo": "9-12",
+     "ref": 16.6,
+     "now": 11.4,
+     "drop": 0.313
     },
     {
      "bt": "wide",
-     "combo": "7-15",
-     "ref": 18.6,
-     "now": 18.6,
-     "drop": 0.0
+     "combo": "2-4",
+     "ref": 34.6,
+     "now": 23.8,
+     "drop": 0.312
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202607040507",
@@ -100563,13 +100564,112 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:05",
-   "updated": "12:49:12",
-   "mtp": 15.8,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:52:12",
+   "mtp": 12.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ラグナトーレ",
+     "tan_ref": 35.5,
+     "tan_now": 35.5,
+     "tan_drop": 0.0,
+     "share_ref": 2.227,
+     "share_now": 2.227,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "サルワールカミーズ",
+     "tan_ref": 8.1,
+     "tan_now": 8.1,
+     "tan_drop": 0.0,
+     "share_ref": 9.76,
+     "share_now": 9.76,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "エコロストーム",
+     "tan_ref": 14.0,
+     "tan_now": 14.0,
+     "tan_drop": 0.0,
+     "share_ref": 5.647,
+     "share_now": 5.647,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ワイルドミュール",
+     "tan_ref": 22.5,
+     "tan_now": 22.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.513,
+     "share_now": 3.513,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ベルソテイラ",
+     "tan_ref": 2.8,
+     "tan_now": 2.8,
+     "tan_drop": 0.0,
+     "share_ref": 28.233,
+     "share_now": 28.233,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 55.1,
+     "now": 55.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-16",
+     "ref": 77.1,
+     "now": 77.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 16.5,
+     "now": 16.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 19.2,
+     "now": 19.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 5.0,
+     "now": 5.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -100664,7 +100764,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 12:49 JST",
+ "updated": "2026-12-19 12:52 JST",
  "perf": {
   "buy": {
    "kpi": {
