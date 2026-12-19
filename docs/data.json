@@ -99273,8 +99273,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:05",
-   "updated": "11:02:05",
-   "mtp": 2.9,
+   "updated": "11:04:05",
+   "mtp": 0.9,
    "horses": [
     {
      "um": 2,
@@ -99389,8 +99389,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:15",
-   "updated": "11:02:12",
-   "mtp": 12.8,
+   "updated": "11:05:05",
+   "mtp": 9.9,
    "horses": [
     {
      "um": 1,
@@ -99589,7 +99589,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 11:02 JST",
+ "updated": "2026-12-19 11:05 JST",
  "perf": {
   "buy": {
    "kpi": {
