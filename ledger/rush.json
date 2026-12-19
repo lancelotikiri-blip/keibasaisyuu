@@ -15429,6 +15429,7 @@
  },
  "202609050508": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -15439,115 +15440,116 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:45",
-   "updated": "13:40:12",
-   "mtp": 4.8,
+   "updated": "13:43:12",
+   "mtp": 1.8,
    "horses": [
     {
      "um": 1,
      "name": "ゲタリア",
      "tan_ref": 5.0,
-     "tan_now": 5.0,
-     "tan_drop": 0.0,
+     "tan_now": 3.5,
+     "tan_drop": 0.3,
      "share_ref": 15.855,
-     "share_now": 15.855,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 10,
-     "name": "エチゴドラゴン",
-     "tan_ref": 6.8,
-     "tan_now": 6.8,
-     "tan_drop": 0.0,
-     "share_ref": 11.658,
-     "share_now": 11.658,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 9,
-     "name": "クラックショット",
-     "tan_ref": 7.0,
-     "tan_now": 7.0,
-     "tan_drop": 0.0,
-     "share_ref": 11.325,
-     "share_now": 11.325,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "メイショウオグマ",
-     "tan_ref": 18.6,
-     "tan_now": 18.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.262,
-     "share_now": 4.262,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 22.561,
+     "fuku_drop": -0.083,
+     "combo_drop": -0.066,
+     "score": 0.3
     },
     {
      "um": 7,
      "name": "レッドフレーザー",
      "tan_ref": 8.9,
-     "tan_now": 8.9,
-     "tan_drop": 0.0,
+     "tan_now": 7.1,
+     "tan_drop": 0.202,
      "share_ref": 8.907,
-     "share_now": 8.907,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 11.122,
+     "fuku_drop": 0.056,
+     "combo_drop": 0.041,
+     "score": 0.24
+    },
+    {
+     "um": 5,
+     "name": "ココロヅヨサ",
+     "tan_ref": 2.9,
+     "tan_now": 3.0,
+     "tan_drop": -0.034,
+     "share_ref": 27.336,
+     "share_now": 26.322,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.057,
+     "score": 0.075
+    },
+    {
+     "um": 10,
+     "name": "エチゴドラゴン",
+     "tan_ref": 6.8,
+     "tan_now": 8.7,
+     "tan_drop": -0.279,
+     "share_ref": 11.658,
+     "share_now": 9.076,
+     "fuku_drop": 0.103,
+     "combo_drop": -0.215,
+     "score": 0.031
+    },
+    {
+     "um": 8,
+     "name": "メイショウオグマ",
+     "tan_ref": 18.6,
+     "tan_now": 20.1,
+     "tan_drop": -0.081,
+     "share_ref": 4.262,
+     "share_now": 3.929,
+     "fuku_drop": 0.1,
+     "combo_drop": -0.051,
+     "score": 0.03
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-4-5",
-     "ref": 7.4,
-     "now": 7.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-3-5",
-     "ref": 94.0,
-     "now": 94.0,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 5.1,
+     "now": 3.3,
+     "drop": 0.353
     },
     {
      "bt": "wide",
-     "combo": "9-10",
-     "ref": 3.8,
-     "now": 3.8,
-     "drop": 0.0
+     "combo": "7-9",
+     "ref": 12.3,
+     "now": 8.4,
+     "drop": 0.317
     },
     {
      "bt": "wide",
-     "combo": "8-10",
-     "ref": 23.1,
-     "now": 23.1,
-     "drop": 0.0
+     "combo": "1-7",
+     "ref": 5.9,
+     "now": 4.3,
+     "drop": 0.271
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 12.1,
-     "now": 12.1,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 6.5,
+     "now": 4.8,
+     "drop": 0.262
+    },
+    {
+     "bt": "wide",
+     "combo": "1-8",
+     "ref": 10.9,
+     "now": 8.1,
+     "drop": 0.257
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 1番ゲタリアに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル48%・市場評価56%→51%、合成49%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 1番ゲタリアに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル48%・市場評価56%→51%、合成49%)。"
  },
  "202606050508": {
   "cps": [
@@ -15560,8 +15562,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:55",
-   "updated": "13:40:05",
-   "mtp": 14.9,
+   "updated": "13:43:05",
+   "mtp": 11.9,
    "horses": [
     {
      "um": 1,
