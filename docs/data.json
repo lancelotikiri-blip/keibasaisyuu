@@ -98598,10 +98598,107 @@
    "race_no": 1.0,
    "race_name": "2歳未勝利",
    "post_time": "10:05",
-   "updated": "10:02:05",
-   "mtp": 2.9,
-   "horses": [],
-   "combos": [],
+   "updated": "10:04:04",
+   "mtp": 0.9,
+   "horses": [
+    {
+     "um": 6,
+     "name": "カレラ",
+     "tan_ref": 26.1,
+     "tan_now": 15.0,
+     "tan_drop": 0.425,
+     "share_ref": 3.028,
+     "share_now": 5.195,
+     "fuku_drop": 0.241,
+     "combo_drop": 0.185,
+     "score": 0.59
+    },
+    {
+     "um": 14,
+     "name": "ダノンマローネ",
+     "tan_ref": 1.7,
+     "tan_now": 1.5,
+     "tan_drop": 0.118,
+     "share_ref": 46.486,
+     "share_now": 51.949,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.033,
+     "score": 0.134
+    },
+    {
+     "um": 9,
+     "name": "サンクレセント",
+     "tan_ref": 10.9,
+     "tan_now": 13.1,
+     "tan_drop": -0.202,
+     "share_ref": 7.25,
+     "share_now": 5.948,
+     "fuku_drop": 0.138,
+     "combo_drop": 0.027,
+     "score": 0.055
+    },
+    {
+     "um": 15,
+     "name": "ヤマニンスペッキオ",
+     "tan_ref": 24.5,
+     "tan_now": 27.6,
+     "tan_drop": -0.127,
+     "share_ref": 3.226,
+     "share_now": 2.823,
+     "fuku_drop": -0.28,
+     "combo_drop": 0.104,
+     "score": 0.052
+    },
+    {
+     "um": 5,
+     "name": "スノーノート",
+     "tan_ref": 6.7,
+     "tan_now": 8.1,
+     "tan_drop": -0.209,
+     "share_ref": 11.795,
+     "share_now": 9.62,
+     "fuku_drop": 0.067,
+     "combo_drop": -0.041,
+     "score": 0.02
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 36.9,
+     "now": 15.1,
+     "drop": 0.591
+    },
+    {
+     "bt": "wide",
+     "combo": "9-10",
+     "ref": 82.0,
+     "now": 46.9,
+     "drop": 0.428
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-14-15",
+     "ref": 89.7,
+     "now": 53.3,
+     "drop": 0.406
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-14",
+     "ref": 20.4,
+     "now": 13.2,
+     "drop": 0.353
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 6.3,
+     "now": 4.7,
+     "drop": 0.254
+    }
+   ],
    "cps": [
     4,
     8,
@@ -98617,10 +98714,107 @@
    "race_no": 2.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:15",
-   "updated": "10:02:11",
-   "mtp": 12.8,
-   "horses": [],
-   "combos": [],
+   "updated": "10:05:05",
+   "mtp": 9.9,
+   "horses": [
+    {
+     "um": 1,
+     "name": "サトノロザリー",
+     "tan_ref": 21.2,
+     "tan_now": 21.2,
+     "tan_drop": 0.0,
+     "share_ref": 3.738,
+     "share_now": 3.738,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ゴンタ",
+     "tan_ref": 9.3,
+     "tan_now": 9.3,
+     "tan_drop": 0.0,
+     "share_ref": 8.522,
+     "share_now": 8.522,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "メトロポリターナ",
+     "tan_ref": 86.9,
+     "tan_now": 86.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.912,
+     "share_now": 0.912,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "トーアエレクトラム",
+     "tan_ref": 42.1,
+     "tan_now": 42.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.882,
+     "share_now": 1.882,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "リバーソニック",
+     "tan_ref": 11.8,
+     "tan_now": 11.8,
+     "tan_drop": 0.0,
+     "share_ref": 6.716,
+     "share_now": 6.716,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 37.2,
+     "now": 37.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-12",
+     "ref": 32.7,
+     "now": 32.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-14",
+     "ref": 23.0,
+     "now": 23.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 12.2,
+     "now": 12.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 35.7,
+     "now": 35.7,
+     "drop": 0.0
+    }
+   ],
    "cps": [
     15
    ],
@@ -98720,7 +98914,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 10:02 JST",
+ "updated": "2026-12-19 10:05 JST",
  "perf": {
   "buy": {
    "kpi": {
