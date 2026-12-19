@@ -99851,56 +99851,20 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:05",
-   "updated": "11:58:05",
-   "mtp": 6.9,
+   "updated": "12:01:05",
+   "mtp": 3.9,
    "horses": [
     {
-     "um": 1,
-     "name": "シビックミニスター",
-     "tan_ref": 27.7,
-     "tan_now": 27.7,
+     "um": 14,
+     "name": "グレートディール",
+     "tan_ref": 16.8,
+     "tan_now": 16.8,
      "tan_drop": 0.0,
-     "share_ref": 2.797,
-     "share_now": 2.797,
+     "share_ref": 4.612,
+     "share_now": 4.612,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "オースミルーナ",
-     "tan_ref": 94.2,
-     "tan_now": 94.2,
-     "tan_drop": 0.0,
-     "share_ref": 0.823,
-     "share_now": 0.823,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "セレナオトワ",
-     "tan_ref": 106.1,
-     "tan_now": 106.1,
-     "tan_drop": 0.0,
-     "share_ref": 0.73,
-     "share_now": 0.73,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "エクセルスレーブ",
-     "tan_ref": 48.0,
-     "tan_now": 48.0,
-     "tan_drop": 0.0,
-     "share_ref": 1.614,
-     "share_now": 1.614,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.081,
+     "score": 0.041
     },
     {
      "um": 5,
@@ -99911,53 +99875,90 @@
      "share_ref": 4.935,
      "share_now": 4.935,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.077,
+     "score": 0.039
+    },
+    {
+     "um": 11,
+     "name": "ユイノネライウチ",
+     "tan_ref": 50.8,
+     "tan_now": 50.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.525,
+     "share_now": 1.525,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.04,
+     "score": 0.02
+    },
+    {
+     "um": 13,
+     "name": "ゴーゴーノリチャン",
+     "tan_ref": 73.2,
+     "tan_now": 73.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.058,
+     "share_now": 1.058,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.031,
+     "score": 0.015
+    },
+    {
+     "um": 1,
+     "name": "シビックミニスター",
+     "tan_ref": 27.7,
+     "tan_now": 27.7,
+     "tan_drop": 0.0,
+     "share_ref": 2.797,
+     "share_now": 2.797,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.02,
+     "score": 0.01
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 81.4,
-     "now": 81.4,
-     "drop": 0.0
+     "combo": "11-14",
+     "ref": 42.7,
+     "now": 26.8,
+     "drop": 0.372
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 13.2,
-     "now": 13.2,
-     "drop": 0.0
+     "combo": "3-14",
+     "ref": 67.5,
+     "now": 44.3,
+     "drop": 0.344
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 40.1,
-     "now": 40.1,
-     "drop": 0.0
+     "combo": "1-14",
+     "ref": 16.8,
+     "now": 11.3,
+     "drop": 0.327
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 31.5,
-     "now": 31.5,
-     "drop": 0.0
+     "combo": "10-14",
+     "ref": 66.9,
+     "now": 46.4,
+     "drop": 0.306
     },
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 75.3,
-     "now": 75.3,
-     "drop": 0.0
+     "combo": "5-7",
+     "ref": 3.6,
+     "now": 2.5,
+     "drop": 0.306
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202609050505",
@@ -99966,8 +99967,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:15",
-   "updated": "11:58:12",
-   "mtp": 16.8,
+   "updated": "12:01:12",
+   "mtp": 13.8,
    "horses": [
     {
      "um": 1,
@@ -100067,9 +100068,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -100164,7 +100167,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 11:58 JST",
+ "updated": "2026-12-19 12:01 JST",
  "perf": {
   "buy": {
    "kpi": {
