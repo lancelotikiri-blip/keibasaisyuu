@@ -13445,6 +13445,7 @@
  },
  "202607040503": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -13454,8 +13455,8 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:45",
-   "updated": "10:35:05",
-   "mtp": 9.9,
+   "updated": "10:38:05",
+   "mtp": 6.9,
    "horses": [
     {
      "um": 1,
@@ -13556,11 +13557,127 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050503": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050503",
+   "date": "2026-12-19",
+   "venue": "阪神",
+   "race_no": 3.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:55",
+   "updated": "10:38:12",
+   "mtp": 16.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "メイワモットキラリ",
+     "tan_ref": 4.4,
+     "tan_now": 4.4,
+     "tan_drop": 0.0,
+     "share_ref": 18.034,
+     "share_now": 18.034,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "スナークゴーギャン",
+     "tan_ref": 25.2,
+     "tan_now": 25.2,
+     "tan_drop": 0.0,
+     "share_ref": 3.149,
+     "share_now": 3.149,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "キタノライコウ",
+     "tan_ref": 7.4,
+     "tan_now": 7.4,
+     "tan_drop": 0.0,
+     "share_ref": 10.723,
+     "share_now": 10.723,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "テクノロージア",
+     "tan_ref": 10.7,
+     "tan_now": 10.7,
+     "tan_drop": 0.0,
+     "share_ref": 7.416,
+     "share_now": 7.416,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "カクエイ",
+     "tan_ref": 35.3,
+     "tan_now": 35.3,
+     "tan_drop": 0.0,
+     "share_ref": 2.248,
+     "share_now": 2.248,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "4-14",
+     "ref": 4.2,
+     "now": 4.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 13.4,
+     "now": 13.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 39.5,
+     "now": 39.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 46.3,
+     "now": 46.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 56.7,
+     "now": 56.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
