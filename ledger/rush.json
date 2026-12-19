@@ -16828,8 +16828,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:10",
-   "updated": "16:02:27",
-   "mtp": 7.5,
+   "updated": "16:05:27",
+   "mtp": 4.5,
    "horses": [
     {
      "um": 1,
@@ -16939,7 +16939,9 @@
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202606050512": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050512",
    "date": "2026-12-19",
@@ -16947,13 +16949,113 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:20",
-   "updated": "16:02:20",
-   "mtp": 17.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "16:05:21",
+   "mtp": 14.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "モリノレッドスター",
+     "tan_ref": 14.8,
+     "tan_now": 14.8,
+     "tan_drop": 0.0,
+     "share_ref": 5.324,
+     "share_now": 5.324,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "エコロシード",
+     "tan_ref": 2.2,
+     "tan_now": 2.2,
+     "tan_drop": 0.0,
+     "share_ref": 35.817,
+     "share_now": 35.817,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "サザンウォリアー",
+     "tan_ref": 147.4,
+     "tan_now": 147.4,
+     "tan_drop": 0.0,
+     "share_ref": 0.535,
+     "share_now": 0.535,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "キャッチアシーフ",
+     "tan_ref": 16.2,
+     "tan_now": 16.2,
+     "tan_drop": 0.0,
+     "share_ref": 4.864,
+     "share_now": 4.864,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "オオナミコナミ",
+     "tan_ref": 36.6,
+     "tan_now": 36.6,
+     "tan_drop": 0.0,
+     "share_ref": 2.153,
+     "share_now": 2.153,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-16",
+     "ref": 52.9,
+     "now": 52.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 28.9,
+     "now": 28.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 10.3,
+     "now": 10.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 50.9,
+     "now": 50.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 15.3,
+     "now": 15.3,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
