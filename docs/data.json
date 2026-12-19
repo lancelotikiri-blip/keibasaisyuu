@@ -100900,8 +100900,8 @@
    "race_no": 8.0,
    "race_name": "ヤングJSFR中京第1戦",
    "post_time": "13:35",
-   "updated": "13:25:05",
-   "mtp": 9.9,
+   "updated": "13:28:05",
+   "mtp": 6.9,
    "horses": [
     {
      "um": 1,
@@ -101002,10 +101002,123 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050508",
+   "date": "2026-12-19",
+   "venue": "阪神",
+   "race_no": 8.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:45",
+   "updated": "13:28:12",
+   "mtp": 16.8,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ゲタリア",
+     "tan_ref": 5.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.0,
+     "share_ref": 15.855,
+     "share_now": 15.855,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "エチゴドラゴン",
+     "tan_ref": 6.8,
+     "tan_now": 6.8,
+     "tan_drop": 0.0,
+     "share_ref": 11.658,
+     "share_now": 11.658,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "クラックショット",
+     "tan_ref": 7.0,
+     "tan_now": 7.0,
+     "tan_drop": 0.0,
+     "share_ref": 11.325,
+     "share_now": 11.325,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "メイショウオグマ",
+     "tan_ref": 18.6,
+     "tan_now": 18.6,
+     "tan_drop": 0.0,
+     "share_ref": 4.262,
+     "share_now": 4.262,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "レッドフレーザー",
+     "tan_ref": 8.9,
+     "tan_now": 8.9,
+     "tan_drop": 0.0,
+     "share_ref": 8.907,
+     "share_now": 8.907,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-5",
+     "ref": 7.4,
+     "now": 7.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-5",
+     "ref": 94.0,
+     "now": 94.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "9-10",
+     "ref": 3.8,
+     "now": 3.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 23.1,
+     "now": 23.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 12.1,
+     "now": 12.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -101100,7 +101213,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-19 13:25 JST",
+ "updated": "2026-12-19 13:28 JST",
  "perf": {
   "buy": {
    "kpi": {
