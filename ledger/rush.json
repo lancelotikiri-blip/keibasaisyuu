@@ -19794,6 +19794,7 @@
  },
  "202607040609": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -19804,115 +19805,116 @@
    "race_no": 9.0,
    "race_name": "寒椿賞",
    "post_time": "14:00",
-   "updated": "13:55:31",
-   "mtp": 4.5,
+   "updated": "13:58:32",
+   "mtp": 1.5,
    "horses": [
     {
-     "um": 1,
-     "name": "ヤングゼネラル",
-     "tan_ref": 85.6,
-     "tan_now": 85.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.925,
-     "share_now": 0.925,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "デザートキャンドル",
+     "tan_ref": 8.8,
+     "tan_now": 6.2,
+     "tan_drop": 0.295,
+     "share_ref": 8.993,
+     "share_now": 12.743,
+     "fuku_drop": 0.258,
+     "combo_drop": 0.028,
+     "score": 0.387
     },
     {
-     "um": 2,
-     "name": "パッションシーザー",
-     "tan_ref": 21.2,
-     "tan_now": 21.2,
-     "tan_drop": 0.0,
-     "share_ref": 3.733,
-     "share_now": 3.733,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "アヴナント",
-     "tan_ref": 170.9,
-     "tan_now": 170.9,
-     "tan_drop": 0.0,
-     "share_ref": 0.463,
-     "share_now": 0.463,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "マルモリマイベスト",
-     "tan_ref": 24.5,
-     "tan_now": 24.5,
-     "tan_drop": 0.0,
-     "share_ref": 3.23,
-     "share_now": 3.23,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "パストザクラウン",
+     "tan_ref": 9.8,
+     "tan_now": 7.1,
+     "tan_drop": 0.276,
+     "share_ref": 8.075,
+     "share_now": 11.127,
+     "fuku_drop": 0.12,
+     "combo_drop": 0.042,
+     "score": 0.333
     },
     {
      "um": 5,
      "name": "ペアスターロード",
      "tan_ref": 3.3,
-     "tan_now": 3.3,
-     "tan_drop": 0.0,
+     "tan_now": 2.3,
+     "tan_drop": 0.303,
      "share_ref": 23.982,
-     "share_now": 23.982,
+     "share_now": 34.35,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.006,
+     "score": 0.303
+    },
+    {
+     "um": 13,
+     "name": "ウンディーネ",
+     "tan_ref": 61.1,
+     "tan_now": 68.0,
+     "tan_drop": -0.113,
+     "share_ref": 1.295,
+     "share_now": 1.162,
+     "fuku_drop": 0.293,
+     "combo_drop": 0.185,
+     "score": 0.18
+    },
+    {
+     "um": 4,
+     "name": "マルモリマイベスト",
+     "tan_ref": 24.5,
+     "tan_now": 22.4,
+     "tan_drop": 0.086,
+     "share_ref": 3.23,
+     "share_now": 3.527,
+     "fuku_drop": 0.088,
+     "combo_drop": 0.011,
+     "score": 0.118
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 73.2,
-     "now": 73.2,
-     "drop": 0.0
+     "combo": "12-14",
+     "ref": 11.9,
+     "now": 7.5,
+     "drop": 0.37
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 88.6,
-     "now": 88.6,
-     "drop": 0.0
+     "combo": "5-13",
+     "ref": 47.8,
+     "now": 32.2,
+     "drop": 0.326
     },
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 84.6,
-     "now": 84.6,
-     "drop": 0.0
+     "combo": "8-13",
+     "ref": 87.4,
+     "now": 64.3,
+     "drop": 0.264
+    },
+    {
+     "bt": "umaren",
+     "combo": "8-12",
+     "ref": 35.3,
+     "now": 26.2,
+     "drop": 0.258
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 20.4,
-     "now": 20.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 24.7,
-     "now": 24.7,
-     "drop": 0.0
+     "combo": "8-11",
+     "ref": 18.6,
+     "now": 14.3,
+     "drop": 0.231
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番デザートキャンドルに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル26%・市場評価22%→30%、合成27%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 12番デザートキャンドルに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル26%・市場評価22%→30%、合成27%)。"
  },
  "202606050609": {
   "cps": [
@@ -19925,8 +19927,8 @@
    "race_no": 9.0,
    "race_name": "チバテレ杯",
    "post_time": "14:10",
-   "updated": "13:55:24",
-   "mtp": 14.6,
+   "updated": "13:58:25",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
