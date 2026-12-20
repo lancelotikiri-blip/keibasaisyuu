@@ -17810,6 +17810,7 @@
  },
  "202609050603": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -17820,65 +17821,187 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:53:31",
-   "mtp": 6.5,
+   "updated": "10:56:31",
+   "mtp": 3.5,
+   "horses": [
+    {
+     "um": 3,
+     "name": "ルーメンルーナエ",
+     "tan_ref": 4.6,
+     "tan_now": 3.2,
+     "tan_drop": 0.304,
+     "share_ref": 17.172,
+     "share_now": 24.363,
+     "fuku_drop": 0.214,
+     "combo_drop": -0.047,
+     "score": 0.369
+    },
+    {
+     "um": 9,
+     "name": "アスクゴクジョウ",
+     "tan_ref": 1.9,
+     "tan_now": 1.5,
+     "tan_drop": 0.211,
+     "share_ref": 41.575,
+     "share_now": 51.974,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.002,
+     "score": 0.211
+    },
+    {
+     "um": 16,
+     "name": "クリノアペイロン",
+     "tan_ref": 16.5,
+     "tan_now": 23.8,
+     "tan_drop": -0.442,
+     "share_ref": 4.787,
+     "share_now": 3.276,
+     "fuku_drop": 0.345,
+     "combo_drop": 0.073,
+     "score": 0.14
+    },
+    {
+     "um": 11,
+     "name": "コスモクラウン",
+     "tan_ref": 30.2,
+     "tan_now": 43.5,
+     "tan_drop": -0.44,
+     "share_ref": 2.616,
+     "share_now": 1.792,
+     "fuku_drop": 0.054,
+     "combo_drop": 0.115,
+     "score": 0.074
+    },
+    {
+     "um": 8,
+     "name": "トロフィーズ",
+     "tan_ref": 18.8,
+     "tan_now": 23.4,
+     "tan_drop": -0.245,
+     "share_ref": 4.202,
+     "share_now": 3.332,
+     "fuku_drop": 0.038,
+     "combo_drop": 0.06,
+     "score": 0.042
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "9-16",
+     "ref": 5.3,
+     "now": 3.7,
+     "drop": 0.302
+    },
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 29.2,
+     "now": 20.8,
+     "drop": 0.288
+    },
+    {
+     "bt": "wide",
+     "combo": "3-13",
+     "ref": 9.9,
+     "now": 7.1,
+     "drop": 0.283
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "8-9-11",
+     "ref": 68.7,
+     "now": 50.6,
+     "drop": 0.263
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 5.7,
+     "now": 4.2,
+     "drop": 0.263
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 3番ルーメンルーナエに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル56%・市場評価44%→55%、合成56%)。"
+  },
+  "note": "4分前の確認: 3番ルーメンルーナエに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル56%・市場評価44%→55%、合成56%)。"
+ },
+ "202607040604": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202607040604",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:10",
+   "updated": "10:56:24",
+   "mtp": 13.6,
    "horses": [
     {
      "um": 1,
-     "name": "アシャカブラーヴ",
-     "tan_ref": 48.2,
-     "tan_now": 48.2,
+     "name": "ナリタライズ",
+     "tan_ref": 77.6,
+     "tan_now": 77.6,
      "tan_drop": 0.0,
-     "share_ref": 1.639,
-     "share_now": 1.639,
+     "share_ref": 1.02,
+     "share_now": 1.02,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 2,
-     "name": "トルネードサンダー",
-     "tan_ref": 52.8,
-     "tan_now": 52.8,
+     "name": "サマーキューピッド",
+     "tan_ref": 98.3,
+     "tan_now": 98.3,
      "tan_drop": 0.0,
-     "share_ref": 1.496,
-     "share_now": 1.496,
+     "share_ref": 0.805,
+     "share_now": 0.805,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "ルーメンルーナエ",
-     "tan_ref": 4.6,
-     "tan_now": 4.6,
+     "name": "ジョルティーニ",
+     "tan_ref": 14.4,
+     "tan_now": 14.4,
      "tan_drop": 0.0,
-     "share_ref": 17.172,
-     "share_now": 17.172,
+     "share_ref": 5.496,
+     "share_now": 5.496,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "ナムラファロス",
-     "tan_ref": 113.5,
-     "tan_now": 113.5,
+     "name": "マリアネーラ",
+     "tan_ref": 7.3,
+     "tan_now": 7.3,
      "tan_drop": 0.0,
-     "share_ref": 0.696,
-     "share_now": 0.696,
+     "share_ref": 10.841,
+     "share_now": 10.841,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "ナックカナロア",
-     "tan_ref": 67.5,
-     "tan_now": 67.5,
+     "name": "リヴィエラヴィル",
+     "tan_ref": 81.6,
+     "tan_now": 81.6,
      "tan_drop": 0.0,
-     "share_ref": 1.17,
-     "share_now": 1.17,
+     "share_ref": 0.97,
+     "share_now": 0.97,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -17887,65 +18010,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-15",
-     "ref": 19.7,
-     "now": 19.7,
+     "combo": "6-13",
+     "ref": 62.7,
+     "now": 62.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 10.8,
+     "now": 10.8,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "7-9",
-     "ref": 84.1,
-     "now": 84.1,
+     "ref": 11.3,
+     "now": 11.3,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 6.8,
-     "now": 6.8,
+     "combo": "7-12",
+     "ref": 17.1,
+     "now": 17.1,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 5.7,
-     "now": 5.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-13",
-     "ref": 38.0,
-     "now": 38.0,
+     "combo": "7-14",
+     "ref": 30.4,
+     "now": 30.4,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202607040604": {
-  "cps": [],
-  "last": {
-   "race_id": "202607040604",
-   "date": "2026-12-20",
-   "venue": "中京",
-   "race_no": 4.0,
-   "race_name": "2歳未勝利",
-   "post_time": "11:10",
-   "updated": "10:53:24",
-   "mtp": 16.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
