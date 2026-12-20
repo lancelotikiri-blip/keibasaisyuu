@@ -19309,8 +19309,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:20",
-   "updated": "13:16:31",
-   "mtp": 3.5,
+   "updated": "13:19:31",
+   "mtp": 0.5,
    "horses": [
     {
      "um": 6,
@@ -19431,8 +19431,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:30",
-   "updated": "13:16:25",
-   "mtp": 13.6,
+   "updated": "13:19:24",
+   "mtp": 10.6,
    "horses": [
     {
      "um": 1,
@@ -19483,13 +19483,13 @@
      "score": 0.0
     },
     {
-     "um": 5,
-     "name": "ゴールドブレス",
-     "tan_ref": 8.6,
-     "tan_now": 8.6,
+     "um": 6,
+     "name": "アイアムアヒーロー",
+     "tan_ref": 41.8,
+     "tan_now": 41.8,
      "tan_drop": 0.0,
-     "share_ref": 9.243,
-     "share_now": 9.243,
+     "share_ref": 1.902,
+     "share_now": 1.902,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
