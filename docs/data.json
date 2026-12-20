@@ -191291,113 +191291,114 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:30",
-   "updated": "13:25:31",
-   "mtp": 4.5,
+   "updated": "13:28:31",
+   "mtp": 1.5,
    "horses": [
     {
-     "um": 1,
-     "name": "ティピティーナ",
-     "tan_ref": 34.4,
-     "tan_now": 34.4,
-     "tan_drop": 0.0,
-     "share_ref": 2.311,
-     "share_now": 2.311,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "ダーコ",
+     "tan_ref": 4.1,
+     "tan_now": 2.7,
+     "tan_drop": 0.341,
+     "share_ref": 19.387,
+     "share_now": 29.521,
+     "fuku_drop": 0.235,
+     "combo_drop": -0.046,
+     "score": 0.412
+    },
+    {
+     "um": 11,
+     "name": "アドマイヤウルトラ",
+     "tan_ref": 11.1,
+     "tan_now": 7.9,
+     "tan_drop": 0.288,
+     "share_ref": 7.161,
+     "share_now": 10.089,
+     "fuku_drop": 0.208,
+     "combo_drop": 0.033,
+     "score": 0.367
+    },
+    {
+     "um": 12,
+     "name": "モルニケ",
+     "tan_ref": 5.1,
+     "tan_now": 4.2,
+     "tan_drop": 0.176,
+     "share_ref": 15.585,
+     "share_now": 18.978,
+     "fuku_drop": 0.238,
+     "combo_drop": 0.018,
+     "score": 0.257
     },
     {
      "um": 2,
      "name": "ブルースカイブルー",
      "tan_ref": 10.7,
-     "tan_now": 10.7,
-     "tan_drop": 0.0,
+     "tan_now": 15.9,
+     "tan_drop": -0.486,
      "share_ref": 7.429,
-     "share_now": 7.429,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.013,
+     "fuku_drop": 0.325,
+     "combo_drop": -0.005,
+     "score": 0.097
     },
     {
-     "um": 3,
-     "name": "レッドパラジウム",
-     "tan_ref": 5.4,
-     "tan_now": 5.4,
+     "um": 16,
+     "name": "ゴッドアイ",
+     "tan_ref": 11.9,
+     "tan_now": 11.9,
      "tan_drop": 0.0,
-     "share_ref": 14.72,
-     "share_now": 14.72,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ザバルガド",
-     "tan_ref": 52.9,
-     "tan_now": 52.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.503,
-     "share_now": 1.503,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ゴールドブレス",
-     "tan_ref": 8.6,
-     "tan_now": 8.6,
-     "tan_drop": 0.0,
-     "share_ref": 9.243,
-     "share_now": 9.243,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_ref": 6.679,
+     "share_now": 6.698,
+     "fuku_drop": 0.233,
+     "combo_drop": 0.039,
+     "score": 0.09
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 6.1,
-     "now": 6.1,
-     "drop": 0.0
+     "combo": "2-14",
+     "ref": 8.9,
+     "now": 5.8,
+     "drop": 0.348
+    },
+    {
+     "bt": "umaren",
+     "combo": "12-15",
+     "ref": 99.0,
+     "now": 73.0,
+     "drop": 0.263
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 19.6,
-     "now": 19.6,
-     "drop": 0.0
+     "combo": "7-16",
+     "ref": 50.6,
+     "now": 38.7,
+     "drop": 0.235
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 17.7,
-     "now": 17.7,
-     "drop": 0.0
+     "combo": "12-15",
+     "ref": 22.7,
+     "now": 17.5,
+     "drop": 0.229
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 49.9,
-     "now": 49.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 48.6,
-     "now": 48.6,
-     "drop": 0.0
+     "combo": "11-15",
+     "ref": 32.3,
+     "now": 26.1,
+     "drop": 0.192
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 14番ダーコに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル52%・市場評価41%→51%、合成52%)。"
   },
   {
    "race_id": "202606050608",
@@ -191406,8 +191407,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:25:24",
-   "mtp": 14.6,
+   "updated": "13:28:24",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
@@ -191606,7 +191607,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 13:25 JST",
+ "updated": "2026-12-20 13:28 JST",
  "perf": {
   "buy": {
    "kpi": {
