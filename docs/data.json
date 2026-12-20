@@ -191291,8 +191291,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:30",
-   "updated": "13:19:24",
-   "mtp": 10.6,
+   "updated": "13:22:31",
+   "mtp": 7.5,
    "horses": [
     {
      "um": 1,
@@ -191393,10 +191393,123 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050608",
+   "date": "2026-12-20",
+   "venue": "中山",
+   "race_no": 8.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:40",
+   "updated": "13:22:25",
+   "mtp": 17.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ノアチュロス",
+     "tan_ref": 67.8,
+     "tan_now": 67.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.168,
+     "share_now": 1.168,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 16,
+     "name": "ジオストラテジー",
+     "tan_ref": 23.6,
+     "tan_now": 23.6,
+     "tan_drop": 0.0,
+     "share_ref": 3.356,
+     "share_now": 3.356,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 15,
+     "name": "セントゴーデンス",
+     "tan_ref": 14.7,
+     "tan_now": 14.7,
+     "tan_drop": 0.0,
+     "share_ref": 5.387,
+     "share_now": 5.387,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 14,
+     "name": "サムシングニュー",
+     "tan_ref": 5.7,
+     "tan_now": 5.7,
+     "tan_drop": 0.0,
+     "share_ref": 13.894,
+     "share_now": 13.894,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 13,
+     "name": "ジャクソン",
+     "tan_ref": 25.7,
+     "tan_now": 25.7,
+     "tan_drop": 0.0,
+     "share_ref": 3.081,
+     "share_now": 3.081,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-9-14",
+     "ref": 45.9,
+     "now": 45.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-9-10",
+     "ref": 53.6,
+     "now": 53.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-7-9",
+     "ref": 85.8,
+     "now": 85.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-3-9",
+     "ref": 61.1,
+     "now": 61.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-10-14",
+     "ref": 99.1,
+     "now": 99.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -191491,7 +191604,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 13:19 JST",
+ "updated": "2026-12-20 13:22 JST",
  "perf": {
   "buy": {
    "kpi": {
