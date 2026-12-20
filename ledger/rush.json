@@ -18802,6 +18802,7 @@
  },
  "202606050606": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -18812,118 +18813,121 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:34:24",
-   "mtp": 5.6,
+   "updated": "12:37:24",
+   "mtp": 2.6,
    "horses": [
-    {
-     "um": 1,
-     "name": "クランユニティ",
-     "tan_ref": 17.5,
-     "tan_now": 17.5,
-     "tan_drop": 0.0,
-     "share_ref": 4.516,
-     "share_now": 4.516,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 15,
      "name": "セニトアスール",
      "tan_ref": 16.7,
-     "tan_now": 16.7,
-     "tan_drop": 0.0,
+     "tan_now": 9.6,
+     "tan_drop": 0.425,
      "share_ref": 4.733,
-     "share_now": 4.733,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 8.013,
+     "fuku_drop": 0.393,
+     "combo_drop": 0.189,
+     "score": 0.638
     },
     {
-     "um": 14,
-     "name": "キタノウィザード",
-     "tan_ref": 66.7,
-     "tan_now": 66.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.185,
-     "share_now": 1.185,
+     "um": 5,
+     "name": "ララマルベック",
+     "tan_ref": 2.3,
+     "tan_now": 1.4,
+     "tan_drop": 0.391,
+     "share_ref": 34.363,
+     "share_now": 54.95,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 13,
-     "name": "キタノマイスター",
-     "tan_ref": 30.8,
-     "tan_now": 30.8,
-     "tan_drop": 0.0,
-     "share_ref": 2.566,
-     "share_now": 2.566,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.015,
+     "score": 0.391
     },
     {
      "um": 11,
      "name": "エトワールレーヌ",
      "tan_ref": 38.9,
-     "tan_now": 38.9,
-     "tan_drop": 0.0,
+     "tan_now": 31.3,
+     "tan_drop": 0.195,
      "share_ref": 2.032,
-     "share_now": 2.032,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 2.458,
+     "fuku_drop": 0.3,
+     "combo_drop": 0.125,
+     "score": 0.348
+    },
+    {
+     "um": 8,
+     "name": "ラブフォーリア",
+     "tan_ref": 16.0,
+     "tan_now": 14.6,
+     "tan_drop": 0.088,
+     "share_ref": 4.94,
+     "share_now": 5.269,
+     "fuku_drop": 0.103,
+     "combo_drop": -0.131,
+     "score": 0.119
+    },
+    {
+     "um": 4,
+     "name": "シリウスザナイト",
+     "tan_ref": 2.8,
+     "tan_now": 7.0,
+     "tan_drop": -1.5,
+     "share_ref": 28.227,
+     "share_now": 10.99,
+     "fuku_drop": 0.19,
+     "combo_drop": 0.114,
+     "score": 0.114
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "11-15",
-     "ref": 28.5,
-     "now": 28.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-12",
-     "ref": 52.7,
-     "now": 52.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-10",
-     "ref": 25.1,
-     "now": 25.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-8",
-     "ref": 3.9,
-     "now": 3.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "4-15",
      "ref": 15.7,
-     "now": 15.7,
-     "drop": 0.0
+     "now": 7.6,
+     "drop": 0.516
+    },
+    {
+     "bt": "wide",
+     "combo": "11-15",
+     "ref": 28.5,
+     "now": 14.2,
+     "drop": 0.502
+    },
+    {
+     "bt": "wide",
+     "combo": "7-15",
+     "ref": 68.8,
+     "now": 37.9,
+     "drop": 0.449
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 71.0,
+     "now": 41.9,
+     "drop": 0.41
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-15",
+     "ref": 53.0,
+     "now": 32.7,
+     "drop": 0.383
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 15番セニトアスールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル19%・市場評価23%→38%、合成26%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 15番セニトアスールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル19%・市場評価23%→38%、合成26%)。"
  },
  "202609050606": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050606",
    "date": "2026-12-20",
@@ -18931,8 +18935,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:34:31",
-   "mtp": 15.5,
+   "updated": "12:37:31",
+   "mtp": 12.5,
    "horses": [
     {
      "um": 1,
@@ -19032,9 +19036,12 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
