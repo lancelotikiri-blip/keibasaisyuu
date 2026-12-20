@@ -18317,8 +18317,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:00",
-   "updated": "11:58:31",
-   "mtp": 1.5,
+   "updated": "11:59:31",
+   "mtp": 0.5,
    "horses": [
     {
      "um": 1,
@@ -18439,8 +18439,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:58:24",
-   "mtp": 11.6,
+   "updated": "12:01:24",
+   "mtp": 8.6,
    "horses": [
     {
      "um": 1,
@@ -18547,5 +18547,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050605": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050605",
+   "date": "2026-12-20",
+   "venue": "阪神",
+   "race_no": 5.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:20",
+   "updated": "12:01:31",
+   "mtp": 18.5,
+   "horses": [
+    {
+     "um": 1,
+     "name": "キタノビスケッツ",
+     "tan_ref": 73.9,
+     "tan_now": 73.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.058,
+     "share_now": 1.058,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ミクニオブカイザー",
+     "tan_ref": 2.4,
+     "tan_now": 2.4,
+     "tan_drop": 0.0,
+     "share_ref": 32.585,
+     "share_now": 32.585,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ウイントリスタン",
+     "tan_ref": 59.9,
+     "tan_now": 59.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.306,
+     "share_now": 1.306,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "メイガスナイト",
+     "tan_ref": 22.0,
+     "tan_now": 22.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.555,
+     "share_now": 3.555,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "サウンドスイープ",
+     "tan_ref": 18.6,
+     "tan_now": 18.6,
+     "tan_drop": 0.0,
+     "share_ref": 4.205,
+     "share_now": 4.205,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 28.9,
+     "now": 28.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 22.2,
+     "now": 22.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 32.6,
+     "now": 32.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 11.5,
+     "now": 11.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 5.0,
+     "now": 5.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
