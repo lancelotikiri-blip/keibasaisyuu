@@ -17066,10 +17066,11 @@
  },
  "202607040602": {
   "cps": [
+   4,
    8,
    15
   ],
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。",
+  "note": "4分前の確認: 3番ダンシングドールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル22%・市場評価38%→43%、合成30%)。",
   "last": {
    "race_id": "202607040602",
    "date": "2026-12-20",
@@ -17077,113 +17078,114 @@
    "race_no": 2.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:10",
-   "updated": "10:05:32",
-   "mtp": 4.5,
+   "updated": "10:08:31",
+   "mtp": 1.5,
    "horses": [
-    {
-     "um": 1,
-     "name": "ミヤジマナ",
-     "tan_ref": 23.7,
-     "tan_now": 23.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.347,
-     "share_now": 3.347,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "カフジラクレット",
-     "tan_ref": 65.5,
-     "tan_now": 65.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.211,
-     "share_now": 1.211,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 3,
      "name": "ダンシングドール",
      "tan_ref": 11.3,
-     "tan_now": 11.3,
-     "tan_drop": 0.0,
+     "tan_now": 8.1,
+     "tan_drop": 0.283,
      "share_ref": 7.02,
-     "share_now": 7.02,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 9.815,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.085,
+     "score": 0.376
     },
     {
      "um": 4,
      "name": "アンジェラス",
      "tan_ref": 17.9,
-     "tan_now": 17.9,
-     "tan_drop": 0.0,
+     "tan_now": 14.2,
+     "tan_drop": 0.207,
      "share_ref": 4.432,
-     "share_now": 4.432,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.599,
+     "fuku_drop": 0.312,
+     "combo_drop": 0.12,
+     "score": 0.361
     },
     {
-     "um": 5,
-     "name": "スタートレイン",
-     "tan_ref": 49.3,
-     "tan_now": 49.3,
-     "tan_drop": 0.0,
-     "share_ref": 1.609,
-     "share_now": 1.609,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "メイショウナナユキ",
+     "tan_ref": 3.1,
+     "tan_now": 2.4,
+     "tan_drop": 0.226,
+     "share_ref": 25.588,
+     "share_now": 33.125,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.065,
+     "score": 0.318
+    },
+    {
+     "um": 7,
+     "name": "タガノアルブラック",
+     "tan_ref": 19.6,
+     "tan_now": 19.9,
+     "tan_drop": -0.015,
+     "share_ref": 4.047,
+     "share_now": 3.995,
+     "fuku_drop": 0.111,
+     "combo_drop": 0.058,
+     "score": 0.062
+    },
+    {
+     "um": 11,
+     "name": "スーパーガール",
+     "tan_ref": 7.9,
+     "tan_now": 8.1,
+     "tan_drop": -0.025,
+     "share_ref": 10.041,
+     "share_now": 9.815,
+     "fuku_drop": 0.19,
+     "combo_drop": -0.002,
+     "score": 0.057
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 26.6,
-     "now": 26.6,
-     "drop": 0.0
+     "combo": "3-7",
+     "ref": 24.7,
+     "now": 15.5,
+     "drop": 0.372
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-4-9",
+     "ref": 53.7,
+     "now": 34.8,
+     "drop": 0.352
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-9",
+     "ref": 25.3,
+     "now": 17.2,
+     "drop": 0.32
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 21.4,
-     "now": 21.4,
-     "drop": 0.0
+     "combo": "4-9",
+     "ref": 9.7,
+     "now": 6.6,
+     "drop": 0.32
     },
     {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 46.8,
-     "now": 46.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 25.7,
-     "now": 25.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 32.2,
-     "now": 32.2,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "3-4",
+     "ref": 82.8,
+     "now": 57.0,
+     "drop": 0.312
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番ダンシングドールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル22%・市場評価38%→43%、合成30%)。"
   }
  },
  "202609050601": {
@@ -17321,8 +17323,8 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:20",
-   "updated": "10:05:24",
-   "mtp": 14.6,
+   "updated": "10:08:24",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
