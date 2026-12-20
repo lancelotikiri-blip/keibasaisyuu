@@ -189888,8 +189888,8 @@
    "race_no": 4.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:20",
-   "updated": "11:11:24",
-   "mtp": 8.6,
+   "updated": "11:14:24",
+   "mtp": 5.6,
    "horses": [
     {
      "um": 1,
@@ -189990,10 +189990,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   {
    "race_id": "202609050604",
@@ -190002,10 +190003,107 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:11:31",
-   "mtp": 18.5,
-   "horses": [],
-   "combos": [],
+   "updated": "11:14:31",
+   "mtp": 15.5,
+   "horses": [
+    {
+     "um": 1,
+     "name": "オメガマサヤ",
+     "tan_ref": 13.3,
+     "tan_now": 13.3,
+     "tan_drop": 0.0,
+     "share_ref": 5.8,
+     "share_now": 5.8,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "ウォーターケプリ",
+     "tan_ref": 9.8,
+     "tan_now": 9.8,
+     "tan_drop": 0.0,
+     "share_ref": 7.872,
+     "share_now": 7.872,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "マーノマエストロ",
+     "tan_ref": 11.6,
+     "tan_now": 11.6,
+     "tan_drop": 0.0,
+     "share_ref": 6.65,
+     "share_now": 6.65,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "ジュンヴァグネル",
+     "tan_ref": 18.2,
+     "tan_now": 18.2,
+     "tan_drop": 0.0,
+     "share_ref": 4.239,
+     "share_now": 4.239,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ボードゥロレーヌ",
+     "tan_ref": 39.6,
+     "tan_now": 39.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.948,
+     "share_now": 1.948,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 11.9,
+     "now": 11.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 10.0,
+     "now": 10.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 12.6,
+     "now": 12.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 11.0,
+     "now": 11.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 67.5,
+     "now": 67.5,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -190103,7 +190201,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 11:11 JST",
+ "updated": "2026-12-20 11:14 JST",
  "perf": {
   "buy": {
    "kpi": {
