@@ -190948,113 +190948,114 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:00",
-   "updated": "12:55:31",
-   "mtp": 4.5,
+   "updated": "12:58:31",
+   "mtp": 1.5,
    "horses": [
+    {
+     "um": 14,
+     "name": "インディゴ",
+     "tan_ref": 9.9,
+     "tan_now": 7.0,
+     "tan_drop": 0.293,
+     "share_ref": 8.05,
+     "share_now": 11.392,
+     "fuku_drop": 0.346,
+     "combo_drop": 0.093,
+     "score": 0.443
+    },
+    {
+     "um": 10,
+     "name": "テーオーカイザー",
+     "tan_ref": 3.5,
+     "tan_now": 2.6,
+     "tan_drop": 0.257,
+     "share_ref": 22.771,
+     "share_now": 30.67,
+     "fuku_drop": 0.333,
+     "combo_drop": 0.056,
+     "score": 0.385
+    },
     {
      "um": 1,
      "name": "ショウナンラウール",
      "tan_ref": 24.2,
-     "tan_now": 24.2,
-     "tan_drop": 0.0,
+     "tan_now": 19.5,
+     "tan_drop": 0.194,
      "share_ref": 3.293,
-     "share_now": 3.293,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.089,
+     "fuku_drop": 0.238,
+     "combo_drop": 0.083,
+     "score": 0.307
     },
     {
-     "um": 2,
-     "name": "キイチムーブメント",
-     "tan_ref": 15.3,
-     "tan_now": 15.3,
-     "tan_drop": 0.0,
-     "share_ref": 5.209,
-     "share_now": 5.209,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "プリンセスモコ",
+     "tan_ref": 5.5,
+     "tan_now": 4.1,
+     "tan_drop": 0.255,
+     "share_ref": 14.491,
+     "share_now": 19.449,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.078,
+     "score": 0.297
     },
     {
-     "um": 3,
-     "name": "ガラスノブルース",
-     "tan_ref": 101.5,
-     "tan_now": 101.5,
-     "tan_drop": 0.0,
-     "share_ref": 0.785,
-     "share_now": 0.785,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "マテンロウミラクル",
+     "um": 13,
+     "name": "サントルドパリ",
      "tan_ref": 11.1,
-     "tan_now": 11.1,
-     "tan_drop": 0.0,
+     "tan_now": 16.6,
+     "tan_drop": -0.495,
      "share_ref": 7.18,
-     "share_now": 7.18,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "ポッドロルフ",
-     "tan_ref": 13.2,
-     "tan_now": 13.2,
-     "tan_drop": 0.0,
-     "share_ref": 6.038,
-     "share_now": 6.038,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.804,
+     "fuku_drop": 0.071,
+     "combo_drop": -0.006,
+     "score": 0.021
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 25.9,
-     "now": 25.9,
-     "drop": 0.0
+     "combo": "1-10",
+     "ref": 11.2,
+     "now": 6.5,
+     "drop": 0.42
     },
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 97.1,
-     "now": 97.1,
-     "drop": 0.0
+     "combo": "1-6",
+     "ref": 52.7,
+     "now": 30.7,
+     "drop": 0.417
     },
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 81.9,
-     "now": 81.9,
-     "drop": 0.0
+     "combo": "1-14",
+     "ref": 13.6,
+     "now": 8.7,
+     "drop": 0.36
     },
     {
      "bt": "wide",
-     "combo": "7-14",
-     "ref": 45.0,
-     "now": 45.0,
-     "drop": 0.0
+     "combo": "1-2",
+     "ref": 30.7,
+     "now": 19.7,
+     "drop": 0.358
     },
     {
-     "bt": "wide",
-     "combo": "8-10",
-     "ref": 3.3,
-     "now": 3.3,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "1-10-11",
+     "ref": 90.6,
+     "now": 58.2,
+     "drop": 0.358
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 14番インディゴに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル26%・市場評価27%→39%、合成31%)。"
   },
   {
    "race_id": "202606050607",
@@ -191063,8 +191064,8 @@
    "race_no": 7.0,
    "race_name": "2歳未勝利",
    "post_time": "13:10",
-   "updated": "12:55:24",
-   "mtp": 14.6,
+   "updated": "12:58:25",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
@@ -191263,7 +191264,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 12:55 JST",
+ "updated": "2026-12-20 12:58 JST",
  "perf": {
   "buy": {
    "kpi": {
