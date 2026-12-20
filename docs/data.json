@@ -192115,8 +192115,8 @@
    "race_no": 10.0,
    "race_name": "ベテルギウスS",
    "post_time": "15:01",
-   "updated": "14:58:02",
-   "mtp": 3.0,
+   "updated": "15:00:02",
+   "mtp": 1.0,
    "horses": [
     {
      "um": 6,
@@ -192231,8 +192231,8 @@
    "race_no": 11.0,
    "race_name": "コールドムーンS",
    "post_time": "15:11",
-   "updated": "14:57:55",
-   "mtp": 13.1,
+   "updated": "15:01:02",
+   "mtp": 10.0,
    "horses": [
     {
      "um": 1,
@@ -192337,6 +192337,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050611",
+   "date": "2026-12-20",
+   "venue": "中山",
+   "race_no": 11.0,
+   "race_name": "ディセンバーS",
+   "post_time": "15:20",
+   "updated": "15:00:55",
+   "mtp": 19.1,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -192431,7 +192446,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 14:58 JST",
+ "updated": "2026-12-20 15:01 JST",
  "perf": {
   "buy": {
    "kpi": {
