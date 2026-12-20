@@ -18802,6 +18802,7 @@
  },
  "202606050606": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -18811,8 +18812,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:31:25",
-   "mtp": 8.6,
+   "updated": "12:34:24",
+   "mtp": 5.6,
    "horses": [
     {
      "um": 1,
@@ -18913,12 +18914,13 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202609050606": {
   "cps": [],
@@ -18929,10 +18931,107 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:31:32",
-   "mtp": 18.5,
-   "horses": [],
-   "combos": [],
+   "updated": "12:34:31",
+   "mtp": 15.5,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ココマーメイド",
+     "tan_ref": 4.7,
+     "tan_now": 4.7,
+     "tan_drop": 0.0,
+     "share_ref": 16.835,
+     "share_now": 16.835,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "マーゴットアテナ",
+     "tan_ref": 12.2,
+     "tan_now": 12.2,
+     "tan_drop": 0.0,
+     "share_ref": 6.486,
+     "share_now": 6.486,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "アムロ",
+     "tan_ref": 5.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.0,
+     "share_ref": 15.825,
+     "share_now": 15.825,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ベルヴィテス",
+     "tan_ref": 30.1,
+     "tan_now": 30.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.629,
+     "share_now": 2.629,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "クリコアーサー",
+     "tan_ref": 35.7,
+     "tan_now": 35.7,
+     "tan_drop": 0.0,
+     "share_ref": 2.216,
+     "share_now": 2.216,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 49.6,
+     "now": 49.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 35.0,
+     "now": 35.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 13.1,
+     "now": 13.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 15.8,
+     "now": 15.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-13",
+     "ref": 8.0,
+     "now": 8.0,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
