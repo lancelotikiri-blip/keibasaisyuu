@@ -20809,6 +20809,7 @@
  },
  "202607040612": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -20819,114 +20820,133 @@
    "race_no": 12.0,
    "race_name": "尾張特別",
    "post_time": "16:01",
-   "updated": "15:53:55",
-   "mtp": 7.1,
+   "updated": "15:57:02",
+   "mtp": 4.0,
    "horses": [
     {
-     "um": 1,
-     "name": "ステキサプライズ",
-     "tan_ref": 5.6,
-     "tan_now": 5.6,
-     "tan_drop": 0.0,
-     "share_ref": 14.191,
-     "share_now": 14.191,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "ムーンライトダイヤ",
+     "tan_ref": 5.2,
+     "tan_now": 2.7,
+     "tan_drop": 0.481,
+     "share_ref": 15.282,
+     "share_now": 29.391,
+     "fuku_drop": 0.364,
+     "combo_drop": 0.072,
+     "score": 0.626
     },
     {
-     "um": 2,
-     "name": "レイククレセント",
-     "tan_ref": 18.1,
-     "tan_now": 18.1,
+     "um": 18,
+     "name": "ストップザタイム",
+     "tan_ref": 15.4,
+     "tan_now": 10.5,
+     "tan_drop": 0.318,
+     "share_ref": 5.16,
+     "share_now": 7.558,
+     "fuku_drop": 0.205,
+     "combo_drop": -0.012,
+     "score": 0.38
+    },
+    {
+     "um": 7,
+     "name": "ネッタイヤライ",
+     "tan_ref": 11.2,
+     "tan_now": 9.9,
+     "tan_drop": 0.116,
+     "share_ref": 7.095,
+     "share_now": 8.016,
+     "fuku_drop": 0.278,
+     "combo_drop": 0.024,
+     "score": 0.212
+    },
+    {
+     "um": 14,
+     "name": "チュウワメロディー",
+     "tan_ref": 12.4,
+     "tan_now": 12.4,
      "tan_drop": 0.0,
-     "share_ref": 4.39,
-     "share_now": 4.39,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_ref": 6.409,
+     "share_now": 6.4,
+     "fuku_drop": 0.256,
+     "combo_drop": -0.035,
+     "score": 0.077
     },
     {
      "um": 3,
      "name": "キャッスルレイク",
      "tan_ref": 10.2,
-     "tan_now": 10.2,
-     "tan_drop": 0.0,
+     "tan_now": 10.8,
+     "tan_drop": -0.059,
      "share_ref": 7.791,
-     "share_now": 7.791,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "アロンソア",
-     "tan_ref": 25.0,
-     "tan_now": 25.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.179,
-     "share_now": 3.179,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ブルーサンセット",
-     "tan_ref": 37.9,
-     "tan_now": 37.9,
-     "tan_drop": 0.0,
-     "share_ref": 2.097,
-     "share_now": 2.097,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 7.348,
+     "fuku_drop": 0.119,
+     "combo_drop": 0.055,
+     "score": 0.063
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 27.0,
-     "now": 27.0,
-     "drop": 0.0
+     "combo": "1-12",
+     "ref": 9.9,
+     "now": 5.2,
+     "drop": 0.475
     },
     {
      "bt": "wide",
-     "combo": "5-18",
-     "ref": 61.8,
-     "now": 61.8,
-     "drop": 0.0
+     "combo": "2-3",
+     "ref": 29.9,
+     "now": 18.9,
+     "drop": 0.368
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-12",
+     "ref": 24.7,
+     "now": 16.3,
+     "drop": 0.34
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 17.1,
-     "now": 17.1,
-     "drop": 0.0
+     "combo": "12-16",
+     "ref": 11.5,
+     "now": 7.7,
+     "drop": 0.33
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 33.7,
-     "now": 33.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 13.4,
-     "now": 13.4,
-     "drop": 0.0
+     "combo": "12-18",
+     "ref": 10.7,
+     "now": 7.7,
+     "drop": 0.28
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番ムーンライトダイヤに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル42%・市場評価33%→49%、合成45%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 12番ムーンライトダイヤに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない(3着以内の可能性 モデル42%・市場評価33%→49%、合成45%)。"
+ },
+ "202606050612": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050612",
+   "date": "2026-12-20",
+   "venue": "中山",
+   "race_no": 12.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "16:15",
+   "updated": "15:56:55",
+   "mtp": 18.1,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
