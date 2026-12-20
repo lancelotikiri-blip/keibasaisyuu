@@ -192608,8 +192608,8 @@
    "race_no": 12.0,
    "race_name": "尾張特別",
    "post_time": "16:01",
-   "updated": "15:57:02",
-   "mtp": 4.0,
+   "updated": "16:00:02",
+   "mtp": 1.0,
    "horses": [
     {
      "um": 12,
@@ -192620,8 +192620,8 @@
      "share_ref": 15.282,
      "share_now": 29.391,
      "fuku_drop": 0.364,
-     "combo_drop": 0.072,
-     "score": 0.626
+     "combo_drop": 0.063,
+     "score": 0.621
     },
     {
      "um": 18,
@@ -192645,7 +192645,7 @@
      "share_now": 8.016,
      "fuku_drop": 0.278,
      "combo_drop": 0.024,
-     "score": 0.212
+     "score": 0.211
     },
     {
      "um": 14,
@@ -192660,16 +192660,16 @@
      "score": 0.077
     },
     {
-     "um": 3,
-     "name": "キャッスルレイク",
-     "tan_ref": 10.2,
-     "tan_now": 10.8,
-     "tan_drop": -0.059,
-     "share_ref": 7.791,
-     "share_now": 7.348,
-     "fuku_drop": 0.119,
-     "combo_drop": 0.055,
-     "score": 0.063
+     "um": 10,
+     "name": "ビッグフラワー",
+     "tan_ref": 14.3,
+     "tan_now": 16.9,
+     "tan_drop": -0.182,
+     "share_ref": 5.557,
+     "share_now": 4.696,
+     "fuku_drop": 0.205,
+     "combo_drop": -0.033,
+     "score": 0.061
     }
    ],
    "combos": [
@@ -192724,10 +192724,107 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:15",
-   "updated": "15:56:55",
-   "mtp": 18.1,
-   "horses": [],
-   "combos": [],
+   "updated": "15:59:55",
+   "mtp": 15.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ルールザウェイヴ",
+     "tan_ref": 5.6,
+     "tan_now": 5.6,
+     "tan_drop": 0.0,
+     "share_ref": 14.136,
+     "share_now": 14.136,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "",
+     "tan_ref": 999.9,
+     "tan_now": 999.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.079,
+     "share_now": 0.079,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "エイヨーアメジスト",
+     "tan_ref": 109.4,
+     "tan_now": 109.4,
+     "tan_drop": 0.0,
+     "share_ref": 0.724,
+     "share_now": 0.724,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "スマイルカーブ",
+     "tan_ref": 17.0,
+     "tan_now": 17.0,
+     "tan_drop": 0.0,
+     "share_ref": 4.657,
+     "share_now": 4.657,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "コスモキャバリエ",
+     "tan_ref": 25.7,
+     "tan_now": 25.7,
+     "tan_drop": 0.0,
+     "share_ref": 3.08,
+     "share_now": 3.08,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 17.5,
+     "now": 17.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 39.1,
+     "now": 39.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 63.7,
+     "now": 63.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 13.9,
+     "now": 13.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 95.1,
+     "now": 95.1,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -192825,7 +192922,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 15:57 JST",
+ "updated": "2026-12-20 16:00 JST",
  "perf": {
   "buy": {
    "kpi": {
