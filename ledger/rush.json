@@ -20571,105 +20571,105 @@
    "race_no": 11.0,
    "race_name": "ディセンバーS",
    "post_time": "15:20",
-   "updated": "15:12:55",
-   "mtp": 7.1,
+   "updated": "15:15:55",
+   "mtp": 4.1,
    "horses": [
-    {
-     "um": 1,
-     "name": "シンハナーダ",
-     "tan_ref": 8.8,
-     "tan_now": 8.8,
-     "tan_drop": 0.0,
-     "share_ref": 9.03,
-     "share_now": 9.03,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ダイシンヤマト",
-     "tan_ref": 14.8,
-     "tan_now": 14.8,
-     "tan_drop": 0.0,
-     "share_ref": 5.369,
-     "share_now": 5.369,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "テリオスララ",
-     "tan_ref": 9.3,
-     "tan_now": 9.3,
-     "tan_drop": 0.0,
-     "share_ref": 8.544,
-     "share_now": 8.544,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ハワイアンティアレ",
-     "tan_ref": 40.7,
-     "tan_now": 40.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.952,
-     "share_now": 1.952,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 6,
      "name": "アマイ",
      "tan_ref": 7.5,
-     "tan_now": 7.5,
-     "tan_drop": 0.0,
+     "tan_now": 5.4,
+     "tan_drop": 0.28,
      "share_ref": 10.595,
-     "share_now": 10.595,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 14.739,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.089,
+     "score": 0.4
+    },
+    {
+     "um": 15,
+     "name": "キャントウェイト",
+     "tan_ref": 5.0,
+     "tan_now": 4.7,
+     "tan_drop": 0.06,
+     "share_ref": 15.892,
+     "share_now": 16.934,
+     "fuku_drop": 0.136,
+     "combo_drop": -0.002,
+     "score": 0.101
+    },
+    {
+     "um": 11,
+     "name": "ヴァルキリーバース",
+     "tan_ref": 9.8,
+     "tan_now": 9.1,
+     "tan_drop": 0.071,
+     "share_ref": 8.108,
+     "share_now": 8.746,
+     "fuku_drop": 0.086,
+     "combo_drop": -0.029,
+     "score": 0.097
+    },
+    {
+     "um": 16,
+     "name": "シルトホルン",
+     "tan_ref": 23.7,
+     "tan_now": 21.6,
+     "tan_drop": 0.089,
+     "share_ref": 3.353,
+     "share_now": 3.685,
+     "fuku_drop": -0.028,
+     "combo_drop": 0.002,
+     "score": 0.09
+    },
+    {
+     "um": 1,
+     "name": "シンハナーダ",
+     "tan_ref": 8.8,
+     "tan_now": 8.9,
+     "tan_drop": -0.011,
+     "share_ref": 9.03,
+     "share_now": 8.943,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.004,
+     "score": 0.038
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 28.9,
-     "now": 28.9,
-     "drop": 0.0
+     "combo": "6-15",
+     "ref": 6.6,
+     "now": 4.9,
+     "drop": 0.258
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-15",
+     "ref": 15.4,
+     "now": 12.7,
+     "drop": 0.175
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 67.9,
-     "now": 67.9,
-     "drop": 0.0
+     "combo": "4-6",
+     "ref": 15.2,
+     "now": 12.6,
+     "drop": 0.171
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-6-10",
+     "ref": 75.5,
+     "now": 62.7,
+     "drop": 0.17
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 9.7,
-     "now": 9.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-8",
-     "ref": 32.1,
-     "now": 32.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 8.8,
-     "now": 8.8,
-     "drop": 0.0
+     "combo": "13-16",
+     "ref": 82.8,
+     "now": 68.9,
+     "drop": 0.168
     }
    ],
    "cps": [
