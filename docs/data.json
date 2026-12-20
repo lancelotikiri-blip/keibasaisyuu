@@ -190330,8 +190330,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "12:07:24",
-   "mtp": 2.6,
+   "updated": "12:09:24",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 9,
@@ -190446,8 +190446,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:07:31",
-   "mtp": 12.5,
+   "updated": "12:10:31",
+   "mtp": 9.5,
    "horses": [
     {
      "um": 1,
@@ -190462,13 +190462,13 @@
      "score": 0.0
     },
     {
-     "um": 2,
-     "name": "アイスレグルス",
-     "tan_ref": 124.9,
-     "tan_now": 124.9,
+     "um": 3,
+     "name": "ミクニオブカイザー",
+     "tan_ref": 2.4,
+     "tan_now": 2.4,
      "tan_drop": 0.0,
-     "share_ref": 0.626,
-     "share_now": 0.626,
+     "share_ref": 32.585,
+     "share_now": 32.585,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -190552,6 +190552,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040606",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 6.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "12:30",
+   "updated": "12:10:24",
+   "mtp": 19.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -190646,7 +190661,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 12:07 JST",
+ "updated": "2026-12-20 12:10 JST",
  "perf": {
   "buy": {
    "kpi": {
