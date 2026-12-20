@@ -20933,6 +20933,7 @@
  },
  "202606050612": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -20943,65 +20944,187 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:15",
-   "updated": "16:08:55",
-   "mtp": 6.1,
+   "updated": "16:11:55",
+   "mtp": 3.1,
+   "horses": [
+    {
+     "um": 14,
+     "name": "ダノンプレサージュ",
+     "tan_ref": 11.4,
+     "tan_now": 6.6,
+     "tan_drop": 0.421,
+     "share_ref": 6.944,
+     "share_now": 12.028,
+     "fuku_drop": 0.394,
+     "combo_drop": 0.114,
+     "score": 0.596
+    },
+    {
+     "um": 15,
+     "name": "パワースナッチ",
+     "tan_ref": 20.5,
+     "tan_now": 15.3,
+     "tan_drop": 0.254,
+     "share_ref": 3.862,
+     "share_now": 5.189,
+     "fuku_drop": 0.179,
+     "combo_drop": 0.132,
+     "score": 0.374
+    },
+    {
+     "um": 9,
+     "name": "レッドレナート",
+     "tan_ref": 8.2,
+     "tan_now": 6.6,
+     "tan_drop": 0.195,
+     "share_ref": 9.654,
+     "share_now": 12.028,
+     "fuku_drop": 0.095,
+     "combo_drop": 0.018,
+     "score": 0.233
+    },
+    {
+     "um": 12,
+     "name": "ジーネキング",
+     "tan_ref": 3.9,
+     "tan_now": 3.3,
+     "tan_drop": 0.154,
+     "share_ref": 20.298,
+     "share_now": 24.056,
+     "fuku_drop": 0.067,
+     "combo_drop": 0.007,
+     "score": 0.177
+    },
+    {
+     "um": 6,
+     "name": "コスモキャバリエ",
+     "tan_ref": 25.7,
+     "tan_now": 22.5,
+     "tan_drop": 0.125,
+     "share_ref": 3.08,
+     "share_now": 3.528,
+     "fuku_drop": -0.022,
+     "combo_drop": 0.052,
+     "score": 0.15
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "9-16",
+     "ref": 37.1,
+     "now": 21.1,
+     "drop": 0.431
+    },
+    {
+     "bt": "wide",
+     "combo": "14-16",
+     "ref": 68.0,
+     "now": 39.7,
+     "drop": 0.416
+    },
+    {
+     "bt": "wide",
+     "combo": "6-15",
+     "ref": 51.9,
+     "now": 31.3,
+     "drop": 0.397
+    },
+    {
+     "bt": "wide",
+     "combo": "15-16",
+     "ref": 56.2,
+     "now": 35.2,
+     "drop": 0.374
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 36.0,
+     "now": 25.1,
+     "drop": 0.303
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 14番ダノンプレサージュに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル22%・市場評価21%→34%、合成27%)。"
+  },
+  "note": "4分前の確認: 14番ダノンプレサージュに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル22%・市場評価21%→34%、合成27%)。"
+ },
+ "202609050612": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202609050612",
+   "date": "2026-12-20",
+   "venue": "阪神",
+   "race_no": 12.0,
+   "race_name": "六甲アイランドS",
+   "post_time": "16:25",
+   "updated": "16:12:02",
+   "mtp": 13.0,
    "horses": [
     {
      "um": 1,
-     "name": "ルールザウェイヴ",
-     "tan_ref": 5.6,
-     "tan_now": 5.6,
+     "name": "フォルテム",
+     "tan_ref": 42.2,
+     "tan_now": 42.2,
      "tan_drop": 0.0,
-     "share_ref": 14.136,
-     "share_now": 14.136,
+     "share_ref": 1.888,
+     "share_now": 1.888,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 2,
-     "name": "",
-     "tan_ref": 999.9,
-     "tan_now": 999.9,
+     "um": 3,
+     "name": "チューラワンサ",
+     "tan_ref": 42.6,
+     "tan_now": 42.6,
      "tan_drop": 0.0,
-     "share_ref": 0.079,
-     "share_now": 0.079,
+     "share_ref": 1.87,
+     "share_now": 1.87,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "エイヨーアメジスト",
-     "tan_ref": 109.4,
-     "tan_now": 109.4,
+     "name": "ガンマジーティーピ",
+     "tan_ref": 23.6,
+     "tan_now": 23.6,
      "tan_drop": 0.0,
-     "share_ref": 0.724,
-     "share_now": 0.724,
+     "share_ref": 3.376,
+     "share_now": 3.376,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "スマイルカーブ",
-     "tan_ref": 17.0,
-     "tan_now": 17.0,
+     "name": "ホウオウシェリー",
+     "tan_ref": 32.6,
+     "tan_now": 32.6,
      "tan_drop": 0.0,
-     "share_ref": 4.657,
-     "share_now": 4.657,
+     "share_ref": 2.444,
+     "share_now": 2.444,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "コスモキャバリエ",
-     "tan_ref": 25.7,
-     "tan_now": 25.7,
+     "name": "ヨウシタンレイ",
+     "tan_ref": 36.6,
+     "tan_now": 36.6,
      "tan_drop": 0.0,
-     "share_ref": 3.08,
-     "share_now": 3.08,
+     "share_ref": 2.177,
+     "share_now": 2.177,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -21010,65 +21133,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 17.5,
-     "now": 17.5,
+     "combo": "7-12",
+     "ref": 61.0,
+     "now": 61.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 39.1,
-     "now": 39.1,
+     "combo": "7-16",
+     "ref": 47.2,
+     "now": 47.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 63.7,
-     "now": 63.7,
+     "combo": "7-11",
+     "ref": 38.6,
+     "now": 38.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 13.9,
-     "now": 13.9,
+     "combo": "9-10",
+     "ref": 21.0,
+     "now": 21.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 95.1,
-     "now": 95.1,
+     "combo": "9-12",
+     "ref": 7.3,
+     "now": 7.3,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202609050612": {
-  "cps": [],
-  "last": {
-   "race_id": "202609050612",
-   "date": "2026-12-20",
-   "venue": "阪神",
-   "race_no": 12.0,
-   "race_name": "六甲アイランドS",
-   "post_time": "16:25",
-   "updated": "16:09:02",
-   "mtp": 16.0,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
