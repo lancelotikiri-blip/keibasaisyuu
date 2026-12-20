@@ -191407,113 +191407,114 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:34:25",
-   "mtp": 5.6,
+   "updated": "13:37:25",
+   "mtp": 2.6,
    "horses": [
     {
-     "um": 1,
-     "name": "ノアチュロス",
-     "tan_ref": 67.8,
-     "tan_now": 67.8,
-     "tan_drop": 0.0,
-     "share_ref": 1.168,
-     "share_now": 1.168,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 16,
-     "name": "ジオストラテジー",
-     "tan_ref": 23.6,
-     "tan_now": 23.6,
-     "tan_drop": 0.0,
-     "share_ref": 3.356,
-     "share_now": 3.356,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 15,
-     "name": "セントゴーデンス",
-     "tan_ref": 14.7,
-     "tan_now": 14.7,
-     "tan_drop": 0.0,
-     "share_ref": 5.387,
-     "share_now": 5.387,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "エコロガノン",
+     "tan_ref": 5.4,
+     "tan_now": 3.2,
+     "tan_drop": 0.407,
+     "share_ref": 14.665,
+     "share_now": 24.764,
+     "fuku_drop": 0.235,
+     "combo_drop": 0.053,
+     "score": 0.505
     },
     {
      "um": 14,
      "name": "サムシングニュー",
      "tan_ref": 5.7,
-     "tan_now": 5.7,
-     "tan_drop": 0.0,
+     "tan_now": 4.7,
+     "tan_drop": 0.175,
      "share_ref": 13.894,
-     "share_now": 13.894,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 16.861,
+     "fuku_drop": 0.458,
+     "combo_drop": 0.007,
+     "score": 0.317
     },
     {
-     "um": 13,
-     "name": "ジャクソン",
-     "tan_ref": 25.7,
-     "tan_now": 25.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.081,
-     "share_now": 3.081,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "クルビデンス",
+     "tan_ref": 7.4,
+     "tan_now": 5.9,
+     "tan_drop": 0.203,
+     "share_ref": 10.702,
+     "share_now": 13.431,
+     "fuku_drop": 0.15,
+     "combo_drop": 0.083,
+     "score": 0.289
+    },
+    {
+     "um": 7,
+     "name": "シニャンガ",
+     "tan_ref": 11.5,
+     "tan_now": 9.2,
+     "tan_drop": 0.2,
+     "share_ref": 6.886,
+     "share_now": 8.614,
+     "fuku_drop": 0.097,
+     "combo_drop": 0.043,
+     "score": 0.25
+    },
+    {
+     "um": 8,
+     "name": "サイモフェーン",
+     "tan_ref": 10.2,
+     "tan_now": 12.1,
+     "tan_drop": -0.186,
+     "share_ref": 7.764,
+     "share_now": 6.549,
+     "fuku_drop": 0.222,
+     "combo_drop": -0.021,
+     "score": 0.067
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "2-9-14",
-     "ref": 45.9,
-     "now": 45.9,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "10-11",
+     "ref": 38.6,
+     "now": 19.0,
+     "drop": 0.508
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "2-9-10",
-     "ref": 53.6,
-     "now": 53.6,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 44.8,
+     "now": 24.3,
+     "drop": 0.458
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "2-7-9",
-     "ref": 85.8,
-     "now": 85.8,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "9-11",
+     "ref": 21.0,
+     "now": 14.0,
+     "drop": 0.333
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "2-3-9",
-     "ref": 61.1,
-     "now": 61.1,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 8.4,
+     "now": 6.3,
+     "drop": 0.25
     },
     {
-     "bt": "sanrenpuku",
-     "combo": "2-10-14",
-     "ref": 99.1,
-     "now": 99.1,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "9-14",
+     "ref": 3.9,
+     "now": 3.0,
+     "drop": 0.231
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番エコロガノンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル42%・市場評価41%→50%、合成45%)。"
   },
   {
    "race_id": "202609050608",
@@ -191522,8 +191523,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:50",
-   "updated": "13:34:31",
-   "mtp": 15.5,
+   "updated": "13:37:31",
+   "mtp": 12.5,
    "horses": [
     {
      "um": 1,
@@ -191623,9 +191624,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -191720,7 +191723,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 13:34 JST",
+ "updated": "2026-12-20 13:37 JST",
  "perf": {
   "buy": {
    "kpi": {
