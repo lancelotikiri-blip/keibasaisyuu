@@ -192070,6 +192070,40 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050610",
+   "date": "2026-12-20",
+   "venue": "中山",
+   "race_no": 10.0,
+   "race_name": "北総S",
+   "post_time": "14:45",
+   "updated": "14:43:55",
+   "mtp": 1.1,
+   "horses": [],
+   "combos": [],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202609050610",
+   "date": "2026-12-20",
+   "venue": "阪神",
+   "race_no": 10.0,
+   "race_name": "ベテルギウスS",
+   "post_time": "15:01",
+   "updated": "14:45:55",
+   "mtp": 15.1,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -192164,7 +192198,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 14:25 JST",
+ "updated": "2026-12-20 14:45 JST",
  "perf": {
   "buy": {
    "kpi": {
