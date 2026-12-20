@@ -192115,113 +192115,114 @@
    "race_no": 10.0,
    "race_name": "ベテルギウスS",
    "post_time": "15:01",
-   "updated": "14:55:02",
-   "mtp": 6.0,
+   "updated": "14:58:02",
+   "mtp": 3.0,
    "horses": [
     {
-     "um": 1,
-     "name": "ヴァンヤール",
-     "tan_ref": 53.7,
-     "tan_now": 53.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.483,
-     "share_now": 1.483,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ソーニーイシュー",
-     "tan_ref": 12.3,
-     "tan_now": 12.3,
-     "tan_drop": 0.0,
-     "share_ref": 6.474,
-     "share_now": 6.474,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "クインズショコラ",
-     "tan_ref": 10.1,
-     "tan_now": 10.1,
-     "tan_drop": 0.0,
-     "share_ref": 7.884,
-     "share_now": 7.884,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "ゴールデンクラウド",
+     "tan_ref": 10.6,
+     "tan_now": 8.2,
+     "tan_drop": 0.226,
+     "share_ref": 7.512,
+     "share_now": 9.641,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.023,
+     "score": 0.313
     },
     {
      "um": 4,
      "name": "ハナウマビーチ",
      "tan_ref": 15.2,
-     "tan_now": 15.2,
-     "tan_drop": 0.0,
+     "tan_now": 12.8,
+     "tan_drop": 0.158,
      "share_ref": 5.239,
-     "share_now": 5.239,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 6.176,
+     "fuku_drop": 0.256,
+     "combo_drop": 0.043,
+     "score": 0.257
     },
     {
-     "um": 5,
-     "name": "キングスコール",
-     "tan_ref": 11.8,
-     "tan_now": 11.8,
-     "tan_drop": 0.0,
-     "share_ref": 6.748,
-     "share_now": 6.748,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "ショウナンバンライ",
+     "tan_ref": 3.8,
+     "tan_now": 3.3,
+     "tan_drop": 0.132,
+     "share_ref": 20.954,
+     "share_now": 23.957,
+     "fuku_drop": 0.273,
+     "combo_drop": 0.07,
+     "score": 0.248
+    },
+    {
+     "um": 14,
+     "name": "カナルビーグル",
+     "tan_ref": 6.3,
+     "tan_now": 5.3,
+     "tan_drop": 0.159,
+     "share_ref": 12.639,
+     "share_now": 14.917,
+     "fuku_drop": 0.19,
+     "combo_drop": 0.011,
+     "score": 0.221
+    },
+    {
+     "um": 8,
+     "name": "トリポリタニア",
+     "tan_ref": 6.8,
+     "tan_now": 6.4,
+     "tan_drop": 0.059,
+     "share_ref": 11.71,
+     "share_now": 12.353,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.06,
+     "score": 0.139
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 65.7,
-     "now": 65.7,
-     "drop": 0.0
+     "combo": "8-15",
+     "ref": 8.3,
+     "now": 5.3,
+     "drop": 0.361
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 38.9,
-     "now": 38.9,
-     "drop": 0.0
+     "combo": "6-15",
+     "ref": 10.7,
+     "now": 7.1,
+     "drop": 0.336
+    },
+    {
+     "bt": "wide",
+     "combo": "4-15",
+     "ref": 15.8,
+     "now": 11.6,
+     "drop": 0.266
+    },
+    {
+     "bt": "wide",
+     "combo": "4-6",
+     "ref": 17.5,
+     "now": 12.9,
+     "drop": 0.263
     },
     {
      "bt": "wide",
      "combo": "6-8",
      "ref": 10.7,
-     "now": 10.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 20.3,
-     "now": 20.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 57.1,
-     "now": 57.1,
-     "drop": 0.0
+     "now": 8.1,
+     "drop": 0.243
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 6番ゴールデンクラウドに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル23%・市場評価26%→33%、合成27%)。"
   },
   {
    "race_id": "202607040611",
@@ -192230,8 +192231,8 @@
    "race_no": 11.0,
    "race_name": "コールドムーンS",
    "post_time": "15:11",
-   "updated": "14:54:55",
-   "mtp": 16.1,
+   "updated": "14:57:55",
+   "mtp": 13.1,
    "horses": [
     {
      "um": 1,
@@ -192331,9 +192332,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -192428,7 +192431,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 14:55 JST",
+ "updated": "2026-12-20 14:58 JST",
  "perf": {
   "buy": {
    "kpi": {
