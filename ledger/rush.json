@@ -18926,6 +18926,7 @@
  },
  "202609050606": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -18936,65 +18937,187 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:43:31",
-   "mtp": 6.5,
+   "updated": "12:46:31",
+   "mtp": 3.5,
    "horses": [
     {
      "um": 1,
      "name": "ココマーメイド",
      "tan_ref": 4.7,
-     "tan_now": 4.7,
-     "tan_drop": 0.0,
+     "tan_now": 3.3,
+     "tan_drop": 0.298,
      "share_ref": 16.835,
-     "share_now": 16.835,
+     "share_now": 24.078,
+     "fuku_drop": 0.211,
+     "combo_drop": 0.088,
+     "score": 0.405
+    },
+    {
+     "um": 13,
+     "name": "サラササンビスタ",
+     "tan_ref": 7.1,
+     "tan_now": 5.5,
+     "tan_drop": 0.225,
+     "share_ref": 11.144,
+     "share_now": 14.447,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.046,
+     "score": 0.323
+    },
+    {
+     "um": 10,
+     "name": "カムイテーラー",
+     "tan_ref": 9.7,
+     "tan_now": 8.1,
+     "tan_drop": 0.165,
+     "share_ref": 8.157,
+     "share_now": 9.81,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.022,
+     "score": 0.208
+    },
+    {
+     "um": 14,
+     "name": "ナリタフィン",
+     "tan_ref": 17.9,
+     "tan_now": 15.6,
+     "tan_drop": 0.128,
+     "share_ref": 4.42,
+     "share_now": 5.093,
+     "fuku_drop": 0.146,
+     "combo_drop": 0.002,
+     "score": 0.174
+    },
+    {
+     "um": 4,
+     "name": "アムロ",
+     "tan_ref": 5.0,
+     "tan_now": 5.2,
+     "tan_drop": -0.04,
+     "share_ref": 15.825,
+     "share_now": 15.28,
+     "fuku_drop": 0.1,
+     "combo_drop": -0.033,
+     "score": 0.03
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "4-10",
+     "ref": 10.0,
+     "now": 5.8,
+     "drop": 0.42
+    },
+    {
+     "bt": "wide",
+     "combo": "1-13",
+     "ref": 7.0,
+     "now": 4.3,
+     "drop": 0.386
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-13",
+     "ref": 14.9,
+     "now": 10.3,
+     "drop": 0.309
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-11-13",
+     "ref": 71.4,
+     "now": 50.2,
+     "drop": 0.297
+    },
+    {
+     "bt": "wide",
+     "combo": "1-10",
+     "ref": 8.1,
+     "now": 5.7,
+     "drop": 0.296
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 1番ココマーメイドに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル48%・市場評価37%→47%、合成48%)。"
+  },
+  "note": "4分前の確認: 1番ココマーメイドに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル48%・市場評価37%→47%、合成48%)。"
+ },
+ "202607040607": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202607040607",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 7.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:00",
+   "updated": "12:46:25",
+   "mtp": 13.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ショウナンラウール",
+     "tan_ref": 24.2,
+     "tan_now": 24.2,
+     "tan_drop": 0.0,
+     "share_ref": 3.293,
+     "share_now": 3.293,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "キイチムーブメント",
+     "tan_ref": 15.3,
+     "tan_now": 15.3,
+     "tan_drop": 0.0,
+     "share_ref": 5.209,
+     "share_now": 5.209,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "ミラクルブレード",
-     "tan_ref": 83.9,
-     "tan_now": 83.9,
+     "name": "ガラスノブルース",
+     "tan_ref": 101.5,
+     "tan_now": 101.5,
      "tan_drop": 0.0,
-     "share_ref": 0.943,
-     "share_now": 0.943,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "アムロ",
-     "tan_ref": 5.0,
-     "tan_now": 5.0,
-     "tan_drop": 0.0,
-     "share_ref": 15.825,
-     "share_now": 15.825,
+     "share_ref": 0.785,
+     "share_now": 0.785,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "ベルヴィテス",
-     "tan_ref": 30.1,
-     "tan_now": 30.1,
+     "name": "マテンロウミラクル",
+     "tan_ref": 11.1,
+     "tan_now": 11.1,
      "tan_drop": 0.0,
-     "share_ref": 2.629,
-     "share_now": 2.629,
+     "share_ref": 7.18,
+     "share_now": 7.18,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "クリコアーサー",
-     "tan_ref": 35.7,
-     "tan_now": 35.7,
+     "name": "ポッドロルフ",
+     "tan_ref": 13.2,
+     "tan_now": 13.2,
      "tan_drop": 0.0,
-     "share_ref": 2.216,
-     "share_now": 2.216,
+     "share_ref": 6.038,
+     "share_now": 6.038,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -19003,65 +19126,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 49.6,
-     "now": 49.6,
+     "combo": "7-10",
+     "ref": 25.9,
+     "now": 25.9,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 35.0,
-     "now": 35.0,
+     "combo": "7-12",
+     "ref": 97.1,
+     "now": 97.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 81.9,
+     "now": 81.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-14",
+     "ref": 45.0,
+     "now": 45.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "8-10",
-     "ref": 13.1,
-     "now": 13.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-11",
-     "ref": 15.8,
-     "now": 15.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-13",
-     "ref": 8.0,
-     "now": 8.0,
+     "ref": 3.3,
+     "now": 3.3,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202607040607": {
-  "cps": [],
-  "last": {
-   "race_id": "202607040607",
-   "date": "2026-12-20",
-   "venue": "中京",
-   "race_no": 7.0,
-   "race_name": "3歳以上1勝クラス",
-   "post_time": "13:00",
-   "updated": "12:43:24",
-   "mtp": 16.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
