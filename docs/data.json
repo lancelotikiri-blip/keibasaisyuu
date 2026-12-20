@@ -192484,6 +192484,118 @@
    ],
    "proposal": null,
    "note": "4分前の確認: 6番アマイに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル32%・市場評価29%→39%、合成34%)。"
+  },
+  {
+   "race_id": "202609050611",
+   "date": "2026-12-20",
+   "venue": "阪神",
+   "race_no": 11.0,
+   "race_name": "朝日杯FS",
+   "post_time": "15:40",
+   "updated": "15:21:55",
+   "mtp": 18.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ニシノフランケン",
+     "tan_ref": 80.0,
+     "tan_now": 80.0,
+     "tan_drop": 0.0,
+     "share_ref": 0.992,
+     "share_now": 0.992,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ブルージェイ",
+     "tan_ref": 5.7,
+     "tan_now": 5.7,
+     "tan_drop": 0.0,
+     "share_ref": 13.923,
+     "share_now": 13.923,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "レゾルーティオ",
+     "tan_ref": 146.6,
+     "tan_now": 146.6,
+     "tan_drop": 0.0,
+     "share_ref": 0.541,
+     "share_now": 0.541,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "サトノハクマイ",
+     "tan_ref": 5.8,
+     "tan_now": 5.8,
+     "tan_drop": 0.0,
+     "share_ref": 13.683,
+     "share_now": 13.683,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ブレイクソロ",
+     "tan_ref": 34.9,
+     "tan_now": 34.9,
+     "tan_drop": 0.0,
+     "share_ref": 2.274,
+     "share_now": 2.274,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 16.6,
+     "now": 16.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-12",
+     "ref": 38.8,
+     "now": 38.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-13",
+     "ref": 21.3,
+     "now": 21.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-14",
+     "ref": 53.0,
+     "now": 53.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-17",
+     "ref": 34.6,
+     "now": 34.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -192578,7 +192690,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 15:18 JST",
+ "updated": "2026-12-20 15:21 JST",
  "perf": {
   "buy": {
    "kpi": {
