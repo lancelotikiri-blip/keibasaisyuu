@@ -192231,113 +192231,114 @@
    "race_no": 11.0,
    "race_name": "コールドムーンS",
    "post_time": "15:11",
-   "updated": "15:04:02",
-   "mtp": 7.0,
+   "updated": "15:07:02",
+   "mtp": 4.0,
    "horses": [
     {
-     "um": 1,
-     "name": "ナイトアクアリウム",
-     "tan_ref": 32.4,
-     "tan_now": 32.4,
-     "tan_drop": 0.0,
-     "share_ref": 2.431,
-     "share_now": 2.431,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "モンブランミノル",
+     "tan_ref": 46.9,
+     "tan_now": 34.9,
+     "tan_drop": 0.256,
+     "share_ref": 1.679,
+     "share_now": 2.265,
+     "fuku_drop": -0.074,
+     "combo_drop": -0.061,
+     "score": 0.256
     },
     {
-     "um": 2,
-     "name": "バトゥーキ",
-     "tan_ref": 25.0,
-     "tan_now": 25.0,
-     "tan_drop": 0.0,
-     "share_ref": 3.15,
-     "share_now": 3.15,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "マジッククッキー",
+     "tan_ref": 4.1,
+     "tan_now": 3.5,
+     "tan_drop": 0.146,
+     "share_ref": 19.21,
+     "share_now": 22.59,
+     "fuku_drop": 0.188,
+     "combo_drop": 0.03,
+     "score": 0.217
     },
     {
-     "um": 3,
-     "name": "ドラゴンテイラー",
-     "tan_ref": 7.9,
-     "tan_now": 7.9,
-     "tan_drop": 0.0,
-     "share_ref": 9.97,
-     "share_now": 9.97,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "ルクスデイジー",
+     "tan_ref": 17.8,
+     "tan_now": 17.5,
+     "tan_drop": 0.017,
+     "share_ref": 4.425,
+     "share_now": 4.518,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.002,
+     "score": 0.064
     },
     {
-     "um": 4,
-     "name": "フェルヴェンテ",
-     "tan_ref": 61.9,
-     "tan_now": 61.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.272,
-     "share_now": 1.272,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "エスカル",
+     "tan_ref": 36.3,
+     "tan_now": 51.9,
+     "tan_drop": -0.43,
+     "share_ref": 2.17,
+     "share_now": 1.523,
+     "fuku_drop": 0.167,
+     "combo_drop": -0.039,
+     "score": 0.05
     },
     {
-     "um": 6,
-     "name": "アスクアイルビゼア",
-     "tan_ref": 46.2,
-     "tan_now": 46.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.705,
-     "share_now": 1.705,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "スマートジュリアス",
+     "tan_ref": 15.4,
+     "tan_now": 16.5,
+     "tan_drop": -0.071,
+     "share_ref": 5.114,
+     "share_now": 4.792,
+     "fuku_drop": 0.139,
+     "combo_drop": -0.015,
+     "score": 0.042
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-13",
-     "ref": 19.1,
-     "now": 19.1,
-     "drop": 0.0
+     "combo": "5-8",
+     "ref": 9.1,
+     "now": 7.1,
+     "drop": 0.22
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 7.9,
-     "now": 7.9,
-     "drop": 0.0
+     "combo": "7-8",
+     "ref": 11.5,
+     "now": 9.6,
+     "drop": 0.165
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 5.3,
-     "now": 5.3,
-     "drop": 0.0
+     "combo": "7-15",
+     "ref": 8.8,
+     "now": 7.5,
+     "drop": 0.148
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 18.2,
-     "now": 18.2,
-     "drop": 0.0
+     "combo": "7-14",
+     "ref": 8.8,
+     "now": 7.6,
+     "drop": 0.136
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 40.0,
-     "now": 40.0,
-     "drop": 0.0
+     "combo": "5-7",
+     "ref": 2.6,
+     "now": 2.3,
+     "drop": 0.115
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番モンブランミノルに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性6%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル6%・市場評価8%→7%、合成6%)。"
   },
   {
    "race_id": "202606050611",
@@ -192346,13 +192347,112 @@
    "race_no": 11.0,
    "race_name": "ディセンバーS",
    "post_time": "15:20",
-   "updated": "15:03:55",
-   "mtp": 16.1,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "15:06:55",
+   "mtp": 13.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "シンハナーダ",
+     "tan_ref": 8.8,
+     "tan_now": 8.8,
+     "tan_drop": 0.0,
+     "share_ref": 9.03,
+     "share_now": 9.03,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ダイシンヤマト",
+     "tan_ref": 14.8,
+     "tan_now": 14.8,
+     "tan_drop": 0.0,
+     "share_ref": 5.369,
+     "share_now": 5.369,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "テリオスララ",
+     "tan_ref": 9.3,
+     "tan_now": 9.3,
+     "tan_drop": 0.0,
+     "share_ref": 8.544,
+     "share_now": 8.544,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ハワイアンティアレ",
+     "tan_ref": 40.7,
+     "tan_now": 40.7,
+     "tan_drop": 0.0,
+     "share_ref": 1.952,
+     "share_now": 1.952,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "アマイ",
+     "tan_ref": 7.5,
+     "tan_now": 7.5,
+     "tan_drop": 0.0,
+     "share_ref": 10.595,
+     "share_now": 10.595,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 28.9,
+     "now": 28.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-16",
+     "ref": 67.9,
+     "now": 67.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 9.7,
+     "now": 9.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 32.1,
+     "now": 32.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 8.8,
+     "now": 8.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -192447,7 +192547,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 15:04 JST",
+ "updated": "2026-12-20 15:07 JST",
  "perf": {
   "buy": {
    "kpi": {
