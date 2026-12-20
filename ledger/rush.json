@@ -20322,8 +20322,8 @@
    "race_no": 10.0,
    "race_name": "ベテルギウスS",
    "post_time": "15:01",
-   "updated": "14:48:55",
-   "mtp": 12.1,
+   "updated": "14:52:02",
+   "mtp": 9.0,
    "horses": [
     {
      "um": 1,
@@ -20430,5 +20430,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040611": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040611",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 11.0,
+   "race_name": "コールドムーンS",
+   "post_time": "15:11",
+   "updated": "14:51:55",
+   "mtp": 19.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ナイトアクアリウム",
+     "tan_ref": 32.4,
+     "tan_now": 32.4,
+     "tan_drop": 0.0,
+     "share_ref": 2.431,
+     "share_now": 2.431,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "バトゥーキ",
+     "tan_ref": 25.0,
+     "tan_now": 25.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.15,
+     "share_now": 3.15,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ドラゴンテイラー",
+     "tan_ref": 7.9,
+     "tan_now": 7.9,
+     "tan_drop": 0.0,
+     "share_ref": 9.97,
+     "share_now": 9.97,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "フェルヴェンテ",
+     "tan_ref": 61.9,
+     "tan_now": 61.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.272,
+     "share_now": 1.272,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "アスクアイルビゼア",
+     "tan_ref": 46.2,
+     "tan_now": 46.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.705,
+     "share_now": 1.705,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 19.1,
+     "now": 19.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 7.9,
+     "now": 7.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 5.3,
+     "now": 5.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-16",
+     "ref": 18.2,
+     "now": 18.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 40.0,
+     "now": 40.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
