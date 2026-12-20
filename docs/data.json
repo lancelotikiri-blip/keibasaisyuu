@@ -192840,105 +192840,105 @@
    "race_no": 12.0,
    "race_name": "六甲アイランドS",
    "post_time": "16:25",
-   "updated": "16:17:55",
-   "mtp": 7.1,
+   "updated": "16:20:55",
+   "mtp": 4.1,
    "horses": [
     {
-     "um": 1,
-     "name": "フォルテム",
-     "tan_ref": 42.2,
-     "tan_now": 42.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.888,
-     "share_now": 1.888,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "レッドキングリー",
+     "tan_ref": 6.2,
+     "tan_now": 4.0,
+     "tan_drop": 0.355,
+     "share_ref": 12.851,
+     "share_now": 19.864,
+     "fuku_drop": 0.308,
+     "combo_drop": 0.086,
+     "score": 0.49
     },
     {
-     "um": 2,
-     "name": "ジョヴィアン",
-     "tan_ref": 9.4,
-     "tan_now": 9.4,
-     "tan_drop": 0.0,
-     "share_ref": 8.476,
-     "share_now": 8.476,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 16,
+     "name": "アンダースコア",
+     "tan_ref": 9.1,
+     "tan_now": 6.6,
+     "tan_drop": 0.275,
+     "share_ref": 8.756,
+     "share_now": 12.039,
+     "fuku_drop": 0.286,
+     "combo_drop": 0.029,
+     "score": 0.375
     },
     {
-     "um": 4,
-     "name": "ガンマジーティーピ",
-     "tan_ref": 23.6,
-     "tan_now": 23.6,
-     "tan_drop": 0.0,
-     "share_ref": 3.376,
-     "share_now": 3.376,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "スカイハイ",
+     "tan_ref": 11.4,
+     "tan_now": 10.2,
+     "tan_drop": 0.105,
+     "share_ref": 6.989,
+     "share_now": 7.79,
+     "fuku_drop": 0.194,
+     "combo_drop": 0.041,
+     "score": 0.184
     },
     {
-     "um": 5,
-     "name": "ホウオウシェリー",
-     "tan_ref": 32.6,
-     "tan_now": 32.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.444,
-     "share_now": 2.444,
+     "um": 15,
+     "name": "グーテンベルク",
+     "tan_ref": 10.1,
+     "tan_now": 9.0,
+     "tan_drop": 0.109,
+     "share_ref": 7.889,
+     "share_now": 8.828,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.091,
+     "score": 0.154
     },
     {
-     "um": 6,
-     "name": "ヨウシタンレイ",
-     "tan_ref": 36.6,
-     "tan_now": 36.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.177,
-     "share_now": 2.177,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "スライビングロード",
+     "tan_ref": 5.0,
+     "tan_now": 4.6,
+     "tan_drop": 0.08,
+     "share_ref": 15.936,
+     "share_now": 17.273,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.039,
+     "score": 0.14
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 61.0,
-     "now": 61.0,
-     "drop": 0.0
+     "combo": "11-16",
+     "ref": 10.6,
+     "now": 6.8,
+     "drop": 0.358
     },
     {
      "bt": "wide",
-     "combo": "7-16",
-     "ref": 47.2,
-     "now": 47.2,
-     "drop": 0.0
+     "combo": "15-18",
+     "ref": 59.0,
+     "now": 40.1,
+     "drop": 0.32
+    },
+    {
+     "bt": "umaren",
+     "combo": "11-15",
+     "ref": 57.6,
+     "now": 39.2,
+     "drop": 0.319
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 38.6,
-     "now": 38.6,
-     "drop": 0.0
+     "combo": "9-11",
+     "ref": 6.3,
+     "now": 4.4,
+     "drop": 0.302
     },
     {
      "bt": "wide",
-     "combo": "9-10",
-     "ref": 21.0,
-     "now": 21.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "9-12",
-     "ref": 7.3,
-     "now": 7.3,
-     "drop": 0.0
+     "combo": "14-16",
+     "ref": 11.8,
+     "now": 8.3,
+     "drop": 0.297
     }
    ],
    "cps": [
@@ -193041,7 +193041,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 16:17 JST",
+ "updated": "2026-12-20 16:20 JST",
  "perf": {
   "buy": {
    "kpi": {
