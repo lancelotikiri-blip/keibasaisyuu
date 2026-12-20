@@ -20312,7 +20312,9 @@
   }
  },
  "202609050610": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050610",
    "date": "2026-12-20",
@@ -20320,13 +20322,113 @@
    "race_no": 10.0,
    "race_name": "ベテルギウスS",
    "post_time": "15:01",
-   "updated": "14:45:55",
-   "mtp": 15.1,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "14:48:55",
+   "mtp": 12.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ヴァンヤール",
+     "tan_ref": 53.7,
+     "tan_now": 53.7,
+     "tan_drop": 0.0,
+     "share_ref": 1.483,
+     "share_now": 1.483,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ソーニーイシュー",
+     "tan_ref": 12.3,
+     "tan_now": 12.3,
+     "tan_drop": 0.0,
+     "share_ref": 6.474,
+     "share_now": 6.474,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "クインズショコラ",
+     "tan_ref": 10.1,
+     "tan_now": 10.1,
+     "tan_drop": 0.0,
+     "share_ref": 7.884,
+     "share_now": 7.884,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ハナウマビーチ",
+     "tan_ref": 15.2,
+     "tan_now": 15.2,
+     "tan_drop": 0.0,
+     "share_ref": 5.239,
+     "share_now": 5.239,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "キングスコール",
+     "tan_ref": 11.8,
+     "tan_now": 11.8,
+     "tan_drop": 0.0,
+     "share_ref": 6.748,
+     "share_now": 6.748,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 65.7,
+     "now": 65.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 38.9,
+     "now": 38.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 10.7,
+     "now": 10.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 20.3,
+     "now": 20.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 57.1,
+     "now": 57.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
