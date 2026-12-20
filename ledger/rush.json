@@ -19670,6 +19670,7 @@
  },
  "202609050608": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -19680,65 +19681,187 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:50",
-   "updated": "13:43:31",
-   "mtp": 6.5,
+   "updated": "13:46:31",
+   "mtp": 3.5,
    "horses": [
     {
      "um": 1,
      "name": "セイントエルモズ",
      "tan_ref": 30.1,
-     "tan_now": 30.1,
-     "tan_drop": 0.0,
+     "tan_now": 18.4,
+     "tan_drop": 0.389,
      "share_ref": 2.635,
-     "share_now": 2.635,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 13,
-     "name": "メイショウヤシマ",
-     "tan_ref": 19.5,
-     "tan_now": 19.5,
-     "tan_drop": 0.0,
-     "share_ref": 4.068,
-     "share_now": 4.068,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 12,
-     "name": "ジーニアスバローズ",
-     "tan_ref": 28.6,
-     "tan_now": 28.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.773,
-     "share_now": 2.773,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.314,
+     "fuku_drop": 0.281,
+     "combo_drop": 0.017,
+     "score": 0.481
     },
     {
      "um": 11,
      "name": "ロードアマルフィ",
      "tan_ref": 5.5,
-     "tan_now": 5.5,
-     "tan_drop": 0.0,
+     "tan_now": 3.3,
+     "tan_drop": 0.4,
      "share_ref": 14.421,
-     "share_now": 14.421,
+     "share_now": 24.053,
+     "fuku_drop": 0.154,
+     "combo_drop": -0.008,
+     "score": 0.446
+    },
+    {
+     "um": 2,
+     "name": "ミランド",
+     "tan_ref": 15.9,
+     "tan_now": 10.7,
+     "tan_drop": 0.327,
+     "share_ref": 4.989,
+     "share_now": 7.418,
+     "fuku_drop": 0.15,
+     "combo_drop": -0.096,
+     "score": 0.372
+    },
+    {
+     "um": 12,
+     "name": "ジーニアスバローズ",
+     "tan_ref": 28.6,
+     "tan_now": 22.0,
+     "tan_drop": 0.231,
+     "share_ref": 2.773,
+     "share_now": 3.608,
+     "fuku_drop": 0.167,
+     "combo_drop": -0.01,
+     "score": 0.281
+    },
+    {
+     "um": 5,
+     "name": "マハートマーベル",
+     "tan_ref": 63.2,
+     "tan_now": 49.0,
+     "tan_drop": 0.225,
+     "share_ref": 1.255,
+     "share_now": 1.62,
+     "fuku_drop": -0.065,
+     "combo_drop": -0.124,
+     "score": 0.225
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "1-12",
+     "ref": 27.7,
+     "now": 21.3,
+     "drop": 0.231
+    },
+    {
+     "bt": "wide",
+     "combo": "1-11",
+     "ref": 7.8,
+     "now": 6.1,
+     "drop": 0.218
+    },
+    {
+     "bt": "wide",
+     "combo": "11-12",
+     "ref": 5.4,
+     "now": 4.3,
+     "drop": 0.204
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-11",
+     "ref": 2.6,
+     "now": 2.1,
+     "drop": 0.192
+    },
+    {
+     "bt": "wide",
+     "combo": "1-6",
+     "ref": 4.5,
+     "now": 3.7,
+     "drop": 0.178
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 1番セイントエルモズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性20%が基準25%未満(3着以内の可能性 モデル15%・市場評価20%→27%、合成20%)。"
+  },
+  "note": "4分前の確認: 1番セイントエルモズに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性20%が基準25%未満(3着以内の可能性 モデル15%・市場評価20%→27%、合成20%)。"
+ },
+ "202607040609": {
+  "cps": [
+   15
+  ],
+  "last": {
+   "race_id": "202607040609",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 9.0,
+   "race_name": "寒椿賞",
+   "post_time": "14:00",
+   "updated": "13:46:24",
+   "mtp": 13.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ヤングゼネラル",
+     "tan_ref": 85.6,
+     "tan_now": 85.6,
+     "tan_drop": 0.0,
+     "share_ref": 0.925,
+     "share_now": 0.925,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 10,
-     "name": "ニシノジェダイ",
-     "tan_ref": 28.0,
-     "tan_now": 28.0,
+     "um": 2,
+     "name": "パッションシーザー",
+     "tan_ref": 21.2,
+     "tan_now": 21.2,
      "tan_drop": 0.0,
-     "share_ref": 2.833,
-     "share_now": 2.833,
+     "share_ref": 3.733,
+     "share_now": 3.733,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "アヴナント",
+     "tan_ref": 170.9,
+     "tan_now": 170.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.463,
+     "share_now": 0.463,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "マルモリマイベスト",
+     "tan_ref": 24.5,
+     "tan_now": 24.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.23,
+     "share_now": 3.23,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ペアスターロード",
+     "tan_ref": 3.3,
+     "tan_now": 3.3,
+     "tan_drop": 0.0,
+     "share_ref": 23.982,
+     "share_now": 23.982,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -19747,65 +19870,46 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 93.9,
-     "now": 93.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 7.6,
-     "now": 7.6,
+     "combo": "6-11",
+     "ref": 73.2,
+     "now": 73.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-12",
-     "ref": 5.0,
-     "now": 5.0,
+     "ref": 88.6,
+     "now": 88.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 1.6,
-     "now": 1.6,
+     "combo": "6-14",
+     "ref": 84.6,
+     "now": 84.6,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 6.6,
-     "now": 6.6,
+     "combo": "7-8",
+     "ref": 20.4,
+     "now": 20.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 24.7,
+     "now": 24.7,
      "drop": 0.0
     }
    ],
    "cps": [
-    8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
- },
- "202607040609": {
-  "cps": [],
-  "last": {
-   "race_id": "202607040609",
-   "date": "2026-12-20",
-   "venue": "中京",
-   "race_no": 9.0,
-   "race_name": "寒椿賞",
-   "post_time": "14:00",
-   "updated": "13:43:25",
-   "mtp": 16.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
-   "proposal": null,
-   "note": ""
-  }
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
