@@ -191407,8 +191407,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:37:25",
-   "mtp": 2.6,
+   "updated": "13:39:25",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 9,
@@ -191523,8 +191523,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:50",
-   "updated": "13:37:31",
-   "mtp": 12.5,
+   "updated": "13:40:31",
+   "mtp": 9.5,
    "horses": [
     {
      "um": 1,
@@ -191629,6 +191629,21 @@
    ],
    "proposal": null,
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202607040609",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 9.0,
+   "race_name": "寒椿賞",
+   "post_time": "14:00",
+   "updated": "13:40:24",
+   "mtp": 19.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -191723,7 +191738,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 13:37 JST",
+ "updated": "2026-12-20 13:40 JST",
  "perf": {
   "buy": {
    "kpi": {
