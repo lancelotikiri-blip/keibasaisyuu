@@ -191728,8 +191728,8 @@
    "race_no": 9.0,
    "race_name": "チバテレ杯",
    "post_time": "14:10",
-   "updated": "14:07:24",
-   "mtp": 2.6,
+   "updated": "14:09:24",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 9,
@@ -191844,8 +191844,8 @@
    "race_no": 9.0,
    "race_name": "御影S",
    "post_time": "14:20",
-   "updated": "14:07:31",
-   "mtp": 12.5,
+   "updated": "14:10:24",
+   "mtp": 9.6,
    "horses": [
     {
      "um": 1,
@@ -192044,7 +192044,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 14:07 JST",
+ "updated": "2026-12-20 14:10 JST",
  "perf": {
   "buy": {
    "kpi": {
