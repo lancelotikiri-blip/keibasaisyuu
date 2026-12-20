@@ -189428,113 +189428,114 @@
    "race_no": 3.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "10:40",
-   "updated": "10:35:31",
-   "mtp": 4.5,
+   "updated": "10:38:31",
+   "mtp": 1.5,
    "horses": [
     {
      "um": 1,
      "name": "サイン",
      "tan_ref": 4.3,
-     "tan_now": 4.3,
-     "tan_drop": 0.0,
+     "tan_now": 3.0,
+     "tan_drop": 0.302,
      "share_ref": 18.508,
-     "share_now": 18.508,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 26.347,
+     "fuku_drop": 0.176,
+     "combo_drop": 0.023,
+     "score": 0.367
     },
     {
-     "um": 16,
-     "name": "ゴールドコット",
-     "tan_ref": 16.0,
-     "tan_now": 16.0,
-     "tan_drop": 0.0,
-     "share_ref": 4.974,
-     "share_now": 4.974,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 4,
+     "name": "アスクドゥチャンプ",
+     "tan_ref": 5.3,
+     "tan_now": 3.8,
+     "tan_drop": 0.283,
+     "share_ref": 15.016,
+     "share_now": 20.8,
+     "fuku_drop": 0.167,
+     "combo_drop": -0.027,
+     "score": 0.333
+    },
+    {
+     "um": 8,
+     "name": "オルブライト",
+     "tan_ref": 17.4,
+     "tan_now": 14.8,
+     "tan_drop": 0.149,
+     "share_ref": 4.574,
+     "share_now": 5.341,
+     "fuku_drop": 0.282,
+     "combo_drop": 0.092,
+     "score": 0.28
+    },
+    {
+     "um": 2,
+     "name": "スナークシャラク",
+     "tan_ref": 11.7,
+     "tan_now": 9.0,
+     "tan_drop": 0.231,
+     "share_ref": 6.802,
+     "share_now": 8.782,
+     "fuku_drop": 0.136,
+     "combo_drop": -0.015,
+     "score": 0.272
     },
     {
      "um": 15,
      "name": "ジャスティンダラス",
      "tan_ref": 14.0,
-     "tan_now": 14.0,
-     "tan_drop": 0.0,
+     "tan_now": 12.5,
+     "tan_drop": 0.107,
      "share_ref": 5.685,
-     "share_now": 5.685,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 14,
-     "name": "ユキノサイエンス",
-     "tan_ref": 58.0,
-     "tan_now": 58.0,
-     "tan_drop": 0.0,
-     "share_ref": 1.372,
-     "share_now": 1.372,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 13,
-     "name": "フォーオール",
-     "tan_ref": 28.2,
-     "tan_now": 28.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.822,
-     "share_now": 2.822,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 6.323,
+     "fuku_drop": 0.029,
+     "combo_drop": 0.078,
+     "score": 0.155
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 28.2,
-     "now": 28.2,
-     "drop": 0.0
+     "combo": "8-15",
+     "ref": 54.2,
+     "now": 26.6,
+     "drop": 0.509
     },
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 17.8,
-     "now": 17.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-11",
-     "ref": 31.4,
-     "now": 31.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-9",
-     "ref": 16.1,
-     "now": 16.1,
-     "drop": 0.0
+     "combo": "1-8",
+     "ref": 13.1,
+     "now": 6.6,
+     "drop": 0.496
     },
     {
      "bt": "wide",
      "combo": "7-8",
      "ref": 19.2,
-     "now": 19.2,
-     "drop": 0.0
+     "now": 10.1,
+     "drop": 0.474
+    },
+    {
+     "bt": "wide",
+     "combo": "1-15",
+     "ref": 13.1,
+     "now": 8.3,
+     "drop": 0.366
+    },
+    {
+     "bt": "wide",
+     "combo": "8-13",
+     "ref": 50.7,
+     "now": 37.8,
+     "drop": 0.254
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 1番サインに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル51%・市場評価41%→48%、合成50%)。"
   },
   {
    "race_id": "202606050603",
@@ -189543,8 +189544,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:35:24",
-   "mtp": 14.6,
+   "updated": "10:38:24",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
@@ -189743,7 +189744,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 10:35 JST",
+ "updated": "2026-12-20 10:38 JST",
  "perf": {
   "buy": {
    "kpi": {
