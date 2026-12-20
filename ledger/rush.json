@@ -17934,6 +17934,7 @@
  },
  "202607040604": {
   "cps": [
+   8,
    15
   ],
   "last": {
@@ -17943,8 +17944,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:10",
-   "updated": "10:59:25",
-   "mtp": 10.6,
+   "updated": "11:02:31",
+   "mtp": 7.5,
    "horses": [
     {
      "um": 1,
@@ -18045,11 +18046,127 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202606050604": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050604",
+   "date": "2026-12-20",
+   "venue": "中山",
+   "race_no": 4.0,
+   "race_name": "3歳以上障害未勝利",
+   "post_time": "11:20",
+   "updated": "11:02:24",
+   "mtp": 17.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ディアスポラ",
+     "tan_ref": 7.1,
+     "tan_now": 7.1,
+     "tan_drop": 0.0,
+     "share_ref": 11.141,
+     "share_now": 11.141,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ノーブルスカイ",
+     "tan_ref": 13.8,
+     "tan_now": 13.8,
+     "tan_drop": 0.0,
+     "share_ref": 5.732,
+     "share_now": 5.732,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "トラマンダーレ",
+     "tan_ref": 4.2,
+     "tan_now": 4.2,
+     "tan_drop": 0.0,
+     "share_ref": 18.833,
+     "share_now": 18.833,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ダスク",
+     "tan_ref": 22.3,
+     "tan_now": 22.3,
+     "tan_drop": 0.0,
+     "share_ref": 3.547,
+     "share_now": 3.547,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "デルニエジョイ",
+     "tan_ref": 94.0,
+     "tan_now": 94.0,
+     "tan_drop": 0.0,
+     "share_ref": 0.841,
+     "share_now": 0.841,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 76.1,
+     "now": 76.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 60.4,
+     "now": 60.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 24.9,
+     "now": 24.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 50.7,
+     "now": 50.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 99.1,
+     "now": 99.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
