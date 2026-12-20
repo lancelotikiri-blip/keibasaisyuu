@@ -20694,8 +20694,8 @@
    "race_no": 11.0,
    "race_name": "朝日杯FS",
    "post_time": "15:40",
-   "updated": "15:27:55",
-   "mtp": 12.1,
+   "updated": "15:30:55",
+   "mtp": 9.1,
    "horses": [
     {
      "um": 1,
@@ -20705,18 +20705,6 @@
      "tan_drop": 0.0,
      "share_ref": 0.992,
      "share_now": 0.992,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ブルージェイ",
-     "tan_ref": 5.7,
-     "tan_now": 5.7,
-     "tan_drop": 0.0,
-     "share_ref": 13.923,
-     "share_now": 13.923,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -20753,6 +20741,18 @@
      "tan_drop": 0.0,
      "share_ref": 2.274,
      "share_now": 2.274,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ロンドンガーズ",
+     "tan_ref": 43.6,
+     "tan_now": 43.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.82,
+     "share_now": 1.82,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
