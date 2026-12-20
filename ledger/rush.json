@@ -20944,8 +20944,8 @@
    "race_no": 12.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "16:15",
-   "updated": "16:11:55",
-   "mtp": 3.1,
+   "updated": "16:13:55",
+   "mtp": 1.1,
    "horses": [
     {
      "um": 14,
@@ -21066,8 +21066,8 @@
    "race_no": 12.0,
    "race_name": "六甲アイランドS",
    "post_time": "16:25",
-   "updated": "16:12:02",
-   "mtp": 13.0,
+   "updated": "16:14:55",
+   "mtp": 10.1,
    "horses": [
     {
      "um": 1,
@@ -21082,13 +21082,13 @@
      "score": 0.0
     },
     {
-     "um": 3,
-     "name": "チューラワンサ",
-     "tan_ref": 42.6,
-     "tan_now": 42.6,
+     "um": 2,
+     "name": "ジョヴィアン",
+     "tan_ref": 9.4,
+     "tan_now": 9.4,
      "tan_drop": 0.0,
-     "share_ref": 1.87,
-     "share_now": 1.87,
+     "share_ref": 8.476,
+     "share_now": 8.476,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
