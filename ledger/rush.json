@@ -18306,6 +18306,7 @@
  },
  "202607040605": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -18316,115 +18317,116 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:00",
-   "updated": "11:55:31",
-   "mtp": 4.5,
+   "updated": "11:58:31",
+   "mtp": 1.5,
    "horses": [
     {
      "um": 1,
      "name": "テーオーテスラ",
      "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
+     "tan_now": 3.7,
+     "tan_drop": 0.393,
      "share_ref": 12.949,
-     "share_now": 12.949,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 21.499,
+     "fuku_drop": 0.318,
+     "combo_drop": 0.035,
+     "score": 0.506
     },
     {
      "um": 3,
      "name": "ラディアンスララ",
      "tan_ref": 24.1,
-     "tan_now": 24.1,
-     "tan_drop": 0.0,
+     "tan_now": 19.7,
+     "tan_drop": 0.183,
      "share_ref": 3.277,
-     "share_now": 3.277,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.038,
+     "fuku_drop": 0.116,
+     "combo_drop": 0.066,
+     "score": 0.25
     },
     {
-     "um": 4,
-     "name": "マルモリサンライズ",
-     "tan_ref": 56.9,
-     "tan_now": 56.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.388,
-     "share_now": 1.388,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 2,
+     "name": "アスクカツカレー",
+     "tan_ref": 10.4,
+     "tan_now": 9.9,
+     "tan_drop": 0.048,
+     "share_ref": 7.595,
+     "share_now": 8.035,
+     "fuku_drop": 0.267,
+     "combo_drop": 0.063,
+     "score": 0.159
     },
     {
-     "um": 5,
-     "name": "ウインエレノア",
-     "tan_ref": 43.7,
-     "tan_now": 43.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.807,
-     "share_now": 1.807,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "メティステラ",
+     "tan_ref": 5.5,
+     "tan_now": 5.1,
+     "tan_drop": 0.073,
+     "share_ref": 14.361,
+     "share_now": 15.597,
+     "fuku_drop": 0.15,
+     "combo_drop": 0.041,
+     "score": 0.138
     },
     {
-     "um": 6,
-     "name": "サフランルビー",
-     "tan_ref": 80.0,
-     "tan_now": 80.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.987,
-     "share_now": 0.987,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "シーサイドステップ",
+     "tan_ref": 39.8,
+     "tan_now": 41.4,
+     "tan_drop": -0.04,
+     "share_ref": 1.985,
+     "share_now": 1.921,
+     "fuku_drop": -0.217,
+     "combo_drop": 0.099,
+     "score": 0.05
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-13",
-     "ref": 45.1,
-     "now": 45.1,
-     "drop": 0.0
+     "combo": "2-3",
+     "ref": 36.2,
+     "now": 21.1,
+     "drop": 0.417
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 62.4,
-     "now": 62.4,
-     "drop": 0.0
+     "combo": "10-16",
+     "ref": 89.3,
+     "now": 54.3,
+     "drop": 0.392
     },
     {
      "bt": "wide",
-     "combo": "5-17",
-     "ref": 41.4,
-     "now": 41.4,
-     "drop": 0.0
+     "combo": "7-10",
+     "ref": 59.1,
+     "now": 39.2,
+     "drop": 0.337
     },
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 55.0,
-     "now": 55.0,
-     "drop": 0.0
+     "combo": "1-16",
+     "ref": 22.1,
+     "now": 14.8,
+     "drop": 0.33
     },
     {
      "bt": "wide",
-     "combo": "6-17",
-     "ref": 46.2,
-     "now": 46.2,
-     "drop": 0.0
+     "combo": "13-16",
+     "ref": 22.9,
+     "now": 15.8,
+     "drop": 0.31
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 1番テーオーテスラに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル39%・市場評価31%→44%、合成41%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 1番テーオーテスラに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル39%・市場評価31%→44%、合成41%)。"
  },
  "202606050605": {
   "cps": [
@@ -18437,8 +18439,8 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:10",
-   "updated": "11:55:24",
-   "mtp": 14.6,
+   "updated": "11:58:24",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
