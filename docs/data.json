@@ -189191,113 +189191,114 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:20",
-   "updated": "10:14:24",
-   "mtp": 5.6,
+   "updated": "10:17:24",
+   "mtp": 2.6,
    "horses": [
     {
-     "um": 1,
-     "name": "フェデュデスタン",
-     "tan_ref": 48.2,
-     "tan_now": 48.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.648,
-     "share_now": 1.648,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 16,
+     "name": "プロテウス",
+     "tan_ref": 5.0,
+     "tan_now": 4.0,
+     "tan_drop": 0.2,
+     "share_ref": 15.882,
+     "share_now": 19.644,
+     "fuku_drop": 0.3,
+     "combo_drop": 0.132,
+     "score": 0.356
     },
     {
      "um": 2,
      "name": "スペシャルブレンド",
      "tan_ref": 2.7,
-     "tan_now": 2.7,
-     "tan_drop": 0.0,
+     "tan_now": 1.9,
+     "tan_drop": 0.296,
      "share_ref": 29.411,
-     "share_now": 29.411,
+     "share_now": 41.355,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.031,
+     "score": 0.296
     },
     {
-     "um": 3,
-     "name": "サンプラザマツモト",
-     "tan_ref": 21.9,
-     "tan_now": 21.9,
-     "tan_drop": 0.0,
-     "share_ref": 3.626,
-     "share_now": 3.626,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "リキマル",
+     "tan_ref": 13.5,
+     "tan_now": 11.7,
+     "tan_drop": 0.133,
+     "share_ref": 5.882,
+     "share_now": 6.716,
+     "fuku_drop": 0.083,
+     "combo_drop": 0.132,
+     "score": 0.224
     },
     {
-     "um": 4,
-     "name": "クリムゾンペタル",
-     "tan_ref": 35.0,
-     "tan_now": 35.0,
-     "tan_drop": 0.0,
-     "share_ref": 2.269,
-     "share_now": 2.269,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "アークレイリ",
+     "tan_ref": 5.3,
+     "tan_now": 5.6,
+     "tan_drop": -0.057,
+     "share_ref": 14.983,
+     "share_now": 14.031,
+     "fuku_drop": 0.143,
+     "combo_drop": -0.049,
+     "score": 0.043
     },
     {
-     "um": 5,
-     "name": "ロジグローリー",
-     "tan_ref": 20.2,
-     "tan_now": 20.2,
-     "tan_drop": 0.0,
-     "share_ref": 3.931,
-     "share_now": 3.931,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 1,
+     "name": "フェデュデスタン",
+     "tan_ref": 48.2,
+     "tan_now": 79.8,
+     "tan_drop": -0.656,
+     "share_ref": 1.648,
+     "share_now": 0.985,
+     "fuku_drop": 0.078,
+     "combo_drop": -0.228,
+     "score": 0.023
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-16",
-     "ref": 66.7,
-     "now": 66.7,
-     "drop": 0.0
+     "combo": "12-16",
+     "ref": 14.4,
+     "now": 8.7,
+     "drop": 0.396
+    },
+    {
+     "bt": "umaren",
+     "combo": "12-16",
+     "ref": 45.1,
+     "now": 27.6,
+     "drop": 0.388
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 62.6,
-     "now": 62.6,
-     "drop": 0.0
+     "combo": "13-16",
+     "ref": 12.2,
+     "now": 8.0,
+     "drop": 0.344
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-12-16",
+     "ref": 26.5,
+     "now": 17.7,
+     "drop": 0.332
     },
     {
      "bt": "wide",
-     "combo": "8-10",
-     "ref": 23.3,
-     "now": 23.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-12",
-     "ref": 16.1,
-     "now": 16.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-13",
-     "ref": 21.8,
-     "now": 21.8,
-     "drop": 0.0
+     "combo": "5-16",
+     "ref": 46.1,
+     "now": 31.0,
+     "drop": 0.328
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 16番プロテウスに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル47%・市場評価31%→45%、合成46%)。"
   },
   {
    "race_id": "202609050602",
@@ -189306,8 +189307,8 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:30",
-   "updated": "10:14:31",
-   "mtp": 15.5,
+   "updated": "10:17:31",
+   "mtp": 12.5,
    "horses": [
     {
      "um": 1,
@@ -189407,9 +189408,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -189504,7 +189507,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 10:14 JST",
+ "updated": "2026-12-20 10:17 JST",
  "perf": {
   "buy": {
    "kpi": {
