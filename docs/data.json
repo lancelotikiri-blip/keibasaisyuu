@@ -191612,8 +191612,8 @@
    "race_no": 9.0,
    "race_name": "寒椿賞",
    "post_time": "14:00",
-   "updated": "13:49:25",
-   "mtp": 10.6,
+   "updated": "13:52:31",
+   "mtp": 7.5,
    "horses": [
     {
      "um": 1,
@@ -191714,10 +191714,123 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050609",
+   "date": "2026-12-20",
+   "venue": "中山",
+   "race_no": 9.0,
+   "race_name": "チバテレ杯",
+   "post_time": "14:10",
+   "updated": "13:52:24",
+   "mtp": 17.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ブラックルビー",
+     "tan_ref": 36.0,
+     "tan_now": 36.0,
+     "tan_drop": 0.0,
+     "share_ref": 2.185,
+     "share_now": 2.185,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "サラスヴァティー",
+     "tan_ref": 18.5,
+     "tan_now": 18.5,
+     "tan_drop": 0.0,
+     "share_ref": 4.252,
+     "share_now": 4.252,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ホウオウシンデレラ",
+     "tan_ref": 58.8,
+     "tan_now": 58.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.338,
+     "share_now": 1.338,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "オモイヲノセテ",
+     "tan_ref": 14.2,
+     "tan_now": 14.2,
+     "tan_drop": 0.0,
+     "share_ref": 5.54,
+     "share_now": 5.54,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "レッセパッセ",
+     "tan_ref": 87.5,
+     "tan_now": 87.5,
+     "tan_drop": 0.0,
+     "share_ref": 0.899,
+     "share_now": 0.899,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-16",
+     "ref": 87.2,
+     "now": 87.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 36.1,
+     "now": 36.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 27.0,
+     "now": 27.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 31.3,
+     "now": 31.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-12",
+     "ref": 15.3,
+     "now": 15.3,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -191812,7 +191925,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 13:49 JST",
+ "updated": "2026-12-20 13:52 JST",
  "perf": {
   "buy": {
    "kpi": {
