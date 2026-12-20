@@ -191848,65 +191848,181 @@
    "race_no": 9.0,
    "race_name": "御影S",
    "post_time": "14:20",
-   "updated": "14:13:25",
-   "mtp": 6.6,
+   "updated": "14:16:31",
+   "mtp": 3.5,
    "horses": [
+    {
+     "um": 2,
+     "name": "ゴールデンカイト",
+     "tan_ref": 7.0,
+     "tan_now": 5.4,
+     "tan_drop": 0.229,
+     "share_ref": 11.303,
+     "share_now": 14.56,
+     "fuku_drop": 0.067,
+     "combo_drop": 0.026,
+     "score": 0.262
+    },
+    {
+     "um": 5,
+     "name": "ニューオーリンズ",
+     "tan_ref": 2.7,
+     "tan_now": 2.2,
+     "tan_drop": 0.185,
+     "share_ref": 29.304,
+     "share_now": 35.739,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.023,
+     "score": 0.185
+    },
+    {
+     "um": 4,
+     "name": "ポートデラメール",
+     "tan_ref": 3.4,
+     "tan_now": 3.2,
+     "tan_drop": 0.059,
+     "share_ref": 23.271,
+     "share_now": 24.57,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.025,
+     "score": 0.117
+    },
+    {
+     "um": 10,
+     "name": "タマモティーカップ",
+     "tan_ref": 8.3,
+     "tan_now": 8.4,
+     "tan_drop": -0.012,
+     "share_ref": 9.533,
+     "share_now": 9.36,
+     "fuku_drop": 0.261,
+     "combo_drop": 0.031,
+     "score": 0.094
+    },
     {
      "um": 1,
      "name": "ヤマニンシュラ",
      "tan_ref": 21.8,
-     "tan_now": 21.8,
-     "tan_drop": 0.0,
+     "tan_now": 33.9,
+     "tan_drop": -0.555,
      "share_ref": 3.629,
-     "share_now": 3.629,
+     "share_now": 2.319,
+     "fuku_drop": 0.089,
+     "combo_drop": -0.077,
+     "score": 0.027
+    }
+   ],
+   "combos": [
+    {
+     "bt": "umaren",
+     "combo": "4-10",
+     "ref": 17.3,
+     "now": 12.9,
+     "drop": 0.254
+    },
+    {
+     "bt": "umaren",
+     "combo": "5-12",
+     "ref": 91.7,
+     "now": 69.6,
+     "drop": 0.241
+    },
+    {
+     "bt": "umaren",
+     "combo": "2-10",
+     "ref": 28.6,
+     "now": 21.8,
+     "drop": 0.238
+    },
+    {
+     "bt": "wide",
+     "combo": "4-12",
+     "ref": 16.9,
+     "now": 13.2,
+     "drop": 0.219
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-12",
+     "ref": 92.5,
+     "now": 75.3,
+     "drop": 0.186
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 2番ゴールデンカイトに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル37%・市場評価44%→46%、合成40%)。"
+  },
+  {
+   "race_id": "202607040610",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 10.0,
+   "race_name": "名古屋日刊スポーツ杯",
+   "post_time": "14:35",
+   "updated": "14:16:24",
+   "mtp": 18.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ステイクラッシー",
+     "tan_ref": 100.8,
+     "tan_now": 100.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.788,
+     "share_now": 0.788,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ハルフロンティア",
+     "tan_ref": 18.4,
+     "tan_now": 18.4,
+     "tan_drop": 0.0,
+     "share_ref": 4.318,
+     "share_now": 4.318,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "ナスノカンゲツ",
-     "tan_ref": 108.7,
-     "tan_now": 108.7,
+     "name": "ミッキージャンプ",
+     "tan_ref": 4.8,
+     "tan_now": 4.8,
      "tan_drop": 0.0,
-     "share_ref": 0.728,
-     "share_now": 0.728,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ポートデラメール",
-     "tan_ref": 3.4,
-     "tan_now": 3.4,
-     "tan_drop": 0.0,
-     "share_ref": 23.271,
-     "share_now": 23.271,
+     "share_ref": 16.554,
+     "share_now": 16.554,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "ニューオーリンズ",
-     "tan_ref": 2.7,
-     "tan_now": 2.7,
+     "name": "サトノアイボリー",
+     "tan_ref": 2.6,
+     "tan_now": 2.6,
      "tan_drop": 0.0,
-     "share_ref": 29.304,
-     "share_now": 29.304,
+     "share_ref": 30.561,
+     "share_now": 30.561,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "ミルテンベルク",
-     "tan_ref": 34.1,
-     "tan_now": 34.1,
+     "name": "メイショウアイル",
+     "tan_ref": 10.6,
+     "tan_now": 10.6,
      "tan_drop": 0.0,
-     "share_ref": 2.32,
-     "share_now": 2.32,
+     "share_ref": 7.496,
+     "share_now": 7.496,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -191915,46 +192031,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 3.1,
-     "now": 3.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-11",
-     "ref": 28.1,
-     "now": 28.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
      "combo": "5-12",
-     "ref": 14.7,
-     "now": 14.7,
+     "ref": 15.5,
+     "now": 15.5,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 76.6,
-     "now": 76.6,
+     "combo": "5-13",
+     "ref": 24.7,
+     "now": 24.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 4.2,
+     "now": 4.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-8",
-     "ref": 36.2,
-     "now": 36.2,
+     "ref": 65.5,
+     "now": 65.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 21.8,
+     "now": 21.8,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -192049,7 +192162,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 14:13 JST",
+ "updated": "2026-12-20 14:16 JST",
  "perf": {
   "buy": {
    "kpi": {
