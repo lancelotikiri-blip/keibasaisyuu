@@ -191291,8 +191291,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:30",
-   "updated": "13:22:31",
-   "mtp": 7.5,
+   "updated": "13:25:31",
+   "mtp": 4.5,
    "horses": [
     {
      "um": 1,
@@ -191343,13 +191343,13 @@
      "score": 0.0
     },
     {
-     "um": 6,
-     "name": "アイアムアヒーロー",
-     "tan_ref": 41.8,
-     "tan_now": 41.8,
+     "um": 5,
+     "name": "ゴールドブレス",
+     "tan_ref": 8.6,
+     "tan_now": 8.6,
      "tan_drop": 0.0,
-     "share_ref": 1.902,
-     "share_now": 1.902,
+     "share_ref": 9.243,
+     "share_now": 9.243,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -191406,8 +191406,8 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:40",
-   "updated": "13:22:25",
-   "mtp": 17.6,
+   "updated": "13:25:24",
+   "mtp": 14.6,
    "horses": [
     {
      "um": 1,
@@ -191507,9 +191507,11 @@
      "drop": 0.0
     }
    ],
-   "cps": [],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -191604,7 +191606,7 @@
   "min_n": 30,
   "last": "2026-12-20"
  },
- "updated": "2026-12-20 13:22 JST",
+ "updated": "2026-12-20 13:25 JST",
  "perf": {
   "buy": {
    "kpi": {
