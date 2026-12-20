@@ -18678,6 +18678,7 @@
  },
  "202607040606": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -18688,115 +18689,116 @@
    "race_no": 6.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:30",
-   "updated": "12:25:31",
-   "mtp": 4.5,
+   "updated": "12:28:31",
+   "mtp": 1.5,
    "horses": [
     {
-     "um": 1,
-     "name": "タイセイレグノ",
-     "tan_ref": 5.4,
-     "tan_now": 5.4,
-     "tan_drop": 0.0,
-     "share_ref": 14.673,
-     "share_now": 14.673,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "ギャランドゥ",
+     "tan_ref": 24.7,
+     "tan_now": 22.1,
+     "tan_drop": 0.105,
+     "share_ref": 3.208,
+     "share_now": 3.586,
+     "fuku_drop": 0.317,
+     "combo_drop": 0.197,
+     "score": 0.299
     },
     {
      "um": 2,
      "name": "クアッドフォルツァ",
      "tan_ref": 6.2,
-     "tan_now": 6.2,
-     "tan_drop": 0.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.194,
      "share_ref": 12.78,
-     "share_now": 12.78,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 15.849,
+     "fuku_drop": 0.125,
+     "combo_drop": 0.043,
+     "score": 0.252
+    },
+    {
+     "um": 14,
+     "name": "ワールドブレイヴ",
+     "tan_ref": 75.7,
+     "tan_now": 127.2,
+     "tan_drop": -0.68,
+     "share_ref": 1.047,
+     "share_now": 0.623,
+     "fuku_drop": -0.235,
+     "combo_drop": 0.231,
+     "score": 0.115
     },
     {
      "um": 3,
      "name": "マーゴットバディ",
      "tan_ref": 2.0,
-     "tan_now": 2.0,
-     "tan_drop": 0.0,
+     "tan_now": 1.8,
+     "tan_drop": 0.1,
      "share_ref": 39.617,
-     "share_now": 39.617,
+     "share_now": 44.024,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.003,
+     "score": 0.1
     },
     {
-     "um": 4,
-     "name": "ヤマカツレオン",
-     "tan_ref": 32.5,
-     "tan_now": 32.5,
-     "tan_drop": 0.0,
-     "share_ref": 2.438,
-     "share_now": 2.438,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "インシオン",
-     "tan_ref": 10.4,
-     "tan_now": 10.4,
-     "tan_drop": 0.0,
-     "share_ref": 7.619,
-     "share_now": 7.619,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 1,
+     "name": "タイセイレグノ",
+     "tan_ref": 5.4,
+     "tan_now": 5.6,
+     "tan_drop": -0.037,
+     "share_ref": 14.673,
+     "share_now": 14.151,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.036,
+     "score": 0.093
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-7",
-     "ref": 34.9,
-     "now": 34.9,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "1-9",
+     "ref": 84.7,
+     "now": 47.5,
+     "drop": 0.439
     },
     {
      "bt": "wide",
-     "combo": "5-8",
-     "ref": 14.6,
-     "now": 14.6,
-     "drop": 0.0
+     "combo": "1-5",
+     "ref": 10.8,
+     "now": 6.1,
+     "drop": 0.435
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-3-9",
+     "ref": 46.9,
+     "now": 28.2,
+     "drop": 0.399
     },
     {
      "bt": "wide",
-     "combo": "5-9",
-     "ref": 30.9,
-     "now": 30.9,
-     "drop": 0.0
+     "combo": "1-8",
+     "ref": 10.1,
+     "now": 6.3,
+     "drop": 0.376
     },
     {
-     "bt": "wide",
-     "combo": "5-10",
-     "ref": 31.1,
-     "now": 31.1,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 70.3,
-     "now": 70.3,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "3-9",
+     "ref": 33.9,
+     "now": 21.4,
+     "drop": 0.369
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番ギャランドゥに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性16%が基準25%未満(3着以内の可能性 モデル12%・市場評価16%→23%、合成16%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 9番ギャランドゥに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性16%が基準25%未満(3着以内の可能性 モデル12%・市場評価16%→23%、合成16%)。"
  },
  "202606050606": {
   "cps": [
@@ -18809,8 +18811,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:25:24",
-   "mtp": 14.6,
+   "updated": "12:28:24",
+   "mtp": 11.6,
    "horses": [
     {
      "um": 1,
