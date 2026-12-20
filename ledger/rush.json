@@ -18813,8 +18813,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:37:24",
-   "mtp": 2.6,
+   "updated": "12:39:24",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 15,
@@ -18935,8 +18935,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:37:31",
-   "mtp": 12.5,
+   "updated": "12:40:31",
+   "mtp": 9.5,
    "horses": [
     {
      "um": 1,
@@ -18951,13 +18951,13 @@
      "score": 0.0
     },
     {
-     "um": 2,
-     "name": "マーゴットアテナ",
-     "tan_ref": 12.2,
-     "tan_now": 12.2,
+     "um": 3,
+     "name": "ミラクルブレード",
+     "tan_ref": 83.9,
+     "tan_now": 83.9,
      "tan_drop": 0.0,
-     "share_ref": 6.486,
-     "share_now": 6.486,
+     "share_ref": 0.943,
+     "share_now": 0.943,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -19043,5 +19043,23 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202607040607": {
+  "cps": [],
+  "last": {
+   "race_id": "202607040607",
+   "date": "2026-12-20",
+   "venue": "中京",
+   "race_no": 7.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:00",
+   "updated": "12:40:24",
+   "mtp": 19.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
