@@ -40,12 +40,17 @@ ALIASES = {"阪神JF": "阪神ジュベナイルフィリーズ", "朝日杯FS":
 _ALIAS = {norm(k): norm(v) for k, v in ALIASES.items()}
 
 
+NOT_GRADED = {norm("クリスマスローズS")}      # 『ローズS』で終わるが重賞ではない
+
+
 def canonical(name):
     """レース名 → 一覧の名前(正規化したもの。重賞でなければ '')。冠名・『第○回』・年・(GI) などを外して同じレースを同じ名前にする"""
     n = norm(name)
     n = re.sub(r"^第\d+回", "", n)
     n = re.sub(r"^(19|20)\d{2}", "", n)
     n = _ALIAS.get(n, n)
+    if n in NOT_GRADED:
+        return ""
     if n in _MAP:
         return n
     # 名前の前に冠名が付いた場合(endswith)と、後ろに (JpnI) などが付いた場合(startswith)は、長い名前から順に探す

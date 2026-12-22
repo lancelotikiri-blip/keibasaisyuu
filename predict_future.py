@@ -589,7 +589,7 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         need = [c for c in ("distance", "surface", "venue", "date") if c not in f or f[c].isna().any()]
         if need:
             raise ValueError(f"{info['race_id']}: レース情報が不足 {need} (--set distance=2000 surface=芝 venue=中山 date=2026-12-06)")
-        futs.append(harmonize.fix(names.canon(f, maps), hist=hist))
+        futs.append(data_loader.fix_class_rank(harmonize.fix(names.canon(f, maps), hist=hist)))
     fut = pd.concat(futs, ignore_index=True)
     allr = pd.concat([hist, fut], ignore_index=True)
     allr["date"] = pd.to_datetime(allr["date"])

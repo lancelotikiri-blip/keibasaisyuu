@@ -7,7 +7,7 @@
     wt_type_handicap  条件の文字列(class_text)に『ハンデ』があれば1
     age_min           『３歳以上』『４歳以上』の数字(『以上』のないレースは空。ml_dataset と同じ)
     prize_1           『本賞金:590,240,…万円』の最初の数字(1着)×1万円。前の版はすべての数字をつなげて壊れていた
-    going / weather / course_dir / course_ring   ledger/race_extra.csv(db.netkeiba.com)から
+    going / weather / course_dir / course_ring   ledger/race_extra.csv(db.netkeiba.com)と race_cond.csv(結果ページ)から
     color / birth_region                         同じ馬の過去の行から
   騎手・調教師の名前は names.canon がそろえる
 """
@@ -55,6 +55,9 @@ def race_extra():
         ex = pd.read_csv(p, usecols=["race_id"] + RACE_COLS, dtype={"race_id": str}, encoding="utf-8-sig")
     except Exception:
         return None
+    p2 = config.LEDGER_DIR / "race_cond.csv"      # 結果ページから埋めた分(raceinfo.cond_job)
+    if p2.exists():
+        ex = pd.concat([ex, pd.read_csv(p2, usecols=["race_id"] + RACE_COLS, dtype={"race_id": str}, encoding="utf-8-sig")], ignore_index=True)
     return ex.drop_duplicates("race_id").set_index("race_id")
 
 

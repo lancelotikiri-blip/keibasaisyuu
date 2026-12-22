@@ -80,6 +80,8 @@ def fix_class_rank(df):
     """class_rank(0 新馬 / 1 未勝利 / 2 1勝 / 3 2勝 / 4 3勝 / 5 OP / 6〜8 重賞)の取り違えを直す。
     ・netkeiba から作った行: 条件の文字列(class_text)に新馬〜3勝クラスがあれば、それを使う
       (特別戦にグレード GI が誤って付き、class_rank=8 になっていたもの。2026年の約600レース)
+      賞金の『1500万円』が旧クラス名の『500万』に一致しないよう、本賞金より前だけを見る
+      格(grade)の GI は、重賞の一覧で G1 か、1着賞金が 6,500万円以上のときだけ残す。オープンのクラスは格に合わせる
     ・ml_dataset の行: 名前に『未勝利』が無いのに 1 になっていて、1着賞金が 1,700万円以上のレースは
       3勝クラス(〜2,100万円未満)かオープンに直す(2024〜2025年に多い。3勝は 1,840万円、OP は 2,200万円〜)"""
     if "class_rank" not in df.columns:
@@ -88,16 +90,21 @@ def fix_class_rank(df):
     cr = pd.to_numeric(df["class_rank"], errors="coerce")
     before = cr.copy()
     if "class_text" in df.columns:
-        ct = df["class_text"].astype(object).fillna("").map(lambda s: unicodedata.normalize("NFKC", str(s)))
+        ct = df["class_text"].astype(object).fillna("").map(lambda s: unicodedata.normalize("NFKC", str(s)).split("本賞金")[0])
         for pat, v in _CLASS_TEXT:
             cr = cr.mask(ct.str.contains(pat, regex=False), v)
-        # オープンの特別戦に GI が誤って付いたもの: 重賞の一覧(graded_races.py)に無ければオープン(5)
-        if "race_name" in df.columns:
+        if "race_name" in df.columns and "grade" in df.columns:
             import graded_races
-            op = ct.str.contains("オープン", regex=False) & cr.isin([6, 7, 8])
-            if op.any():
-                g = df.loc[op, "race_name"].map(graded_races.lookup).map({"G1": 8, "G2": 7, "G3": 6}).fillna(5)
-                cr.loc[op] = g
+            gi = (ct != "") & (df["grade"] == "GI")
+            if gi.any():
+                real = (df.loc[gi, "race_name"].map(graded_races.lookup) == "G1") | (pd.to_numeric(df.loc[gi, "prize_1"], errors="coerce") >= 6.5e7)
+                bad = real.index[~real]
+                if len(bad):
+                    df["grade"] = df["grade"].astype(object)
+                    df.loc[bad, "grade"] = np.nan
+                    log.info("  誤って付いた GI を外しました: %s レース", df.loc[bad, "race_id"].nunique())
+            op = ct.str.contains("オープン", regex=False)
+            cr = cr.mask(op, df["grade"].map({"GI": 8, "GII": 7, "GIII": 6}).fillna(5))
     if "race_name" in df.columns and "prize_1" in df.columns:
         rn = df["race_name"].astype(object).fillna("").map(lambda s: unicodedata.normalize("NFKC", str(s)))
         pz = pd.to_numeric(df["prize_1"], errors="coerce")

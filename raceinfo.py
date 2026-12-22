@@ -193,6 +193,48 @@ def build_job(minutes=120, since="2026-01-01"):
     return done, n_horse, empty, failed
 
 
+COND_FILE = "race_cond.csv"
+COND_COLS = ["race_id", "weather", "going", "course_dir", "course_ring"]
+
+
+def cond_job(minutes=60):
+    """天候・馬場が空のレースを、結果ページ(race.netkeiba.com。毎日の精算と同じページ)から埋めて ledger/race_cond.csv に貯める。
+    2026年1〜6月の取り込み時に読めていなかった分。途中で止めても続きから再開できる"""
+    import netkeiba
+    t0 = time.time()
+    nr = pd.read_csv(config.LEDGER_DIR / "new_ml_rows.csv", usecols=["race_id", "going", "weather"], dtype={"race_id": str}, low_memory=False)
+    nr = nr.drop_duplicates("race_id")
+    have = set(load()["race_id"]) if len(load()) else set()
+    old = ledger.read(COND_FILE, COND_COLS)
+    if len(old):
+        have |= set(old["race_id"].astype(str))
+    todo = [r for r in nr.loc[nr["going"].isna() | nr["weather"].isna(), "race_id"] if r not in have]
+    log.info("天候・馬場: 残り %d レース", len(todo))
+    rows, fails, done = [], 0, 0
+    for rid in todo:
+        if time.time() - t0 > minutes * 60 or fails >= MAX_FAILS:
+            log.warning("打ち切り(%s)", "失敗が続いたため" if fails >= MAX_FAILS else "時間切れ")
+            break
+        try:
+            info = netkeiba._parse_info(netkeiba._get(f"https://race.netkeiba.com/race/result.html?race_id={rid}"), rid)
+        except Exception as e:
+            fails += 1
+            log.warning("  %s: 取得失敗 %s", rid, e)
+            continue
+        fails = 0
+        if not info.get("going") and not info.get("weather"):
+            continue
+        rows.append({c: info.get(c) for c in COND_COLS})
+        done += 1
+        if len(rows) >= SAVE_EVERY:
+            ledger.append(pd.DataFrame(rows, columns=COND_COLS), COND_FILE)
+            rows = []
+    if rows:
+        ledger.append(pd.DataFrame(rows, columns=COND_COLS), COND_FILE)
+    log.info("天候・馬場 終了: 今回 %d レース", done)
+    return done
+
+
 def name_pairs():
     """new_ml_rows の略称と race_extra の正式名を (race_id, 馬番) で組にして、略称 → 正式名 の対応を返す
     返り値: {"jockey": {略称: 正式名}, "trainer": {...}}(同じ略称に複数の正式名があるときは多いほう)"""
