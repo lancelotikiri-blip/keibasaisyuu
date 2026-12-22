@@ -64,8 +64,8 @@ def cmd_backfill(a):
     start = date.fromisoformat(a.start)
     end = date.fromisoformat(a.end) if a.end else today_jst() - timedelta(days=1)
     known = known_race_ids()
-    base = pd.read_csv(data_loader.resolve_path(config.DATA_PATH), usecols=["jockey", "trainer"])
-    maps = names.build_maps(base)
+    base = pd.read_csv(data_loader.resolve_path(config.DATA_PATH), usecols=["jockey", "trainer", "date"])
+    maps = names.build_maps(names.clean_base(base))
     del base
     n_new = 0
     for d in daterange(start, end):

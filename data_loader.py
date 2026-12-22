@@ -56,6 +56,8 @@ def load_data(path=None):
     log.info("データ読み込み: %s", path)
     df = pd.read_csv(path, low_memory=False, usecols=lambda c: not c.startswith(DROP_PREFIXES))
     df = _slim(df)
+    import names
+    df = names.clean_base(df)              # 壊れた騎手・調教師名を直す(台帳の行より先に。台帳の行はこの表記に合わせる)
     log.info("  %s 行 × %s 列", f"{len(df):,}", len(df.columns))
     led = Path(config.LEDGER_DIR) / "new_ml_rows.csv"
     if led.exists():                       # 予想→結果確定したレースは次回から既知データとして使う

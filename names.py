@@ -8,6 +8,9 @@
     2. 略称 → 正式名: db.netkeiba.com から取った同じレース・馬番の正式名との組(raceinfo.name_pairs)
     3. 正式名 → 過去データの表記: 空白・記号を除いて一致するもの。無ければ、過去3年に出てくる名前のうち、
        先頭が一致する名前が1つだけのとき(『加藤士津』→『加藤士津八』)
+    4. 外国人騎手: 過去データは『C.ルメール』、netkeiba は『ルメール』。イニシャルを除いて先頭が一致する名前が1つだけのとき
+  過去データの側で壊れている名前(読めない字の『§』、途中で切れた名前、馬主名の混ざった調教師)は clean_base で直す。
+  本人と確かめられないものは直さない: 『§島 克』(鮫島克駿と同じレースにいる別人)、『R.キング』(過去データに2人いる)、2022年〜2024年6月の『角田 大』(2人が混ざり、同じレースに2頭いることがある)
 """
 import re
 import unicodedata
@@ -15,6 +18,28 @@ import unicodedata
 import pandas as pd
 
 MARKS = "▲△☆◇★"
+INITIAL = re.compile(r"^[A-Z]{1,2}[.．]\s*")
+ALIAS = {
+    "jockey": {"§島 克駿": "鮫島 克駿", "§島 良太": "鮫島 良太"},
+    # 佐々木・土田・古賀: 2026年1〜3月の netkeiba の略称。担当馬の前走の調教師で本人と確かめた
+    "trainer": {"§野 泰之": "辻野 泰之", "§ 哲英": "辻 哲英", "§島 一歩": "鮫島 一歩", "佐々木": "佐々木晶三", "土田": "土田 稔", "古賀": "古賀 慎明"},
+}
+MIXED = {"キング"}                       # 過去データで2人が同じ表記になっている名前。つながない
+
+
+def clean_base(df):
+    """過去データの壊れた騎手・調教師名を直す(df を書き換えて返す)。date が無ければ、時期で分ける名前は直さない"""
+    for col, m in ALIAS.items():
+        if col in df.columns:
+            df[col] = df[col].replace(m)
+    if "trainer" in df.columns:          # 『レーシング矢嶋』『氏 矢嶋』: 馬主名の後ろに調教師の姓だけが残ったもの(矢嶋姓は1人だけ)
+        df.loc[df["trainer"].astype("object").str.endswith("矢嶋", na=False), "trainer"] = "矢嶋 大樹"
+    if "jockey" in df.columns and "date" in df.columns:
+        dt = pd.to_datetime(df["date"], errors="coerce")
+        j = df["jockey"]
+        df.loc[(j == "石神 深") & (dt >= "2024-01-01"), "jockey"] = "石神 深道"      # それより前は別人(深一)
+        df.loc[(j == "角田 大") & ((dt < "2022-01-01") | (dt >= "2024-07-01")), "jockey"] = "角田 大和"
+    return df
 
 
 def _k(s):
@@ -36,6 +61,11 @@ def build_maps(df):
                 d.setdefault(_k(name), name)
         maps[col] = d
         maps[f"_recent_{col}"] = sorted({_k(n) for n in recent[col].dropna().astype(str) if n and n[0] not in MARKS})
+    if "jockey" in df.columns:
+        maps["_foreign"] = {_k(INITIAL.sub("", n)): [] for n in maps["jockey"].values() if INITIAL.match(n)}
+        for n in maps["jockey"].values():
+            if INITIAL.match(n):
+                maps["_foreign"][_k(INITIAL.sub("", n))].append(n)
     try:
         import raceinfo
         maps["_pairs"] = raceinfo.name_pairs()
@@ -50,6 +80,7 @@ def _one(s, col, maps, cache):
     if (col, s) in cache:
         return cache[(col, s)]
     full = maps.get("_pairs", {}).get(col, {}).get(s, s)
+    full = ALIAS.get(col, {}).get(full, full)
     d = maps.get(col, {})
     k = _k(full)
     out = d.get(k)
@@ -57,6 +88,10 @@ def _one(s, col, maps, cache):
         c = [x for x in maps.get(f"_recent_{col}", []) if x.startswith(k)]
         if len(c) == 1:
             out = d.get(c[0], full)
+    if out is None and col == "jockey" and len(k) >= 2 and k not in MIXED:
+        c = [n for x, ns in maps.get("_foreign", {}).items() if x.startswith(k) for n in ns]
+        if len(c) == 1:
+            out = c[0]
     cache[(col, s)] = out if out is not None else full
     return cache[(col, s)]
 
