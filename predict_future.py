@@ -520,6 +520,14 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade, 
                        "pb": {k: round(float(v[i]) * 100, 1) for k, v in blends.items()},
                        "pm_rank": {k: int(r[i]) for k, r in mi["model_ranks"].items()}, "mark": mk[i],
                        "has_hist": bool(pd.notna(x["h_sf3"].iloc[i])) if "h_sf3" in x else None})
+    cr = float(x["class_rank"].iloc[0]) if "class_rank" in x and pd.notna(x["class_rank"].iloc[0]) else None
+    try:                                              # 穴の印(注目用。買い目には使わない)
+        an = marks.ana(mi["model_ranks"]["lightgbm"], xa["h_sf3_rank"].values[ix], xa["unlucky_p1"].values[ix], mi["pop"], odds, cr, surf)
+        for h, a in zip(horses, an):
+            if a:
+                h["ana"] = a
+    except Exception as e:
+        log.warning("穴の印の判定に失敗 %s: %s", rid, e)
     try:                                              # 印の理由(SHAP): 各馬の勝率を上げた・下げた特徴量
         import explain
         why = explain.race_reasons(abundle, xa)
@@ -530,7 +538,6 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade, 
     fb = None
     try:                                              # 固さ×ケリーの馬連1点(検証用・記録だけ)
         import firmbet
-        cr = float(x["class_rank"].iloc[0]) if "class_rank" in x and pd.notna(x["class_rank"].iloc[0]) else None
         fb = firmbet.decide(pw, um, odds, (odds_all or {}).get("umaren"), cr, surf)
     except Exception as e:
         log.warning("固さ×ケリーの判定に失敗 %s: %s", rid, e)
@@ -554,6 +561,9 @@ def mark_race(abundle, allr_ab, x, info, rid, date_s, ptime, surf, dist, grade, 
             continue
         txt.append(f"{mk[i]}{um[i]} {nm[int(um[i])]}({mi['votes'][i]}/{mi['n_models']}票・勝率{pw[i] * 100:.1f}%)")
     out = ["\n【印】(オッズなしの3モデルのスタッキング(Ridge)の勝率順。票 = 各モデルで勝率3位以内に入った数)", " ".join(txt)]
+    hole = [f"{h['um']} {h['name']}({h['pop']}番人気・{'、'.join(h['ana']['why'])})" for h in horses if h.get("ana", {}).get("on")]
+    if hole:
+        out.append("【穴】(注目用。買い目には使わない)" + " / ".join(hole))
     if bl:
         g = {}
         for b, c in bl:

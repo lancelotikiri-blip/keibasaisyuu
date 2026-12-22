@@ -8,6 +8,11 @@
 
 買い目(本命 ◎ が軸):
   単勝 ◎ / 複勝 ◎ / ワイド ◎-○▲ / 馬連 ◎-○▲△ / 三連複 ◎軸 - ○▲△☆ 流し(6点)
+
+穴(注目の印。◎〜× とは別枠で、買い目には使わない):
+  6番人気以下・単勝10〜100倍・8頭以上・新馬と障害以外 の馬のうち、ANA_WHY の3条件に2つ以上当てはまる馬。
+  2019〜2022年で選んだ条件で、2023〜2026年の3着内率は約21%(同じ範囲の穴馬全体は約13%)。
+  回収率は単勝86〜90%・複勝87〜88%で100%に届かない(experiments/longshot.py)
 """
 from itertools import combinations
 
@@ -46,6 +51,21 @@ def assign(each, pw, odds=None):
     return mk, {"votes": votes.tolist(), "n_models": len(each), "order_rank": mr.tolist(), "blend_rank": _rank(pw).tolist(),
                 "model_ranks": {k: r.tolist() for k, r in ranks.items()},
                 "pop": [None if np.isnan(p) else int(p) for p in pop]}
+
+
+ANA_WHY = ("モデル上位", "走破指数上位", "前走は速い上がりで負け")
+
+
+def ana(lgb_rank, sf3_rank, unlucky, pop, odds, class_rank=None, surface=None):
+    """→ 馬ごとの {"why": 当てはまった条件, "on": 穴の印を付けるか}。条件が2つ未満なら None。
+    lgb_rank: LightGBM(オッズなし)の勝率の順位、sf3_rank: 近3走の走破指数の順位、unlucky: 前走が上がり上位20%で着順は中位以下、pop・odds: 今の人気と単勝"""
+    n = len(lgb_rank)
+    ok = n >= 8 and surface != "障害" and not (class_rank is not None and class_rank <= 0)
+    out = []
+    for r, s, u, p, o in zip(lgb_rank, sf3_rank, unlucky, pop, odds):
+        why = [w for w, hit in zip(ANA_WHY, (r <= 3, s <= 3, u == 1)) if hit]       # 欠損(NaN)はどれも当てはまらない
+        out.append({"why": why, "on": bool(ok and p is not None and p >= 6 and 10 <= o <= 100)} if len(why) >= 2 else None)
+    return out
 
 
 def bets(um, mk):
