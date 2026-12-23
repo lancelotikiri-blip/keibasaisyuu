@@ -610,6 +610,12 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
         except Exception as e:
             log.warning("能力モデル(印)の準備に失敗: %s", e)
             abundle = None
+    if abundle is not None:                       # 加工入りモデルを並べて記録(比較用。印・買い目・サイトには使わない)
+        try:
+            import shadow
+            shadow.record(allr_ab, abundle, items)
+        except Exception as e:
+            log.warning("加工入りモデルの記録に失敗: %s", e)
     sig0 = sigma_ref() if mods else 1.2
     stats = pedigree.sire_stats(hist)
     h2s = pedigree.horse_to_sire(hist)

@@ -331,6 +331,11 @@ def cmd_retrain(a):
     except Exception as e:
         print("能力モデル(印)の学習に失敗:", e)
     try:
+        import shadow
+        shadow.train()                                  # 加工した特徴量入りのモデル(比較の記録だけ。python shadow.py score)
+    except Exception as e:
+        print("加工入りモデルの学習に失敗:", e)
+    try:
         from index_model import model as index_model_
         index_model_.save()                             # 7つの指数の総合予想(サイトの参考欄だけに使う)
     except Exception as e:
