@@ -9,6 +9,7 @@ import pandas as pd
 
 import config
 import derivedfeat
+import powerfeat
 import shadow
 
 
@@ -24,7 +25,7 @@ class Shadow(unittest.TestCase):
 
     def write(self, at="2026-12-26 09:00"):
         s = pd.DataFrame([("1", 1, .5, .2), ("1", 2, .3, .7), ("1", 3, .2, .1), ("2", 1, .6, .6), ("2", 2, .4, .4)], columns=["race_id", "um", "p_now", "p_plus"])
-        s = s.assign(date="2026-12-26", post_time="10:00", at=at, odds=2.0, p3_now=.5, p3_plus=.5)
+        s = s.assign(date="2026-12-26", post_time="10:00", at=at, odds=2.0, p3_now=.5, p3_plus=.5, p_power=[.1, .8, .1, np.nan, np.nan], p3_power=.5)
         s[shadow.COLS].to_csv(config.LEDGER_DIR / shadow.FILE, index=False)
         pd.DataFrame({"race_id": ["1", "1", "1", "2", "2"], "um": [1, 2, 3, 1, 2], "finish_rank": [2, 1, np.nan, 1, 2], "odds": [2.0, 4.0, 9.0, 1.5, 3.0]}).to_csv(config.LEDGER_DIR / "new_ml_rows.csv", index=False)
 
@@ -37,6 +38,19 @@ class Shadow(unittest.TestCase):
         self.assertEqual((c["top1"]["now"], c["top1"]["plus"]), (50, 100))
         self.assertAlmostEqual(c["roi"]["plus"], (400 + 150) / 2)
         self.assertFalse(c["switch"])                                                           # レース数が足りない
+
+    def test_power_uses_only_races_with_power(self):
+        self.write()
+        c = shadow.compare("plus", "power", 1)
+        self.assertEqual(c["races"], 1)                                                         # 馬の力の記録が無いレース2は除く
+        self.assertAlmostEqual(c["loss"]["power"], -np.log(.8 / .9))
+        self.assertAlmostEqual(c["loss"]["plus"], -np.log(.7 / .9))
+
+    def test_power_filter(self):
+        y, h = np.array([1.0, np.nan, 3.0]), np.zeros(3, int)
+        m, sd, _, _ = powerfeat._filter(y, np.zeros(3), np.array([0, 1.0, 1.0]), h, [np.array([i]) for i in range(3)], np.log([1.0, 0.5, 1.0]))
+        np.testing.assert_allclose(m, [0, .5, .5])                                               # その走りの前の値。結果の無い走りでは変わらない
+        np.testing.assert_allclose(sd ** 2, [1, 1, 1.5])
 
     def test_after_start_is_ignored(self):
         self.write(at="2026-12-26 10:05")

@@ -762,6 +762,13 @@ def analyze_batch(items, bankroll=None, want_pedigree=False, quiet=False, now=No
                             mp["geo"] = geo
                     except Exception as e:
                         log.warning("幾何学マップの作成に失敗 %s: %s", rid, e)
+                    try:                              # 2つのマップの形(馬番・コースの傾向・ラップ)。表示だけに使う
+                        import mapshape
+                        shp = mapshape.race_shape(allr_ab, rid)
+                        if shp:
+                            mp["shape"] = shp
+                    except Exception as e:
+                        log.warning("マップの形の作成に失敗 %s: %s", rid, e)
                 mpp = ledger.path("map.json")
                 mj = json.loads(mpp.read_text(encoding="utf-8")) if mpp.exists() else {}
                 lim_ = (pd.Timestamp(date_s) - pd.Timedelta(days=10)).strftime("%Y-%m-%d")
