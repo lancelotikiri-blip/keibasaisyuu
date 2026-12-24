@@ -50,7 +50,13 @@ def fit_z(sire, surface, distance, stats):
 
 
 def load_pedigree():
-    return ledger.read("horse_pedigree.csv", ["horse_key", "name", "horse_id", "sire", "dam", "damsire"])
+    """血統の台帳。以前の『§』付きの馬名は外し、同じ馬が2行になったら血統のある行を残す"""
+    import names
+    p = names.clean_horse(ledger.read("horse_pedigree.csv", ["horse_key", "name", "horse_id", "sire", "dam", "damsire"]))
+    if not p.duplicated("horse_key").any():
+        return p
+    keep = p.assign(_no=p["sire"].isna()).sort_values("_no", kind="stable").drop_duplicates("horse_key").index
+    return p.loc[p.index.isin(keep)].reset_index(drop=True)
 
 
 def build_job(minutes=150, since="2025-01-01", interval=0, max_fails=10):

@@ -62,14 +62,20 @@ def race_extra():
 
 
 def horse_static(hist):
-    """horse_key → 毛色・産地(最後に記録された値)"""
+    """horse_key → 毛色・産地(一番多く記録された値)"""
     if hist is None or "horse_key" not in hist.columns:
         return None
     cols = [c for c in HORSE_COLS if c in hist.columns]
     if not cols:
         return None
-    h = hist[["horse_key"] + cols].dropna(subset=cols, how="all")
-    return h.groupby("horse_key")[cols].last()
+    return pd.DataFrame({c: _most(hist, c) for c in cols})
+
+
+def _most(hist, col):
+    """馬ごとに一番多い値(同数なら新しい行の値)。過去データには、欄がずれて産地が壊れた行がたまにある"""
+    h = pd.DataFrame({"k": hist["horse_key"].to_numpy(), "v": hist[col].to_numpy(), "no": np.arange(len(hist))}).dropna(subset=["k", "v"])
+    g = h.groupby(["k", "v"], sort=False)["no"].agg(["size", "max"]).reset_index().sort_values(["size", "max"], kind="stable")
+    return g.drop_duplicates("k", keep="last").set_index("k")["v"]
 
 
 def fix(df, hist=None, extra=None):

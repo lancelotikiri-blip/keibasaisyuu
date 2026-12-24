@@ -1,10 +1,14 @@
 # -*- coding: utf-8 -*-
 """python -m unittest tests.test_names"""
 import unittest
+from unittest import mock
 
+import numpy as np
 import pandas as pd
 
+import harmonize
 import names
+import pedigree
 
 
 def base():
@@ -41,6 +45,23 @@ class Names(unittest.TestCase):
     def test_ambiguous(self):
         for a in ("デムーロ", "キング", "ルメ", "新人太郎"):      # 1人に決まらない・知らない名前はそのまま
             self.assertEqual(self.one(a), a)
+
+    def test_horse_mark(self):
+        d = names.clean_base(pd.DataFrame({"name": ["§ゴリアット", "§§ヒロミ", "ゴリアット", None], "horse_key": ["§ゴリアット_2020", "§§ヒロミ_2015", "ゴリアット_2020", None]}))
+        self.assertEqual(d["name"].tolist()[:3], ["ゴリアット", "ヒロミ", "ゴリアット"])
+        self.assertEqual(d["horse_key"].tolist()[:3], ["ゴリアット_2020", "ヒロミ_2015", "ゴリアット_2020"])
+        self.assertTrue(d.iloc[3].isna().all())
+
+    def test_birth_region(self):
+        h = pd.DataFrame({"horse_key": ["ア_2020"] * 3 + ["イ_2021"] * 2, "birth_region": ["浦河", "浦河", "千葉", "米", "英"], "v": 1})
+        self.assertEqual(harmonize._most(h, "birth_region").to_dict(), {"ア_2020": "浦河", "イ_2021": "英"})
+
+    def test_pedigree_mark(self):
+        p = pd.DataFrame({"horse_key": ["ア_2020", "§ア_2020", "§イ_2021", "ウ_2022"], "name": ["ア", "§ア", "§イ", "ウ"], "sire": [np.nan, "父1", "父2", np.nan]})
+        with mock.patch.object(pedigree.ledger, "read", return_value=p):
+            r = pedigree.load_pedigree()
+        self.assertEqual(r["horse_key"].tolist(), ["ア_2020", "イ_2021", "ウ_2022"])      # 同じ馬は血統のある行だけ残す
+        self.assertEqual(r["sire"].tolist()[:2], ["父1", "父2"])
 
 
 if __name__ == "__main__":

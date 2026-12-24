@@ -36,7 +36,8 @@ def add(d):
     d = d.copy()
     for c in ("sire_n", "sire_venue_top3", "sire_sd_top3", "sire_age_top3", "sire_style", "dsire_sd_top3", "dsire_venue_top3", "dsire_style"):
         d[c] = np.nan
-    ped = ledger.read("horse_pedigree.csv", ["horse_key", "sire", "damsire"])
+    import pedigree
+    ped = pedigree.load_pedigree()
     if not len(ped) or "horse_key" not in d.columns:
         return d
     ped = ped.dropna(subset=["horse_key"]).drop_duplicates("horse_key").set_index("horse_key")

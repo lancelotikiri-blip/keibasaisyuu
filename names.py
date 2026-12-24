@@ -10,6 +10,7 @@
        先頭が一致する名前が1つだけのとき(『加藤士津』→『加藤士津八』)
     4. 外国人騎手: 過去データは『C.ルメール』、netkeiba は『ルメール』。イニシャルを除いて先頭が一致する名前が1つだけのとき
   過去データの側で壊れている名前(読めない字の『§』、途中で切れた名前、馬主名の混ざった調教師)は clean_base で直す。
+  馬名の先頭の『§』も外す。外国産馬・地方馬などの印が読めない字になったものとみられ、そのままだと同じ馬の前後の成績がつながらない
   本人と確かめられないものは直さない: 『§島 克』(鮫島克駿と同じレースにいる別人)、『R.キング』(過去データに2人いる)、2022年〜2024年6月の『角田 大』(2人が混ざり、同じレースに2頭いることがある)
 """
 import re
@@ -27,8 +28,19 @@ ALIAS = {
 MIXED = {"キング"}                       # 過去データで2人が同じ表記になっている名前。つながない
 
 
+def clean_horse(df):
+    """馬名と horse_key(馬名_生年)の先頭の『§』を外す(df を書き換えて返す)"""
+    for col in ("name", "horse_key"):
+        if col in df.columns:
+            bad = df[col].astype("object").str.startswith("§", na=False)
+            if bad.any():
+                df.loc[bad, col] = df.loc[bad, col].astype("object").str.lstrip("§")
+    return df
+
+
 def clean_base(df):
-    """過去データの壊れた騎手・調教師名を直す(df を書き換えて返す)。date が無ければ、時期で分ける名前は直さない"""
+    """過去データの壊れた馬名・騎手・調教師名を直す(df を書き換えて返す)。date が無ければ、時期で分ける名前は直さない"""
+    df = clean_horse(df)
     for col, m in ALIAS.items():
         if col in df.columns:
             df[col] = df[col].replace(m)
