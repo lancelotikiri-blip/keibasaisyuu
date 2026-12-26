@@ -22421,6 +22421,7 @@
  },
  "202609050707": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -22431,65 +22432,185 @@
    "race_no": 7.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:05",
-   "updated": "12:58:58",
-   "mtp": 6.0,
+   "updated": "13:02:05",
+   "mtp": 2.9,
    "horses": [
     {
      "um": 1,
      "name": "ポッドフォルク",
      "tan_ref": 21.3,
-     "tan_now": 21.3,
-     "tan_drop": 0.0,
+     "tan_now": 11.1,
+     "tan_drop": 0.479,
      "share_ref": 3.713,
-     "share_now": 3.713,
+     "share_now": 7.179,
+     "fuku_drop": 0.091,
+     "combo_drop": 0.206,
+     "score": 0.609
+    },
+    {
+     "um": 13,
+     "name": "ビズロード",
+     "tan_ref": 6.4,
+     "tan_now": 4.8,
+     "tan_drop": 0.25,
+     "share_ref": 12.357,
+     "share_now": 16.6,
+     "fuku_drop": 0.263,
+     "combo_drop": -0.026,
+     "score": 0.329
+    },
+    {
+     "um": 4,
+     "name": "クロノスバレット",
+     "tan_ref": 2.8,
+     "tan_now": 2.3,
+     "tan_drop": 0.179,
+     "share_ref": 28.244,
+     "share_now": 34.644,
+     "fuku_drop": 0.083,
+     "combo_drop": 0.061,
+     "score": 0.234
+    },
+    {
+     "um": 10,
+     "name": "フランキーバローズ",
+     "tan_ref": 12.3,
+     "tan_now": 10.7,
+     "tan_drop": 0.13,
+     "share_ref": 6.429,
+     "share_now": 7.447,
+     "fuku_drop": 0.083,
+     "combo_drop": 0.005,
+     "score": 0.157
+    },
+    {
+     "um": 12,
+     "name": "リヒトミューレ",
+     "tan_ref": 8.9,
+     "tan_now": 14.7,
+     "tan_drop": -0.652,
+     "share_ref": 8.886,
+     "share_now": 5.421,
+     "fuku_drop": 0.172,
+     "combo_drop": -0.04,
+     "score": 0.052
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-13",
+     "ref": 61.7,
+     "now": 32.1,
+     "drop": 0.48
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-11",
+     "ref": 58.5,
+     "now": 34.1,
+     "drop": 0.417
+    },
+    {
+     "bt": "wide",
+     "combo": "4-12",
+     "ref": 8.7,
+     "now": 5.2,
+     "drop": 0.402
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-4",
+     "ref": 97.6,
+     "now": 60.1,
+     "drop": 0.384
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-11",
+     "ref": 98.0,
+     "now": 60.8,
+     "drop": 0.38
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 1番ポッドフォルクに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性14%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル13%・市場評価15%→16%、合成14%)。"
+  },
+  "note": "4分前の確認: 1番ポッドフォルクに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性14%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル13%・市場評価15%→16%、合成14%)。"
+ },
+ "202606050707": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050707",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 7.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:20",
+   "updated": "13:01:58",
+   "mtp": 18.0,
+   "horses": [
+    {
+     "um": 1,
+     "name": "オリオアルセーリオ",
+     "tan_ref": 43.9,
+     "tan_now": 43.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.813,
+     "share_now": 1.813,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 2,
-     "name": "レディゴディヴァ",
-     "tan_ref": 38.1,
-     "tan_now": 38.1,
+     "name": "ピースフルマインド",
+     "tan_ref": 18.6,
+     "tan_now": 18.6,
      "tan_drop": 0.0,
-     "share_ref": 2.076,
-     "share_now": 2.076,
+     "share_ref": 4.279,
+     "share_now": 4.279,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 4,
-     "name": "クロノスバレット",
-     "tan_ref": 2.8,
-     "tan_now": 2.8,
+     "um": 3,
+     "name": "ディアボリカドンナ",
+     "tan_ref": 18.1,
+     "tan_now": 18.1,
      "tan_drop": 0.0,
-     "share_ref": 28.244,
-     "share_now": 28.244,
+     "share_ref": 4.397,
+     "share_now": 4.397,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "メモリーグラス",
-     "tan_ref": 60.4,
-     "tan_now": 60.4,
+     "name": "マジックファイヤー",
+     "tan_ref": 7.4,
+     "tan_now": 7.4,
      "tan_drop": 0.0,
-     "share_ref": 1.309,
-     "share_now": 1.309,
+     "share_ref": 10.754,
+     "share_now": 10.754,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "ファーマドール",
-     "tan_ref": 54.9,
-     "tan_now": 54.9,
+     "name": "レイヒストリコ",
+     "tan_ref": 30.0,
+     "tan_now": 30.0,
      "tan_drop": 0.0,
-     "share_ref": 1.44,
-     "share_now": 1.44,
+     "share_ref": 2.653,
+     "share_now": 2.653,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -22498,47 +22619,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 71.7,
-     "now": 71.7,
+     "combo": "5-7",
+     "ref": 42.2,
+     "now": 42.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 76.7,
-     "now": 76.7,
+     "combo": "5-8",
+     "ref": 68.8,
+     "now": 68.8,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 95.9,
-     "now": 95.9,
+     "combo": "5-9",
+     "ref": 35.9,
+     "now": 35.9,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 64.6,
-     "now": 64.6,
+     "combo": "5-10",
+     "ref": 10.2,
+     "now": 10.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 75.5,
-     "now": 75.5,
+     "combo": "5-12",
+     "ref": 27.0,
+     "now": 27.0,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
-  },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
+  }
  }
 }
