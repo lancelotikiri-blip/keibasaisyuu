@@ -74367,32 +74367,56 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:50",
-   "updated": "13:43:59",
-   "mtp": 6.0,
+   "updated": "13:46:59",
+   "mtp": 3.0,
    "horses": [
     {
-     "um": 1,
-     "name": "ヤヌステソーロ",
-     "tan_ref": 30.5,
-     "tan_now": 30.5,
-     "tan_drop": 0.0,
-     "share_ref": 2.601,
-     "share_now": 2.601,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 7,
+     "name": "コズミックボックス",
+     "tan_ref": 13.5,
+     "tan_now": 8.2,
+     "tan_drop": 0.393,
+     "share_ref": 5.876,
+     "share_now": 9.675,
+     "fuku_drop": 0.308,
+     "combo_drop": 0.115,
+     "score": 0.543
     },
     {
      "um": 2,
      "name": "ヤングアメリカンズ",
      "tan_ref": 6.8,
-     "tan_now": 6.8,
-     "tan_drop": 0.0,
+     "tan_now": 4.5,
+     "tan_drop": 0.338,
      "share_ref": 11.666,
-     "share_now": 11.666,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 17.631,
+     "fuku_drop": 0.211,
+     "combo_drop": 0.068,
+     "score": 0.435
+    },
+    {
+     "um": 6,
+     "name": "アルティテュード",
+     "tan_ref": 6.5,
+     "tan_now": 5.5,
+     "tan_drop": 0.154,
+     "share_ref": 12.204,
+     "share_now": 14.425,
+     "fuku_drop": 0.292,
+     "combo_drop": 0.023,
+     "score": 0.253
+    },
+    {
+     "um": 4,
+     "name": "クライングナウ",
+     "tan_ref": 14.5,
+     "tan_now": 17.0,
+     "tan_drop": -0.172,
+     "share_ref": 5.471,
+     "share_now": 4.667,
+     "fuku_drop": 0.122,
+     "combo_drop": 0.062,
+     "score": 0.068
     },
     {
      "um": 3,
@@ -74401,79 +74425,71 @@
      "tan_now": 3.8,
      "tan_drop": 0.0,
      "share_ref": 20.876,
-     "share_now": 20.876,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "クライングナウ",
-     "tan_ref": 14.5,
-     "tan_now": 14.5,
-     "tan_drop": 0.0,
-     "share_ref": 5.471,
-     "share_now": 5.471,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "タマモトリノ",
-     "tan_ref": 10.8,
-     "tan_now": 10.8,
-     "tan_drop": 0.0,
-     "share_ref": 7.345,
-     "share_now": 7.345,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 20.878,
+     "fuku_drop": 0.067,
+     "combo_drop": -0.075,
+     "score": 0.02
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 15.5,
-     "now": 15.5,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "2-7",
+     "ref": 34.2,
+     "now": 20.8,
+     "drop": 0.392
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 64.9,
-     "now": 64.9,
-     "drop": 0.0
+     "combo": "2-7",
+     "ref": 11.2,
+     "now": 7.5,
+     "drop": 0.33
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-7-12",
+     "ref": 80.7,
+     "now": 58.3,
+     "drop": 0.278
+    },
+    {
+     "bt": "umaren",
+     "combo": "7-14",
+     "ref": 73.2,
+     "now": 52.9,
+     "drop": 0.277
     },
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 19.4,
-     "now": 19.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 9.7,
-     "now": 9.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 74.2,
-     "now": 74.2,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 35.0,
+     "now": 25.7,
+     "drop": 0.266
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 7番コズミックボックスに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性22%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル20%・市場評価18%→25%、合成22%)。"
+  },
+  {
+   "race_id": "202609050709",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "race_no": 9.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "14:05",
+   "updated": "13:47:05",
+   "mtp": 17.9,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -74568,7 +74584,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 13:43 JST",
+ "updated": "2026-12-26 13:47 JST",
  "perf": {
   "buy": {
    "kpi": {
