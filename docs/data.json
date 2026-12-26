@@ -74484,8 +74484,8 @@
    "race_no": 9.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "14:05",
-   "updated": "14:02:05",
-   "mtp": 2.9,
+   "updated": "14:04:05",
+   "mtp": 0.9,
    "horses": [
     {
      "um": 3,
@@ -74600,10 +74600,107 @@
    "race_no": 9.0,
    "race_name": "ベストウィッシュC",
    "post_time": "14:20",
-   "updated": "14:01:58",
-   "mtp": 18.0,
-   "horses": [],
-   "combos": [],
+   "updated": "14:04:59",
+   "mtp": 15.0,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ララバニュルス",
+     "tan_ref": 7.9,
+     "tan_now": 7.9,
+     "tan_drop": 0.0,
+     "share_ref": 10.038,
+     "share_now": 10.038,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "フェルミアーク",
+     "tan_ref": 6.3,
+     "tan_now": 6.3,
+     "tan_drop": 0.0,
+     "share_ref": 12.588,
+     "share_now": 12.588,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ヒラボクカレラ",
+     "tan_ref": 46.1,
+     "tan_now": 46.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.72,
+     "share_now": 1.72,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "スミッコディスコ",
+     "tan_ref": 16.6,
+     "tan_now": 16.6,
+     "tan_drop": 0.0,
+     "share_ref": 4.777,
+     "share_now": 4.777,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "カラヴァジェスティ",
+     "tan_ref": 54.1,
+     "tan_now": 54.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.466,
+     "share_now": 1.466,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 21.9,
+     "now": 21.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 46.7,
+     "now": 46.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 39.0,
+     "now": 39.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 35.0,
+     "now": 35.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 64.9,
+     "now": 64.9,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -74701,7 +74798,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 14:02 JST",
+ "updated": "2026-12-26 14:04 JST",
  "perf": {
   "buy": {
    "kpi": {
