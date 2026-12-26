@@ -74735,113 +74735,114 @@
    "race_no": 10.0,
    "race_name": "中山大障害",
    "post_time": "15:01",
-   "updated": "14:54:24",
-   "mtp": 6.6,
+   "updated": "14:57:24",
+   "mtp": 3.6,
    "horses": [
-    {
-     "um": 1,
-     "name": "メイショウアツイタ",
-     "tan_ref": 50.5,
-     "tan_now": 50.5,
-     "tan_drop": 0.0,
-     "share_ref": 1.529,
-     "share_now": 1.529,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 10,
      "name": "シホノスペランツァ",
      "tan_ref": 19.5,
-     "tan_now": 19.5,
-     "tan_drop": 0.0,
+     "tan_now": 20.5,
+     "tan_drop": -0.051,
      "share_ref": 3.96,
-     "share_now": 3.96,
+     "share_now": 3.868,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.047,
+     "score": 0.037
+    },
+    {
+     "um": 8,
+     "name": "スマイルスルー",
+     "tan_ref": 7.8,
+     "tan_now": 7.6,
+     "tan_drop": 0.026,
+     "share_ref": 9.9,
+     "share_now": 10.433,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.065,
+     "score": 0.026
+    },
+    {
+     "um": 4,
+     "name": "コレクテイニア",
+     "tan_ref": 12.3,
+     "tan_now": 14.2,
+     "tan_drop": -0.154,
+     "share_ref": 6.278,
+     "share_now": 5.584,
+     "fuku_drop": 0.062,
+     "combo_drop": -0.039,
+     "score": 0.019
+    },
+    {
+     "um": 1,
+     "name": "メイショウアツイタ",
+     "tan_ref": 50.5,
+     "tan_now": 67.7,
+     "tan_drop": -0.341,
+     "share_ref": 1.529,
+     "share_now": 1.171,
+     "fuku_drop": -0.162,
+     "combo_drop": -0.119,
      "score": 0.0
     },
     {
      "um": 9,
      "name": "タイキフロリゼル",
      "tan_ref": 78.3,
-     "tan_now": 78.3,
-     "tan_drop": 0.0,
+     "tan_now": 105.9,
+     "tan_drop": -0.352,
      "share_ref": 0.986,
-     "share_now": 0.986,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 8,
-     "name": "スマイルスルー",
-     "tan_ref": 7.8,
-     "tan_now": 7.8,
-     "tan_drop": 0.0,
-     "share_ref": 9.9,
-     "share_now": 9.9,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 7,
-     "name": "メイショウソウセキ",
-     "tan_ref": 96.8,
-     "tan_now": 96.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.798,
-     "share_now": 0.798,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 0.749,
+     "fuku_drop": -0.295,
+     "combo_drop": -0.155,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "9-10",
-     "ref": 50.8,
-     "now": 50.8,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "2-3",
+     "ref": 2.6,
+     "now": 2.2,
+     "drop": 0.154
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 46.0,
-     "now": 46.0,
-     "drop": 0.0
+     "combo": "3-4",
+     "ref": 5.1,
+     "now": 4.4,
+     "drop": 0.137
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-3-4",
+     "ref": 7.7,
+     "now": 6.7,
+     "drop": 0.13
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 61.8,
-     "now": 61.8,
-     "drop": 0.0
+     "combo": "2-4",
+     "ref": 3.1,
+     "now": 2.7,
+     "drop": 0.129
     },
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 15.3,
-     "now": 15.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-8",
-     "ref": 11.3,
-     "now": 11.3,
-     "drop": 0.0
+     "combo": "2-8",
+     "ref": 2.3,
+     "now": 2.1,
+     "drop": 0.087
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -74936,7 +74937,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 14:54 JST",
+ "updated": "2026-12-26 14:57 JST",
  "perf": {
   "buy": {
    "kpi": {
