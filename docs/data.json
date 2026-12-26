@@ -72924,113 +72924,129 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:30",
-   "updated": "10:24:56",
-   "mtp": 5.1,
+   "updated": "10:27:56",
+   "mtp": 2.1,
    "horses": [
+    {
+     "um": 11,
+     "name": "キャスバルキック",
+     "tan_ref": 4.0,
+     "tan_now": 2.6,
+     "tan_drop": 0.35,
+     "share_ref": 19.873,
+     "share_now": 30.403,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.044,
+     "score": 0.432
+    },
     {
      "um": 1,
      "name": "ベルウッドイタル",
      "tan_ref": 12.3,
-     "tan_now": 12.3,
-     "tan_drop": 0.0,
+     "tan_now": 12.0,
+     "tan_drop": 0.024,
      "share_ref": 6.463,
-     "share_now": 6.463,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 6.587,
+     "fuku_drop": 0.49,
+     "combo_drop": 0.093,
+     "score": 0.218
     },
     {
-     "um": 2,
-     "name": "グラスリズム",
-     "tan_ref": 57.4,
-     "tan_now": 57.4,
-     "tan_drop": 0.0,
-     "share_ref": 1.385,
-     "share_now": 1.385,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "トラモンターナ",
+     "tan_ref": 6.5,
+     "tan_now": 6.0,
+     "tan_drop": 0.077,
+     "share_ref": 12.23,
+     "share_now": 13.175,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.107,
+     "score": 0.19
     },
     {
-     "um": 3,
-     "name": "リオフラウス",
-     "tan_ref": 49.7,
-     "tan_now": 49.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.599,
-     "share_now": 1.599,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 6,
+     "name": "フェスティヴスノー",
+     "tan_ref": 6.2,
+     "tan_now": 5.6,
+     "tan_drop": 0.097,
+     "share_ref": 12.822,
+     "share_now": 14.116,
+     "fuku_drop": -0.308,
+     "combo_drop": -0.025,
+     "score": 0.097
     },
     {
-     "um": 4,
-     "name": "インペリアルトレド",
-     "tan_ref": 8.0,
-     "tan_now": 8.0,
-     "tan_drop": 0.0,
-     "share_ref": 9.937,
-     "share_now": 9.937,
+     "um": 12,
+     "name": "コスモスピログラフ",
+     "tan_ref": 12.5,
+     "tan_now": 11.8,
+     "tan_drop": 0.056,
+     "share_ref": 6.359,
+     "share_now": 6.699,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ビスクヴィート",
-     "tan_ref": 102.0,
-     "tan_now": 102.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.779,
-     "share_now": 0.779,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.047,
+     "score": 0.056
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "6-7",
-     "ref": 58.2,
-     "now": 58.2,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "4-11-13",
+     "ref": 72.0,
+     "now": 45.8,
+     "drop": 0.364
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 64.8,
-     "now": 64.8,
-     "drop": 0.0
+     "combo": "11-13",
+     "ref": 6.3,
+     "now": 4.1,
+     "drop": 0.349
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 83.2,
-     "now": 83.2,
-     "drop": 0.0
+     "combo": "2-11",
+     "ref": 53.1,
+     "now": 34.6,
+     "drop": 0.348
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-10-11",
+     "ref": 82.6,
+     "now": 59.5,
+     "drop": 0.28
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 10.0,
-     "now": 10.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 3.7,
-     "now": 3.7,
-     "drop": 0.0
+     "combo": "6-13",
+     "ref": 10.8,
+     "now": 7.9,
+     "drop": 0.269
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 11番キャスバルキックに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル53%・市場評価44%→55%、合成54%)。"
+  },
+  {
+   "race_id": "202609050703",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "race_no": 3.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:45",
+   "updated": "10:28:02",
+   "mtp": 17.0,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -73125,7 +73141,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 10:24 JST",
+ "updated": "2026-12-26 10:28 JST",
  "perf": {
   "buy": {
    "kpi": {
