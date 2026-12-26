@@ -23165,9 +23165,10 @@
  },
  "202606050710": {
   "cps": [
+   8,
    15
   ],
-  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。",
+  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。",
   "last": {
    "race_id": "202606050710",
    "date": "2026-12-26",
@@ -23175,15 +23176,113 @@
    "race_no": 10.0,
    "race_name": "中山大障害",
    "post_time": "15:01",
-   "updated": "14:51:24",
-   "mtp": 9.6,
-   "horses": [],
-   "combos": [],
+   "updated": "14:54:24",
+   "mtp": 6.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "メイショウアツイタ",
+     "tan_ref": 50.5,
+     "tan_now": 50.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.529,
+     "share_now": 1.529,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "シホノスペランツァ",
+     "tan_ref": 19.5,
+     "tan_now": 19.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.96,
+     "share_now": 3.96,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "タイキフロリゼル",
+     "tan_ref": 78.3,
+     "tan_now": 78.3,
+     "tan_drop": 0.0,
+     "share_ref": 0.986,
+     "share_now": 0.986,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "スマイルスルー",
+     "tan_ref": 7.8,
+     "tan_now": 7.8,
+     "tan_drop": 0.0,
+     "share_ref": 9.9,
+     "share_now": 9.9,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "メイショウソウセキ",
+     "tan_ref": 96.8,
+     "tan_now": 96.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.798,
+     "share_now": 0.798,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "9-10",
+     "ref": 50.8,
+     "now": 50.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 46.0,
+     "now": 46.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 61.8,
+     "now": 61.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 15.3,
+     "now": 15.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 11.3,
+     "now": 11.3,
+     "drop": 0.0
+    }
+   ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  }
 }
