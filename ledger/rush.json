@@ -21429,6 +21429,7 @@
  },
  "202609050703": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -21439,20 +21440,56 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:45",
-   "updated": "10:39:56",
-   "mtp": 5.1,
+   "updated": "10:43:02",
+   "mtp": 2.0,
    "horses": [
+    {
+     "um": 4,
+     "name": "ファイアエッジ",
+     "tan_ref": 15.2,
+     "tan_now": 9.8,
+     "tan_drop": 0.355,
+     "share_ref": 5.24,
+     "share_now": 8.014,
+     "fuku_drop": 0.278,
+     "combo_drop": 0.033,
+     "score": 0.455
+    },
+    {
+     "um": 8,
+     "name": "サンライズビッグ",
+     "tan_ref": 9.2,
+     "tan_now": 6.5,
+     "tan_drop": 0.293,
+     "share_ref": 8.658,
+     "share_now": 12.082,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.04,
+     "score": 0.293
+    },
+    {
+     "um": 5,
+     "name": "メメヤンチャヒメ",
+     "tan_ref": 38.2,
+     "tan_now": 47.3,
+     "tan_drop": -0.238,
+     "share_ref": 2.085,
+     "share_now": 1.66,
+     "fuku_drop": 0.077,
+     "combo_drop": -0.168,
+     "score": 0.023
+    },
     {
      "um": 1,
      "name": "ソウルレガシー",
      "tan_ref": 21.5,
-     "tan_now": 21.5,
-     "tan_drop": 0.0,
+     "tan_now": 21.7,
+     "tan_drop": -0.009,
      "share_ref": 3.705,
-     "share_now": 3.705,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 3.619,
+     "fuku_drop": 0.045,
+     "combo_drop": -0.033,
+     "score": 0.014
     },
     {
      "um": 14,
@@ -21461,43 +21498,127 @@
      "tan_now": 1.2,
      "tan_drop": 0.0,
      "share_ref": 66.379,
-     "share_now": 66.379,
+     "share_now": 65.444,
+     "fuku_drop": 0.0,
+     "combo_drop": -0.02,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "4-8",
+     "ref": 4.6,
+     "now": 3.6,
+     "drop": 0.217
+    },
+    {
+     "bt": "wide",
+     "combo": "11-14",
+     "ref": 3.4,
+     "now": 2.8,
+     "drop": 0.176
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-8-14",
+     "ref": 5.8,
+     "now": 4.8,
+     "drop": 0.172
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-14",
+     "ref": 4.8,
+     "now": 4.0,
+     "drop": 0.167
+    },
+    {
+     "bt": "wide",
+     "combo": "4-11",
+     "ref": 12.5,
+     "now": 10.6,
+     "drop": 0.152
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 4番ファイアエッジに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル32%・市場評価34%→49%、合成39%)。"
+  },
+  "note": "4分前の確認: 4番ファイアエッジに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル32%・市場評価34%→49%、合成39%)。"
+ },
+ "202606050703": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050703",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 3.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:00",
+   "updated": "10:42:56",
+   "mtp": 17.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "トルタネーラ",
+     "tan_ref": 142.7,
+     "tan_now": 142.7,
+     "tan_drop": 0.0,
+     "share_ref": 0.554,
+     "share_now": 0.554,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 13,
-     "name": "シャーマット",
-     "tan_ref": 185.4,
-     "tan_now": 185.4,
+     "um": 2,
+     "name": "リュウノタキノボリ",
+     "tan_ref": 1.8,
+     "tan_now": 1.8,
      "tan_drop": 0.0,
-     "share_ref": 0.43,
-     "share_now": 0.43,
+     "share_ref": 43.923,
+     "share_now": 43.923,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 12,
-     "name": "クルクルミラクル",
-     "tan_ref": 135.4,
-     "tan_now": 135.4,
+     "um": 3,
+     "name": "キャラメルハート",
+     "tan_ref": 81.6,
+     "tan_now": 81.6,
      "tan_drop": 0.0,
-     "share_ref": 0.588,
-     "share_now": 0.588,
+     "share_ref": 0.969,
+     "share_now": 0.969,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 11,
-     "name": "エコロラーダ",
-     "tan_ref": 17.8,
-     "tan_now": 17.8,
+     "um": 4,
+     "name": "キタノヴォイス",
+     "tan_ref": 53.6,
+     "tan_now": 53.6,
      "tan_drop": 0.0,
-     "share_ref": 4.475,
-     "share_now": 4.475,
+     "share_ref": 1.475,
+     "share_now": 1.475,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ホシノサミダレ",
+     "tan_ref": 54.4,
+     "tan_now": 54.4,
+     "tan_drop": 0.0,
+     "share_ref": 1.453,
+     "share_now": 1.453,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -21506,47 +21627,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "9-14",
-     "ref": 5.6,
-     "now": 5.6,
+     "combo": "5-14",
+     "ref": 13.2,
+     "now": 13.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-14",
-     "ref": 1.6,
-     "now": 1.6,
+     "combo": "5-16",
+     "ref": 12.8,
+     "now": 12.8,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-11",
-     "ref": 6.7,
-     "now": 6.7,
+     "combo": "6-10",
+     "ref": 36.5,
+     "now": 36.5,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 11.4,
-     "now": 11.4,
+     "combo": "6-13",
+     "ref": 29.3,
+     "now": 29.3,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-14",
-     "ref": 13.6,
-     "now": 13.6,
+     "combo": "6-14",
+     "ref": 26.0,
+     "now": 26.0,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
-  },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
+  }
  }
 }
