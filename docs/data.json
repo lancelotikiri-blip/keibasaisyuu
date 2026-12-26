@@ -73914,113 +73914,129 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:43:58",
-   "mtp": 6.0,
+   "updated": "12:46:58",
+   "mtp": 3.0,
    "horses": [
     {
-     "um": 1,
-     "name": "ユーガッタチャンス",
-     "tan_ref": 26.3,
-     "tan_now": 26.3,
-     "tan_drop": 0.0,
-     "share_ref": 3.027,
-     "share_now": 3.027,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "マイティリバー",
+     "tan_ref": 10.8,
+     "tan_now": 7.5,
+     "tan_drop": 0.306,
+     "share_ref": 7.372,
+     "share_now": 10.59,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.059,
+     "score": 0.41
+    },
+    {
+     "um": 11,
+     "name": "スノウペール",
+     "tan_ref": 11.9,
+     "tan_now": 9.5,
+     "tan_drop": 0.202,
+     "share_ref": 6.691,
+     "share_now": 8.361,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.077,
+     "score": 0.315
     },
     {
      "um": 2,
      "name": "コマンダム",
      "tan_ref": 13.7,
-     "tan_now": 13.7,
-     "tan_drop": 0.0,
+     "tan_now": 10.9,
+     "tan_drop": 0.204,
      "share_ref": 5.812,
-     "share_now": 5.812,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 7.287,
+     "fuku_drop": 0.281,
+     "combo_drop": -0.046,
+     "score": 0.289
     },
     {
-     "um": 3,
-     "name": "マイティリバー",
-     "tan_ref": 10.8,
-     "tan_now": 10.8,
-     "tan_drop": 0.0,
-     "share_ref": 7.372,
-     "share_now": 7.372,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "マルターズアルコン",
+     "tan_ref": 3.5,
+     "tan_now": 2.8,
+     "tan_drop": 0.2,
+     "share_ref": 22.749,
+     "share_now": 28.367,
+     "fuku_drop": 0.133,
+     "combo_drop": 0.047,
+     "score": 0.264
     },
     {
-     "um": 4,
-     "name": "ドラゴンスレイヤー",
-     "tan_ref": 28.2,
-     "tan_now": 28.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.824,
-     "share_now": 2.824,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ベリーベリークリソ",
-     "tan_ref": 20.5,
-     "tan_now": 20.5,
-     "tan_drop": 0.0,
-     "share_ref": 3.884,
-     "share_now": 3.884,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 16,
+     "name": "カンポランパンテ",
+     "tan_ref": 4.7,
+     "tan_now": 4.2,
+     "tan_drop": 0.106,
+     "share_ref": 16.941,
+     "share_now": 18.911,
+     "fuku_drop": 0.059,
+     "combo_drop": 0.06,
+     "score": 0.154
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-11",
-     "ref": 30.8,
-     "now": 30.8,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "9-11-16",
+     "ref": 34.3,
+     "now": 22.0,
+     "drop": 0.359
     },
     {
      "bt": "wide",
-     "combo": "5-13",
-     "ref": 21.7,
-     "now": 21.7,
-     "drop": 0.0
+     "combo": "11-16",
+     "ref": 12.4,
+     "now": 8.4,
+     "drop": 0.323
     },
     {
      "bt": "wide",
-     "combo": "5-15",
-     "ref": 38.9,
-     "now": 38.9,
-     "drop": 0.0
+     "combo": "9-11",
+     "ref": 6.7,
+     "now": 4.7,
+     "drop": 0.299
     },
     {
-     "bt": "wide",
-     "combo": "5-16",
-     "ref": 21.1,
-     "now": 21.1,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "3-11-16",
+     "ref": 92.7,
+     "now": 66.1,
+     "drop": 0.287
     },
     {
-     "bt": "wide",
-     "combo": "6-9",
-     "ref": 61.6,
-     "now": 61.6,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "11-16",
+     "ref": 42.6,
+     "now": 31.1,
+     "drop": 0.27
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番マイティリバーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル23%・市場評価24%→32%、合成27%)。"
+  },
+  {
+   "race_id": "202609050707",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "race_no": 7.0,
+   "race_name": "3歳以上2勝クラス",
+   "post_time": "13:05",
+   "updated": "12:47:05",
+   "mtp": 17.9,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -74115,7 +74131,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 12:43 JST",
+ "updated": "2026-12-26 12:47 JST",
  "perf": {
   "buy": {
    "kpi": {
