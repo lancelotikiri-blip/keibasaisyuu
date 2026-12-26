@@ -73701,113 +73701,129 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:20",
-   "updated": "12:13:58",
-   "mtp": 6.0,
+   "updated": "12:16:58",
+   "mtp": 3.0,
    "horses": [
     {
-     "um": 1,
-     "name": "パンジュアーブ",
-     "tan_ref": 10.1,
-     "tan_now": 10.1,
-     "tan_drop": 0.0,
-     "share_ref": 7.853,
-     "share_now": 7.853,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "ウインカーミル",
+     "tan_ref": 9.1,
+     "tan_now": 5.0,
+     "tan_drop": 0.451,
+     "share_ref": 8.716,
+     "share_now": 15.838,
+     "fuku_drop": 0.227,
+     "combo_drop": 0.188,
+     "score": 0.613
     },
     {
      "um": 2,
      "name": "ハヤウマ",
      "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
+     "tan_now": 3.8,
+     "tan_drop": 0.377,
      "share_ref": 13.002,
-     "share_now": 13.002,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 20.84,
+     "fuku_drop": 0.211,
+     "combo_drop": -0.007,
+     "score": 0.44
     },
     {
-     "um": 3,
-     "name": "ナイトアメジスト",
-     "tan_ref": 15.3,
-     "tan_now": 15.3,
-     "tan_drop": 0.0,
-     "share_ref": 5.184,
-     "share_now": 5.184,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "デフィレドール",
+     "tan_ref": 9.3,
+     "tan_now": 7.4,
+     "tan_drop": 0.204,
+     "share_ref": 8.528,
+     "share_now": 10.701,
+     "fuku_drop": 0.375,
+     "combo_drop": 0.038,
+     "score": 0.336
     },
     {
      "um": 5,
      "name": "カナベル",
      "tan_ref": 16.1,
-     "tan_now": 16.1,
-     "tan_drop": 0.0,
+     "tan_now": 15.6,
+     "tan_drop": 0.031,
      "share_ref": 4.926,
-     "share_now": 4.926,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 5.076,
+     "fuku_drop": 0.244,
+     "combo_drop": -0.123,
+     "score": 0.104
     },
     {
-     "um": 6,
-     "name": "ダイユウブレイブ",
-     "tan_ref": 34.6,
-     "tan_now": 34.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.292,
-     "share_now": 2.292,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "ナイトアメジスト",
+     "tan_ref": 15.3,
+     "tan_now": 15.1,
+     "tan_drop": 0.013,
+     "share_ref": 5.184,
+     "share_now": 5.244,
+     "fuku_drop": 0.079,
+     "combo_drop": -0.149,
+     "score": 0.037
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "4-11",
-     "ref": 24.5,
-     "now": 24.5,
-     "drop": 0.0
+     "combo": "8-15",
+     "ref": 17.7,
+     "now": 8.5,
+     "drop": 0.52
     },
     {
      "bt": "wide",
-     "combo": "4-12",
-     "ref": 93.0,
-     "now": 93.0,
-     "drop": 0.0
+     "combo": "2-15",
+     "ref": 7.1,
+     "now": 3.8,
+     "drop": 0.465
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "8-10-15",
+     "ref": 82.5,
+     "now": 47.0,
+     "drop": 0.43
+    },
+    {
+     "bt": "umaren",
+     "combo": "8-15",
+     "ref": 42.3,
+     "now": 24.3,
+     "drop": 0.426
     },
     {
      "bt": "wide",
-     "combo": "4-13",
-     "ref": 45.5,
-     "now": 45.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "4-14",
-     "ref": 66.0,
-     "now": 66.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "4-15",
-     "ref": 10.4,
-     "now": 10.4,
-     "drop": 0.0
+     "combo": "10-15",
+     "ref": 9.6,
+     "now": 6.1,
+     "drop": 0.365
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 15番ウインカーミルに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル27%・市場評価33%→41%、合成33%)。"
+  },
+  {
+   "race_id": "202609050706",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "race_no": 6.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:35",
+   "updated": "12:17:05",
+   "mtp": 17.9,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -73902,7 +73918,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 12:13 JST",
+ "updated": "2026-12-26 12:17 JST",
  "perf": {
   "buy": {
    "kpi": {
