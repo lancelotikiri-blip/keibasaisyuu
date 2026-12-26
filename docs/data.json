@@ -73585,65 +73585,181 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:05",
-   "updated": "11:58:58",
-   "mtp": 6.0,
+   "updated": "12:02:05",
+   "mtp": 2.9,
+   "horses": [
+    {
+     "um": 9,
+     "name": "タイセイ",
+     "tan_ref": 2.3,
+     "tan_now": 1.6,
+     "tan_drop": 0.304,
+     "share_ref": 34.289,
+     "share_now": 49.306,
+     "fuku_drop": 0.083,
+     "combo_drop": 0.01,
+     "score": 0.335
+    },
+    {
+     "um": 3,
+     "name": "ジューングッデイ",
+     "tan_ref": 5.7,
+     "tan_now": 5.6,
+     "tan_drop": 0.018,
+     "share_ref": 13.836,
+     "share_now": 14.087,
+     "fuku_drop": 0.316,
+     "combo_drop": -0.15,
+     "score": 0.112
+    },
+    {
+     "um": 8,
+     "name": "モエウハネヌイ",
+     "tan_ref": 16.6,
+     "tan_now": 21.3,
+     "tan_drop": -0.283,
+     "share_ref": 4.751,
+     "share_now": 3.704,
+     "fuku_drop": 0.333,
+     "combo_drop": -0.165,
+     "score": 0.1
+    },
+    {
+     "um": 7,
+     "name": "イントゥアティジー",
+     "tan_ref": 6.9,
+     "tan_now": 7.2,
+     "tan_drop": -0.043,
+     "share_ref": 11.43,
+     "share_now": 10.957,
+     "fuku_drop": 0.318,
+     "combo_drop": -0.077,
+     "score": 0.095
+    },
+    {
+     "um": 6,
+     "name": "シャムロックテイル",
+     "tan_ref": 5.7,
+     "tan_now": 7.1,
+     "tan_drop": -0.246,
+     "share_ref": 13.836,
+     "share_now": 11.111,
+     "fuku_drop": 0.25,
+     "combo_drop": -0.008,
+     "score": 0.075
+    }
+   ],
+   "combos": [
+    {
+     "bt": "umaren",
+     "combo": "7-9",
+     "ref": 8.2,
+     "now": 4.8,
+     "drop": 0.415
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-7-9",
+     "ref": 11.7,
+     "now": 7.5,
+     "drop": 0.359
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 3.3,
+     "now": 2.2,
+     "drop": 0.333
+    },
+    {
+     "bt": "wide",
+     "combo": "8-9",
+     "ref": 7.9,
+     "now": 5.3,
+     "drop": 0.329
+    },
+    {
+     "bt": "umaren",
+     "combo": "6-9",
+     "ref": 7.8,
+     "now": 5.3,
+     "drop": 0.321
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050705",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 5.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:20",
+   "updated": "12:01:58",
+   "mtp": 18.0,
    "horses": [
     {
      "um": 1,
-     "name": "コスモソネット",
-     "tan_ref": 26.0,
-     "tan_now": 26.0,
+     "name": "パンジュアーブ",
+     "tan_ref": 10.1,
+     "tan_now": 10.1,
      "tan_drop": 0.0,
-     "share_ref": 3.033,
-     "share_now": 3.033,
+     "share_ref": 7.853,
+     "share_now": 7.853,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 2,
-     "name": "ロールベーアバオム",
-     "tan_ref": 19.2,
-     "tan_now": 19.2,
+     "name": "ハヤウマ",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
      "tan_drop": 0.0,
-     "share_ref": 4.107,
-     "share_now": 4.107,
+     "share_ref": 13.002,
+     "share_now": 13.002,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "ジューングッデイ",
-     "tan_ref": 5.7,
-     "tan_now": 5.7,
+     "name": "ナイトアメジスト",
+     "tan_ref": 15.3,
+     "tan_now": 15.3,
      "tan_drop": 0.0,
-     "share_ref": 13.836,
-     "share_now": 13.836,
+     "share_ref": 5.184,
+     "share_now": 5.184,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
-     "um": 4,
-     "name": "マサハヤサブル",
-     "tan_ref": 24.8,
-     "tan_now": 24.8,
+     "um": 5,
+     "name": "カナベル",
+     "tan_ref": 16.1,
+     "tan_now": 16.1,
      "tan_drop": 0.0,
-     "share_ref": 3.18,
-     "share_now": 3.18,
+     "share_ref": 4.926,
+     "share_now": 4.926,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 6,
-     "name": "シャムロックテイル",
-     "tan_ref": 5.7,
-     "tan_now": 5.7,
+     "name": "ダイユウブレイブ",
+     "tan_ref": 34.6,
+     "tan_now": 34.6,
      "tan_drop": 0.0,
-     "share_ref": 13.836,
-     "share_now": 13.836,
+     "share_ref": 2.292,
+     "share_now": 2.292,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -73652,46 +73768,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-10",
-     "ref": 63.9,
-     "now": 63.9,
+     "combo": "4-11",
+     "ref": 24.5,
+     "now": 24.5,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 49.0,
-     "now": 49.0,
+     "combo": "4-12",
+     "ref": 93.0,
+     "now": 93.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 5.2,
-     "now": 5.2,
+     "combo": "4-13",
+     "ref": 45.5,
+     "now": 45.5,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 15.3,
-     "now": 15.3,
+     "combo": "4-14",
+     "ref": 66.0,
+     "now": 66.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 3.3,
-     "now": 3.3,
+     "combo": "4-15",
+     "ref": 10.4,
+     "now": 10.4,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -73786,7 +73899,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 11:58 JST",
+ "updated": "2026-12-26 12:02 JST",
  "perf": {
   "buy": {
    "kpi": {
