@@ -73558,10 +73558,107 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "12:05",
-   "updated": "11:46:58",
-   "mtp": 18.0,
-   "horses": [],
-   "combos": [],
+   "updated": "11:49:58",
+   "mtp": 15.0,
+   "horses": [
+    {
+     "um": 1,
+     "name": "コスモソネット",
+     "tan_ref": 26.0,
+     "tan_now": 26.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.033,
+     "share_now": 3.033,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ロールベーアバオム",
+     "tan_ref": 19.2,
+     "tan_now": 19.2,
+     "tan_drop": 0.0,
+     "share_ref": 4.107,
+     "share_now": 4.107,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ジューングッデイ",
+     "tan_ref": 5.7,
+     "tan_now": 5.7,
+     "tan_drop": 0.0,
+     "share_ref": 13.836,
+     "share_now": 13.836,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "マサハヤサブル",
+     "tan_ref": 24.8,
+     "tan_now": 24.8,
+     "tan_drop": 0.0,
+     "share_ref": 3.18,
+     "share_now": 3.18,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "シャムロックテイル",
+     "tan_ref": 5.7,
+     "tan_now": 5.7,
+     "tan_drop": 0.0,
+     "share_ref": 13.836,
+     "share_now": 13.836,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 63.9,
+     "now": 63.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 49.0,
+     "now": 49.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 5.2,
+     "now": 5.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 15.3,
+     "now": 15.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 3.3,
+     "now": 3.3,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
@@ -73659,7 +73756,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 11:46 JST",
+ "updated": "2026-12-26 11:49 JST",
  "perf": {
   "buy": {
    "kpi": {
