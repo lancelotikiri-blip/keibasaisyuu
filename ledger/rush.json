@@ -23177,8 +23177,8 @@
    "race_no": 10.0,
    "race_name": "中山大障害",
    "post_time": "15:01",
-   "updated": "14:57:24",
-   "mtp": 3.6,
+   "updated": "15:00:24",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 10,
@@ -23285,6 +23285,121 @@
    ],
    "proposal": null,
    "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  }
+ },
+ "202609050711": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050711",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "race_no": 11.0,
+   "race_name": "阪神C",
+   "post_time": "15:20",
+   "updated": "15:00:31",
+   "mtp": 19.5,
+   "horses": [
+    {
+     "um": 1,
+     "name": "カヴァレリッツォ",
+     "tan_ref": 5.6,
+     "tan_now": 5.6,
+     "tan_drop": 0.0,
+     "share_ref": 14.07,
+     "share_now": 14.07,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "アルテヴェローチェ",
+     "tan_ref": 120.2,
+     "tan_now": 120.2,
+     "tan_drop": 0.0,
+     "share_ref": 0.655,
+     "share_now": 0.655,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "エーティーマクフィ",
+     "tan_ref": 28.7,
+     "tan_now": 28.7,
+     "tan_drop": 0.0,
+     "share_ref": 2.745,
+     "share_now": 2.745,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ダイヤモンドノット",
+     "tan_ref": 2.4,
+     "tan_now": 2.4,
+     "tan_drop": 0.0,
+     "share_ref": 32.829,
+     "share_now": 32.829,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "エコロヴァルツ",
+     "tan_ref": 19.6,
+     "tan_now": 19.6,
+     "tan_drop": 0.0,
+     "share_ref": 4.02,
+     "share_now": 4.02,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 56.7,
+     "now": 56.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 51.8,
+     "now": 51.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 8.8,
+     "now": 8.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 16.7,
+     "now": 16.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 44.6,
+     "now": 44.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  }
 }
