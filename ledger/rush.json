@@ -23544,10 +23544,107 @@
    "race_no": 12.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "16:05",
-   "updated": "15:46:24",
-   "mtp": 18.6,
-   "horses": [],
-   "combos": [],
+   "updated": "15:49:24",
+   "mtp": 15.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "メイショウタクボク",
+     "tan_ref": 88.3,
+     "tan_now": 88.3,
+     "tan_drop": 0.0,
+     "share_ref": 0.901,
+     "share_now": 0.901,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ノンブルドール",
+     "tan_ref": 9.8,
+     "tan_now": 9.8,
+     "tan_drop": 0.0,
+     "share_ref": 8.117,
+     "share_now": 8.117,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "エンジェルボイス",
+     "tan_ref": 42.3,
+     "tan_now": 42.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.881,
+     "share_now": 1.881,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "グランドオーパス",
+     "tan_ref": 14.4,
+     "tan_now": 14.4,
+     "tan_drop": 0.0,
+     "share_ref": 5.524,
+     "share_now": 5.524,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "イーブンパー",
+     "tan_ref": 50.8,
+     "tan_now": 50.8,
+     "tan_drop": 0.0,
+     "share_ref": 1.566,
+     "share_now": 1.566,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 71.3,
+     "now": 71.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 45.4,
+     "now": 45.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 39.3,
+     "now": 39.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 46.6,
+     "now": 46.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 14.2,
+     "now": 14.2,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
