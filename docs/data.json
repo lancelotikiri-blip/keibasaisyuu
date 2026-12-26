@@ -73288,113 +73288,129 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:15",
-   "updated": "11:09:56",
-   "mtp": 5.1,
+   "updated": "11:13:02",
+   "mtp": 2.0,
    "horses": [
+    {
+     "um": 6,
+     "name": "エンルートフライト",
+     "tan_ref": 3.1,
+     "tan_now": 2.1,
+     "tan_drop": 0.323,
+     "share_ref": 25.55,
+     "share_now": 37.626,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.106,
+     "score": 0.375
+    },
+    {
+     "um": 12,
+     "name": "アートップ",
+     "tan_ref": 11.8,
+     "tan_now": 10.0,
+     "tan_drop": 0.153,
+     "share_ref": 6.712,
+     "share_now": 7.901,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.117,
+     "score": 0.271
+    },
+    {
+     "um": 10,
+     "name": "トップランキング",
+     "tan_ref": 7.8,
+     "tan_now": 6.1,
+     "tan_drop": 0.218,
+     "share_ref": 10.155,
+     "share_now": 12.953,
+     "fuku_drop": -0.062,
+     "combo_drop": -0.064,
+     "score": 0.218
+    },
     {
      "um": 1,
      "name": "レッドパセオ",
      "tan_ref": 8.6,
-     "tan_now": 8.6,
-     "tan_drop": 0.0,
+     "tan_now": 8.0,
+     "tan_drop": 0.07,
      "share_ref": 9.21,
-     "share_now": 9.21,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 9.877,
+     "fuku_drop": 0.174,
+     "combo_drop": 0.027,
+     "score": 0.136
     },
     {
-     "um": 2,
-     "name": "ハイグッドカンフー",
-     "tan_ref": 109.2,
-     "tan_now": 109.2,
-     "tan_drop": 0.0,
-     "share_ref": 0.725,
-     "share_now": 0.725,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ヒノトリ",
-     "tan_ref": 13.3,
-     "tan_now": 13.3,
-     "tan_drop": 0.0,
-     "share_ref": 5.955,
-     "share_now": 5.955,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "ナムラサフラン",
-     "tan_ref": 33.5,
-     "tan_now": 33.5,
-     "tan_drop": 0.0,
-     "share_ref": 2.364,
-     "share_now": 2.364,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ヴェットビルズ",
-     "tan_ref": 197.2,
-     "tan_now": 197.2,
-     "tan_drop": 0.0,
-     "share_ref": 0.402,
-     "share_now": 0.402,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "ジーティーギャング",
+     "tan_ref": 3.7,
+     "tan_now": 5.5,
+     "tan_drop": -0.486,
+     "share_ref": 21.407,
+     "share_now": 14.366,
+     "fuku_drop": 0.158,
+     "combo_drop": -0.02,
+     "score": 0.047
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-15",
-     "ref": 95.0,
-     "now": 95.0,
-     "drop": 0.0
+     "combo": "6-8",
+     "ref": 4.1,
+     "now": 2.6,
+     "drop": 0.366
     },
     {
      "bt": "wide",
-     "combo": "6-16",
-     "ref": 76.6,
-     "now": 76.6,
-     "drop": 0.0
+     "combo": "1-6",
+     "ref": 5.2,
+     "now": 3.3,
+     "drop": 0.365
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "6-8-12",
+     "ref": 31.6,
+     "now": 21.0,
+     "drop": 0.335
     },
     {
      "bt": "wide",
-     "combo": "6-17",
-     "ref": 55.5,
-     "now": 55.5,
-     "drop": 0.0
+     "combo": "1-12",
+     "ref": 15.8,
+     "now": 10.6,
+     "drop": 0.329
     },
     {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 9.2,
-     "now": 9.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-10",
-     "ref": 9.7,
-     "now": 9.7,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "6-12",
+     "ref": 18.5,
+     "now": 12.5,
+     "drop": 0.324
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 6番エンルートフライトに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル67%・市場評価58%→60%、合成64%)。"
+  },
+  {
+   "race_id": "202606050704",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:30",
+   "updated": "11:12:56",
+   "mtp": 17.1,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -73489,7 +73505,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 11:09 JST",
+ "updated": "2026-12-26 11:13 JST",
  "perf": {
   "buy": {
    "kpi": {
