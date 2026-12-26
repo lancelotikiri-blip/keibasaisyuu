@@ -23413,6 +23413,7 @@
  },
  "202606050711": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -23423,114 +23424,115 @@
    "race_no": 11.0,
    "race_name": "ホープフルS",
    "post_time": "15:45",
-   "updated": "15:40:24",
-   "mtp": 4.6,
+   "updated": "15:43:24",
+   "mtp": 1.6,
    "horses": [
+    {
+     "um": 15,
+     "name": "ソブリオ",
+     "tan_ref": 6.3,
+     "tan_now": 5.4,
+     "tan_drop": 0.143,
+     "share_ref": 12.507,
+     "share_now": 14.531,
+     "fuku_drop": 0.1,
+     "combo_drop": 0.042,
+     "score": 0.194
+    },
+    {
+     "um": 12,
+     "name": "ショウナンバトレニ",
+     "tan_ref": 54.7,
+     "tan_now": 48.8,
+     "tan_drop": 0.108,
+     "share_ref": 1.44,
+     "share_now": 1.608,
+     "fuku_drop": 0.055,
+     "combo_drop": 0.04,
+     "score": 0.144
+    },
     {
      "um": 4,
      "name": "ショウナンガレオン",
      "tan_ref": 2.5,
-     "tan_now": 2.5,
-     "tan_drop": 0.0,
+     "tan_now": 2.3,
+     "tan_drop": 0.08,
      "share_ref": 31.518,
-     "share_now": 31.518,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 34.116,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.03,
+     "score": 0.141
     },
     {
-     "um": 17,
-     "name": "イドム",
-     "tan_ref": 298.7,
-     "tan_now": 298.7,
-     "tan_drop": 0.0,
-     "share_ref": 0.264,
-     "share_now": 0.264,
+     "um": 11,
+     "name": "スタースポット",
+     "tan_ref": 12.0,
+     "tan_now": 11.0,
+     "tan_drop": 0.083,
+     "share_ref": 6.566,
+     "share_now": 7.133,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": -0.019,
+     "score": 0.083
     },
     {
-     "um": 8,
-     "name": "ポルトブルー",
-     "tan_ref": 171.8,
-     "tan_now": 171.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.459,
-     "share_now": 0.459,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "トロカアニマダ",
-     "tan_ref": 186.8,
-     "tan_now": 186.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.422,
-     "share_now": 0.422,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 16,
-     "name": "アラータス",
-     "tan_ref": 216.5,
-     "tan_now": 216.5,
-     "tan_drop": 0.0,
-     "share_ref": 0.364,
-     "share_now": 0.364,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 1,
+     "name": "ノヴァヴェローチェ",
+     "tan_ref": 8.4,
+     "tan_now": 8.3,
+     "tan_drop": 0.012,
+     "share_ref": 9.38,
+     "share_now": 9.454,
+     "fuku_drop": 0.05,
+     "combo_drop": -0.018,
+     "score": 0.027
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-11",
-     "ref": 48.4,
-     "now": 48.4,
-     "drop": 0.0
+     "combo": "12-15",
+     "ref": 29.8,
+     "now": 23.1,
+     "drop": 0.225
     },
     {
      "bt": "wide",
-     "combo": "4-11",
-     "ref": 5.0,
-     "now": 5.0,
-     "drop": 0.0
+     "combo": "4-15",
+     "ref": 4.9,
+     "now": 3.8,
+     "drop": 0.224
     },
     {
      "bt": "wide",
      "combo": "4-12",
      "ref": 14.7,
-     "now": 14.7,
-     "drop": 0.0
+     "now": 12.3,
+     "drop": 0.163
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-15",
+     "ref": 10.9,
+     "now": 9.3,
+     "drop": 0.147
     },
     {
      "bt": "wide",
-     "combo": "4-13",
-     "ref": 12.7,
-     "now": 12.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "4-14",
-     "ref": 15.9,
-     "now": 15.9,
-     "drop": 0.0
+     "combo": "4-7",
+     "ref": 66.8,
+     "now": 57.3,
+     "drop": 0.142
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前: 提案はあるが反映できない(このレースは買う予定がないため、買い目は追加しない(変化だけを記録))。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前: 提案はあるが反映できない(このレースは買う予定がないため、買い目は追加しない(変化だけを記録))。"
  }
 }
