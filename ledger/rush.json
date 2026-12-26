@@ -22680,8 +22680,8 @@
    "race_no": 8.0,
    "race_name": "万両賞",
    "post_time": "13:35",
-   "updated": "13:32:05",
-   "mtp": 2.9,
+   "updated": "13:34:05",
+   "mtp": 0.9,
    "horses": [
     {
      "um": 4,
@@ -22800,10 +22800,107 @@
    "race_no": 8.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:50",
-   "updated": "13:31:58",
-   "mtp": 18.0,
-   "horses": [],
-   "combos": [],
+   "updated": "13:34:58",
+   "mtp": 15.0,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ヤヌステソーロ",
+     "tan_ref": 30.5,
+     "tan_now": 30.5,
+     "tan_drop": 0.0,
+     "share_ref": 2.601,
+     "share_now": 2.601,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ヤングアメリカンズ",
+     "tan_ref": 6.8,
+     "tan_now": 6.8,
+     "tan_drop": 0.0,
+     "share_ref": 11.666,
+     "share_now": 11.666,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "モンスターラッシュ",
+     "tan_ref": 3.8,
+     "tan_now": 3.8,
+     "tan_drop": 0.0,
+     "share_ref": 20.876,
+     "share_now": 20.876,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "クライングナウ",
+     "tan_ref": 14.5,
+     "tan_now": 14.5,
+     "tan_drop": 0.0,
+     "share_ref": 5.471,
+     "share_now": 5.471,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "タマモトリノ",
+     "tan_ref": 10.8,
+     "tan_now": 10.8,
+     "tan_drop": 0.0,
+     "share_ref": 7.345,
+     "share_now": 7.345,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 15.5,
+     "now": 15.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 64.9,
+     "now": 64.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 19.4,
+     "now": 19.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 9.7,
+     "now": 9.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 74.2,
+     "now": 74.2,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
