@@ -72808,65 +72808,181 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:15",
-   "updated": "10:09:56",
-   "mtp": 5.1,
+   "updated": "10:13:02",
+   "mtp": 2.0,
+   "horses": [
+    {
+     "um": 4,
+     "name": "ワイドジーガー",
+     "tan_ref": 5.5,
+     "tan_now": 4.6,
+     "tan_drop": 0.164,
+     "share_ref": 14.469,
+     "share_now": 17.144,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.053,
+     "score": 0.24
+    },
+    {
+     "um": 10,
+     "name": "オーウェン",
+     "tan_ref": 18.8,
+     "tan_now": 15.7,
+     "tan_drop": 0.165,
+     "share_ref": 4.233,
+     "share_now": 5.023,
+     "fuku_drop": 0.225,
+     "combo_drop": 0.013,
+     "score": 0.239
+    },
+    {
+     "um": 13,
+     "name": "ボウアンドアロー",
+     "tan_ref": 9.4,
+     "tan_now": 8.2,
+     "tan_drop": 0.128,
+     "share_ref": 8.466,
+     "share_now": 9.617,
+     "fuku_drop": 0.045,
+     "combo_drop": 0.057,
+     "score": 0.17
+    },
+    {
+     "um": 14,
+     "name": "セレニティマリン",
+     "tan_ref": 9.3,
+     "tan_now": 8.1,
+     "tan_drop": 0.129,
+     "share_ref": 8.557,
+     "share_now": 9.736,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.066,
+     "score": 0.162
+    },
+    {
+     "um": 9,
+     "name": "ベラジオフェリス",
+     "tan_ref": 5.2,
+     "tan_now": 4.9,
+     "tan_drop": 0.058,
+     "share_ref": 15.303,
+     "share_now": 16.095,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.058,
+     "score": 0.137
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "4-11",
+     "ref": 42.2,
+     "now": 28.1,
+     "drop": 0.334
+    },
+    {
+     "bt": "wide",
+     "combo": "3-4",
+     "ref": 4.8,
+     "now": 3.4,
+     "drop": 0.292
+    },
+    {
+     "bt": "wide",
+     "combo": "9-11",
+     "ref": 37.2,
+     "now": 26.4,
+     "drop": 0.29
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-4-13",
+     "ref": 29.7,
+     "now": 21.9,
+     "drop": 0.263
+    },
+    {
+     "bt": "wide",
+     "combo": "4-13",
+     "ref": 10.3,
+     "now": 7.6,
+     "drop": 0.262
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 4番ワイドジーガーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル44%・市場評価38%→46%、合成44%)。"
+  },
+  {
+   "race_id": "202606050702",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 2.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:30",
+   "updated": "10:12:56",
+   "mtp": 17.1,
    "horses": [
     {
      "um": 1,
-     "name": "シュプレヒコール",
-     "tan_ref": 13.4,
-     "tan_now": 13.4,
+     "name": "ベルウッドイタル",
+     "tan_ref": 12.3,
+     "tan_now": 12.3,
      "tan_drop": 0.0,
-     "share_ref": 5.939,
-     "share_now": 5.939,
+     "share_ref": 6.463,
+     "share_now": 6.463,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 2,
-     "name": "サイモンジェセル",
-     "tan_ref": 59.9,
-     "tan_now": 59.9,
+     "name": "グラスリズム",
+     "tan_ref": 57.4,
+     "tan_now": 57.4,
      "tan_drop": 0.0,
-     "share_ref": 1.329,
-     "share_now": 1.329,
+     "share_ref": 1.385,
+     "share_now": 1.385,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "リオフラウス",
+     "tan_ref": 49.7,
+     "tan_now": 49.7,
+     "tan_drop": 0.0,
+     "share_ref": 1.599,
+     "share_now": 1.599,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "ワイドジーガー",
-     "tan_ref": 5.5,
-     "tan_now": 5.5,
+     "name": "インペリアルトレド",
+     "tan_ref": 8.0,
+     "tan_now": 8.0,
      "tan_drop": 0.0,
-     "share_ref": 14.469,
-     "share_now": 14.469,
+     "share_ref": 9.937,
+     "share_now": 9.937,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "メイショウカサミラ",
-     "tan_ref": 70.2,
-     "tan_now": 70.2,
+     "name": "ビスクヴィート",
+     "tan_ref": 102.0,
+     "tan_now": 102.0,
      "tan_drop": 0.0,
-     "share_ref": 1.134,
-     "share_now": 1.134,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "エッシネン",
-     "tan_ref": 135.7,
-     "tan_now": 135.7,
-     "tan_drop": 0.0,
-     "share_ref": 0.586,
-     "share_now": 0.586,
+     "share_ref": 0.779,
+     "share_now": 0.779,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -72875,46 +72991,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-9",
+     "combo": "6-7",
+     "ref": 58.2,
+     "now": 58.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
      "ref": 64.8,
      "now": 64.8,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 97.5,
-     "now": 97.5,
+     "combo": "6-9",
+     "ref": 83.2,
+     "now": 83.2,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 99.6,
-     "now": 99.6,
+     "combo": "6-10",
+     "ref": 10.0,
+     "now": 10.0,
      "drop": 0.0
     },
     {
      "bt": "wide",
-     "combo": "9-10",
-     "ref": 10.7,
-     "now": 10.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "9-11",
-     "ref": 37.2,
-     "now": 37.2,
+     "combo": "6-11",
+     "ref": 3.7,
+     "now": 3.7,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -73009,7 +73122,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 10:09 JST",
+ "updated": "2026-12-26 10:13 JST",
  "perf": {
   "buy": {
    "kpi": {
