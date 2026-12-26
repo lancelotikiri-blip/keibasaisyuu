@@ -74251,113 +74251,129 @@
    "race_no": 8.0,
    "race_name": "万両賞",
    "post_time": "13:35",
-   "updated": "13:28:58",
-   "mtp": 6.0,
+   "updated": "13:32:05",
+   "mtp": 2.9,
    "horses": [
+    {
+     "um": 4,
+     "name": "メイショウセイクウ",
+     "tan_ref": 5.9,
+     "tan_now": 4.2,
+     "tan_drop": 0.288,
+     "share_ref": 13.411,
+     "share_now": 18.844,
+     "fuku_drop": 0.143,
+     "combo_drop": 0.024,
+     "score": 0.343
+    },
+    {
+     "um": 5,
+     "name": "ウィエダンド",
+     "tan_ref": 5.1,
+     "tan_now": 3.7,
+     "tan_drop": 0.275,
+     "share_ref": 15.515,
+     "share_now": 21.39,
+     "fuku_drop": 0.095,
+     "combo_drop": 0.076,
+     "score": 0.341
+    },
+    {
+     "um": 6,
+     "name": "マーゴットプレ",
+     "tan_ref": 3.4,
+     "tan_now": 3.1,
+     "tan_drop": 0.088,
+     "share_ref": 23.272,
+     "share_now": 25.53,
+     "fuku_drop": 0.062,
+     "combo_drop": -0.062,
+     "score": 0.107
+    },
     {
      "um": 1,
      "name": "ルミナレーヌ",
      "tan_ref": 4.1,
-     "tan_now": 4.1,
-     "tan_drop": 0.0,
+     "tan_now": 6.0,
+     "tan_drop": -0.463,
      "share_ref": 19.299,
-     "share_now": 19.299,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "share_now": 13.191,
+     "fuku_drop": -0.12,
+     "combo_drop": -0.11,
      "score": 0.0
     },
     {
      "um": 7,
      "name": "ドミナートル",
      "tan_ref": 5.9,
-     "tan_now": 5.9,
-     "tan_drop": 0.0,
+     "tan_now": 7.6,
+     "tan_drop": -0.288,
      "share_ref": 13.411,
-     "share_now": 13.411,
+     "share_now": 10.414,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "マーゴットプレ",
-     "tan_ref": 3.4,
-     "tan_now": 3.4,
-     "tan_drop": 0.0,
-     "share_ref": 23.272,
-     "share_now": 23.272,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ウィエダンド",
-     "tan_ref": 5.1,
-     "tan_now": 5.1,
-     "tan_drop": 0.0,
-     "share_ref": 15.515,
-     "share_now": 15.515,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "サンタンジェロ",
-     "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
-     "share_ref": 12.971,
-     "share_now": 12.971,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
+     "combo_drop": -0.064,
      "score": 0.0
     }
    ],
    "combos": [
     {
-     "bt": "sanrenpuku",
-     "combo": "1-4-6",
-     "ref": 8.8,
-     "now": 8.8,
-     "drop": 0.0
+     "bt": "wide",
+     "combo": "4-5",
+     "ref": 3.8,
+     "now": 2.7,
+     "drop": 0.289
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-5",
+     "ref": 11.3,
+     "now": 8.2,
+     "drop": 0.274
+    },
+    {
+     "bt": "wide",
+     "combo": "5-6",
+     "ref": 3.0,
+     "now": 2.2,
+     "drop": 0.267
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-3-7",
-     "ref": 34.4,
-     "now": 34.4,
-     "drop": 0.0
+     "combo": "4-5-6",
+     "ref": 8.3,
+     "now": 6.4,
+     "drop": 0.229
     },
     {
      "bt": "sanrenpuku",
-     "combo": "1-3-6",
-     "ref": 15.2,
-     "now": 15.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-3-5",
-     "ref": 27.4,
-     "now": 27.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "sanrenpuku",
-     "combo": "1-3-4",
-     "ref": 23.8,
-     "now": 23.8,
-     "drop": 0.0
+     "combo": "3-4-5",
+     "ref": 23.6,
+     "now": 18.4,
+     "drop": 0.22
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 4番メイショウセイクウに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル41%・市場評価51%→60%、合成49%)。"
+  },
+  {
+   "race_id": "202606050708",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 8.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:50",
+   "updated": "13:31:58",
+   "mtp": 18.0,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -74452,7 +74468,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 13:28 JST",
+ "updated": "2026-12-26 13:32 JST",
  "perf": {
   "buy": {
    "kpi": {
