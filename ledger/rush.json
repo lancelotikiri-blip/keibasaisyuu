@@ -23289,6 +23289,7 @@
  },
  "202609050711": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -23299,114 +23300,115 @@
    "race_no": 11.0,
    "race_name": "阪神C",
    "post_time": "15:20",
-   "updated": "15:15:24",
-   "mtp": 4.6,
+   "updated": "15:18:24",
+   "mtp": 1.6,
    "horses": [
-    {
-     "um": 1,
-     "name": "カヴァレリッツォ",
-     "tan_ref": 5.6,
-     "tan_now": 5.6,
-     "tan_drop": 0.0,
-     "share_ref": 14.07,
-     "share_now": 14.07,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "アルテヴェローチェ",
-     "tan_ref": 120.2,
-     "tan_now": 120.2,
-     "tan_drop": 0.0,
-     "share_ref": 0.655,
-     "share_now": 0.655,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "エーティーマクフィ",
-     "tan_ref": 28.7,
-     "tan_now": 28.7,
-     "tan_drop": 0.0,
-     "share_ref": 2.745,
-     "share_now": 2.745,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 5,
      "name": "ダイヤモンドノット",
      "tan_ref": 2.4,
-     "tan_now": 2.4,
-     "tan_drop": 0.0,
+     "tan_now": 2.1,
+     "tan_drop": 0.125,
      "share_ref": 32.829,
-     "share_now": 32.829,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 37.471,
+     "fuku_drop": 0.154,
+     "combo_drop": 0.012,
+     "score": 0.177
+    },
+    {
+     "um": 1,
+     "name": "カヴァレリッツォ",
+     "tan_ref": 5.6,
+     "tan_now": 5.0,
+     "tan_drop": 0.107,
+     "share_ref": 14.07,
+     "share_now": 15.738,
+     "fuku_drop": 0.167,
+     "combo_drop": 0.005,
+     "score": 0.16
     },
     {
      "um": 6,
      "name": "エコロヴァルツ",
      "tan_ref": 19.6,
-     "tan_now": 19.6,
-     "tan_drop": 0.0,
+     "tan_now": 21.7,
+     "tan_drop": -0.107,
      "share_ref": 4.02,
-     "share_now": 4.02,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 3.626,
+     "fuku_drop": 0.1,
+     "combo_drop": -0.006,
+     "score": 0.03
+    },
+    {
+     "um": 14,
+     "name": "ヤブサメ",
+     "tan_ref": 17.4,
+     "tan_now": 18.1,
+     "tan_drop": -0.04,
+     "share_ref": 4.528,
+     "share_now": 4.347,
+     "fuku_drop": 0.065,
+     "combo_drop": -0.012,
+     "score": 0.019
+    },
+    {
+     "um": 7,
+     "name": "ルガル",
+     "tan_ref": 4.8,
+     "tan_now": 5.4,
+     "tan_drop": -0.125,
+     "share_ref": 16.415,
+     "share_now": 14.572,
+     "fuku_drop": 0.056,
+     "combo_drop": -0.01,
+     "score": 0.017
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 56.7,
-     "now": 56.7,
-     "drop": 0.0
+     "combo": "1-5",
+     "ref": 2.9,
+     "now": 2.4,
+     "drop": 0.172
     },
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 51.8,
-     "now": 51.8,
-     "drop": 0.0
+     "combo": "5-8",
+     "ref": 6.2,
+     "now": 5.4,
+     "drop": 0.129
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 8.8,
-     "now": 8.8,
-     "drop": 0.0
+     "combo": "1-10",
+     "ref": 54.4,
+     "now": 47.7,
+     "drop": 0.123
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 16.7,
-     "now": 16.7,
-     "drop": 0.0
+     "combo": "5-7",
+     "ref": 3.5,
+     "now": 3.1,
+     "drop": 0.114
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 44.6,
-     "now": 44.6,
-     "drop": 0.0
+     "combo": "1-6",
+     "ref": 22.8,
+     "now": 20.3,
+     "drop": 0.11
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 5番ダイヤモンドノットに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル77%・市場評価52%→58%、合成69%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 5番ダイヤモンドノットに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル77%・市場評価52%→58%、合成69%)。"
  }
 }
