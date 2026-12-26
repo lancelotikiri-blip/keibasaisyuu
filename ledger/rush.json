@@ -21688,8 +21688,8 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:15",
-   "updated": "11:13:02",
-   "mtp": 2.0,
+   "updated": "11:14:03",
+   "mtp": 0.9,
    "horses": [
     {
      "um": 6,
@@ -21800,7 +21800,9 @@
   "note": "4分前の確認: 6番エンルートフライトに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル67%・市場評価58%→60%、合成64%)。"
  },
  "202606050704": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050704",
    "date": "2026-12-26",
@@ -21808,13 +21810,113 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:12:56",
-   "mtp": 17.1,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:15:56",
+   "mtp": 14.1,
+   "horses": [
+    {
+     "um": 1,
+     "name": "コスモグリュー",
+     "tan_ref": 32.5,
+     "tan_now": 32.5,
+     "tan_drop": 0.0,
+     "share_ref": 2.451,
+     "share_now": 2.451,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "アオイゲート",
+     "tan_ref": 12.0,
+     "tan_now": 12.0,
+     "tan_drop": 0.0,
+     "share_ref": 6.638,
+     "share_now": 6.638,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ラニアケア",
+     "tan_ref": 3.0,
+     "tan_now": 3.0,
+     "tan_drop": 0.0,
+     "share_ref": 26.55,
+     "share_now": 26.55,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ゴルタン",
+     "tan_ref": 54.0,
+     "tan_now": 54.0,
+     "tan_drop": 0.0,
+     "share_ref": 1.475,
+     "share_now": 1.475,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "マイネルシードル",
+     "tan_ref": 145.6,
+     "tan_now": 145.6,
+     "tan_drop": 0.0,
+     "share_ref": 0.547,
+     "share_now": 0.547,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 77.3,
+     "now": 77.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-17",
+     "ref": 64.4,
+     "now": 64.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-17",
+     "ref": 72.8,
+     "now": 72.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 82.4,
+     "now": 82.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-14",
+     "ref": 53.2,
+     "now": 53.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
