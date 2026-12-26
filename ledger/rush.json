@@ -23041,6 +23041,7 @@
  },
  "202606050709": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -23051,114 +23052,115 @@
    "race_no": 9.0,
    "race_name": "ベストウィッシュC",
    "post_time": "14:20",
-   "updated": "14:13:59",
-   "mtp": 6.0,
+   "updated": "14:16:59",
+   "mtp": 3.0,
    "horses": [
     {
-     "um": 1,
-     "name": "ララバニュルス",
-     "tan_ref": 7.9,
-     "tan_now": 7.9,
-     "tan_drop": 0.0,
-     "share_ref": 10.038,
-     "share_now": 10.038,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "マキシマムドライブ",
+     "tan_ref": 4.7,
+     "tan_now": 3.4,
+     "tan_drop": 0.277,
+     "share_ref": 16.873,
+     "share_now": 23.296,
+     "fuku_drop": 0.222,
+     "combo_drop": 0.029,
+     "score": 0.358
     },
     {
      "um": 2,
      "name": "フェルミアーク",
      "tan_ref": 6.3,
-     "tan_now": 6.3,
-     "tan_drop": 0.0,
+     "tan_now": 5.2,
+     "tan_drop": 0.175,
      "share_ref": 12.588,
-     "share_now": 12.588,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 15.232,
+     "fuku_drop": 0.227,
+     "combo_drop": -0.032,
+     "score": 0.243
     },
     {
-     "um": 3,
-     "name": "ヒラボクカレラ",
-     "tan_ref": 46.1,
-     "tan_now": 46.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.72,
-     "share_now": 1.72,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "アイルドリアン",
+     "tan_ref": 7.6,
+     "tan_now": 6.9,
+     "tan_drop": 0.092,
+     "share_ref": 10.435,
+     "share_now": 11.479,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.002,
+     "score": 0.153
     },
     {
-     "um": 4,
-     "name": "ドリーミングアップ",
-     "tan_ref": 8.8,
-     "tan_now": 8.8,
-     "tan_drop": 0.0,
-     "share_ref": 9.012,
-     "share_now": 9.012,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "マサノユニコーン",
+     "tan_ref": 35.3,
+     "tan_now": 48.3,
+     "tan_drop": -0.368,
+     "share_ref": 2.247,
+     "share_now": 1.64,
+     "fuku_drop": 0.091,
+     "combo_drop": -0.033,
+     "score": 0.027
     },
     {
-     "um": 6,
-     "name": "カラヴァジェスティ",
-     "tan_ref": 54.1,
-     "tan_now": 54.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.466,
-     "share_now": 1.466,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "ヴェナートル",
+     "tan_ref": 52.9,
+     "tan_now": 60.8,
+     "tan_drop": -0.149,
+     "share_ref": 1.499,
+     "share_now": 1.303,
+     "fuku_drop": 0.088,
+     "combo_drop": -0.071,
+     "score": 0.026
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 21.9,
-     "now": 21.9,
-     "drop": 0.0
+     "combo": "2-9",
+     "ref": 6.2,
+     "now": 4.4,
+     "drop": 0.29
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 46.7,
-     "now": 46.7,
-     "drop": 0.0
+     "combo": "9-12",
+     "ref": 5.5,
+     "now": 4.0,
+     "drop": 0.273
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 39.0,
-     "now": 39.0,
-     "drop": 0.0
+     "combo": "1-4",
+     "ref": 13.8,
+     "now": 10.4,
+     "drop": 0.246
+    },
+    {
+     "bt": "umaren",
+     "combo": "8-9",
+     "ref": 11.9,
+     "now": 9.3,
+     "drop": 0.218
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 35.0,
-     "now": 35.0,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 64.9,
-     "now": 64.9,
-     "drop": 0.0
+     "combo": "8-9",
+     "ref": 5.1,
+     "now": 4.1,
+     "drop": 0.196
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番マキシマムドライブに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル48%・市場評価39%→49%、合成48%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 9番マキシマムドライブに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル48%・市場評価39%→49%、合成48%)。"
  }
 }
