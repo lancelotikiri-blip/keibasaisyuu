@@ -22432,8 +22432,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:05",
-   "updated": "13:02:05",
-   "mtp": 2.9,
+   "updated": "13:04:05",
+   "mtp": 0.9,
    "horses": [
     {
      "um": 1,
@@ -22552,107 +22552,10 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:20",
-   "updated": "13:01:58",
-   "mtp": 18.0,
-   "horses": [
-    {
-     "um": 1,
-     "name": "オリオアルセーリオ",
-     "tan_ref": 43.9,
-     "tan_now": 43.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.813,
-     "share_now": 1.813,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ピースフルマインド",
-     "tan_ref": 18.6,
-     "tan_now": 18.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.279,
-     "share_now": 4.279,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ディアボリカドンナ",
-     "tan_ref": 18.1,
-     "tan_now": 18.1,
-     "tan_drop": 0.0,
-     "share_ref": 4.397,
-     "share_now": 4.397,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "マジックファイヤー",
-     "tan_ref": 7.4,
-     "tan_now": 7.4,
-     "tan_drop": 0.0,
-     "share_ref": 10.754,
-     "share_now": 10.754,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "レイヒストリコ",
-     "tan_ref": 30.0,
-     "tan_now": 30.0,
-     "tan_drop": 0.0,
-     "share_ref": 2.653,
-     "share_now": 2.653,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    }
-   ],
-   "combos": [
-    {
-     "bt": "wide",
-     "combo": "5-7",
-     "ref": 42.2,
-     "now": 42.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-8",
-     "ref": 68.8,
-     "now": 68.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-9",
-     "ref": 35.9,
-     "now": 35.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-10",
-     "ref": 10.2,
-     "now": 10.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-12",
-     "ref": 27.0,
-     "now": 27.0,
-     "drop": 0.0
-    }
-   ],
+   "updated": "13:04:58",
+   "mtp": 15.0,
+   "horses": [],
+   "combos": [],
    "cps": [],
    "proposal": null,
    "note": ""
