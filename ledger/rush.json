@@ -22668,7 +22668,9 @@
   "note": "4分前の確認: 8番サトノマティーニに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性12%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル11%・市場評価15%→15%、合成12%)。"
  },
  "202609050708": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050708",
    "date": "2026-12-26",
@@ -22676,13 +22678,113 @@
    "race_no": 8.0,
    "race_name": "万両賞",
    "post_time": "13:35",
-   "updated": "13:19:58",
-   "mtp": 15.0,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "13:22:58",
+   "mtp": 12.0,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ルミナレーヌ",
+     "tan_ref": 4.1,
+     "tan_now": 4.1,
+     "tan_drop": 0.0,
+     "share_ref": 19.299,
+     "share_now": 19.299,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "ドミナートル",
+     "tan_ref": 5.9,
+     "tan_now": 5.9,
+     "tan_drop": 0.0,
+     "share_ref": 13.411,
+     "share_now": 13.411,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "マーゴットプレ",
+     "tan_ref": 3.4,
+     "tan_now": 3.4,
+     "tan_drop": 0.0,
+     "share_ref": 23.272,
+     "share_now": 23.272,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ウィエダンド",
+     "tan_ref": 5.1,
+     "tan_now": 5.1,
+     "tan_drop": 0.0,
+     "share_ref": 15.515,
+     "share_now": 15.515,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "サンタンジェロ",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 12.971,
+     "share_now": 12.971,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-4-6",
+     "ref": 8.8,
+     "now": 8.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-7",
+     "ref": 34.4,
+     "now": 34.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-6",
+     "ref": 15.2,
+     "now": 15.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-5",
+     "ref": 27.4,
+     "now": 27.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-3-4",
+     "ref": 23.8,
+     "now": 23.8,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
