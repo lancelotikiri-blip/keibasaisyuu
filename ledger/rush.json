@@ -22173,6 +22173,7 @@
  },
  "202609050706": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -22183,65 +22184,185 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:35",
-   "updated": "12:28:58",
-   "mtp": 6.0,
+   "updated": "12:32:05",
+   "mtp": 2.9,
+   "horses": [
+    {
+     "um": 3,
+     "name": "アイマイミー",
+     "tan_ref": 7.8,
+     "tan_now": 4.7,
+     "tan_drop": 0.397,
+     "share_ref": 10.177,
+     "share_now": 16.704,
+     "fuku_drop": 0.158,
+     "combo_drop": 0.053,
+     "score": 0.471
+    },
+    {
+     "um": 14,
+     "name": "タリマルジャン",
+     "tan_ref": 10.2,
+     "tan_now": 7.9,
+     "tan_drop": 0.225,
+     "share_ref": 7.783,
+     "share_now": 9.938,
+     "fuku_drop": 0.452,
+     "combo_drop": -0.009,
+     "score": 0.361
+    },
+    {
+     "um": 7,
+     "name": "ネフライトカラー",
+     "tan_ref": 2.8,
+     "tan_now": 2.0,
+     "tan_drop": 0.286,
+     "share_ref": 28.351,
+     "share_now": 39.255,
+     "fuku_drop": -0.182,
+     "combo_drop": -0.008,
+     "score": 0.286
+    },
+    {
+     "um": 10,
+     "name": "ジューンケイオー",
+     "tan_ref": 24.7,
+     "tan_now": 23.4,
+     "tan_drop": 0.053,
+     "share_ref": 3.214,
+     "share_now": 3.355,
+     "fuku_drop": 0.174,
+     "combo_drop": 0.052,
+     "score": 0.131
+    },
+    {
+     "um": 2,
+     "name": "タビノキセキ",
+     "tan_ref": 9.8,
+     "tan_now": 12.6,
+     "tan_drop": -0.286,
+     "share_ref": 8.1,
+     "share_now": 6.231,
+     "fuku_drop": 0.214,
+     "combo_drop": -0.076,
+     "score": 0.064
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "3-9",
+     "ref": 14.0,
+     "now": 7.8,
+     "drop": 0.443
+    },
+    {
+     "bt": "wide",
+     "combo": "3-12",
+     "ref": 19.7,
+     "now": 12.3,
+     "drop": 0.376
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 7.7,
+     "now": 4.9,
+     "drop": 0.364
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-7-9",
+     "ref": 28.2,
+     "now": 18.0,
+     "drop": 0.362
+    },
+    {
+     "bt": "umaren",
+     "combo": "3-12",
+     "ref": 72.7,
+     "now": 46.5,
+     "drop": 0.36
+    }
+   ],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202606050706": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050706",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 6.0,
+   "race_name": "2歳新馬",
+   "post_time": "12:50",
+   "updated": "12:31:58",
+   "mtp": 18.0,
    "horses": [
     {
      "um": 1,
-     "name": "イノセントマインド",
-     "tan_ref": 19.0,
-     "tan_now": 19.0,
+     "name": "ユーガッタチャンス",
+     "tan_ref": 26.3,
+     "tan_now": 26.3,
      "tan_drop": 0.0,
-     "share_ref": 4.178,
-     "share_now": 4.178,
+     "share_ref": 3.027,
+     "share_now": 3.027,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "コマンダム",
+     "tan_ref": 13.7,
+     "tan_now": 13.7,
+     "tan_drop": 0.0,
+     "share_ref": 5.812,
+     "share_now": 5.812,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 3,
-     "name": "アイマイミー",
-     "tan_ref": 7.8,
-     "tan_now": 7.8,
+     "name": "マイティリバー",
+     "tan_ref": 10.8,
+     "tan_now": 10.8,
      "tan_drop": 0.0,
-     "share_ref": 10.177,
-     "share_now": 10.177,
+     "share_ref": 7.372,
+     "share_now": 7.372,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 4,
-     "name": "ホッコーランブル",
-     "tan_ref": 28.7,
-     "tan_now": 28.7,
+     "name": "ドラゴンスレイヤー",
+     "tan_ref": 28.2,
+     "tan_now": 28.2,
      "tan_drop": 0.0,
-     "share_ref": 2.766,
-     "share_now": 2.766,
+     "share_ref": 2.824,
+     "share_now": 2.824,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
     },
     {
      "um": 5,
-     "name": "マサハヤダカラ",
-     "tan_ref": 33.1,
-     "tan_now": 33.1,
+     "name": "ベリーベリークリソ",
+     "tan_ref": 20.5,
+     "tan_now": 20.5,
      "tan_drop": 0.0,
-     "share_ref": 2.398,
-     "share_now": 2.398,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "キャサリンバローズ",
-     "tan_ref": 16.5,
-     "tan_now": 16.5,
-     "tan_drop": 0.0,
-     "share_ref": 4.811,
-     "share_now": 4.811,
+     "share_ref": 3.884,
+     "share_now": 3.884,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -22250,47 +22371,43 @@
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 40.7,
-     "now": 40.7,
+     "combo": "5-11",
+     "ref": 30.8,
+     "now": 30.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 21.7,
+     "now": 21.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 38.9,
+     "now": 38.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-16",
+     "ref": 21.1,
+     "now": 21.1,
      "drop": 0.0
     },
     {
      "bt": "wide",
      "combo": "6-9",
-     "ref": 20.2,
-     "now": 20.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-10",
-     "ref": 36.4,
-     "now": 36.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-12",
-     "ref": 23.9,
-     "now": 23.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-14",
-     "ref": 18.4,
-     "now": 18.4,
+     "ref": 61.6,
+     "now": 61.6,
      "drop": 0.0
     }
    ],
-   "cps": [
-    8,
-    15
-   ],
+   "cps": [],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
-  },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": ""
+  }
  }
 }
