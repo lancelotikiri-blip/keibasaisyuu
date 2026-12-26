@@ -74600,8 +74600,8 @@
    "race_no": 9.0,
    "race_name": "ベストウィッシュC",
    "post_time": "14:20",
-   "updated": "14:10:58",
-   "mtp": 9.0,
+   "updated": "14:13:59",
+   "mtp": 6.0,
    "horses": [
     {
      "um": 1,
@@ -74640,13 +74640,13 @@
      "score": 0.0
     },
     {
-     "um": 5,
-     "name": "スミッコディスコ",
-     "tan_ref": 16.6,
-     "tan_now": 16.6,
+     "um": 4,
+     "name": "ドリーミングアップ",
+     "tan_ref": 8.8,
+     "tan_now": 8.8,
      "tan_drop": 0.0,
-     "share_ref": 4.777,
-     "share_now": 4.777,
+     "share_ref": 9.012,
+     "share_now": 9.012,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -74702,10 +74702,11 @@
     }
    ],
    "cps": [
+    8,
     15
    ],
    "proposal": null,
-   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -74800,7 +74801,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 14:10 JST",
+ "updated": "2026-12-26 14:13 JST",
  "perf": {
   "buy": {
    "kpi": {
