@@ -23661,6 +23661,7 @@
  },
  "202606050712": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -23671,114 +23672,115 @@
    "race_no": 12.0,
    "race_name": "グレイトフルS",
    "post_time": "16:25",
-   "updated": "16:19:24",
-   "mtp": 5.6,
+   "updated": "16:22:24",
+   "mtp": 2.6,
    "horses": [
     {
-     "um": 1,
-     "name": "チャリングクロス",
-     "tan_ref": 10.2,
-     "tan_now": 10.2,
-     "tan_drop": 0.0,
-     "share_ref": 7.784,
-     "share_now": 7.784,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "バドリナート",
+     "tan_ref": 7.7,
+     "tan_now": 4.7,
+     "tan_drop": 0.39,
+     "share_ref": 10.312,
+     "share_now": 16.856,
+     "fuku_drop": 0.217,
+     "combo_drop": 0.064,
+     "score": 0.487
     },
     {
-     "um": 2,
-     "name": "エコロレイズ",
-     "tan_ref": 35.1,
-     "tan_now": 35.1,
-     "tan_drop": 0.0,
-     "share_ref": 2.262,
-     "share_now": 2.262,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "サトノパトリオット",
+     "tan_ref": 13.3,
+     "tan_now": 9.2,
+     "tan_drop": 0.308,
+     "share_ref": 5.97,
+     "share_now": 8.611,
+     "fuku_drop": 0.333,
+     "combo_drop": 0.086,
+     "score": 0.451
     },
     {
-     "um": 3,
-     "name": "ショウナンハヤナミ",
-     "tan_ref": 3.2,
-     "tan_now": 3.2,
-     "tan_drop": 0.0,
-     "share_ref": 24.813,
-     "share_now": 24.813,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "ラージアンサンブル",
+     "tan_ref": 8.0,
+     "tan_now": 6.8,
+     "tan_drop": 0.15,
+     "share_ref": 9.925,
+     "share_now": 11.65,
+     "fuku_drop": 0.148,
+     "combo_drop": 0.119,
+     "score": 0.254
     },
     {
-     "um": 4,
-     "name": "ドッビアーコ",
-     "tan_ref": 48.4,
-     "tan_now": 48.4,
-     "tan_drop": 0.0,
-     "share_ref": 1.641,
-     "share_now": 1.641,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 16,
+     "name": "ベトルス",
+     "tan_ref": 12.9,
+     "tan_now": 10.7,
+     "tan_drop": 0.171,
+     "share_ref": 6.155,
+     "share_now": 7.404,
+     "fuku_drop": 0.172,
+     "combo_drop": -0.036,
+     "score": 0.222
     },
     {
-     "um": 5,
-     "name": "ウインデイジー",
-     "tan_ref": 17.6,
-     "tan_now": 17.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.511,
-     "share_now": 4.511,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 13,
+     "name": "バレンタインガール",
+     "tan_ref": 14.1,
+     "tan_now": 17.0,
+     "tan_drop": -0.206,
+     "share_ref": 5.631,
+     "share_now": 4.66,
+     "fuku_drop": 0.129,
+     "combo_drop": -0.025,
+     "score": 0.039
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 77.7,
-     "now": 77.7,
-     "drop": 0.0
+     "combo": "12-14",
+     "ref": 9.6,
+     "now": 6.0,
+     "drop": 0.375
+    },
+    {
+     "bt": "umaren",
+     "combo": "12-14",
+     "ref": 30.7,
+     "now": 21.1,
+     "drop": 0.313
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 87.5,
-     "now": 87.5,
-     "drop": 0.0
+     "combo": "3-14",
+     "ref": 5.9,
+     "now": 4.2,
+     "drop": 0.288
     },
     {
      "bt": "wide",
-     "combo": "7-13",
-     "ref": 73.2,
-     "now": 73.2,
-     "drop": 0.0
+     "combo": "11-12",
+     "ref": 14.8,
+     "now": 10.7,
+     "drop": 0.277
     },
     {
-     "bt": "wide",
-     "combo": "9-10",
-     "ref": 26.2,
-     "now": 26.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "9-11",
-     "ref": 17.2,
-     "now": 17.2,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "11-14",
+     "ref": 27.8,
+     "now": 20.1,
+     "drop": 0.277
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 14番バドリナートに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル31%・市場評価30%→38%、合成34%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 14番バドリナートに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル31%・市場評価30%→38%、合成34%)。"
  }
 }
