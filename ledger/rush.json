@@ -22420,7 +22420,9 @@
   "note": "4分前の確認: 3番マイティリバーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル23%・市場評価24%→32%、合成27%)。"
  },
  "202609050707": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050707",
    "date": "2026-12-26",
@@ -22428,13 +22430,113 @@
    "race_no": 7.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:05",
-   "updated": "12:49:58",
-   "mtp": 15.0,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:52:58",
+   "mtp": 12.0,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ポッドフォルク",
+     "tan_ref": 21.3,
+     "tan_now": 21.3,
+     "tan_drop": 0.0,
+     "share_ref": 3.713,
+     "share_now": 3.713,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "レディゴディヴァ",
+     "tan_ref": 38.1,
+     "tan_now": 38.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.076,
+     "share_now": 2.076,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "クロノスバレット",
+     "tan_ref": 2.8,
+     "tan_now": 2.8,
+     "tan_drop": 0.0,
+     "share_ref": 28.244,
+     "share_now": 28.244,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "メモリーグラス",
+     "tan_ref": 60.4,
+     "tan_now": 60.4,
+     "tan_drop": 0.0,
+     "share_ref": 1.309,
+     "share_now": 1.309,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ファーマドール",
+     "tan_ref": 54.9,
+     "tan_now": 54.9,
+     "tan_drop": 0.0,
+     "share_ref": 1.44,
+     "share_now": 1.44,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 71.7,
+     "now": 71.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 76.7,
+     "now": 76.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 95.9,
+     "now": 95.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 64.6,
+     "now": 64.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 75.5,
+     "now": 75.5,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
