@@ -73914,8 +73914,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:50",
-   "updated": "12:46:58",
-   "mtp": 3.0,
+   "updated": "12:48:58",
+   "mtp": 1.0,
    "horses": [
     {
      "um": 3,
@@ -74030,8 +74030,8 @@
    "race_no": 7.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "13:05",
-   "updated": "12:47:05",
-   "mtp": 17.9,
+   "updated": "12:49:58",
+   "mtp": 15.0,
    "horses": [],
    "combos": [],
    "cps": [],
@@ -74131,7 +74131,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 12:47 JST",
+ "updated": "2026-12-26 12:49 JST",
  "perf": {
   "buy": {
    "kpi": {
