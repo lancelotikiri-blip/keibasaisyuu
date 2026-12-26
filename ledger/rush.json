@@ -21553,6 +21553,7 @@
  },
  "202606050703": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -21563,114 +21564,133 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "11:00",
-   "updated": "10:54:56",
-   "mtp": 5.1,
+   "updated": "10:57:56",
+   "mtp": 2.1,
    "horses": [
     {
-     "um": 1,
-     "name": "トルタネーラ",
-     "tan_ref": 142.7,
-     "tan_now": 142.7,
-     "tan_drop": 0.0,
-     "share_ref": 0.554,
-     "share_now": 0.554,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 16,
+     "name": "クロスペンダント",
+     "tan_ref": 5.4,
+     "tan_now": 3.7,
+     "tan_drop": 0.315,
+     "share_ref": 14.641,
+     "share_now": 21.134,
+     "fuku_drop": 0.2,
+     "combo_drop": -0.034,
+     "score": 0.375
     },
     {
-     "um": 2,
-     "name": "リュウノタキノボリ",
-     "tan_ref": 1.8,
-     "tan_now": 1.8,
-     "tan_drop": 0.0,
-     "share_ref": 43.923,
-     "share_now": 43.923,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "ハイトラクション",
+     "tan_ref": 7.2,
+     "tan_now": 5.4,
+     "tan_drop": 0.25,
+     "share_ref": 10.981,
+     "share_now": 14.48,
+     "fuku_drop": 0.176,
+     "combo_drop": 0.032,
+     "score": 0.319
     },
     {
-     "um": 3,
-     "name": "キャラメルハート",
-     "tan_ref": 81.6,
-     "tan_now": 81.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.969,
-     "share_now": 0.969,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "キタノヴォイス",
-     "tan_ref": 53.6,
-     "tan_now": 53.6,
-     "tan_drop": 0.0,
-     "share_ref": 1.475,
-     "share_now": 1.475,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "ベアアミーチ",
+     "tan_ref": 15.6,
+     "tan_now": 14.1,
+     "tan_drop": 0.096,
+     "share_ref": 5.068,
+     "share_now": 5.546,
+     "fuku_drop": 0.296,
+     "combo_drop": -0.034,
+     "score": 0.185
     },
     {
      "um": 6,
      "name": "ホシノサミダレ",
      "tan_ref": 54.4,
-     "tan_now": 54.4,
-     "tan_drop": 0.0,
+     "tan_now": 73.1,
+     "tan_drop": -0.344,
      "share_ref": 1.453,
-     "share_now": 1.453,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 1.07,
+     "fuku_drop": 0.175,
+     "combo_drop": -0.083,
+     "score": 0.052
+    },
+    {
+     "um": 13,
+     "name": "ベールダウン",
+     "tan_ref": 6.7,
+     "tan_now": 6.6,
+     "tan_drop": 0.015,
+     "share_ref": 11.8,
+     "share_now": 11.848,
+     "fuku_drop": -0.2,
+     "combo_drop": -0.024,
+     "score": 0.015
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 13.2,
-     "now": 13.2,
-     "drop": 0.0
+     "combo": "14-16",
+     "ref": 4.4,
+     "now": 3.2,
+     "drop": 0.273
     },
     {
      "bt": "wide",
-     "combo": "5-16",
-     "ref": 12.8,
-     "now": 12.8,
-     "drop": 0.0
+     "combo": "2-14",
+     "ref": 3.0,
+     "now": 2.4,
+     "drop": 0.2
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "2-14-16",
+     "ref": 8.5,
+     "now": 6.9,
+     "drop": 0.188
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 36.5,
-     "now": 36.5,
-     "drop": 0.0
+     "combo": "6-16",
+     "ref": 25.2,
+     "now": 21.0,
+     "drop": 0.167
     },
     {
-     "bt": "wide",
-     "combo": "6-13",
-     "ref": 29.3,
-     "now": 29.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-14",
-     "ref": 26.0,
-     "now": 26.0,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "13-14",
+     "ref": 17.6,
+     "now": 14.7,
+     "drop": 0.165
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 16番クロスペンダントに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル53%・市場評価43%→54%、合成53%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 16番クロスペンダントに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル53%・市場評価43%→54%、合成53%)。"
+ },
+ "202609050704": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050704",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "race_no": 4.0,
+   "race_name": "2歳未勝利",
+   "post_time": "11:15",
+   "updated": "10:58:02",
+   "mtp": 17.0,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
