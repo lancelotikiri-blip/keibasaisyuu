@@ -73404,113 +73404,114 @@
    "race_no": 4.0,
    "race_name": "2歳未勝利",
    "post_time": "11:30",
-   "updated": "11:24:56",
-   "mtp": 5.1,
+   "updated": "11:27:56",
+   "mtp": 2.1,
    "horses": [
-    {
-     "um": 1,
-     "name": "コスモグリュー",
-     "tan_ref": 32.5,
-     "tan_now": 32.5,
-     "tan_drop": 0.0,
-     "share_ref": 2.451,
-     "share_now": 2.451,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "アオイゲート",
-     "tan_ref": 12.0,
-     "tan_now": 12.0,
-     "tan_drop": 0.0,
-     "share_ref": 6.638,
-     "share_now": 6.638,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 4,
      "name": "ラニアケア",
      "tan_ref": 3.0,
-     "tan_now": 3.0,
-     "tan_drop": 0.0,
+     "tan_now": 2.3,
+     "tan_drop": 0.233,
      "share_ref": 26.55,
-     "share_now": 26.55,
+     "share_now": 34.05,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.015,
+     "score": 0.241
     },
     {
-     "um": 5,
-     "name": "ゴルタン",
-     "tan_ref": 54.0,
-     "tan_now": 54.0,
-     "tan_drop": 0.0,
-     "share_ref": 1.475,
-     "share_now": 1.475,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "チャモクラウン",
+     "tan_ref": 29.8,
+     "tan_now": 27.6,
+     "tan_drop": 0.074,
+     "share_ref": 2.673,
+     "share_now": 2.837,
+     "fuku_drop": 0.24,
+     "combo_drop": 0.004,
+     "score": 0.148
     },
     {
-     "um": 6,
-     "name": "マイネルシードル",
-     "tan_ref": 145.6,
-     "tan_now": 145.6,
-     "tan_drop": 0.0,
-     "share_ref": 0.547,
-     "share_now": 0.547,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "エデンクライマー",
+     "tan_ref": 7.5,
+     "tan_now": 7.4,
+     "tan_drop": 0.013,
+     "share_ref": 10.62,
+     "share_now": 10.583,
+     "fuku_drop": 0.19,
+     "combo_drop": 0.024,
+     "score": 0.082
+    },
+    {
+     "um": 17,
+     "name": "パルパデオ",
+     "tan_ref": 3.5,
+     "tan_now": 3.4,
+     "tan_drop": 0.029,
+     "share_ref": 22.757,
+     "share_now": 23.034,
+     "fuku_drop": 0.125,
+     "combo_drop": -0.027,
+     "score": 0.066
+    },
+    {
+     "um": 14,
+     "name": "アインザッツ",
+     "tan_ref": 5.2,
+     "tan_now": 5.4,
+     "tan_drop": -0.038,
+     "share_ref": 15.317,
+     "share_now": 14.503,
+     "fuku_drop": 0.15,
+     "combo_drop": 0.014,
+     "score": 0.052
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 77.3,
-     "now": 77.3,
-     "drop": 0.0
+     "combo": "3-14",
+     "ref": 9.7,
+     "now": 7.3,
+     "drop": 0.247
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-11-14",
+     "ref": 44.6,
+     "now": 34.3,
+     "drop": 0.231
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-14",
+     "ref": 8.6,
+     "now": 6.7,
+     "drop": 0.221
     },
     {
      "bt": "wide",
-     "combo": "5-17",
-     "ref": 64.4,
-     "now": 64.4,
-     "drop": 0.0
+     "combo": "2-14",
+     "ref": 10.6,
+     "now": 8.4,
+     "drop": 0.208
     },
     {
      "bt": "wide",
-     "combo": "7-17",
-     "ref": 72.8,
-     "now": 72.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-11",
-     "ref": 82.4,
-     "now": 82.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "8-14",
-     "ref": 53.2,
-     "now": 53.2,
-     "drop": 0.0
+     "combo": "3-17",
+     "ref": 5.9,
+     "now": 4.7,
+     "drop": 0.203
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 4番ラニアケアに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル69%・市場評価54%→55%、合成63%)。"
   }
  ],
  "odds_calib": {
@@ -73605,7 +73606,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 11:24 JST",
+ "updated": "2026-12-26 11:27 JST",
  "perf": {
   "buy": {
    "kpi": {
