@@ -22917,6 +22917,7 @@
  },
  "202609050709": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -22927,114 +22928,133 @@
    "race_no": 9.0,
    "race_name": "3歳以上2勝クラス",
    "post_time": "14:05",
-   "updated": "13:58:58",
-   "mtp": 6.0,
+   "updated": "14:02:05",
+   "mtp": 2.9,
    "horses": [
-    {
-     "um": 1,
-     "name": "ポッドリプル",
-     "tan_ref": 13.1,
-     "tan_now": 13.1,
-     "tan_drop": 0.0,
-     "share_ref": 6.05,
-     "share_now": 6.05,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 3,
      "name": "ピカラ",
      "tan_ref": 5.3,
-     "tan_now": 5.3,
-     "tan_drop": 0.0,
+     "tan_now": 3.8,
+     "tan_drop": 0.283,
      "share_ref": 14.953,
-     "share_now": 14.953,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "スターオブロンドン",
-     "tan_ref": 21.3,
-     "tan_now": 21.3,
-     "tan_drop": 0.0,
-     "share_ref": 3.721,
-     "share_now": 3.721,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "セルジュバローズ",
-     "tan_ref": 39.6,
-     "tan_now": 39.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.001,
-     "share_now": 2.001,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 20.851,
+     "fuku_drop": 0.176,
+     "combo_drop": 0.105,
+     "score": 0.389
     },
     {
      "um": 6,
      "name": "ペルセア",
      "tan_ref": 8.6,
-     "tan_now": 8.6,
-     "tan_drop": 0.0,
+     "tan_now": 6.3,
+     "tan_drop": 0.267,
      "share_ref": 9.215,
-     "share_now": 9.215,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 12.577,
+     "fuku_drop": 0.172,
+     "combo_drop": 0.082,
+     "score": 0.36
+    },
+    {
+     "um": 15,
+     "name": "タイニーワンダー",
+     "tan_ref": 6.8,
+     "tan_now": 5.7,
+     "tan_drop": 0.162,
+     "share_ref": 11.655,
+     "share_now": 13.9,
+     "fuku_drop": 0.261,
+     "combo_drop": -0.002,
+     "score": 0.24
+    },
+    {
+     "um": 8,
+     "name": "ペプチドレオン",
+     "tan_ref": 24.1,
+     "tan_now": 26.0,
+     "tan_drop": -0.079,
+     "share_ref": 3.289,
+     "share_now": 3.047,
+     "fuku_drop": 0.254,
+     "combo_drop": -0.022,
+     "score": 0.076
+    },
+    {
+     "um": 11,
+     "name": "タガノアンファン",
+     "tan_ref": 31.3,
+     "tan_now": 35.5,
+     "tan_drop": -0.134,
+     "share_ref": 2.532,
+     "share_now": 2.232,
+     "fuku_drop": 0.128,
+     "combo_drop": 0.013,
+     "score": 0.045
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 37.4,
-     "now": 37.4,
-     "drop": 0.0
+     "combo": "3-6",
+     "ref": 11.8,
+     "now": 6.9,
+     "drop": 0.415
     },
     {
      "bt": "wide",
-     "combo": "7-9",
-     "ref": 18.9,
-     "now": 18.9,
-     "drop": 0.0
+     "combo": "6-7",
+     "ref": 19.7,
+     "now": 12.8,
+     "drop": 0.35
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 97.6,
-     "now": 97.6,
-     "drop": 0.0
+     "combo": "6-14",
+     "ref": 9.3,
+     "now": 6.3,
+     "drop": 0.323
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 53.9,
-     "now": 53.9,
-     "drop": 0.0
+     "combo": "3-14",
+     "ref": 3.7,
+     "now": 2.6,
+     "drop": 0.297
     },
     {
      "bt": "wide",
-     "combo": "7-12",
-     "ref": 33.3,
-     "now": 33.3,
-     "drop": 0.0
+     "combo": "6-11",
+     "ref": 90.1,
+     "now": 67.0,
+     "drop": 0.256
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番ピカラに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル43%・市場評価40%→47%、合成45%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 3番ピカラに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル43%・市場評価40%→47%、合成45%)。"
+ },
+ "202606050709": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050709",
+   "date": "2026-12-26",
+   "venue": "中山",
+   "race_no": 9.0,
+   "race_name": "ベストウィッシュC",
+   "post_time": "14:20",
+   "updated": "14:01:58",
+   "mtp": 18.0,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
