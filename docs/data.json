@@ -74143,113 +74143,129 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "13:20",
-   "updated": "13:13:58",
-   "mtp": 6.0,
+   "updated": "13:16:58",
+   "mtp": 3.0,
    "horses": [
     {
-     "um": 1,
-     "name": "オリオアルセーリオ",
-     "tan_ref": 43.9,
-     "tan_now": 43.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.813,
-     "share_now": 1.813,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "サトノマティーニ",
+     "tan_ref": 24.8,
+     "tan_now": 13.5,
+     "tan_drop": 0.456,
+     "share_ref": 3.209,
+     "share_now": 5.852,
+     "fuku_drop": 0.022,
+     "combo_drop": 0.161,
+     "score": 0.543
     },
     {
-     "um": 2,
-     "name": "ピースフルマインド",
-     "tan_ref": 18.6,
-     "tan_now": 18.6,
-     "tan_drop": 0.0,
-     "share_ref": 4.279,
-     "share_now": 4.279,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "ゴンファロニエーレ",
+     "tan_ref": 3.7,
+     "tan_now": 2.5,
+     "tan_drop": 0.324,
+     "share_ref": 21.509,
+     "share_now": 31.603,
+     "fuku_drop": 0.133,
+     "combo_drop": 0.094,
+     "score": 0.411
+    },
+    {
+     "um": 12,
+     "name": "コスモナエマ",
+     "tan_ref": 14.3,
+     "tan_now": 12.2,
+     "tan_drop": 0.147,
+     "share_ref": 5.565,
+     "share_now": 6.476,
+     "fuku_drop": 0.278,
+     "combo_drop": -0.108,
+     "score": 0.23
+    },
+    {
+     "um": 16,
+     "name": "ジワタネホ",
+     "tan_ref": 6.7,
+     "tan_now": 6.0,
+     "tan_drop": 0.104,
+     "share_ref": 11.878,
+     "share_now": 13.168,
+     "fuku_drop": 0.217,
+     "combo_drop": 0.046,
+     "score": 0.193
     },
     {
      "um": 3,
      "name": "ディアボリカドンナ",
      "tan_ref": 18.1,
-     "tan_now": 18.1,
-     "tan_drop": 0.0,
+     "tan_now": 15.9,
+     "tan_drop": 0.122,
      "share_ref": 4.397,
-     "share_now": 4.397,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "マジックファイヤー",
-     "tan_ref": 7.4,
-     "tan_now": 7.4,
-     "tan_drop": 0.0,
-     "share_ref": 10.754,
-     "share_now": 10.754,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "レイヒストリコ",
-     "tan_ref": 30.0,
-     "tan_now": 30.0,
-     "tan_drop": 0.0,
-     "share_ref": 2.653,
-     "share_now": 2.653,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.969,
+     "fuku_drop": 0.222,
+     "combo_drop": 0.001,
+     "score": 0.189
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-7",
-     "ref": 42.2,
-     "now": 42.2,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "8-16",
+     "ref": 96.4,
+     "now": 58.9,
+     "drop": 0.389
+    },
+    {
+     "bt": "umaren",
+     "combo": "8-10",
+     "ref": 56.0,
+     "now": 34.4,
+     "drop": 0.386
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "8-10-16",
+     "ref": 80.3,
+     "now": 49.5,
+     "drop": 0.384
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "8-10-15",
+     "ref": 82.1,
+     "now": 53.3,
+     "drop": 0.351
     },
     {
      "bt": "wide",
-     "combo": "5-8",
-     "ref": 68.8,
-     "now": 68.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-9",
-     "ref": 35.9,
-     "now": 35.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-10",
-     "ref": 10.2,
-     "now": 10.2,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-12",
-     "ref": 27.0,
-     "now": 27.0,
-     "drop": 0.0
+     "combo": "10-16",
+     "ref": 4.6,
+     "now": 3.2,
+     "drop": 0.304
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 8番サトノマティーニに資金が集まっているが、買い目は変更しない。理由: 市場評価の上昇が5%に届かない、軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性12%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル11%・市場評価15%→15%、合成12%)。"
+  },
+  {
+   "race_id": "202609050708",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "race_no": 8.0,
+   "race_name": "万両賞",
+   "post_time": "13:35",
+   "updated": "13:17:05",
+   "mtp": 17.9,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -74344,7 +74360,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-26 13:13 JST",
+ "updated": "2026-12-26 13:17 JST",
  "perf": {
   "buy": {
    "kpi": {
