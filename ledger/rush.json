@@ -25424,6 +25424,7 @@
  },
  "202609050809": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -25434,115 +25435,116 @@
    "race_no": 9.0,
    "race_name": "フォーチュンC",
    "post_time": "14:00",
-   "updated": "13:55:32",
-   "mtp": 4.5,
+   "updated": "13:58:32",
+   "mtp": 1.5,
    "horses": [
     {
-     "um": 1,
-     "name": "オーシャントライブ",
-     "tan_ref": 8.4,
-     "tan_now": 8.4,
-     "tan_drop": 0.0,
-     "share_ref": 9.477,
-     "share_now": 9.477,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "リカントロポ",
-     "tan_ref": 6.2,
-     "tan_now": 6.2,
-     "tan_drop": 0.0,
-     "share_ref": 12.84,
-     "share_now": 12.84,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "メイショウミリオレ",
-     "tan_ref": 36.9,
-     "tan_now": 36.9,
-     "tan_drop": 0.0,
-     "share_ref": 2.157,
-     "share_now": 2.157,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 9,
+     "name": "レッドフェルメール",
+     "tan_ref": 7.8,
+     "tan_now": 5.5,
+     "tan_drop": 0.295,
+     "share_ref": 10.206,
+     "share_now": 14.436,
+     "fuku_drop": 0.28,
+     "combo_drop": 0.052,
+     "score": 0.405
     },
     {
      "um": 4,
      "name": "アンダーザライト",
      "tan_ref": 11.5,
-     "tan_now": 11.5,
-     "tan_drop": 0.0,
+     "tan_now": 8.3,
+     "tan_drop": 0.278,
      "share_ref": 6.922,
-     "share_now": 6.922,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 9.566,
+     "fuku_drop": 0.273,
+     "combo_drop": -0.02,
+     "score": 0.36
     },
     {
      "um": 5,
      "name": "イージーライダー",
      "tan_ref": 8.2,
-     "tan_now": 8.2,
-     "tan_drop": 0.0,
+     "tan_now": 6.7,
+     "tan_drop": 0.183,
      "share_ref": 9.708,
-     "share_now": 9.708,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 11.851,
+     "fuku_drop": 0.286,
+     "combo_drop": -0.098,
+     "score": 0.269
+    },
+    {
+     "um": 10,
+     "name": "サーディンラン",
+     "tan_ref": 4.3,
+     "tan_now": 3.9,
+     "tan_drop": 0.093,
+     "share_ref": 18.513,
+     "share_now": 20.359,
+     "fuku_drop": 0.118,
+     "combo_drop": -0.02,
+     "score": 0.128
+    },
+    {
+     "um": 2,
+     "name": "リカントロポ",
+     "tan_ref": 6.2,
+     "tan_now": 6.1,
+     "tan_drop": 0.016,
+     "share_ref": 12.84,
+     "share_now": 13.016,
+     "fuku_drop": 0.208,
+     "combo_drop": 0.039,
+     "score": 0.098
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 11.4,
-     "now": 11.4,
-     "drop": 0.0
+     "combo": "2-11",
+     "ref": 28.5,
+     "now": 19.3,
+     "drop": 0.323
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 13.0,
-     "now": 13.0,
-     "drop": 0.0
+     "combo": "2-9",
+     "ref": 9.7,
+     "now": 6.8,
+     "drop": 0.299
     },
     {
      "bt": "wide",
-     "combo": "6-12",
-     "ref": 78.7,
-     "now": 78.7,
-     "drop": 0.0
+     "combo": "2-10",
+     "ref": 5.8,
+     "now": 4.1,
+     "drop": 0.293
     },
     {
      "bt": "wide",
-     "combo": "6-13",
-     "ref": 58.4,
-     "now": 58.4,
-     "drop": 0.0
+     "combo": "9-11",
+     "ref": 31.9,
+     "now": 23.7,
+     "drop": 0.257
     },
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 97.5,
-     "now": 97.5,
-     "drop": 0.0
+     "combo": "9-10",
+     "ref": 6.1,
+     "now": 4.6,
+     "drop": 0.246
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 9番レッドフェルメールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル30%・市場評価29%→39%、合成33%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 9番レッドフェルメールに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル30%・市場評価29%→39%、合成33%)。"
  },
  "202606050809": {
   "cps": [],
@@ -25553,8 +25555,8 @@
    "race_no": 9.0,
    "race_name": "グッドラックHC",
    "post_time": "14:15",
-   "updated": "13:55:25",
-   "mtp": 19.6,
+   "updated": "13:58:25",
+   "mtp": 16.6,
    "horses": [
     {
      "um": 1,
