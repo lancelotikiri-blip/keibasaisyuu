@@ -131699,8 +131699,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:25",
-   "updated": "12:13:25",
-   "mtp": 11.6,
+   "updated": "12:16:25",
+   "mtp": 8.6,
    "horses": [
     {
      "um": 1,
@@ -131710,6 +131710,18 @@
      "tan_drop": 0.0,
      "share_ref": 1.909,
      "share_now": 1.909,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ヒメライオン",
+     "tan_ref": 12.0,
+     "tan_now": 12.0,
+     "tan_drop": 0.0,
+     "share_ref": 6.618,
+     "share_now": 6.618,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -131746,18 +131758,6 @@
      "tan_drop": 0.0,
      "share_ref": 7.563,
      "share_now": 7.563,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 6,
-     "name": "エトワールビズー",
-     "tan_ref": 7.3,
-     "tan_now": 7.3,
-     "tan_drop": 0.0,
-     "share_ref": 10.878,
-     "share_now": 10.878,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -131899,7 +131899,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 12:13 JST",
+ "updated": "2026-12-27 12:16 JST",
  "perf": {
   "buy": {
    "kpi": {
