@@ -132542,8 +132542,8 @@
    "race_no": 9.0,
    "race_name": "グッドラックHC",
    "post_time": "14:15",
-   "updated": "14:13:25",
-   "mtp": 1.6,
+   "updated": "14:14:25",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 3,
@@ -132650,6 +132650,118 @@
    ],
    "proposal": null,
    "note": "4分前の確認: 3番ピックデムッシュに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル45%・市場評価42%→45%、合成45%)。"
+  },
+  {
+   "race_id": "202609050810",
+   "date": "2026-12-27",
+   "venue": "阪神",
+   "race_no": 10.0,
+   "race_name": "サンクフルS",
+   "post_time": "14:35",
+   "updated": "14:16:25",
+   "mtp": 18.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "リンクスティップ",
+     "tan_ref": 6.9,
+     "tan_now": 6.9,
+     "tan_drop": 0.0,
+     "share_ref": 11.513,
+     "share_now": 11.513,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "スウィートハピネス",
+     "tan_ref": 6.0,
+     "tan_now": 6.0,
+     "tan_drop": 0.0,
+     "share_ref": 13.24,
+     "share_now": 13.24,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "メイショウオーロラ",
+     "tan_ref": 78.1,
+     "tan_now": 78.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.017,
+     "share_now": 1.017,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "テーオーダグラス",
+     "tan_ref": 44.5,
+     "tan_now": 44.5,
+     "tan_drop": 0.0,
+     "share_ref": 1.785,
+     "share_now": 1.785,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "レジェンドシップ",
+     "tan_ref": 8.8,
+     "tan_now": 8.8,
+     "tan_drop": 0.0,
+     "share_ref": 9.027,
+     "share_now": 9.027,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 22.8,
+     "now": 22.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 17.6,
+     "now": 17.6,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 6.1,
+     "now": 6.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 14.0,
+     "now": 14.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 52.7,
+     "now": 52.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -132744,7 +132856,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 14:13 JST",
+ "updated": "2026-12-27 14:16 JST",
  "perf": {
   "buy": {
    "kpi": {
