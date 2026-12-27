@@ -131275,8 +131275,8 @@
    "race_no": 4.0,
    "race_name": "2歳1勝クラス",
    "post_time": "11:20",
-   "updated": "11:18:21",
-   "mtp": 1.6,
+   "updated": "11:19:22",
+   "mtp": 0.6,
    "horses": [
     {
      "um": 2,
@@ -131391,13 +131391,112 @@
    "race_no": 5.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:35",
-   "updated": "11:18:28",
-   "mtp": 16.5,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "11:21:21",
+   "mtp": 13.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "クロライナ",
+     "tan_ref": 38.8,
+     "tan_now": 38.8,
+     "tan_drop": 0.0,
+     "share_ref": 2.041,
+     "share_now": 2.041,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 11,
+     "name": "ツーエムクロノス",
+     "tan_ref": 51.7,
+     "tan_now": 51.7,
+     "tan_drop": 0.0,
+     "share_ref": 1.532,
+     "share_now": 1.532,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 10,
+     "name": "アレナリア",
+     "tan_ref": 7.8,
+     "tan_now": 7.8,
+     "tan_drop": 0.0,
+     "share_ref": 10.153,
+     "share_now": 10.153,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 9,
+     "name": "テーオードレフォン",
+     "tan_ref": 7.4,
+     "tan_now": 7.4,
+     "tan_drop": 0.0,
+     "share_ref": 10.701,
+     "share_now": 10.701,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 8,
+     "name": "ノーブルクライ",
+     "tan_ref": 2.3,
+     "tan_now": 2.3,
+     "tan_drop": 0.0,
+     "share_ref": 34.43,
+     "share_now": 34.43,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-11",
+     "ref": 23.8,
+     "now": 23.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "8-10",
+     "ref": 3.9,
+     "now": 3.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 71.7,
+     "now": 71.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 9.0,
+     "now": 9.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-9",
+     "ref": 16.6,
+     "now": 16.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -131492,7 +131591,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 11:18 JST",
+ "updated": "2026-12-27 11:21 JST",
  "perf": {
   "buy": {
    "kpi": {
