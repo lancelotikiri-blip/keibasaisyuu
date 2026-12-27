@@ -132542,113 +132542,114 @@
    "race_no": 9.0,
    "race_name": "グッドラックHC",
    "post_time": "14:15",
-   "updated": "14:10:25",
-   "mtp": 4.6,
+   "updated": "14:13:25",
+   "mtp": 1.6,
    "horses": [
-    {
-     "um": 1,
-     "name": "ラーシャローム",
-     "tan_ref": 13.8,
-     "tan_now": 13.8,
-     "tan_drop": 0.0,
-     "share_ref": 5.74,
-     "share_now": 5.74,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "",
-     "tan_ref": 999.9,
-     "tan_now": 999.9,
-     "tan_drop": 0.0,
-     "share_ref": 0.079,
-     "share_now": 0.079,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 3,
      "name": "ピックデムッシュ",
      "tan_ref": 5.1,
-     "tan_now": 5.1,
-     "tan_drop": 0.0,
+     "tan_now": 4.1,
+     "tan_drop": 0.196,
      "share_ref": 15.531,
-     "share_now": 15.531,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "レイヤードレッド",
-     "tan_ref": 69.9,
-     "tan_now": 69.9,
-     "tan_drop": 0.0,
-     "share_ref": 1.133,
-     "share_now": 1.133,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 19.218,
+     "fuku_drop": 0.062,
+     "combo_drop": 0.023,
+     "score": 0.226
     },
     {
      "um": 5,
      "name": "エーデルゼーレ",
      "tan_ref": 3.7,
-     "tan_now": 3.7,
-     "tan_drop": 0.0,
+     "tan_now": 3.0,
+     "tan_drop": 0.189,
      "share_ref": 21.408,
-     "share_now": 21.408,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 26.265,
+     "fuku_drop": 0.071,
+     "combo_drop": -0.012,
+     "score": 0.211
+    },
+    {
+     "um": 1,
+     "name": "ラーシャローム",
+     "tan_ref": 13.8,
+     "tan_now": 12.9,
+     "tan_drop": 0.065,
+     "share_ref": 5.74,
+     "share_now": 6.108,
+     "fuku_drop": 0.094,
+     "combo_drop": -0.028,
+     "score": 0.093
+    },
+    {
+     "um": 9,
+     "name": "シャドウマスター",
+     "tan_ref": 19.7,
+     "tan_now": 24.0,
+     "tan_drop": -0.218,
+     "share_ref": 4.021,
+     "share_now": 3.283,
+     "fuku_drop": 0.12,
+     "combo_drop": 0.076,
+     "score": 0.074
+    },
+    {
+     "um": 8,
+     "name": "イブキ",
+     "tan_ref": 5.1,
+     "tan_now": 5.7,
+     "tan_drop": -0.118,
+     "share_ref": 15.531,
+     "share_now": 13.824,
+     "fuku_drop": 0.238,
+     "combo_drop": -0.008,
+     "score": 0.071
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 46.9,
-     "now": 46.9,
-     "drop": 0.0
+     "combo": "3-8",
+     "ref": 6.1,
+     "now": 4.7,
+     "drop": 0.23
     },
     {
      "bt": "wide",
-     "combo": "7-14",
-     "ref": 58.5,
-     "now": 58.5,
-     "drop": 0.0
+     "combo": "3-9",
+     "ref": 18.6,
+     "now": 14.9,
+     "drop": 0.199
     },
     {
      "bt": "wide",
-     "combo": "8-9",
-     "ref": 27.4,
-     "now": 27.4,
-     "drop": 0.0
+     "combo": "3-11",
+     "ref": 8.4,
+     "now": 6.8,
+     "drop": 0.19
     },
     {
      "bt": "wide",
-     "combo": "8-10",
-     "ref": 54.0,
-     "now": 54.0,
-     "drop": 0.0
+     "combo": "9-11",
+     "ref": 46.5,
+     "now": 38.1,
+     "drop": 0.181
     },
     {
-     "bt": "wide",
-     "combo": "8-11",
-     "ref": 13.6,
-     "now": 13.6,
-     "drop": 0.0
+     "bt": "sanrenpuku",
+     "combo": "3-5-9",
+     "ref": 67.2,
+     "now": 56.0,
+     "drop": 0.167
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 3番ピックデムッシュに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル45%・市場評価42%→45%、合成45%)。"
   }
  ],
  "odds_calib": {
@@ -132743,7 +132744,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 14:10 JST",
+ "updated": "2026-12-27 14:13 JST",
  "perf": {
   "buy": {
    "kpi": {
