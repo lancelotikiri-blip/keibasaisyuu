@@ -25789,5 +25789,120 @@
    "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202609050811": {
+  "cps": [],
+  "last": {
+   "race_id": "202609050811",
+   "date": "2026-12-27",
+   "venue": "阪神",
+   "race_no": 11.0,
+   "race_name": "ギャラクシーS",
+   "post_time": "15:15",
+   "updated": "14:55:18",
+   "mtp": 19.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "シゲルショウグン",
+     "tan_ref": 7.2,
+     "tan_now": 7.2,
+     "tan_drop": 0.0,
+     "share_ref": 11.003,
+     "share_now": 11.003,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ナイトアクアリウム",
+     "tan_ref": 20.0,
+     "tan_now": 20.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.961,
+     "share_now": 3.961,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "バトゥーキ",
+     "tan_ref": 11.0,
+     "tan_now": 11.0,
+     "tan_drop": 0.0,
+     "share_ref": 7.202,
+     "share_now": 7.202,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "トウカイマシェリ",
+     "tan_ref": 5.1,
+     "tan_now": 5.1,
+     "tan_drop": 0.0,
+     "share_ref": 15.534,
+     "share_now": 15.534,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "タガノエルピーダ",
+     "tan_ref": 4.8,
+     "tan_now": 4.8,
+     "tan_drop": 0.0,
+     "share_ref": 16.505,
+     "share_now": 16.505,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 31.1,
+     "now": 31.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 17.0,
+     "now": 17.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-15",
+     "ref": 31.4,
+     "now": 31.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 49.2,
+     "now": 49.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 8.2,
+     "now": 8.2,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
