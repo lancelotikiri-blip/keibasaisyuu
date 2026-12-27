@@ -131155,8 +131155,8 @@
    "race_no": 4.0,
    "race_name": "2歳新馬",
    "post_time": "11:05",
-   "updated": "10:57:21",
-   "mtp": 7.6,
+   "updated": "11:00:28",
+   "mtp": 4.5,
    "horses": [
     {
      "um": 1,
@@ -131262,6 +131262,118 @@
    ],
    "proposal": null,
    "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050804",
+   "date": "2026-12-27",
+   "venue": "中山",
+   "race_no": 4.0,
+   "race_name": "2歳1勝クラス",
+   "post_time": "11:20",
+   "updated": "11:00:22",
+   "mtp": 19.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ソットマツモト",
+     "tan_ref": 27.1,
+     "tan_now": 27.1,
+     "tan_drop": 0.0,
+     "share_ref": 2.918,
+     "share_now": 2.918,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "スマートポーション",
+     "tan_ref": 16.4,
+     "tan_now": 16.4,
+     "tan_drop": 0.0,
+     "share_ref": 4.822,
+     "share_now": 4.822,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "フィリップヴィル",
+     "tan_ref": 10.6,
+     "tan_now": 10.6,
+     "tan_drop": 0.0,
+     "share_ref": 7.46,
+     "share_now": 7.46,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ブルドッグドン",
+     "tan_ref": 61.3,
+     "tan_now": 61.3,
+     "tan_drop": 0.0,
+     "share_ref": 1.29,
+     "share_now": 1.29,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "スマートブライド",
+     "tan_ref": 5.9,
+     "tan_now": 5.9,
+     "tan_drop": 0.0,
+     "share_ref": 13.403,
+     "share_now": 13.403,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 3.4,
+     "now": 3.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 81.4,
+     "now": 81.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 17.2,
+     "now": 17.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 7.4,
+     "now": 7.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 8.7,
+     "now": 8.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -131356,7 +131468,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 10:57 JST",
+ "updated": "2026-12-27 11:00 JST",
  "perf": {
   "buy": {
    "kpi": {
