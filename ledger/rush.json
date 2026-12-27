@@ -26039,7 +26039,9 @@
   "note": "4分前の確認: 16番ゴリアットに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性22%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル19%・市場評価24%→28%、合成22%)。"
  },
  "202609050812": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050812",
    "date": "2026-12-27",
@@ -26047,13 +26049,113 @@
    "race_no": 12.0,
    "race_name": "カウントダウンS",
    "post_time": "16:05",
-   "updated": "15:48:18",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "15:51:18",
+   "mtp": 13.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "アンビバレント",
+     "tan_ref": 12.1,
+     "tan_now": 12.1,
+     "tan_drop": 0.0,
+     "share_ref": 6.538,
+     "share_now": 6.538,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ルーフ",
+     "tan_ref": 15.1,
+     "tan_now": 15.1,
+     "tan_drop": 0.0,
+     "share_ref": 5.239,
+     "share_now": 5.239,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "トーホウディアス",
+     "tan_ref": 29.2,
+     "tan_now": 29.2,
+     "tan_drop": 0.0,
+     "share_ref": 2.709,
+     "share_now": 2.709,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ディアドコス",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 12.968,
+     "share_now": 12.968,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ジュンヴァンケット",
+     "tan_ref": 13.3,
+     "tan_now": 13.3,
+     "tan_drop": 0.0,
+     "share_ref": 5.948,
+     "share_now": 5.948,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-7",
+     "ref": 17.9,
+     "now": 17.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 48.3,
+     "now": 48.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-9",
+     "ref": 11.3,
+     "now": 11.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 23.3,
+     "now": 23.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 48.1,
+     "now": 48.1,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
