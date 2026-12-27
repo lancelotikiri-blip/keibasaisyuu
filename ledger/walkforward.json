@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 07:46 JST",
+ "updated": "2026-12-28 07:53 JST",
  "model": "lightgbm",
  "val_years": [
   2023,
@@ -15,12 +15,12 @@
  "logloss": {
   "2023": {
    "market": 1.9298,
-   "model": 1.926,
+   "model": 1.9262,
    "races": 3326
   },
   "2024": {
    "market": 1.887,
-   "model": 1.8822,
+   "model": 1.8813,
    "races": 3327
   }
  },
@@ -39,12 +39,12 @@
  },
  "holdout": {
   "year": "2025・2026",
-  "races": 6596,
+  "races": 6642,
   "n": 0,
   "roi": null,
   "se": null,
   "hit": null,
-  "all_horses_roi": 72.0,
+  "all_horses_roi": 72.1,
   "years": {
    "2025": {
     "races": 3335,
@@ -53,16 +53,16 @@
     "se": null,
     "hit": null,
     "nll_market": 1.9265,
-    "nll_model": 1.9229
+    "nll_model": 1.9227
    },
    "2026": {
-    "races": 3261,
+    "races": 3307,
     "n": 0,
     "roi": null,
     "se": null,
     "hit": null,
-    "nll_market": 1.9237,
-    "nll_model": 1.9193
+    "nll_market": 1.9266,
+    "nll_model": 1.922
    }
   }
  },
