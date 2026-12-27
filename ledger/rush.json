@@ -24691,8 +24691,8 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:25",
-   "updated": "12:22:32",
-   "mtp": 2.5,
+   "updated": "12:24:32",
+   "mtp": 0.5,
    "horses": [
     {
      "um": 9,
@@ -24803,7 +24803,9 @@
   "note": "4分前の確認: 9番ロードオブメジャーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性13%が基準25%未満、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル9%・市場評価11%→19%、合成13%)。"
  },
  "202606050806": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050806",
    "date": "2026-12-27",
@@ -24811,13 +24813,113 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:40",
-   "updated": "12:22:25",
-   "mtp": 17.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:25:25",
+   "mtp": 14.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "ホウオウシャンテ",
+     "tan_ref": 13.4,
+     "tan_now": 13.4,
+     "tan_drop": 0.0,
+     "share_ref": 5.89,
+     "share_now": 5.89,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ディヴァインスペル",
+     "tan_ref": 2.4,
+     "tan_now": 2.4,
+     "tan_drop": 0.0,
+     "share_ref": 32.888,
+     "share_now": 32.888,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "サトノオールイン",
+     "tan_ref": 22.5,
+     "tan_now": 22.5,
+     "tan_drop": 0.0,
+     "share_ref": 3.508,
+     "share_now": 3.508,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ヒーラーズゴールド",
+     "tan_ref": 59.6,
+     "tan_now": 59.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.324,
+     "share_now": 1.324,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ノルンズクラウン",
+     "tan_ref": 14.4,
+     "tan_now": 14.4,
+     "tan_drop": 0.0,
+     "share_ref": 5.481,
+     "share_now": 5.481,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "10-12",
+     "ref": 8.0,
+     "now": 8.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-6",
+     "ref": 40.7,
+     "now": 40.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-2-12",
+     "ref": 10.5,
+     "now": 10.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-5-12",
+     "ref": 68.0,
+     "now": 68.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "1-6-12",
+     "ref": 81.0,
+     "now": 81.0,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
