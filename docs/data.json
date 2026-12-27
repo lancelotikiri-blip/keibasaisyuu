@@ -132850,13 +132850,112 @@
    "race_no": 11.0,
    "race_name": "有馬記念",
    "post_time": "15:40",
-   "updated": "15:23:18",
-   "mtp": 16.7,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "15:26:18",
+   "mtp": 13.7,
+   "horses": [
+    {
+     "um": 2,
+     "name": "ダノンデサイル",
+     "tan_ref": 5.1,
+     "tan_now": 5.1,
+     "tan_drop": 0.0,
+     "share_ref": 15.578,
+     "share_now": 15.578,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "ヴェルテンベルク",
+     "tan_ref": 90.1,
+     "tan_now": 90.1,
+     "tan_drop": 0.0,
+     "share_ref": 0.882,
+     "share_now": 0.882,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "エコロディノス",
+     "tan_ref": 84.8,
+     "tan_now": 84.8,
+     "tan_drop": 0.0,
+     "share_ref": 0.937,
+     "share_now": 0.937,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 7,
+     "name": "コスモキュランダ",
+     "tan_ref": 53.2,
+     "tan_now": 53.2,
+     "tan_drop": 0.0,
+     "share_ref": 1.493,
+     "share_now": 1.493,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ファミリータイム",
+     "tan_ref": 36.3,
+     "tan_now": 36.3,
+     "tan_drop": 0.0,
+     "share_ref": 2.189,
+     "share_now": 2.189,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "7-16",
+     "ref": 65.8,
+     "now": 65.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-8",
+     "ref": 59.4,
+     "now": 59.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-10",
+     "ref": 51.3,
+     "now": 51.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-11",
+     "ref": 35.3,
+     "now": 35.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "7-13",
+     "ref": 81.5,
+     "now": 81.5,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -132951,7 +133050,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 15:23 JST",
+ "updated": "2026-12-27 15:26 JST",
  "perf": {
   "buy": {
    "kpi": {
