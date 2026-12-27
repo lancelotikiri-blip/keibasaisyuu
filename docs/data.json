@@ -132422,13 +132422,112 @@
    "race_no": 9.0,
    "race_name": "フォーチュンC",
    "post_time": "14:00",
-   "updated": "13:43:25",
-   "mtp": 16.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "13:46:25",
+   "mtp": 13.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "オーシャントライブ",
+     "tan_ref": 8.4,
+     "tan_now": 8.4,
+     "tan_drop": 0.0,
+     "share_ref": 9.477,
+     "share_now": 9.477,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "リカントロポ",
+     "tan_ref": 6.2,
+     "tan_now": 6.2,
+     "tan_drop": 0.0,
+     "share_ref": 12.84,
+     "share_now": 12.84,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "メイショウミリオレ",
+     "tan_ref": 36.9,
+     "tan_now": 36.9,
+     "tan_drop": 0.0,
+     "share_ref": 2.157,
+     "share_now": 2.157,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "アンダーザライト",
+     "tan_ref": 11.5,
+     "tan_now": 11.5,
+     "tan_drop": 0.0,
+     "share_ref": 6.922,
+     "share_now": 6.922,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "イージーライダー",
+     "tan_ref": 8.2,
+     "tan_now": 8.2,
+     "tan_drop": 0.0,
+     "share_ref": 9.708,
+     "share_now": 9.708,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 11.4,
+     "now": 11.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 13.0,
+     "now": 13.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 78.7,
+     "now": 78.7,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-13",
+     "ref": 58.4,
+     "now": 58.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-14",
+     "ref": 97.5,
+     "now": 97.5,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   }
  ],
  "odds_calib": {
@@ -132523,7 +132622,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 13:43 JST",
+ "updated": "2026-12-27 13:46 JST",
  "perf": {
   "buy": {
    "kpi": {
