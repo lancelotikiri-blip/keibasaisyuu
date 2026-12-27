@@ -24556,6 +24556,7 @@
  },
  "202606050805": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -24566,114 +24567,115 @@
    "race_no": 5.0,
    "race_name": "2歳新馬",
    "post_time": "11:50",
-   "updated": "11:45:21",
-   "mtp": 4.6,
+   "updated": "11:48:21",
+   "mtp": 1.6,
    "horses": [
     {
      "um": 1,
      "name": "マカパシオン",
      "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
+     "tan_now": 3.9,
+     "tan_drop": 0.361,
      "share_ref": 13.038,
-     "share_now": 13.038,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 20.354,
+     "fuku_drop": 0.273,
+     "combo_drop": -0.02,
+     "score": 0.442
+    },
+    {
+     "um": 13,
+     "name": "アイオブザタイガー",
+     "tan_ref": 6.6,
+     "tan_now": 4.6,
+     "tan_drop": 0.303,
+     "share_ref": 12.05,
+     "share_now": 17.257,
+     "fuku_drop": 0.292,
+     "combo_drop": 0.03,
+     "score": 0.405
     },
     {
      "um": 2,
      "name": "メタエンドーツダ",
      "tan_ref": 6.8,
-     "tan_now": 6.8,
-     "tan_drop": 0.0,
+     "tan_now": 6.3,
+     "tan_drop": 0.074,
      "share_ref": 11.696,
-     "share_now": 11.696,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 12.6,
+     "fuku_drop": 0.25,
+     "combo_drop": 0.01,
+     "score": 0.154
     },
     {
-     "um": 3,
-     "name": "ドームツアー",
-     "tan_ref": 6.1,
-     "tan_now": 6.1,
-     "tan_drop": 0.0,
-     "share_ref": 13.038,
-     "share_now": 13.038,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "アイファーカインド",
+     "tan_ref": 9.4,
+     "tan_now": 9.5,
+     "tan_drop": -0.011,
+     "share_ref": 8.461,
+     "share_now": 8.356,
+     "fuku_drop": 0.258,
+     "combo_drop": 0.051,
+     "score": 0.103
     },
     {
-     "um": 4,
-     "name": "シエログラーナ",
-     "tan_ref": 50.1,
-     "tan_now": 50.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.587,
-     "share_now": 1.587,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 5,
-     "name": "ペイシャックス",
-     "tan_ref": 56.1,
-     "tan_now": 56.1,
-     "tan_drop": 0.0,
-     "share_ref": 1.418,
-     "share_now": 1.418,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "グリュックスクレー",
+     "tan_ref": 5.5,
+     "tan_now": 5.3,
+     "tan_drop": 0.036,
+     "share_ref": 14.46,
+     "share_now": 14.977,
+     "fuku_drop": 0.1,
+     "combo_drop": -0.011,
+     "score": 0.066
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "6-7",
-     "ref": 81.9,
-     "now": 81.9,
-     "drop": 0.0
+     "combo": "2-13",
+     "ref": 8.7,
+     "now": 6.0,
+     "drop": 0.31
     },
     {
      "bt": "wide",
-     "combo": "6-8",
-     "ref": 88.3,
-     "now": 88.3,
-     "drop": 0.0
+     "combo": "13-15",
+     "ref": 10.1,
+     "now": 7.2,
+     "drop": 0.287
     },
     {
      "bt": "wide",
-     "combo": "6-9",
-     "ref": 32.0,
-     "now": 32.0,
-     "drop": 0.0
+     "combo": "10-13",
+     "ref": 5.4,
+     "now": 4.0,
+     "drop": 0.259
+    },
+    {
+     "bt": "umaren",
+     "combo": "1-13",
+     "ref": 16.6,
+     "now": 12.5,
+     "drop": 0.247
     },
     {
      "bt": "wide",
-     "combo": "6-10",
-     "ref": 10.8,
-     "now": 10.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "6-11",
-     "ref": 40.6,
-     "now": 40.6,
-     "drop": 0.0
+     "combo": "1-13",
+     "ref": 6.5,
+     "now": 4.9,
+     "drop": 0.246
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 1番マカパシオンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル37%・市場評価33%→44%、合成40%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 1番マカパシオンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル37%・市場評価33%→44%、合成40%)。"
  }
 }
