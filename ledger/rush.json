@@ -23784,7 +23784,9 @@
   "note": "4分前の確認: 14番バドリナートに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル31%・市場評価30%→38%、合成34%)。"
  },
  "202606050802": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050802",
    "date": "2026-12-27",
@@ -23792,14 +23794,114 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:20",
-   "updated": "10:03:21",
-   "mtp": 16.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "10:06:21",
+   "mtp": 13.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "デルマシナノ",
+     "tan_ref": 62.0,
+     "tan_now": 62.0,
+     "tan_drop": 0.0,
+     "share_ref": 1.285,
+     "share_now": 1.285,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ガンサルート",
+     "tan_ref": 5.0,
+     "tan_now": 5.0,
+     "tan_drop": 0.0,
+     "share_ref": 15.932,
+     "share_now": 15.932,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "キョウエイシャトル",
+     "tan_ref": 34.4,
+     "tan_now": 34.4,
+     "tan_drop": 0.0,
+     "share_ref": 2.316,
+     "share_now": 2.316,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ウインドピット",
+     "tan_ref": 10.0,
+     "tan_now": 10.0,
+     "tan_drop": 0.0,
+     "share_ref": 7.966,
+     "share_now": 7.966,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "プッシュザボタン",
+     "tan_ref": 129.1,
+     "tan_now": 129.1,
+     "tan_drop": 0.0,
+     "share_ref": 0.617,
+     "share_now": 0.617,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 33.4,
+     "now": 33.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 37.2,
+     "now": 37.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 15.1,
+     "now": 15.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 7.5,
+     "now": 7.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-16",
+     "ref": 23.6,
+     "now": 23.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  },
  "202609050802": {
   "cps": [
@@ -23815,8 +23917,8 @@
    "race_no": 2.0,
    "race_name": "2歳未勝利",
    "post_time": "10:05",
-   "updated": "10:03:28",
-   "mtp": 1.5,
+   "updated": "10:04:28",
+   "mtp": 0.5,
    "horses": [],
    "combos": [],
    "cps": [
