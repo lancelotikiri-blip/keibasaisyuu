@@ -131155,8 +131155,8 @@
    "race_no": 4.0,
    "race_name": "2歳新馬",
    "post_time": "11:05",
-   "updated": "10:51:21",
-   "mtp": 13.6,
+   "updated": "10:54:21",
+   "mtp": 10.6,
    "horses": [
     {
      "um": 1,
@@ -131195,13 +131195,13 @@
      "score": 0.0
     },
     {
-     "um": 5,
-     "name": "ヒラボクムルソー",
-     "tan_ref": 11.3,
-     "tan_now": 11.3,
+     "um": 4,
+     "name": "ディープブラントン",
+     "tan_ref": 26.5,
+     "tan_now": 26.5,
      "tan_drop": 0.0,
-     "share_ref": 6.92,
-     "share_now": 6.92,
+     "share_ref": 2.951,
+     "share_now": 2.951,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -131355,7 +131355,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 10:51 JST",
+ "updated": "2026-12-27 10:54 JST",
  "perf": {
   "buy": {
    "kpi": {
