@@ -130785,7 +130785,42 @@
   "se": 29.4,
   "n": 762
  },
- "rush": [],
+ "rush": [
+  {
+   "race_id": "202609050802",
+   "date": "2026-12-27",
+   "venue": "阪神",
+   "race_no": 2.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:05",
+   "updated": "10:03:28",
+   "mtp": 1.5,
+   "horses": [],
+   "combos": [],
+   "cps": [
+    4,
+    8,
+    15
+   ],
+   "proposal": null,
+   "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050802",
+   "date": "2026-12-27",
+   "venue": "中山",
+   "race_no": 2.0,
+   "race_name": "2歳未勝利",
+   "post_time": "10:20",
+   "updated": "10:03:21",
+   "mtp": 16.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
+ ],
  "odds_calib": {
   "rows": [
    {
@@ -130878,7 +130913,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 08:36 JST",
+ "updated": "2026-12-27 10:03 JST",
  "perf": {
   "buy": {
    "kpi": {
