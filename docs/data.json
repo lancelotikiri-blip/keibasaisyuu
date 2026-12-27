@@ -132850,113 +132850,114 @@
    "race_no": 11.0,
    "race_name": "有馬記念",
    "post_time": "15:40",
-   "updated": "15:35:18",
-   "mtp": 4.7,
+   "updated": "15:38:18",
+   "mtp": 1.7,
    "horses": [
     {
-     "um": 2,
-     "name": "ダノンデサイル",
-     "tan_ref": 5.1,
-     "tan_now": 5.1,
-     "tan_drop": 0.0,
-     "share_ref": 15.578,
-     "share_now": 15.578,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 16,
+     "name": "ゴリアット",
+     "tan_ref": 12.8,
+     "tan_now": 11.5,
+     "tan_drop": 0.102,
+     "share_ref": 6.207,
+     "share_now": 6.888,
+     "fuku_drop": 0.138,
+     "combo_drop": 0.074,
+     "score": 0.18
     },
     {
-     "um": 6,
-     "name": "ヴェルテンベルク",
-     "tan_ref": 90.1,
-     "tan_now": 90.1,
-     "tan_drop": 0.0,
-     "share_ref": 0.882,
-     "share_now": 0.882,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 11,
+     "name": "レガレイラ",
+     "tan_ref": 6.0,
+     "tan_now": 5.5,
+     "tan_drop": 0.083,
+     "share_ref": 13.242,
+     "share_now": 14.401,
+     "fuku_drop": 0.05,
+     "combo_drop": 0.025,
+     "score": 0.111
     },
     {
-     "um": 3,
-     "name": "エコロディノス",
-     "tan_ref": 84.8,
-     "tan_now": 84.8,
-     "tan_drop": 0.0,
-     "share_ref": 0.937,
-     "share_now": 0.937,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 15,
+     "name": "バステール",
+     "tan_ref": 20.1,
+     "tan_now": 18.8,
+     "tan_drop": 0.065,
+     "share_ref": 3.953,
+     "share_now": 4.213,
+     "fuku_drop": 0.029,
+     "combo_drop": 0.048,
+     "score": 0.098
     },
     {
-     "um": 7,
-     "name": "コスモキュランダ",
-     "tan_ref": 53.2,
-     "tan_now": 53.2,
-     "tan_drop": 0.0,
-     "share_ref": 1.493,
-     "share_now": 1.493,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 10,
+     "name": "マスカレードボール",
+     "tan_ref": 6.8,
+     "tan_now": 6.5,
+     "tan_drop": 0.044,
+     "share_ref": 11.684,
+     "share_now": 12.186,
+     "fuku_drop": 0.048,
+     "combo_drop": 0.011,
+     "score": 0.064
     },
     {
-     "um": 5,
-     "name": "ファミリータイム",
-     "tan_ref": 36.3,
-     "tan_now": 36.3,
-     "tan_drop": 0.0,
-     "share_ref": 2.189,
-     "share_now": 2.189,
+     "um": 12,
+     "name": "ヘデントール",
+     "tan_ref": 85.2,
+     "tan_now": 94.7,
+     "tan_drop": -0.112,
+     "share_ref": 0.933,
+     "share_now": 0.836,
      "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "combo_drop": 0.087,
+     "score": 0.044
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "7-16",
-     "ref": 65.8,
-     "now": 65.8,
-     "drop": 0.0
+     "combo": "11-16",
+     "ref": 12.1,
+     "now": 9.2,
+     "drop": 0.24
     },
     {
      "bt": "wide",
-     "combo": "7-8",
-     "ref": 59.4,
-     "now": 59.4,
-     "drop": 0.0
+     "combo": "10-15",
+     "ref": 13.3,
+     "now": 10.9,
+     "drop": 0.18
+    },
+    {
+     "bt": "umaren",
+     "combo": "11-16",
+     "ref": 39.1,
+     "now": 32.3,
+     "drop": 0.174
     },
     {
      "bt": "wide",
-     "combo": "7-10",
-     "ref": 51.3,
-     "now": 51.3,
-     "drop": 0.0
+     "combo": "11-15",
+     "ref": 13.0,
+     "now": 10.8,
+     "drop": 0.169
     },
     {
      "bt": "wide",
-     "combo": "7-11",
-     "ref": 35.3,
-     "now": 35.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-13",
-     "ref": 81.5,
-     "now": 81.5,
-     "drop": 0.0
+     "combo": "10-16",
+     "ref": 10.9,
+     "now": 9.3,
+     "drop": 0.147
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 16番ゴリアットに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、3着以内に来る可能性22%が基準25%未満、展開に向く馬ではない(3着以内の可能性 モデル19%・市場評価24%→28%、合成22%)。"
   }
  ],
  "odds_calib": {
@@ -133051,7 +133052,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 15:35 JST",
+ "updated": "2026-12-27 15:38 JST",
  "perf": {
   "buy": {
    "kpi": {
