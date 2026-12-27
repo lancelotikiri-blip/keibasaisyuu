@@ -26164,6 +26164,7 @@
  },
  "202606050812": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -26174,114 +26175,115 @@
    "race_no": 12.0,
    "race_name": "ファイナルS",
    "post_time": "16:25",
-   "updated": "16:18:18",
-   "mtp": 6.7,
+   "updated": "16:21:18",
+   "mtp": 3.7,
    "horses": [
     {
-     "um": 1,
-     "name": "チャンネルトンネル",
-     "tan_ref": 13.3,
-     "tan_now": 13.3,
-     "tan_drop": 0.0,
-     "share_ref": 5.976,
-     "share_now": 5.976,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "クレパスキュラー",
+     "tan_ref": 4.8,
+     "tan_now": 3.4,
+     "tan_drop": 0.292,
+     "share_ref": 16.56,
+     "share_now": 23.32,
+     "fuku_drop": 0.158,
+     "combo_drop": 0.042,
+     "score": 0.36
+    },
+    {
+     "um": 8,
+     "name": "ジャサルディア",
+     "tan_ref": 7.1,
+     "tan_now": 5.2,
+     "tan_drop": 0.268,
+     "share_ref": 11.195,
+     "share_now": 15.248,
+     "fuku_drop": 0.182,
+     "combo_drop": 0.069,
+     "score": 0.357
     },
     {
      "um": 3,
      "name": "マクリール",
      "tan_ref": 10.6,
-     "tan_now": 10.6,
-     "tan_drop": 0.0,
+     "tan_now": 9.7,
+     "tan_drop": 0.085,
      "share_ref": 7.499,
-     "share_now": 7.499,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "レオアジャイル",
-     "tan_ref": 10.9,
-     "tan_now": 10.9,
-     "tan_drop": 0.0,
-     "share_ref": 7.292,
-     "share_now": 7.292,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 8.174,
+     "fuku_drop": 0.214,
+     "combo_drop": -0.003,
+     "score": 0.149
     },
     {
      "um": 5,
      "name": "ロンドボス",
      "tan_ref": 20.7,
-     "tan_now": 20.7,
-     "tan_drop": 0.0,
+     "tan_now": 19.1,
+     "tan_drop": 0.077,
      "share_ref": 3.84,
-     "share_now": 3.84,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 4.151,
+     "fuku_drop": 0.048,
+     "combo_drop": -0.054,
+     "score": 0.092
     },
     {
-     "um": 6,
-     "name": "コスモアンソロジー",
-     "tan_ref": 27.3,
-     "tan_now": 27.3,
+     "um": 13,
+     "name": "インパクトシー",
+     "tan_ref": 3.7,
+     "tan_now": 3.7,
      "tan_drop": 0.0,
-     "share_ref": 2.912,
-     "share_now": 2.912,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_ref": 21.483,
+     "share_now": 21.429,
+     "fuku_drop": 0.125,
+     "combo_drop": 0.032,
+     "score": 0.053
     }
    ],
    "combos": [
     {
-     "bt": "wide",
-     "combo": "5-6",
-     "ref": 58.3,
-     "now": 58.3,
-     "drop": 0.0
+     "bt": "umaren",
+     "combo": "8-12",
+     "ref": 15.8,
+     "now": 10.1,
+     "drop": 0.361
     },
     {
      "bt": "wide",
-     "combo": "5-8",
-     "ref": 16.8,
-     "now": 16.8,
-     "drop": 0.0
+     "combo": "8-13",
+     "ref": 6.4,
+     "now": 4.1,
+     "drop": 0.359
     },
     {
      "bt": "wide",
-     "combo": "5-11",
-     "ref": 45.2,
-     "now": 45.2,
-     "drop": 0.0
+     "combo": "8-12",
+     "ref": 5.7,
+     "now": 3.7,
+     "drop": 0.351
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "8-12-13",
+     "ref": 16.2,
+     "now": 10.7,
+     "drop": 0.34
     },
     {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 12.5,
-     "now": 12.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-13",
-     "ref": 18.6,
-     "now": 18.6,
-     "drop": 0.0
+     "combo": "12-13",
+     "ref": 4.0,
+     "now": 2.7,
+     "drop": 0.325
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番クレパスキュラーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル45%・市場評価36%→42%、合成44%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 12番クレパスキュラーに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル45%・市場評価36%→42%、合成44%)。"
  }
 }
