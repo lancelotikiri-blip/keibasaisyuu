@@ -26173,8 +26173,8 @@
    "race_no": 12.0,
    "race_name": "ファイナルS",
    "post_time": "16:25",
-   "updated": "16:12:18",
-   "mtp": 12.7,
+   "updated": "16:15:18",
+   "mtp": 9.7,
    "horses": [
     {
      "um": 1,
@@ -26184,18 +26184,6 @@
      "tan_drop": 0.0,
      "share_ref": 5.976,
      "share_now": 5.976,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "コートアリシアン",
-     "tan_ref": 12.0,
-     "tan_now": 12.0,
-     "tan_drop": 0.0,
-     "share_ref": 6.624,
-     "share_now": 6.624,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
@@ -26232,6 +26220,18 @@
      "tan_drop": 0.0,
      "share_ref": 3.84,
      "share_now": 3.84,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "コスモアンソロジー",
+     "tan_ref": 27.3,
+     "tan_now": 27.3,
+     "tan_drop": 0.0,
+     "share_ref": 2.912,
+     "share_now": 2.912,
      "fuku_drop": 0.0,
      "combo_drop": 0.0,
      "score": 0.0
