@@ -131955,113 +131955,129 @@
    "race_no": 7.0,
    "race_name": "3歳以上1勝クラス",
    "post_time": "12:55",
-   "updated": "12:49:25",
-   "mtp": 5.6,
+   "updated": "12:52:32",
+   "mtp": 2.5,
    "horses": [
     {
-     "um": 1,
-     "name": "ココロザスノ",
-     "tan_ref": 66.7,
-     "tan_now": 66.7,
-     "tan_drop": 0.0,
-     "share_ref": 1.195,
-     "share_now": 1.195,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ジャスパーノベル",
-     "tan_ref": 22.7,
-     "tan_now": 22.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.511,
-     "share_now": 3.511,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ヴァージル",
-     "tan_ref": 15.5,
-     "tan_now": 15.5,
-     "tan_drop": 0.0,
-     "share_ref": 5.142,
-     "share_now": 5.142,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 4,
-     "name": "モンスエ",
-     "tan_ref": 23.7,
-     "tan_now": 23.7,
-     "tan_drop": 0.0,
-     "share_ref": 3.363,
-     "share_now": 3.363,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 12,
+     "name": "セッシュウ",
+     "tan_ref": 5.6,
+     "tan_now": 3.1,
+     "tan_drop": 0.446,
+     "share_ref": 14.232,
+     "share_now": 25.687,
+     "fuku_drop": 0.071,
+     "combo_drop": 0.098,
+     "score": 0.517
     },
     {
      "um": 5,
      "name": "カフジクロミエ",
      "tan_ref": 8.4,
-     "tan_now": 8.4,
-     "tan_drop": 0.0,
+     "tan_now": 6.8,
+     "tan_drop": 0.19,
      "share_ref": 9.488,
-     "share_now": 9.488,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 11.71,
+     "fuku_drop": 0.28,
+     "combo_drop": 0.05,
+     "score": 0.3
+    },
+    {
+     "um": 3,
+     "name": "ヴァージル",
+     "tan_ref": 15.5,
+     "tan_now": 14.4,
+     "tan_drop": 0.071,
+     "share_ref": 5.142,
+     "share_now": 5.53,
+     "fuku_drop": 0.279,
+     "combo_drop": 0.051,
+     "score": 0.18
+    },
+    {
+     "um": 8,
+     "name": "ムテキシャチョウ",
+     "tan_ref": 16.9,
+     "tan_now": 21.2,
+     "tan_drop": -0.254,
+     "share_ref": 4.716,
+     "share_now": 3.756,
+     "fuku_drop": 0.06,
+     "combo_drop": -0.048,
+     "score": 0.018
+    },
+    {
+     "um": 6,
+     "name": "フレッチャアズーラ",
+     "tan_ref": 9.1,
+     "tan_now": 10.9,
+     "tan_drop": -0.198,
+     "share_ref": 8.758,
+     "share_now": 7.305,
+     "fuku_drop": -0.033,
+     "combo_drop": 0.034,
+     "score": 0.017
     }
    ],
    "combos": [
     {
+     "bt": "umaren",
+     "combo": "12-13",
+     "ref": 11.7,
+     "now": 8.2,
+     "drop": 0.299
+    },
+    {
      "bt": "wide",
-     "combo": "5-12",
-     "ref": 4.1,
-     "now": 4.1,
-     "drop": 0.0
+     "combo": "12-13",
+     "ref": 4.7,
+     "now": 3.3,
+     "drop": 0.298
+    },
+    {
+     "bt": "wide",
+     "combo": "6-12",
+     "ref": 10.9,
+     "now": 7.7,
+     "drop": 0.294
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "3-12-13",
+     "ref": 49.8,
+     "now": 36.9,
+     "drop": 0.259
     },
     {
      "bt": "wide",
      "combo": "5-13",
      "ref": 7.5,
-     "now": 7.5,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-14",
-     "ref": 38.7,
-     "now": 38.7,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-15",
-     "ref": 23.9,
-     "now": 23.9,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-16",
-     "ref": 36.1,
-     "now": 36.1,
-     "drop": 0.0
+     "now": 5.6,
+     "drop": 0.253
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 12番セッシュウに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル40%・市場評価47%→52%、合成45%)。"
+  },
+  {
+   "race_id": "202606050807",
+   "date": "2026-12-27",
+   "venue": "中山",
+   "race_no": 7.0,
+   "race_name": "3歳以上1勝クラス",
+   "post_time": "13:10",
+   "updated": "12:52:25",
+   "mtp": 17.6,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -132156,7 +132172,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 12:49 JST",
+ "updated": "2026-12-27 12:52 JST",
  "perf": {
   "buy": {
    "kpi": {
