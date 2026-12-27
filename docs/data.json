@@ -132961,8 +132961,8 @@
    "race_no": 12.0,
    "race_name": "カウントダウンS",
    "post_time": "16:05",
-   "updated": "16:03:18",
-   "mtp": 1.7,
+   "updated": "16:04:18",
+   "mtp": 0.7,
    "horses": [
     {
      "um": 1,
@@ -133069,6 +133069,21 @@
    ],
    "proposal": null,
    "note": "4分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  {
+   "race_id": "202606050812",
+   "date": "2026-12-27",
+   "venue": "中山",
+   "race_no": 12.0,
+   "race_name": "ファイナルS",
+   "post_time": "16:25",
+   "updated": "16:06:18",
+   "mtp": 18.7,
+   "horses": [],
+   "combos": [],
+   "cps": [],
+   "proposal": null,
+   "note": ""
   }
  ],
  "odds_calib": {
@@ -133163,7 +133178,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 16:03 JST",
+ "updated": "2026-12-27 16:06 JST",
  "perf": {
   "buy": {
    "kpi": {
