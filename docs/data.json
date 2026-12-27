@@ -130928,113 +130928,114 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:35",
-   "updated": "10:30:28",
-   "mtp": 4.5,
+   "updated": "10:33:29",
+   "mtp": 1.5,
    "horses": [
-    {
-     "um": 1,
-     "name": "ブブカ",
-     "tan_ref": 12.8,
-     "tan_now": 12.8,
-     "tan_drop": 0.0,
-     "share_ref": 6.185,
-     "share_now": 6.185,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 2,
-     "name": "ノトコンゴウ",
-     "tan_ref": 30.2,
-     "tan_now": 30.2,
-     "tan_drop": 0.0,
-     "share_ref": 2.622,
-     "share_now": 2.622,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ルージュアルシーヴ",
-     "tan_ref": 9.0,
-     "tan_now": 9.0,
-     "tan_drop": 0.0,
-     "share_ref": 8.797,
-     "share_now": 8.797,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
     {
      "um": 4,
      "name": "キャナルタウン",
      "tan_ref": 11.4,
-     "tan_now": 11.4,
-     "tan_drop": 0.0,
+     "tan_now": 8.6,
+     "tan_drop": 0.246,
      "share_ref": 6.945,
-     "share_now": 6.945,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 9.18,
+     "fuku_drop": 0.345,
+     "combo_drop": 0.002,
+     "score": 0.35
     },
     {
-     "um": 6,
-     "name": "サイトゥン",
-     "tan_ref": 38.6,
-     "tan_now": 38.6,
-     "tan_drop": 0.0,
-     "share_ref": 2.051,
-     "share_now": 2.051,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "ヴェレアモー",
+     "tan_ref": 3.5,
+     "tan_now": 2.4,
+     "tan_drop": 0.314,
+     "share_ref": 22.621,
+     "share_now": 32.893,
+     "fuku_drop": 0.077,
+     "combo_drop": 0.005,
+     "score": 0.34
+    },
+    {
+     "um": 13,
+     "name": "アンドロニクス",
+     "tan_ref": 3.7,
+     "tan_now": 3.6,
+     "tan_drop": 0.027,
+     "share_ref": 21.398,
+     "share_now": 21.929,
+     "fuku_drop": 0.278,
+     "combo_drop": 0.046,
+     "score": 0.133
+    },
+    {
+     "um": 7,
+     "name": "ピーターバローズ",
+     "tan_ref": 21.5,
+     "tan_now": 25.1,
+     "tan_drop": -0.167,
+     "share_ref": 3.682,
+     "share_now": 3.145,
+     "fuku_drop": 0.222,
+     "combo_drop": -0.052,
+     "score": 0.067
+    },
+    {
+     "um": 1,
+     "name": "ブブカ",
+     "tan_ref": 12.8,
+     "tan_now": 14.1,
+     "tan_drop": -0.102,
+     "share_ref": 6.185,
+     "share_now": 5.599,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.011,
+     "score": 0.066
     }
    ],
    "combos": [
     {
      "bt": "wide",
-     "combo": "5-13",
-     "ref": 29.3,
-     "now": 29.3,
-     "drop": 0.0
+     "combo": "8-13",
+     "ref": 11.7,
+     "now": 7.5,
+     "drop": 0.359
+    },
+    {
+     "bt": "umaren",
+     "combo": "13-14",
+     "ref": 5.4,
+     "now": 3.8,
+     "drop": 0.296
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "12-13-14",
+     "ref": 34.2,
+     "now": 26.2,
+     "drop": 0.234
     },
     {
      "bt": "wide",
-     "combo": "5-14",
-     "ref": 14.9,
-     "now": 14.9,
-     "drop": 0.0
+     "combo": "13-14",
+     "ref": 2.6,
+     "now": 2.0,
+     "drop": 0.231
     },
     {
      "bt": "wide",
-     "combo": "6-14",
-     "ref": 46.3,
-     "now": 46.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "5-12",
-     "ref": 49.3,
-     "now": 49.3,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "7-8",
-     "ref": 34.8,
-     "now": 34.8,
-     "drop": 0.0
+     "combo": "4-13",
+     "ref": 7.5,
+     "now": 5.8,
+     "drop": 0.227
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 4番キャナルタウンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル23%・市場評価23%→33%、合成27%)。"
   },
   {
    "race_id": "202606050803",
@@ -131043,8 +131044,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:30:21",
-   "mtp": 19.6,
+   "updated": "10:33:22",
+   "mtp": 16.6,
    "horses": [],
    "combos": [],
    "cps": [],
@@ -131144,7 +131145,7 @@
   "min_n": 30,
   "last": "2026-12-27"
  },
- "updated": "2026-12-27 10:30 JST",
+ "updated": "2026-12-27 10:33 JST",
  "perf": {
   "buy": {
    "kpi": {
