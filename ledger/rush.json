@@ -24679,7 +24679,9 @@
   "note": "4分前の確認: 1番マカパシオンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、脚質のデータがない馬(買い目に入れない)(3着以内の可能性 モデル37%・市場評価33%→44%、合成40%)。"
  },
  "202609050806": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202609050806",
    "date": "2026-12-27",
@@ -24687,13 +24689,113 @@
    "race_no": 6.0,
    "race_name": "2歳新馬",
    "post_time": "12:25",
-   "updated": "12:07:25",
-   "mtp": 17.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "12:10:25",
+   "mtp": 14.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "サレハ",
+     "tan_ref": 41.6,
+     "tan_now": 41.6,
+     "tan_drop": 0.0,
+     "share_ref": 1.909,
+     "share_now": 1.909,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ギオンコマチ",
+     "tan_ref": 96.9,
+     "tan_now": 96.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.82,
+     "share_now": 0.82,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "トリリオンスター",
+     "tan_ref": 26.0,
+     "tan_now": 26.0,
+     "tan_drop": 0.0,
+     "share_ref": 3.054,
+     "share_now": 3.054,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ドリームライン",
+     "tan_ref": 10.5,
+     "tan_now": 10.5,
+     "tan_drop": 0.0,
+     "share_ref": 7.563,
+     "share_now": 7.563,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 6,
+     "name": "エトワールビズー",
+     "tan_ref": 7.3,
+     "tan_now": 7.3,
+     "tan_drop": 0.0,
+     "share_ref": 10.878,
+     "share_now": 10.878,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-10",
+     "ref": 20.4,
+     "now": 20.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 7.5,
+     "now": 7.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 27.3,
+     "now": 27.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 21.9,
+     "now": 21.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-14",
+     "ref": 23.3,
+     "now": 23.3,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
