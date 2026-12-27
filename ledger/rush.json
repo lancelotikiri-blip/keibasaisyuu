@@ -24060,6 +24060,7 @@
  },
  "202606050803": {
   "cps": [
+   4,
    8,
    15
   ],
@@ -24070,68 +24071,68 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:45:22",
-   "mtp": 4.6,
+   "updated": "10:48:22",
+   "mtp": 1.6,
    "horses": [
     {
-     "um": 1,
-     "name": "カームラディアンス",
-     "tan_ref": 113.0,
-     "tan_now": 113.0,
-     "tan_drop": 0.0,
-     "share_ref": 0.699,
-     "share_now": 0.699,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 14,
+     "name": "シーラーステート",
+     "tan_ref": 5.2,
+     "tan_now": 3.6,
+     "tan_drop": 0.308,
+     "share_ref": 15.2,
+     "share_now": 21.888,
+     "fuku_drop": 0.176,
+     "combo_drop": 0.041,
+     "score": 0.381
     },
     {
-     "um": 2,
-     "name": "ゼーゲルン",
-     "tan_ref": 13.4,
-     "tan_now": 13.4,
-     "tan_drop": 0.0,
-     "share_ref": 5.899,
-     "share_now": 5.899,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
-    },
-    {
-     "um": 3,
-     "name": "ソーンブッシュ",
-     "tan_ref": 20.3,
-     "tan_now": 20.3,
-     "tan_drop": 0.0,
-     "share_ref": 3.894,
-     "share_now": 3.894,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 8,
+     "name": "サンヴァンガード",
+     "tan_ref": 37.3,
+     "tan_now": 30.4,
+     "tan_drop": 0.185,
+     "share_ref": 2.119,
+     "share_now": 2.592,
+     "fuku_drop": 0.2,
+     "combo_drop": 0.156,
+     "score": 0.323
     },
     {
      "um": 4,
      "name": "ジョワリヴレ",
      "tan_ref": 2.5,
-     "tan_now": 2.5,
-     "tan_drop": 0.0,
+     "tan_now": 2.1,
+     "tan_drop": 0.16,
      "share_ref": 31.617,
-     "share_now": 31.617,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "share_now": 37.522,
+     "fuku_drop": 0.077,
+     "combo_drop": 0.032,
+     "score": 0.199
     },
     {
-     "um": 5,
-     "name": "マホロ",
-     "tan_ref": 80.9,
-     "tan_now": 80.9,
-     "tan_drop": 0.0,
-     "share_ref": 0.977,
-     "share_now": 0.977,
-     "fuku_drop": 0.0,
-     "combo_drop": 0.0,
-     "score": 0.0
+     "um": 3,
+     "name": "ソーンブッシュ",
+     "tan_ref": 20.3,
+     "tan_now": 24.5,
+     "tan_drop": -0.207,
+     "share_ref": 3.894,
+     "share_now": 3.216,
+     "fuku_drop": 0.25,
+     "combo_drop": -0.063,
+     "score": 0.075
+    },
+    {
+     "um": 12,
+     "name": "メジェグレイス",
+     "tan_ref": 6.7,
+     "tan_now": 7.5,
+     "tan_drop": -0.119,
+     "share_ref": 11.797,
+     "share_now": 10.506,
+     "fuku_drop": 0.19,
+     "combo_drop": 0.004,
+     "score": 0.059
     }
    ],
    "combos": [
@@ -24139,46 +24140,47 @@
      "bt": "wide",
      "combo": "8-14",
      "ref": 28.1,
-     "now": 28.1,
-     "drop": 0.0
+     "now": 16.3,
+     "drop": 0.42
+    },
+    {
+     "bt": "sanrenpuku",
+     "combo": "4-8-14",
+     "ref": 76.3,
+     "now": 45.2,
+     "drop": 0.408
     },
     {
      "bt": "wide",
-     "combo": "9-12",
-     "ref": 40.3,
-     "now": 40.3,
-     "drop": 0.0
+     "combo": "4-8",
+     "ref": 18.0,
+     "now": 11.3,
+     "drop": 0.372
+    },
+    {
+     "bt": "umaren",
+     "combo": "4-8",
+     "ref": 56.6,
+     "now": 38.9,
+     "drop": 0.313
     },
     {
      "bt": "wide",
-     "combo": "9-14",
-     "ref": 24.8,
-     "now": 24.8,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "10-11",
-     "ref": 58.4,
-     "now": 58.4,
-     "drop": 0.0
-    },
-    {
-     "bt": "wide",
-     "combo": "10-12",
-     "ref": 38.7,
-     "now": 38.7,
-     "drop": 0.0
+     "combo": "8-12",
+     "ref": 26.4,
+     "now": 18.6,
+     "drop": 0.295
     }
    ],
    "cps": [
+    4,
     8,
     15
    ],
    "proposal": null,
-   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+   "note": "4分前の確認: 14番シーラーステートに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル49%・市場評価39%→46%、合成48%)。"
   },
-  "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  "note": "4分前の確認: 14番シーラーステートに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル49%・市場評価39%→46%、合成48%)。"
  },
  "202609050804": {
   "cps": [],
@@ -24189,8 +24191,8 @@
    "race_no": 4.0,
    "race_name": "2歳新馬",
    "post_time": "11:05",
-   "updated": "10:45:28",
-   "mtp": 19.5,
+   "updated": "10:48:28",
+   "mtp": 16.5,
    "horses": [],
    "combos": [],
    "cps": [],
