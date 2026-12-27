@@ -26171,10 +26171,107 @@
    "race_no": 12.0,
    "race_name": "ファイナルS",
    "post_time": "16:25",
-   "updated": "16:06:18",
-   "mtp": 18.7,
-   "horses": [],
-   "combos": [],
+   "updated": "16:09:18",
+   "mtp": 15.7,
+   "horses": [
+    {
+     "um": 1,
+     "name": "チャンネルトンネル",
+     "tan_ref": 13.3,
+     "tan_now": 13.3,
+     "tan_drop": 0.0,
+     "share_ref": 5.976,
+     "share_now": 5.976,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "コートアリシアン",
+     "tan_ref": 12.0,
+     "tan_now": 12.0,
+     "tan_drop": 0.0,
+     "share_ref": 6.624,
+     "share_now": 6.624,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "マクリール",
+     "tan_ref": 10.6,
+     "tan_now": 10.6,
+     "tan_drop": 0.0,
+     "share_ref": 7.499,
+     "share_now": 7.499,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "レオアジャイル",
+     "tan_ref": 10.9,
+     "tan_now": 10.9,
+     "tan_drop": 0.0,
+     "share_ref": 7.292,
+     "share_now": 7.292,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ロンドボス",
+     "tan_ref": 20.7,
+     "tan_now": 20.7,
+     "tan_drop": 0.0,
+     "share_ref": 3.84,
+     "share_now": 3.84,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "5-6",
+     "ref": 58.3,
+     "now": 58.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-8",
+     "ref": 16.8,
+     "now": 16.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-11",
+     "ref": 45.2,
+     "now": 45.2,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-12",
+     "ref": 12.5,
+     "now": 12.5,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "5-13",
+     "ref": 18.6,
+     "now": 18.6,
+     "drop": 0.0
+    }
+   ],
    "cps": [],
    "proposal": null,
    "note": ""
