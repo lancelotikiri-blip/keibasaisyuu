@@ -24442,8 +24442,8 @@
    "race_no": 5.0,
    "race_name": "3歳以上障害未勝利",
    "post_time": "11:35",
-   "updated": "11:27:21",
-   "mtp": 7.6,
+   "updated": "11:30:28",
+   "mtp": 4.5,
    "horses": [
     {
      "um": 1,
@@ -24551,5 +24551,120 @@
    "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
   },
   "note": "8分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+ },
+ "202606050805": {
+  "cps": [],
+  "last": {
+   "race_id": "202606050805",
+   "date": "2026-12-27",
+   "venue": "中山",
+   "race_no": 5.0,
+   "race_name": "2歳新馬",
+   "post_time": "11:50",
+   "updated": "11:30:22",
+   "mtp": 19.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "マカパシオン",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 13.038,
+     "share_now": 13.038,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "メタエンドーツダ",
+     "tan_ref": 6.8,
+     "tan_now": 6.8,
+     "tan_drop": 0.0,
+     "share_ref": 11.696,
+     "share_now": 11.696,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ドームツアー",
+     "tan_ref": 6.1,
+     "tan_now": 6.1,
+     "tan_drop": 0.0,
+     "share_ref": 13.038,
+     "share_now": 13.038,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "シエログラーナ",
+     "tan_ref": 50.1,
+     "tan_now": 50.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.587,
+     "share_now": 1.587,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "ペイシャックス",
+     "tan_ref": 56.1,
+     "tan_now": 56.1,
+     "tan_drop": 0.0,
+     "share_ref": 1.418,
+     "share_now": 1.418,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "6-7",
+     "ref": 81.9,
+     "now": 81.9,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-8",
+     "ref": 88.3,
+     "now": 88.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-9",
+     "ref": 32.0,
+     "now": 32.0,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-10",
+     "ref": 10.8,
+     "now": 10.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "6-11",
+     "ref": 40.6,
+     "now": 40.6,
+     "drop": 0.0
+    }
+   ],
+   "cps": [],
+   "proposal": null,
+   "note": ""
+  }
  }
 }
