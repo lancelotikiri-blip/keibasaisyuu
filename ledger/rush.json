@@ -23947,8 +23947,8 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:35",
-   "updated": "10:33:29",
-   "mtp": 1.5,
+   "updated": "10:34:28",
+   "mtp": 0.5,
    "horses": [
     {
      "um": 4,
@@ -24059,7 +24059,9 @@
   "note": "4分前の確認: 4番キャナルタウンに資金が集まっているが、買い目は変更しない。理由: 軸の馬を含み、展開に向き、脚質のデータがある買い目で期待値1.17以上のものがない、展開に向く馬ではない(3着以内の可能性 モデル23%・市場評価23%→33%、合成27%)。"
  },
  "202606050803": {
-  "cps": [],
+  "cps": [
+   15
+  ],
   "last": {
    "race_id": "202606050803",
    "date": "2026-12-27",
@@ -24067,13 +24069,113 @@
    "race_no": 3.0,
    "race_name": "2歳未勝利",
    "post_time": "10:50",
-   "updated": "10:33:22",
-   "mtp": 16.6,
-   "horses": [],
-   "combos": [],
-   "cps": [],
+   "updated": "10:36:22",
+   "mtp": 13.6,
+   "horses": [
+    {
+     "um": 1,
+     "name": "カームラディアンス",
+     "tan_ref": 113.0,
+     "tan_now": 113.0,
+     "tan_drop": 0.0,
+     "share_ref": 0.699,
+     "share_now": 0.699,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 2,
+     "name": "ゼーゲルン",
+     "tan_ref": 13.4,
+     "tan_now": 13.4,
+     "tan_drop": 0.0,
+     "share_ref": 5.899,
+     "share_now": 5.899,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 3,
+     "name": "ソーンブッシュ",
+     "tan_ref": 20.3,
+     "tan_now": 20.3,
+     "tan_drop": 0.0,
+     "share_ref": 3.894,
+     "share_now": 3.894,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 4,
+     "name": "ジョワリヴレ",
+     "tan_ref": 2.5,
+     "tan_now": 2.5,
+     "tan_drop": 0.0,
+     "share_ref": 31.617,
+     "share_now": 31.617,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    },
+    {
+     "um": 5,
+     "name": "マホロ",
+     "tan_ref": 80.9,
+     "tan_now": 80.9,
+     "tan_drop": 0.0,
+     "share_ref": 0.977,
+     "share_now": 0.977,
+     "fuku_drop": 0.0,
+     "combo_drop": 0.0,
+     "score": 0.0
+    }
+   ],
+   "combos": [
+    {
+     "bt": "wide",
+     "combo": "8-14",
+     "ref": 28.1,
+     "now": 28.1,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "9-12",
+     "ref": 40.3,
+     "now": 40.3,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "9-14",
+     "ref": 24.8,
+     "now": 24.8,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "10-11",
+     "ref": 58.4,
+     "now": 58.4,
+     "drop": 0.0
+    },
+    {
+     "bt": "wide",
+     "combo": "10-12",
+     "ref": 38.7,
+     "now": 38.7,
+     "drop": 0.0
+    }
+   ],
+   "cps": [
+    15
+   ],
    "proposal": null,
-   "note": ""
-  }
+   "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
+  },
+  "note": "15分前の確認: 急に下がった馬はなく、買い目は変更なし。"
  }
 }
